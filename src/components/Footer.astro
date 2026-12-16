@@ -1,0 +1,97 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { getEntries } from 'astro:content';
+
+const entry = Astro.locals.starlightRoute?.entry;
+const relatedRefs = entry?.data?.related ?? [];
+const relatedEntries = relatedRefs.length > 0 ? await getEntries(relatedRefs) : [];
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const toDocUrl = (id: string) => `${base}/${id.replace(/^\/|\/$/g, '')}/`;
+---
+
+{
+  relatedEntries.length > 0 && (
+    <section class="related-grammar" aria-labelledby="related-grammar-heading">
+      <h2 id="related-grammar-heading">Related Grammar Points</h2>
+      <ul class="related-grammar__list">
+        {relatedEntries.map((item) => (
+          <li class="related-grammar__item">
+            <a class="related-grammar__link" href={toDocUrl(item.id)}>
+              <span class="related-grammar__title">{item.data.title}</span>
+              {item.data.level && (
+                <span class="related-grammar__level">{item.data.level}</span>
+              )}
+              {item.data.description && (
+                <span class="related-grammar__desc">{item.data.description}</span>
+              )}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+<Default><slot /></Default>
+
+<style>
+  .related-grammar {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+  }
+
+  .related-grammar h2 {
+    margin: 0 0 1rem;
+    font-size: var(--sl-text-h4);
+  }
+
+  .related-grammar__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .related-grammar__link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    height: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    border-radius: 0.5rem;
+    text-decoration: none;
+    color: var(--sl-color-text);
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+
+  .related-grammar__link:hover {
+    border-color: var(--sl-color-text-accent);
+    background: var(--sl-color-accent-low);
+  }
+
+  .related-grammar__title {
+    font-weight: 600;
+    line-height: 1.6;
+  }
+
+  .related-grammar__level {
+    align-self: flex-start;
+    padding: 0.1rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    text-transform: capitalize;
+    background: var(--sl-color-gray-6);
+    color: var(--sl-color-text);
+  }
+
+  .related-grammar__desc {
+    font-size: 0.875rem;
+    color: var(--sl-color-gray-2);
+    line-height: 1.5;
+  }
+</style>

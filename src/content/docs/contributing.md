@@ -7,14 +7,14 @@ Khmer Grammar Wiki is a free, open-source learning resource built with [Astro](h
 
 ## Source Code
 
-- **GitHub Repository:** [github.com/burnhc/khmer-grammar-wiki](https://github.com/burnhc/khmer-grammar-wiki)
-- **License:** Open-source under the repository's [LICENSE](https://github.com/burnhc/khmer-grammar-wiki/blob/main/LICENSE).
+- **GitHub Repository:** [github.com/chandraisloading/khmer-grammar-wiki](https://github.com/chandraisloading/khmer-grammar-wiki)
+- **License:** Open-source under the repository's [LICENSE](https://github.com/chandraisloading/khmer-grammar-wiki/blob/main/LICENSE).
 
 ## Share Feedback & Request Topics
 
 Spot a typo, a clearer way to explain a grammar point, a romanization improvement, or a native-speed pronunciation nuance?
 
-- **Report an issue or request a grammar point:** [Open a GitHub Issue](https://github.com/burnhc/khmer-grammar-wiki/issues/new)
+- **Report an issue or request a grammar point:** [Open a GitHub Issue](https://github.com/chandraisloading/khmer-grammar-wiki/issues/new)
 - **Suggest a direct edit:** Click the **Edit page** link at the bottom of any grammar page to open its Markdown file directly on GitHub and propose a change via Pull Request.
 
 ## Guidelines for Contributors

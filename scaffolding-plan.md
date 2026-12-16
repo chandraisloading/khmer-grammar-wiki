@@ -85,7 +85,7 @@ import { rehypeAudioLinks } from './src/plugins/rehype-audio-links.mjs';
 const base = '/khmer-grammar-wiki'; // Set to '' if using a custom domain
 
 export default defineConfig({
-  site: 'https://your-username.github.io', // Update for your deployment target
+  site: 'https://chandraisloading.github.io', // Update for your deployment target
   base,
   markdown: {
     rehypePlugins: [[rehypeAudioLinks, { base }]],
@@ -96,7 +96,7 @@ export default defineConfig({
       description: 'A free, open-source learning resource for Khmer language grammar.',
       plugins: [starlightThemeNova()],
       editLink: {
-        baseUrl: 'https://github.com/your-username/khmer-grammar-wiki/edit/main/',
+        baseUrl: 'https://github.com/chandraisloading/khmer-grammar-wiki/edit/main/',
       },
       components: {
         Footer: './src/components/Footer.astro',
@@ -111,7 +111,7 @@ export default defineConfig({
         {
           icon: 'github',
           label: 'GitHub',
-          href: 'https://github.com/your-username/khmer-grammar-wiki',
+          href: 'https://github.com/chandraisloading/khmer-grammar-wiki',
         },
       ],
       customCss: [

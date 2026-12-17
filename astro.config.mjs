@@ -67,6 +67,10 @@ export default defineConfig({
           autogenerate: { directory: 'conjunctions' },
         },
         {
+          label: 'Conversational Phrases',
+          autogenerate: { directory: 'phrases' },
+        },
+        {
           label: 'Reference',
           autogenerate: { directory: 'reference' },
         },

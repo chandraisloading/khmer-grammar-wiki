@@ -17,8 +17,6 @@ sidebar:
 
 ## Spoken Pronunciation (Native Speed)
 
-In everyday conversation, Khmer words are frequently shortened or unstressed compared to their textbook pronunciation (for example, `ដែល` *dael* is usually spoken quickly as *dae*).
-
 - **Careful / Textbook:** *kompong*
 - **Daily Conversation (Native Speed):** *k'pong* or *pong* (the initial *kom-* syllable is often reduced or dropped entirely in rapid speech)
 

@@ -6,7 +6,9 @@ romanization: ["haeuy", "haey"]
 level: beginner
 tags: ["verbs", "aspect", "past"]
 related:
+  - verbs-and-aspect/finished-already-ruoch-haeuy
   - verbs-and-aspect/progressive-kompong
+  - conjunctions/and-then-haeuy
 sidebar:
   order: 2
 ---
@@ -33,5 +35,4 @@ sidebar:
 
 ## Notes & Common Mistakes
 
-- `ហើយ` (*haeuy*) can also be used between clauses to mean *"and then"* (e.g., `ខ្ញុំញ៉ាំបាយហើយទៅគេង` — *khnyom nyam baay haeuy touv keng*, "I ate and then went to sleep").
-- Adding `រួច` (*ruoch*) as `រួចហើយ` (*ruoch haeuy*) emphasizes that something is completely finished.
+- To emphasize that an action is **completely finished already**, pair `ហើយ` (*haeuy*) with `រួច` (*rouech*)—see [Finished Already: រួចហើយ (rouech haeuy)](/khmer-grammar-wiki/verbs-and-aspect/finished-already-ruoch-haeuy/).

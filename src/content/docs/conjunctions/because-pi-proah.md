@@ -1,8 +1,8 @@
 ---
-title: "Because: ពីព្រោះ (pi proah)"
-description: "How to give reasons in Khmer using ពីព្រោះ (pi proah) and its shorter spoken form ព្រោះ (proah)."
-khmer: "ពីព្រោះ"
-romanization: ["pi proah", "proah"]
+title: "Because: ដោយសារ (daoy-saa) & ពីព្រោះ (pi proah)"
+description: "How to give reasons in Khmer using ដោយសារ (daoy-saa / d'saa) and ពីព្រោះ (pi proah / proah)."
+khmer: "ដោយសារ / ពីព្រោះ"
+romanization: ["daoy-saa", "d'saa", "pi proah", "proah"]
 level: beginner
 tags: ["conjunctions", "reasons"]
 sidebar:
@@ -11,24 +11,39 @@ sidebar:
 
 ## Meaning & Usage
 
-`ពីព្រោះ` (*pi proah*) introduces a reason or cause, equivalent to English *"because"*.
+Both `ដោយសារ` (*daoy-saa*) and `ពីព្រោះ` (*pi proah*) introduce a reason or cause, equivalent to English *"because"* (or *"because of"*).
+
+In modern everyday conversation, **`ដោយសារ` (*daoy-saa* / *d'saa*) is actually more commonly used** than `ព្រោះ` (*proah*) or `ពីព្រោះ` (*pi proah*).
 
 ## Spoken Pronunciation (Native Speed)
 
-- **Careful / Textbook:** `ពីព្រោះ` (*pi proah*)
-- **Daily Conversation (Native Speed):** Very frequently shortened to just `ព្រោះ` (*proah*) or *p'roah*, dropping the initial `ពី` (*pi*) syllable.
+- **`ដោយសារ` (*daoy-saa*):**
+  - **Careful / Textbook:** *daoy-saa*
+  - **Daily Conversation (Native Speed):** Commonly shortened to *d'saa* (and often paired with `តែ` *tae* as `ដោយសារតែ` *d'saa tae*).
+- **`ពីព្រោះ` (*pi proah*):**
+  - **Careful / Textbook:** *pi proah*
+  - **Daily Conversation (Native Speed):** Usually shortened to `ព្រោះ` (*proah*) or *p'roah*, dropping the initial `ពី` (*pi*) syllable.
 
 ## Structure
 
-> **[Result] + ពីព្រោះ (*pi proah*) + [Reason]**
+> **[Result] + ដោយសារ (*daoy-saa*) / ពីព្រោះ (*pi proah*) + [Reason]**
+>
+> **ដោយសារ (*daoy-saa*) + [Noun / Clause], [Result]** *(can also come at the start of a sentence)*
 
 ## Examples
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
+| ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *khnyom mok yeut daoy-saa steah plouv.* | I arrived late because of traffic. |
+| ដោយសារភ្លៀងខ្លាំង ខ្ញុំអត់ទៅក្រៅទេ។ | *daoy-saa plieng khlang, khnyom ot touv krao te.* | Because it's raining heavily, I'm not going out. |
+| គាត់អត់ទៅទេដោយសារគាត់ឈឺ។ | *koat ot touv te d'saa koat chheu.* | He/she isn't going because he/she is sick. |
+| ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *khnyom mok yeut daoy-saa steah plouv.* | I arrived late because of traffic. |
+| គាត់អត់ទៅទេដោយសារគាត់ឈឺ។ | *koat ot touv te d'saa koat chheu.* | He/she isn't going because he/she is sick. |
 | ខ្ញុំនៅផ្ទះពីព្រោះភ្លៀង។ | *khnyom nov pteas pi proah plieng.* | I am staying home because it is raining. |
 | គាត់មិនទៅទេព្រោះគាត់ឈឺ។ | *koat min touv te proah koat chheu.* | He/she is not going because he/she is sick. |
 
 ## Notes & Common Mistakes
 
-- `ព្រោះ` (*proah*) and `ពីព្រោះ` (*pi proah*) mean the same thing; `ព្រោះ` (*proah*) is much more common in everyday conversation, while `ពីព្រោះ` (*pi proah*) sounds slightly more complete or formal.
+- **Everyday preference:** Reach for `ដោយសារ` (*daoy-saa* / *d'saa*) first in casual speech—it is the most natural-sounding option in modern spoken Khmer, and works smoothly before both full clauses (*"because..."*) and nouns (*"because of..."*).
+- **Adding emphasis with `តែ` (*tae*):** You will very frequently hear `ដោយសារតែ` (*daoy-saa tae* / *d'saa tae*), which adds slight emphasis (*"just because / because of..."*).
+- **`ព្រោះ` (*proah*) vs. `ពីព្រោះ` (*pi proah*):** Both mean the same thing; `ព្រោះ` (*proah*) is more conversational, while `ពីព្រោះ` (*pi proah*) sounds slightly more complete or formal.

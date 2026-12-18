@@ -8,7 +8,7 @@ tags: ["verbs", "aspect", "time"]
 related:
   - verbs-and-aspect/completed-haeuy
 sidebar:
-  order: 3
+  order: 5
 ---
 
 ## Meaning & Usage

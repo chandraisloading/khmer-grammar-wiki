@@ -19,10 +19,10 @@ In modern everyday conversation, **`ដោយសារ` (*daoy-saa* / *d'saa*) i
 
 - **`ដោយសារ` (*daoy-saa*):**
   - **Careful / Textbook:** *daoy-saa*
-  - **Daily Conversation (Native Speed):** Commonly shortened to *d'saa* (and often paired with `តែ` *tae* as `ដោយសារតែ` *d'saa tae*).
+  - **Daily Conversation (Native Speed):** Commonly shortened to *d'saa*
 - **`ពីព្រោះ` (*pi proah*):**
   - **Careful / Textbook:** *pi proah*
-  - **Daily Conversation (Native Speed):** Usually shortened to `ព្រោះ` (*proah*) or *p'roah*, dropping the initial `ពី` (*pi*) syllable.
+  - **Daily Conversation (Native Speed):** Usually shortened to `ព្រោះ` (*proah*), dropping the initial `ពី` (*pi*) syllable.
 
 ## Structure
 

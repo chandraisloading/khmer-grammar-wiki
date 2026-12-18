@@ -7,10 +7,10 @@ level: beginner
 tags: ["conjunctions", "sequence", "opinion"]
 related:
   - conjunctions/strict-sequence-haeuy-baan
-  - particles/first-sin-vs-mun
+  - conjunctions/first-sin-vs-mun
   - conjunctions/and-then-haeuy
 sidebar:
-  order: 4
+  order: 5
 ---
 
 ## Meaning & Usage

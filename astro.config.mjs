@@ -47,28 +47,36 @@ export default defineConfig({
           autogenerate: { directory: 'getting-started' },
         },
         {
-          label: 'Sentence Structure',
-          autogenerate: { directory: 'sentence-structure' },
+          label: 'Sentence Basics & Word Order',
+          autogenerate: { directory: 'sentence-basics' },
         },
         {
-          label: 'Verbs & Aspect',
+          label: 'Questions',
+          autogenerate: { directory: 'questions' },
+        },
+        {
+          label: 'Verbs, Aspect & Time',
           autogenerate: { directory: 'verbs-and-aspect' },
         },
         {
-          label: 'Particles',
-          autogenerate: { directory: 'particles' },
-        },
-        {
-          label: 'Nouns & Classifiers',
-          autogenerate: { directory: 'nouns-and-classifiers' },
-        },
-        {
-          label: 'Conjunctions',
+          label: 'Conjunctions & Sequence',
           autogenerate: { directory: 'conjunctions' },
         },
         {
-          label: 'Conversational Phrases',
-          autogenerate: { directory: 'phrases' },
+          label: 'Adjectives, Degree & Comparisons',
+          autogenerate: { directory: 'adjectives-and-comparisons' },
+        },
+        {
+          label: 'Emotions & Feelings',
+          autogenerate: { directory: 'emotions-and-feelings' },
+        },
+        {
+          label: 'Nouns, Pronouns & Classifiers',
+          autogenerate: { directory: 'nouns-and-pronouns' },
+        },
+        {
+          label: 'Conversational Particles & Phrases',
+          autogenerate: { directory: 'conversation-and-particles' },
         },
         {
           label: 'Reference',

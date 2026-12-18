@@ -7,11 +7,11 @@ level: beginner
 tags: ["conjunctions", "sequence"]
 related:
   - conjunctions/preferred-sequence-haeuy-cham
-  - particles/first-sin-vs-mun
+  - conjunctions/first-sin-vs-mun
   - conjunctions/and-then-haeuy
   - verbs-and-aspect/completed-haeuy
 sidebar:
-  order: 3
+  order: 4
 ---
 
 ## Meaning & Usage

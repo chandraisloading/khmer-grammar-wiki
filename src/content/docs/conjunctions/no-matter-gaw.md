@@ -6,11 +6,13 @@ romanization: ["gaw", "kor", "ko"]
 level: beginner
 tags: ["conjunctions", "concession", "clauses"]
 related:
-  - sentence-structure/degree-extent-bon-naa
+  - conjunctions/even-if-still-gaw-daeoy
+  - verbs-and-aspect/still-neuw-ta
+  - questions/degree-extent-bon-naa
   - conjunctions/and-then-haeuy
-  - particles/negation-te
+  - sentence-basics/negation-te
 sidebar:
-  order: 5
+  order: 6
 ---
 
 ## Meaning & Usage
@@ -45,5 +47,6 @@ It is one of the most useful everyday connectors in Khmer and works in two main 
 ## Notes & Common Mistakes
 
 - **No intro word needed in casual speech:** Unlike English, spoken Khmer does not need a phrase like *"no matter"* at the beginning of the sentence—`ក៏` (*gaw*) between A and B carries the full meaning on its own. (In more formal or emphatic speech, you may hear `ទោះបីជា` *toah-bey-jie* or `ទោះជា` *toah-jie* added at the start of A.)
-- **Pairing with question words:** Question words in clause A automatically shift to *"whichever / wherever / whatever / however"* when followed by `ក៏` (*gaw*). For *"no matter how [adjective]..."*, see [`ប៉ុណ្ណា` (*bpon-naa*)](/khmer-grammar-wiki/sentence-structure/degree-extent-bon-naa/).
+- **Pairing with question words:** Question words in clause A automatically shift to *"whichever / wherever / whatever / however"* when followed by `ក៏` (*gaw*). For *"no matter how [adjective]..."*, see [`ប៉ុណ្ណា` (*bpon-naa*)](/khmer-grammar-wiki/questions/degree-extent-bon-naa/).
 - **Optional `ដែរ` (*dae*) at the end:** Speakers frequently add `ដែរ` (*dae*, "also / too") at the end of clause B (`A, ក៏ B ដែរ` *A, gaw B dae*) to soften the sentence or emphasize *"still / either way"*.
+- **Stronger *"Even if... still"*:** For extra emphasis on *"even if [condition], still [action]"*, pair `ក៏ដោយ` (*gaw daeoy*) and `នៅតែ` (*neuw tae / neuw ta*)—see ['Even If... Still': ក៏ដោយ ... ក៏ (gaw daeoy ... gaw)](/khmer-grammar-wiki/conjunctions/even-if-still-gaw-daeoy/) and ['Still': នៅតែ (neuw tae / neuw ta)](/khmer-grammar-wiki/verbs-and-aspect/still-neuw-ta/).

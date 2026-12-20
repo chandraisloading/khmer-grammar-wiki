@@ -96,7 +96,7 @@ export default defineConfig({
           autogenerate: { directory: 'conversation-and-particles' },
         },
         {
-          label: 'Source Code & Feedback',
+          label: 'Contribution & Feedback',
           slug: 'contributing',
         },
       ],

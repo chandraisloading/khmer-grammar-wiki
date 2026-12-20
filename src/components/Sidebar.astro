@@ -236,9 +236,9 @@ import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
   .kgw-sidebar-filter {
     position: sticky;
     top: 0;
-    z-index: 2;
-    margin: -0.25rem 0 0.75rem;
-    padding: 0.25rem 0 0.65rem;
+    z-index: 10;
+    margin: 0 0 0.5rem;
+    padding: 1rem 0 0.65rem;
     background-color: var(--sl-color-black);
   }
 
@@ -348,5 +348,13 @@ import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
 
   .kgw-sidebar-filter__fallback:hover {
     filter: brightness(1.08);
+  }
+</style>
+
+<style is:global>
+  #starlight__sidebar > .sidebar-content {
+    padding-top: 0;
+    height: auto;
+    min-height: 100%;
   }
 </style>

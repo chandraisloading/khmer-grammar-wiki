@@ -1,5 +1,5 @@
 ---
-title: Source Code & Feedback
+title: Contribution & Feedback
 description: Where to find the Khmer Grammar Wiki source code, report corrections, and contribute new grammar notes on GitHub.
 tableOfContents: false
 ---

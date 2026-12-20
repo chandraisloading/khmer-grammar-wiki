@@ -26,7 +26,7 @@ sidebar:
 ## Spoken Pronunciation (Native Speed)
 
 - **Careful / Textbook:** `មិនហ៊ាន` (*min hien*) / `អត់ហ៊ាន` (*ot hien*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`ot-hean`** (negative) and **`hean`** (positive). In casual speech, the closing `ទេ` (*te*) at the end of the negative sentence is often dropped when the meaning is already clear.
+- **Daily Conversation (Native Speed):** Spoken smoothly as **`ot-hean`** (negative) and **`hean`** (positive).
 
 ## Structure
 
@@ -58,4 +58,3 @@ sidebar:
 
 - **`អត់ហ៊ាន` (*ot-hean*) vs. `ខ្លាច` (*klach*):** Use **`អត់ហ៊ាន` (*ot-hean*)** before a **verb** (*"afraid to drive"*, *"afraid to try"*). Use [`ខ្លាច` (*klach*)](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/) before a **noun/thing** (*"scared of the dark"*, `ខ្លាចងងឹត` *klach le nget*).
 - **Using `ហ៊ាន` (*hean*) alone:** Because `ហ៊ាន` (*hean*) already means *"dare / be brave enough"*, you don't need a double negative (*"not afraid"*)—just drop `អត់` (*ot*) and use **`ហ៊ាន` (*hean*)** directly before the verb.
-- **Optional `ទេ` (*te*):** Adding `ទេ` (*te*) at the end (`ខ្ញុំអត់ហ៊ានទៅទេ` *Khnom ot-hean dteuw te*) is also natural and makes the refusal slightly firmer.

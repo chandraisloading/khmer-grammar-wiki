@@ -6,6 +6,7 @@ romanization: ["mun", "mon", "mun pel", "mon pel", "mun nung", "mun neng"]
 level: beginner
 tags: ["conjunctions", "sequence", "time", "clauses"]
 related:
+  - verbs-and-aspect/before-in-the-past-pii-mun
   - conjunctions/first-sin-vs-mun
   - conjunctions/and-then-haeuy
   - conjunctions/strict-sequence-haeuy-baan
@@ -51,6 +52,7 @@ To express **"before"** when connecting two events, Khmer uses **`មុន` (*m
 
 - **`មុនពេល` (*mun pel*) vs. `មុន` (*mun*):** Use **`មុនពេល` (*mun pel*)** when starting a sentence (*"Before [B], [A]"*), and just **`មុន` (*mun*)** when placing *"before"* in the middle of a sentence (*"[A] before [B]"*).
 - **Other everyday uses of `មុន` (*mun*):**
+  - **"Before / In the past" (standalone time word):** use [`ពីមុន` (*pii mun*)](/khmer-grammar-wiki/verbs-and-aspect/before-in-the-past-pii-mun/) (*"Before, I didn't know how to speak Khmer"*).
   - **"First (ahead of others)":** see ['First': សិន (sin) vs. មុន (mun)](/khmer-grammar-wiki/conjunctions/first-sin-vs-mun/).
   - **"Last [week / weekend / year]":** placed *after* a time word, `មុន` (*mun*) means *"last / previous"* (`អាទិត្យមុន` *atet mun*, *"last week"*; `សៅរ៍អាទិត្យមុន` *sauv-atet mun*, *"last weekend"*).
   - **"More than before":** `ជាងមុន` (*jeang mun*) — see [Comparisons: ជាង (jeang)](/khmer-grammar-wiki/adjectives-and-comparisons/comparisons-jeang/).

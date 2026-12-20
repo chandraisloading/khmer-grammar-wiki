@@ -9,7 +9,7 @@ related:
   - conjunctions/although-men-bontae
   - verbs-and-aspect/still-neuw-ta
   - conjunctions/no-matter-gaw
-  - conjunctions/if-ba-sen-chea
+  - conjunctions/if-ba-sen-jea
   - questions/degree-extent-bon-naa
 sidebar:
   order: 9
@@ -43,4 +43,4 @@ You don't need a separate word for *"even if"* at the start of the sentence—`�
 
 - **Adding `នៅតែ` (*neuw ta*, "still"):** Including [`នៅតែ` (*neuw ta*)](/khmer-grammar-wiki/verbs-and-aspect/still-neuw-ta/) in the second clause highlights *"still"* (`ក៏យើងនៅតែទៅក្រៅ` *gaw yeung neuw ta dteuw kraow*, *"we're **still** going out"*), though it can be omitted when the verb itself already shows determination (`ក៏ខ្ញុំធ្វើការងារចប់` *gaw khnom tweh gaa ngia jop*).
 - **`ក៏ដោយ ... ក៏` (*gaw daeoy ... gaw*) vs. `ក៏` (*gaw*):** Both express concession—adding `ដោយ` (*daeoy*) gives a stronger, clearer **"even if..."** emphasis compared to the lighter [`A, ក៏ B` (*A, gaw B*)](/khmer-grammar-wiki/conjunctions/no-matter-gaw/) pattern.
-- **Regular *"if"* vs. *"even if"*:** For standard *"if"* conditions (*"I'll go pick you up if it doesn't rain"*), use [`បើ` (*ba*) / `បើសិនជា` (*ba-sen chea*)](/khmer-grammar-wiki/conjunctions/if-ba-sen-chea/).
+- **Regular *"if"* vs. *"even if"*:** For standard *"if"* conditions (*"I'll go pick you up if it doesn't rain"*), use [`បើ` (*ba*) / `បើសិនជា` (*ba-sen jea*)](/khmer-grammar-wiki/conjunctions/if-ba-sen-jea/).

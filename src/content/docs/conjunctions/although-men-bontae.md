@@ -35,7 +35,7 @@ To say **"Although [A], [B]"** for **real facts or things that already happened*
 | :--- | :--- | :--- |
 | ម្ហូបថ្លៃមែន ប៉ុន្តែឆ្ងាញ់។ | *mahob t'lai men, bontae ch'nhanh.* | Although the food was expensive, it was delicious. |
 | យប់មែន ប៉ុន្តែយើងនៅតែនិយាយគ្នា។ | *yup men, bontae yeung neuw-ta niyeay knea.* | Although it was late, we still kept talking (with each other). |
-| ភ័យមែន ប៉ុន្តែខ្ញុំនិយាយខ្មែរជាមួយគាត់។ | *pey men, bontae khnom niyeay khmae chea-muoy kuot.* | Although I was nervous, I talked to him in Khmer. |
+| ភ័យមែន ប៉ុន្តែខ្ញុំនិយាយខ្មែរជាមួយគាត់។ | *pey men, bontae khnom niyeay khmae jea-muoy kuot.* | Although I was nervous, I talked to him in Khmer. |
 | គាត់សុំទោសមែន ប៉ុន្តែគាត់នៅតែអន់ចិត្ត។ | *kuot soum-toh men, bontae kuot neuw-ta on-jet.* | Although she apologized, he was still upset. |
 
 ## Notes & Common Mistakes

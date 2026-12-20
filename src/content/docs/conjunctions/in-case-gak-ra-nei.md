@@ -7,7 +7,7 @@ level: intermediate
 tags: ["conjunctions", "clauses", "conditions"]
 related:
   - emotions-and-feelings/afraid-that-klach-taa
-  - conjunctions/if-ba-sen-chea
+  - conjunctions/if-ba-sen-jea
   - verbs-and-aspect/direction-maok-vs-teuw
 sidebar:
   order: 17
@@ -49,4 +49,4 @@ When *"in case"* means you're **worried** about something happening, everyday sp
 
 - **Register check (`ករណី` vs. `ខ្លាច`):** `ករណី` (*gak-n'ney*) is slightly more formal or neutral (also common in rules, notices, and workplace speech). In casual daily conversation, switching to [`ខ្លាច` (*klach*) / `ខ្លាចថា` (*klach taa*)](/khmer-grammar-wiki/emotions-and-feelings/afraid-that-klach-taa/) when you're preparing out of worry is often what native speakers reach for first.
 - **Notice `យក ... ទៅ` (*youk ... teuw*):** All three examples use directional [`ទៅ` (*teuw*)](/khmer-grammar-wiki/verbs-and-aspect/direction-maok-vs-teuw/) after the item (`យកឆ័ត្រទៅ` *youk chatt teuw*, *"take an umbrella along [with you going out]"*).
-- **Compare with regular *"if"*:** For general conditional sentences, see ['If': បើ (ba) & បើសិនជា (ba-sen chea)](/khmer-grammar-wiki/conjunctions/if-ba-sen-chea/).
+- **Compare with regular *"if"*:** For general conditional sentences, see ['If': បើ (ba) & បើសិនជា (ba-sen jea)](/khmer-grammar-wiki/conjunctions/if-ba-sen-jea/).

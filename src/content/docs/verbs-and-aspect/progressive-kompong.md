@@ -26,10 +26,10 @@ sidebar:
 
 ## Examples
 
-| Khmer | Romanization | English | Audio |
-| :--- | :--- | :--- | :--- |
-| ខ្ញុំកំពុងញ៉ាំបាយ។ | *khnyom kompong nyam baay.* | I am eating rice. | [Play](/audio/progressive-kompong/ex1.mp3) |
-| គាត់កំពុងរៀនភាសាខ្មែរ។ | *koat kompong rien phiesaa khmae.* | He/she is studying Khmer. | [Play](/audio/progressive-kompong/ex2.mp3) |
+| Khmer | Romanization | English |
+| :--- | :--- | :--- |
+| ខ្ញុំកំពុងញ៉ាំបាយ។ | *khnyom kompong nyam baay.* | I am eating rice. |
+| គាត់កំពុងរៀនភាសាខ្មែរ។ | *koat kompong rien phiesaa khmae.* | He/she is studying Khmer. |
 
 ## Notes & Common Mistakes
 

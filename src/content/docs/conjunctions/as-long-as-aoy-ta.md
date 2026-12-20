@@ -6,7 +6,7 @@ romanization: ["aoy-ta", "aoy-tae", "oy-ta", "oy-tae"]
 level: beginner
 tags: ["conjunctions", "clauses", "conditions"]
 related:
-  - conjunctions/if-ba-sen-chea
+  - conjunctions/if-ba-sen-jea
   - conjunctions/doesnt-matter-ot-sum-kan-te
   - conjunctions/no-matter-gaw
   - conversation-and-particles/encouragement-teuv
@@ -47,6 +47,6 @@ sidebar:
 
 ## Notes & Common Mistakes
 
-- **Matches English word order:** Just like [`បើ` (*ba*, "if")](/khmer-grammar-wiki/conjunctions/if-ba-sen-chea/), you can lead with `ឱ្យតែ` (*aoy-ta*) or tack it on at the end as an afterthought.
+- **Matches English word order:** Just like [`បើ` (*ba*, "if")](/khmer-grammar-wiki/conjunctions/if-ba-sen-jea/), you can lead with `ឱ្យតែ` (*aoy-ta*) or tack it on at the end as an afterthought.
 - **Bonus pattern — *"Just [verb] whatever you want"*:** Notice how the last two examples use **`[Verb] + អី + [Verb] + ទៅ`** (`ធ្វើអីធ្វើទៅ` *twer ey twer teuw*, `ទិញអីទិញទៅ` *tinh ey tinh dteuw*) with the encouragement particle [`ទៅ` (*teuv / teuw*)](/khmer-grammar-wiki/conversation-and-particles/encouragement-teuv/)—a super natural way to say *"Just do/buy whatever you want"*.
 - **Optional `ក៏` (*gaw*) in the result:** You'll also hear `ក៏` (*gaw*) added before the result clause for extra smoothness (`ឱ្យតែបងសប្បាយចិត្ត ខ្ញុំក៏សប្បាយចិត្តដែរ` *aoy-ta bong sabbay-jet, khnom gaw sabbay-jet dae*, *"As long as you're happy, I'm happy too"*).

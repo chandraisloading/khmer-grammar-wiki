@@ -41,7 +41,7 @@ It often carries a warm **reassuring** tone, or hints that **the speaker wasn't 
 
 - **Unexpected agreement / reassurance:** Use `តើ` (*ta*) when confirming something the other person (or you yourself) might have been unsure about—it sounds much warmer and more conversational than a flat `ឆ្ងាញ់` (*chnanh*, "tasty").
 - **Don't confuse with `តែ` (*tae*):** `តើ` (*ta*) at the end of a sentence is a confirmation particle, whereas `តែ` (*tae*) means *"but"* or *"only"*.
-- **Compare with `មែន?` (*men?*) and `ហ្នឹងហើយ` (*neung-ey*):**
+- **Compare with `មែន?` (*men?*) and `ហ្នឹងហើយ` (*nung-ey*):**
   - Use [`មែន?` (*men?*)](/khmer-grammar-wiki/questions/confirmation-men/) to **ask** for confirmation (*"..., right?"*).
-  - Use [`ហ្នឹងហើយ` (*neung-ey*)](/khmer-grammar-wiki/conversation-and-particles/agreement-neung-haeuy/) as a standalone *"That's right / Exactly!"*.
+  - Use [`ហ្នឹងហើយ` (*nung-ey*)](/khmer-grammar-wiki/conversation-and-particles/agreement-neung-haeuy/) as a standalone *"That's right / Exactly!"*.
   - Use **`តើ` (*ta*)** at the end of a reply (`ឆ្ងាញ់តើ!` *chnanh ta!*) to **confirm / reassure** (*"It actually does / is!"*).

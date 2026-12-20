@@ -20,6 +20,11 @@ export default defineConfig({
         baseUrl: 'https://github.com/chandraisloading/khmer-grammar-wiki/edit/main/',
       },
       components: {
+        Header: './src/components/Header.astro',
+        Sidebar: './src/components/Sidebar.astro',
+        ThemeSelect: './src/components/ThemeSelect.astro',
+        SocialIcons: './src/components/SocialIcons.astro',
+        MarkdownContent: './src/components/MarkdownContent.astro',
         Footer: './src/components/Footer.astro',
       },
       head: [
@@ -44,43 +49,51 @@ export default defineConfig({
       sidebar: [
         {
           label: 'Getting Started',
-          autogenerate: { directory: 'getting-started' },
+          items: [
+            { label: 'Welcome!', link: '/' },
+            { label: 'How to Use This Wiki', slug: 'getting-started/how-to-use' },
+            { label: 'Grammar Index', slug: 'getting-started/grammar-index' },
+          ],
         },
         {
           label: 'Sentence Basics & Word Order',
+          collapsed: true,
           autogenerate: { directory: 'sentence-basics' },
         },
         {
           label: 'Questions',
+          collapsed: true,
           autogenerate: { directory: 'questions' },
         },
         {
           label: 'Verbs, Aspect & Time',
+          collapsed: true,
           autogenerate: { directory: 'verbs-and-aspect' },
         },
         {
           label: 'Conjunctions & Sequence',
+          collapsed: true,
           autogenerate: { directory: 'conjunctions' },
         },
         {
           label: 'Adjectives, Degree & Comparisons',
+          collapsed: true,
           autogenerate: { directory: 'adjectives-and-comparisons' },
         },
         {
           label: 'Emotions & Feelings',
+          collapsed: true,
           autogenerate: { directory: 'emotions-and-feelings' },
         },
         {
           label: 'Nouns, Pronouns & Classifiers',
+          collapsed: true,
           autogenerate: { directory: 'nouns-and-pronouns' },
         },
         {
           label: 'Conversational Particles & Phrases',
+          collapsed: true,
           autogenerate: { directory: 'conversation-and-particles' },
-        },
-        {
-          label: 'Reference',
-          autogenerate: { directory: 'reference' },
         },
         {
           label: 'Source Code & Feedback',

@@ -39,5 +39,5 @@ Unlike a neutral yes/no question, ending with `មែន?` (*men?*) implies that
 ## Notes & Common Mistakes
 
 - **`មែន?` (*men?*) vs. `អត់?` (*ot?*):** Use `អត់?` (*ot?*) for a neutral yes/no question where you don't assume the answer; use `មែន?` (*men?*) when you already think something is true and want confirmation (*"..., right?"*).
-- **How to answer:** Agree with `មែនហើយ` (*men haeuy*, "Yes, that's right") or `ហ្នឹងហើយ` (*neung haeuy*, "That's right"); disagree with `អត់ទេ` (*ot te*, "No") or `មិនមែនទេ` (*min men te*, "No, that's not it").
+- **How to answer:** Agree with `មែនហើយ` (*men haeuy*, "Yes, that's right") or `ហ្នឹងហើយ` (*nung haeuy*, "That's right"); disagree with `អត់ទេ` (*ot te*, "No") or `មិនមែនទេ` (*min men te*, "No, that's not it").
 - **Standalone reaction:** Said by itself, `មែន?` (*men?*) or `មែនអី?` (*men ei?*) means *"Really?!"* / *"For real?"*.

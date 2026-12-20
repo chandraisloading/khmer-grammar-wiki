@@ -1,0 +1,45 @@
+---
+import NovaMarkdownContent from 'starlight-theme-nova/components/MarkdownContent.astro';
+import { expandRomanizations } from '../utils/romanization-variants';
+
+const data = Astro.locals.starlightRoute?.entry?.data;
+const khmer = data?.khmer?.trim() ?? '';
+const romanizations = expandRomanizations(data?.romanization ?? []);
+const tags = (data?.tags ?? []).map((t) => t.trim()).filter(Boolean);
+
+const hasMetadata = Boolean(khmer || romanizations.length || tags.length);
+---
+
+<NovaMarkdownContent>
+  <slot />
+</NovaMarkdownContent>
+
+{
+  hasMetadata && (
+    <div class="kgw-search-meta" aria-hidden="true">
+      {khmer && <span data-pagefind-weight="8">{khmer}</span>}
+      {romanizations.length > 0 && (
+        <span data-pagefind-weight="8">
+          Alternate spellings: {romanizations.join(', ')}
+        </span>
+      )}
+      {tags.length > 0 && (
+        <span data-pagefind-weight="4">Topics: {tags.join(', ')}</span>
+      )}
+    </div>
+  )
+}
+
+<style>
+  .kgw-search-meta {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>

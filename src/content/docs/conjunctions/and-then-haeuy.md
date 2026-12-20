@@ -6,6 +6,7 @@ romanization: ["haeuy", "haey"]
 level: beginner
 tags: ["conjunctions", "sequence"]
 related:
+  - conjunctions/and-neng-vs-haeuy
   - conjunctions/strict-sequence-haeuy-baan
   - verbs-and-aspect/completed-haeuy
 sidebar:

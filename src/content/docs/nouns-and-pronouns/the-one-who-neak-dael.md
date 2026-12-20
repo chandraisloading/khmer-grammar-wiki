@@ -9,7 +9,7 @@ related:
   - nouns-and-pronouns/the-thing-that-reung-lobos-ey
   - questions/who-neak-naa
   - sentence-basics/introducing-idea-geu
-  - sentence-basics/to-be-geu-chea
+  - sentence-basics/to-be-geu-jea
   - nouns-and-pronouns/common-classifiers
 sidebar:
   order: 4
@@ -59,7 +59,7 @@ To say **"This/that is the [person / place / time] that..."**, Khmer points to t
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| អ្នកដែលធ្វើការងារចប់មុនជាអ្នកឈ្នះ។ | *neak dael tweh gaa-ngia jop mun chea neak ch'neah.* | The one who finishes the task first is the winner. |
+| អ្នកដែលធ្វើការងារចប់មុនជាអ្នកឈ្នះ។ | *neak dael tweh gaa-ngia jop mun jea neak ch'neah.* | The one who finishes the task first is the winner. |
 | គាត់ហ្នឹងអ្នកដែលជួយខ្ញុំម្សិលមិញ។ | *kuot neng neak dael juoy khnom misil-minh.* | They are the one that helped me yesterday. |
 | ម្នាក់នេះអ្នកដែលខ្ញុំប្រាប់បង។ | *m'neak nih neak dael knhom brap bong.* | This is the person that I told you (about). |
 | អ្នកដែលចង់ទៅអាចប្រាប់ខ្ញុំបាន។ | *neak dael jong teuw aach brap khnom baan.* | Anyone / the one who wants to go can let me know. |
@@ -81,5 +81,5 @@ To say **"This/that is the [person / place / time] that..."**, Khmer points to t
 ## Notes & Common Mistakes
 
 - **When `ដែល` (*dael*) can be dropped:** After `កន្លែង` (*gon-laeng*, "place") and `ពេល` (*pel*, "time"), `ដែល` (*dael*) is very often omitted in casual speech (`ពេលយើងធ្លាប់ដើរលេង` *pel yeung tlop daeu laeng*). With **people** (`អ្នកដែល` *neak dael*), keep `ដែល` (*dael*)—otherwise standalone `អ្នក` (*neak*) sounds like *"you"*.
-- **Why the noun repeats (`កន្លែងនេះ កន្លែង...`, `ពេលហ្នឹង ពេល...`):** In English, we say *"This is **the place** where..."* with a bare *"this"*. Khmer usually attaches `នេះ` / `នោះ` / `ហ្នឹង` to the noun itself first (`កន្លែងនេះ` *"this place"*, `ពេលហ្នឹង` *"that time"*, `ម្នាក់នេះ` *"this person"*), then introduces the relative clause with the category noun again—often dropping `ជា` (*chea*) / `គឺជា` (*geu chea*) in between (see ['Is / Are': គឺជា (geu chea) & ជា (chea)](/khmer-grammar-wiki/sentence-basics/to-be-geu-chea/)).
+- **Why the noun repeats (`កន្លែងនេះ កន្លែង...`, `ពេលហ្នឹង ពេល...`):** In English, we say *"This is **the place** where..."* with a bare *"this"*. Khmer usually attaches `នេះ` / `នោះ` / `ហ្នឹង` to the noun itself first (`កន្លែងនេះ` *"this place"*, `ពេលហ្នឹង` *"that time"*, `ម្នាក់នេះ` *"this person"*), then introduces the relative clause with the category noun again—often dropping `ជា` (*jea*) / `គឺជា` (*geu jea*) in between (see ['Is / Are': គឺជា (geu jea) & ជា (jea)](/khmer-grammar-wiki/sentence-basics/to-be-geu-jea/)).
 - **When to use `ម្នាក់នេះ` / `ម្នាក់នោះ` (*m'neak nih / nuh*):** Best for **unfamiliar or unnamed people** (e.g., pointing someone out in a photo or across the room). For someone you know or want to address respectfully, use `គាត់` (*kuot*, "he/she/they") or a kinship pronoun like `បង` (*bong*) instead (e.g., `គាត់ហ្នឹងអ្នកដែល...`).

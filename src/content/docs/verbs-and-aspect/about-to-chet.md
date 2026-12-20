@@ -6,6 +6,7 @@ romanization: ["chet", "jit", "jet"]
 level: beginner
 tags: ["verbs", "aspect", "future"]
 related:
+  - verbs-and-aspect/almost-close-call-bih
   - verbs-and-aspect/progressive-kompong
   - verbs-and-aspect/completed-haeuy
 sidebar:
@@ -39,3 +40,4 @@ sidebar:
 - **Usually paired with `ហើយ` (*haeuy*):** Adding `ហើយ` (*haeuy*) at the end (`ជិត ... ហើយ` — *chet ... haeuy*) is very natural in everyday speech and reinforces that the moment is right around the corner (*"almost ... now"*).
 - **Two meanings of `ជិត` (*chet*):** Before a **verb**, `ជិត` (*chet*) means *"about to / almost"* (`ជិតដល់` — *chet dal*, "about to arrive"). Before a **place or noun**, it means *"near / close to"* (`ជិតផ្ទះ` — *chet pteas*, "close to home").
 - **Aspect progression:** Think of the three core aspect markers as a timeline: `ជិត` (*chet*, **about to**) → `កំពុង` (*kompong*, **currently doing**) → `ហើយ` (*haeuy*, **already done**).
+- **Compare with [`ប៊ិះ` (*bih*)](/khmer-grammar-wiki/verbs-and-aspect/almost-close-call-bih/):** Use `ជិត` (*chet*) for *"almost / about to"* (approaching a point), and **`ប៊ិះ` (*bih*)** for a **close call** (*"I almost fell"*, *"That was close!"*).

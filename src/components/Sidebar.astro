@@ -1,0 +1,352 @@
+---
+import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
+---
+
+<div class="kgw-sidebar-filter print:hidden" data-kgw-sidebar-filter>
+  <div class="kgw-sidebar-filter__box">
+    <svg
+      class="kgw-sidebar-filter__icon"
+      xmlns="http://www.w3.org/2000/svg"
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+    </svg>
+    <input
+      type="search"
+      class="kgw-sidebar-filter__input"
+      placeholder="Filter topics..."
+      aria-label="Filter sidebar topics"
+      autocomplete="off"
+      spellcheck="false"
+      data-sidebar-filter-input
+    />
+    <button
+      type="button"
+      class="kgw-sidebar-filter__clear"
+      aria-label="Clear filter"
+      hidden
+      data-sidebar-filter-clear
+    >
+      &times;
+    </button>
+  </div>
+
+  <div class="kgw-sidebar-filter__empty" hidden data-sidebar-filter-empty>
+    <p class="kgw-sidebar-filter__empty-text">No matching sidebar titles.</p>
+    <button
+      type="button"
+      class="kgw-sidebar-filter__fallback"
+      data-sidebar-filter-fallback
+    >
+      Search full text
+    </button>
+  </div>
+</div>
+
+<div data-kgw-sidebar-list>
+  <DefaultSidebar><slot /></DefaultSidebar>
+</div>
+
+<script>
+  const setupSidebarFilter = () => {
+    const filterRoot = document.querySelector<HTMLElement>(
+      '[data-kgw-sidebar-filter]',
+    );
+    const listRoot = document.querySelector<HTMLElement>(
+      '[data-kgw-sidebar-list]',
+    );
+    if (!filterRoot || !listRoot) return;
+
+    const input = filterRoot.querySelector<HTMLInputElement>(
+      '[data-sidebar-filter-input]',
+    );
+    const clearBtn = filterRoot.querySelector<HTMLButtonElement>(
+      '[data-sidebar-filter-clear]',
+    );
+    const emptyEl = filterRoot.querySelector<HTMLElement>(
+      '[data-sidebar-filter-empty]',
+    );
+    const fallbackBtn = filterRoot.querySelector<HTMLButtonElement>(
+      '[data-sidebar-filter-fallback]',
+    );
+    if (!input || !clearBtn || !emptyEl || !fallbackBtn) return;
+
+    const topLevelList = listRoot.querySelector<HTMLUListElement>('ul.top-level');
+    if (!topLevelList) return;
+
+    const allDetails = Array.from(
+      topLevelList.querySelectorAll<HTMLDetailsElement>('details'),
+    );
+    const savedOpenState = new WeakMap<HTMLDetailsElement, boolean>();
+    let isFiltering = false;
+
+    const snapshotOpenState = () => {
+      for (const details of allDetails) {
+        savedOpenState.set(details, details.open);
+      }
+    };
+
+    const restoreAll = () => {
+      const items = topLevelList.querySelectorAll<HTMLLIElement>('li');
+      for (const li of items) {
+        li.hidden = false;
+      }
+      for (const details of allDetails) {
+        const prev = savedOpenState.get(details);
+        if (prev !== undefined) details.open = prev;
+      }
+      emptyEl.hidden = true;
+      isFiltering = false;
+    };
+
+    const filterGroup = (
+      li: HTMLLIElement,
+      query: string,
+      forceShow: boolean,
+    ): boolean => {
+      const details = li.querySelector<HTMLDetailsElement>(':scope > details');
+      if (!details) {
+        const link = li.querySelector<HTMLAnchorElement>(':scope > a');
+        const text = (link?.textContent ?? '').toLowerCase();
+        const matches = forceShow || text.includes(query);
+        li.hidden = !matches;
+        return matches;
+      }
+
+      const summary = details.querySelector<HTMLElement>(':scope > summary');
+      const summaryText = (summary?.textContent ?? '').toLowerCase();
+      const groupMatches = forceShow || summaryText.includes(query);
+
+      const childList = details.querySelector<HTMLUListElement>(':scope > ul');
+      const childItems = childList
+        ? Array.from(childList.children).filter(
+            (el): el is HTMLLIElement => el.tagName === 'LI',
+          )
+        : [];
+
+      let anyChildMatches = false;
+      for (const childLi of childItems) {
+        if (filterGroup(childLi, query, groupMatches)) {
+          anyChildMatches = true;
+        }
+      }
+
+      const visible = groupMatches || anyChildMatches;
+      li.hidden = !visible;
+      if (visible) {
+        details.open = true;
+      }
+      return visible;
+    };
+
+    const applyFilter = () => {
+      const raw = input.value;
+      const query = raw.trim().toLowerCase();
+      clearBtn.hidden = raw.length === 0;
+
+      if (!query) {
+        if (isFiltering) restoreAll();
+        return;
+      }
+
+      if (!isFiltering) {
+        snapshotOpenState();
+        isFiltering = true;
+      }
+
+      const topItems = Array.from(topLevelList.children).filter(
+        (el): el is HTMLLIElement => el.tagName === 'LI',
+      );
+
+      let matchCount = 0;
+      for (const li of topItems) {
+        if (filterGroup(li, query, false)) {
+          matchCount++;
+        }
+      }
+
+      emptyEl.hidden = matchCount > 0;
+      fallbackBtn.textContent = `Search full text for "${raw.trim()}"`;
+    };
+
+    input.addEventListener('input', applyFilter);
+
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && input.value) {
+        event.preventDefault();
+        input.value = '';
+        applyFilter();
+      }
+    });
+
+    clearBtn.addEventListener('click', () => {
+      input.value = '';
+      applyFilter();
+      input.focus();
+    });
+
+    fallbackBtn.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const query = input.value.trim();
+      const siteSearch = document.querySelector('site-search');
+      const openBtn = siteSearch?.querySelector<HTMLButtonElement>(
+        'button[data-open-modal]',
+      );
+      if (!openBtn) return;
+
+      openBtn.click();
+
+      if (!query) return;
+      const applyQuery = (attemptsLeft: number) => {
+        const searchInput = siteSearch?.querySelector<HTMLInputElement>(
+          '.pagefind-ui__search-input, input[type="search"], input[type="text"]',
+        );
+        if (searchInput) {
+          searchInput.value = query;
+          searchInput.dispatchEvent(new Event('input', { bubbles: true }));
+          searchInput.focus();
+          return;
+        }
+        if (attemptsLeft > 0) {
+          window.setTimeout(() => applyQuery(attemptsLeft - 1), 60);
+        }
+      };
+      applyQuery(30);
+    });
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupSidebarFilter, {
+      once: true,
+    });
+  } else {
+    setupSidebarFilter();
+  }
+</script>
+
+<style>
+  .kgw-sidebar-filter {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    margin: -0.25rem 0 0.75rem;
+    padding: 0.25rem 0 0.65rem;
+    background-color: var(--sl-color-black);
+  }
+
+  .kgw-sidebar-filter__box {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .kgw-sidebar-filter__icon {
+    position: absolute;
+    left: 0.65rem;
+    color: var(--sl-color-gray-3);
+    pointer-events: none;
+  }
+
+  .kgw-sidebar-filter__input {
+    width: 100%;
+    height: 2.1rem;
+    padding: 0.25rem 1.85rem 0.25rem 2rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.45rem;
+    background-color: var(--sl-color-black);
+    color: var(--sl-color-text);
+    font-size: 0.85rem;
+    font-family: var(--sl-font);
+    line-height: 1.2;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .kgw-sidebar-filter__input::placeholder {
+    color: var(--sl-color-gray-3);
+  }
+
+  .kgw-sidebar-filter__input:focus {
+    outline: none;
+    border-color: var(--sl-color-text-accent);
+    box-shadow: 0 0 0 2px var(--sl-color-accent-low);
+  }
+
+  /* Hide native WebKit search clear button so our custom button is consistent */
+  .kgw-sidebar-filter__input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .kgw-sidebar-filter__clear {
+    position: absolute;
+    right: 0.35rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.4rem;
+    height: 1.4rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background: transparent;
+    color: var(--sl-color-gray-2);
+    font-size: 1.05rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .kgw-sidebar-filter__clear:hover {
+    color: var(--sl-color-text);
+    background-color: var(--sl-color-gray-6);
+  }
+
+  .kgw-sidebar-filter__clear[hidden] {
+    display: none;
+  }
+
+  .kgw-sidebar-filter__empty {
+    margin-top: 0.65rem;
+    padding: 0.65rem 0.75rem;
+    border: 1px dashed var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    border-radius: 0.45rem;
+    font-size: 0.82rem;
+    color: var(--sl-color-gray-2);
+  }
+
+  .kgw-sidebar-filter__empty[hidden] {
+    display: none;
+  }
+
+  .kgw-sidebar-filter__empty-text {
+    margin: 0 0 0.45rem;
+  }
+
+  .kgw-sidebar-filter__fallback {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.6rem;
+    border: 1px solid var(--sl-color-text-accent);
+    border-radius: 0.35rem;
+    background-color: var(--sl-color-accent-low);
+    color: var(--sl-color-text-accent);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .kgw-sidebar-filter__fallback:hover {
+    filter: brightness(1.08);
+  }
+</style>

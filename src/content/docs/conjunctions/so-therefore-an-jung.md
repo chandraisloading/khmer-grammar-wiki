@@ -1,0 +1,44 @@
+---
+title: "'So' / 'Therefore': អញ្ចឹង (an-jung)"
+description: "How to connect clauses with 'so' or 'therefore' in Khmer using អញ្ចឹង (an-jung / n'jung / jung)."
+khmer: "អញ្ចឹង"
+romanization: ["an-jung", "anh-jung", "n'jung", "jung"]
+level: beginner
+tags: ["conjunctions", "clauses"]
+related:
+  - conjunctions/thats-why-an-jung-baan
+  - conversation-and-particles/conversational-an-jung
+  - conjunctions/because-pi-proah
+sidebar:
+  order: 19
+---
+
+## Meaning & Usage
+
+`អញ្ចឹង` (*an-jung* / *anh-jung*) is the everyday Khmer conjunction for **"so"** or **"therefore"**. It connects a situation or reason to the result, conclusion, or next step that follows from it.
+
+It is one of the most commonly used connectors in spoken Khmer.
+
+## Spoken Pronunciation (Native Speed)
+
+- **Careful / Textbook:** `អញ្ចឹង` (*an-jung* / *anh-jung*)
+- **Daily Conversation (Native Speed):** Almost always shortened in natural speech to **`n'jung`** or just **`jung`**.
+
+## Structure
+
+> **`[Situation / Cause], អញ្ចឹង (*an-jung*) + [Result / Decision]`**
+
+## Examples
+
+| Khmer | Romanization | English |
+| :--- | :--- | :--- |
+| ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *pleang haeuy, n'jung khnom neuw pteah.* | It's raining, so I'm staying home. |
+| គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot tom-ne te, jung yeung teuw s'aek vinh.* | He/she isn't free, so let's go tomorrow instead. |
+| ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, n'jung yeung teuw haang pseng.* | This shop is closed, so let's go to another one. |
+| ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *khnom hot nah, jung khnom teuw geng mun haeuy.* | I'm really tired, so I'm going to sleep first. |
+
+## Notes & Common Mistakes
+
+- **"That's why..." (`អញ្ចឹងបាន` *an-jung baan*):** Plain `អញ្ចឹង` (*an-jung*) is a general *"so / therefore"* (often leading to a decision or next step). When you want to emphasize the **reason** something happened (*"that's why..."*), see ['That's Why...': អញ្ចឹងបាន (an-jung baan)](/khmer-grammar-wiki/conjunctions/thats-why-an-jung-baan/).
+- **Conversational phrases & *"like this / like that"*:** For everyday expressions like `អញ្ចឹង!` (*"Is that so?"*), `...អីអញ្ចឹង` (*"...stuff like that"*), and `អញ្ចឹងឯងណា!` (*jung-ae-naa!*), see [Conversational Uses of អញ្ចឹង (an-jung)](/khmer-grammar-wiki/conversation-and-particles/conversational-an-jung/). For *"like this / like that"*, see ['Like This' vs. 'Like That': អញ្ចេះ (an-jeh) & អញ្ចឹង (an-jung)](/khmer-grammar-wiki/adjectives-and-comparisons/like-this-like-that-an-jeh-an-jung/).
+- **Alternate spelling:** You will also see `អញ្ចឹង` (*an-jung*) spelled `អ៊ីចឹង` in dictionaries and formal writing—the spoken pronunciation is the same.

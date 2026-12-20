@@ -1,11 +1,12 @@
 ---
-title: "'The Whole Time' & 'All Day / Week / Year': រហូត (lo'hoat) & ពេញ (pinh)"
-description: "How to express that something happened 'the whole time' or for an entire time period in Khmer using រហូត (lo'hoat) and m'[time unit] + ពេញ (pinh)."
-khmer: "រហូត / ពេញ"
-romanization: ["lo'hoat", "lo-hoat", "ro-hoat", "pinh", "penh", "m'ngai pinh", "m'atet pinh", "m'chnam pinh"]
+title: "'Always' / 'All the Time': រហូត (lo'hoat)"
+description: "How to say something happens 'always', 'all the time', or 'continuously' in Khmer using រហូត (lo'hoat)."
+khmer: "រហូត"
+romanization: ["lo'hoat", "lo-hoat", "ro-hoat"]
 level: beginner
-tags: ["verbs", "aspect", "time", "duration"]
+tags: ["verbs", "aspect", "time", "frequency"]
 related:
+  - verbs-and-aspect/whole-time-period-pinh
   - verbs-and-aspect/havent-in-a-long-time-kaan-yuu
   - questions/degree-extent-bon-naa
   - verbs-and-aspect/progressive-kompong
@@ -15,53 +16,26 @@ sidebar:
 
 ## Meaning & Usage
 
-Khmer has two main ways to say something happened **"the whole time"** or for an **entire period of time**:
-
-1. **`រហូត` (*lo'hoat*)** — means **"the whole time"**, **"continuously"**, or **"all the time"** (without specifying an exact time block).
-2. **`មួយ [Time Unit] ពេញ` (*m'[Time Unit] pinh*)** — combines `មួយ` (*m'*, "one") + a time unit + **`ពេញ` (*pinh*, "full")** to mean **"the whole [day / week / month / year]"**.
-
-| Khmer | Romanization | Meaning |
-| :--- | :--- | :--- |
-| `រហូត` | *lo'hoat* | the whole time / continuously / all the time |
-| `មួយថ្ងៃពេញ` | *m'ngai pinh* | the whole day / all day |
-| `មួយអាទិត្យពេញ` | *m'atet pinh* | the whole week / all week |
-| `មួយខែពេញ` | *m'kae pinh* | the whole month / all month |
-| `មួយឆ្នាំពេញ` | *m'chnam pinh* | the whole year / all year |
+`រហូត` (*lo'hoat*) means **"always"**, **"all the time"**, or **"continuously"**—used when something happens repeatedly or keeps going without stopping.
 
 ## Spoken Pronunciation (Native Speed)
 
-- **`រហូត` (*lo'hoat*):**
-  - **Careful / Textbook:** *ro-hoat*
-  - **Daily Conversation (Native Speed):** Spoken as **`lo'hoat`** (initial `រ` *r-* shifts to *l-* in everyday speech).
-- **`មួយ` (*muoy*) + time unit:**
-  - **Careful / Textbook:** `មួយថ្ងៃ` (*muoy tngai*), `មួយអាទិត្យ` (*muoy aa-tet*), `មួយឆ្នាំ` (*muoy chnam*)
-  - **Daily Conversation (Native Speed):** `មួយ` (*muoy*) compresses to **`m'-`** attached right to the time unit: **`m'ngai`**, **`m'atet`**, **`m'chnam`**, followed by **`pinh`** (`ពេញ`).
+- **Careful / Textbook:** `រហូត` (*ro-hoat*)
+- **Daily Conversation (Native Speed):** Spoken as **`lo'hoat`** (initial `រ` *r-* shifts to *l-* in everyday speech).
 
 ## Structure
 
-> **"The whole time / continuously":** `[Subject] + [Action] + រហូត (*lo'hoat*)`
->
-> **"The whole [day / week / year]":** `[Subject] + [Action] + មួយ [Time Unit] ពេញ (*m'[Time Unit] pinh*)`
+> **`[Subject] + [Action] + រហូត (*lo'hoat*)`**
 
 ## Examples
 
-### 1. "The whole time / continuously" (`រហូត` *lo'hoat*)
-
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ថ្ងៃនេះភ្លៀងរហូត។ | *tngai nih pleang lo'hoat.* | It rained the whole time today. |
-| គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។ | *kuot l'vuul bpon-naa, gaw call dteuw paa mak lo'hoat.* | No matter how busy she is, she calls her parents all the time. |
-
-### 2. "The whole [day / week / year]" (`មួយ [Time Unit] ពេញ` *m'[Time Unit] pinh*)
-
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំធ្វើការមួយថ្ងៃពេញ។ | *khnom tweh gaa m'ngai pinh.* | I worked the whole day. |
-| ភ្លៀងមួយអាទិត្យពេញ។ | *pleang m'atet pinh.* | It rained the whole week. |
-| ខ្ញុំរៀនភាសាខ្មែរមួយឆ្នាំពេញ។ | *khnom rien phiesaa khmer m'chnam pinh.* | I studied Khmer for a whole year. |
+| ថ្ងៃនេះភ្លៀងរហូត។ | *tngai nih pleang lo'hoat.* | It rained all the time / non-stop today. |
+| គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។ | *kuot l'vuul bpon-naa, gaw call dteuw paa mak lo'hoat.* | No matter how busy she is, she always calls her parents. |
+| គាត់មកយឺតរហូត។ | *kuot maok yert lo'hoat.* | He/she is always late. |
 
 ## Notes & Common Mistakes
 
-- **Two orders for `ពេញ` (*pinh*):** Putting `ពេញ` (*pinh*) **after** the time unit (`មួយថ្ងៃពេញ` *m'ngai pinh*) is very common in conversation, and you will also hear `ពេញ` (*pinh*) placed **before** it (`ពេញមួយថ្ងៃ` *pinh m'ngai*) with the same meaning (*"all day long"*).
-- **Shortening `មួយ` (*muoy*) to *m'-*:** In everyday speech, `មួយ` (*muoy*, "one") almost always reduces to *m'-* before time words (`m'ngai`, `m'atet`, `m'kae`, `m'chnam`, `m'yup` "one/whole night").
-- **Combining both for emphasis:** Speakers sometimes use `មួយថ្ងៃពេញ` (*m'ngai pinh*) together with `រហូត` (*lo'hoat*) to emphasize that something did not stop once during that entire time.
+- **`រហូត` (*lo'hoat*) vs. `ពេញ` (*pinh*):** Use **`រហូត` (*lo'hoat*)** for **"always / all the time / non-stop"**. When talking about an entire specific time block (*"the whole day / week / month / year"*), use [`មួយ [Time Unit] ពេញ` (*m'[Time Unit] pinh*)](/khmer-grammar-wiki/verbs-and-aspect/whole-time-period-pinh/).
+- **Combining both for emphasis:** Speakers sometimes pair a time block like `មួយថ្ងៃពេញ` (*m'ngai pinh*) with `រហូត` (*lo'hoat*) to emphasize that something didn't stop once during that entire time.

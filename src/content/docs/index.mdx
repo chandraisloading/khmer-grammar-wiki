@@ -1,34 +1,14 @@
 ---
-title: Khmer Grammar Wiki
-description: A free, open-source learning resource for Khmer language grammar, accessible with full romanization and spoken-speed pronunciation notes.
-template: splash
-hero:
-  tagline: A free, open-source Khmer grammar guide—built with full romanization, native-speed spoken pronunciation notes, and inline audio.
-  actions:
-    - text: Start Learning
-      link: /khmer-grammar-wiki/getting-started/how-to-use/
-      icon: right-arrow
-    - text: Source Code & Feedback
-      link: /khmer-grammar-wiki/contributing/
-      icon: external
-      variant: minimal
+title: An informal reference guide to everyday, spoken Khmer
+description: An informal reference guide to everyday, spoken Khmer—with Khmer script, full romanization, and native-speed pronunciation notes.
+pagefind: false
+tableOfContents: false
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import RandomGrammarNote from '../../components/RandomGrammarNote.astro';
 
-## Designed for Real-World Khmer
+Use the **search bar at the top** (or press `/` or `⌘K`) to look up any grammar point in English, Khmer script, or approximate romanization (for example: `because`, `knhom`, `ot seuv`, `haeuy`, or <span class="khmer" lang="km">ពីព្រោះ</span>), or browse topics using the side menu.
 
-<CardGrid stagger>
-  <Card title="Accessible to Non-Readers" icon="open-book">
-    Every single Khmer word and phrase is paired with romanization, making this wiki fully usable for heritage speakers and learners who cannot read Khmer script yet.
-  </Card>
-  <Card title="Careful vs. Native-Speed Speech" icon="comment-alt">
-    Each grammar point notes how native speakers actually pronounce it in everyday conversation (such as <code>ដែល</code> <em>dael</em> sounding like <em>dae</em>).
-  </Card>
-  <Card title="Inline Audio & Fast Search" icon="magnifier">
-    Search instantly across English meanings, romanizations, and Khmer script, with compact inline audio playback right beside example sentences.
-  </Card>
-  <Card title="Open-Source & Community-Driven" icon="github">
-    Every page is a plain Markdown file hosted on GitHub—easy to read, suggest corrections, or contribute new grammar notes.
-  </Card>
-</CardGrid>
+<RandomGrammarNote />
+
+New here? Start with [How to Use This Guide](/khmer-grammar-wiki/getting-started/how-to-use/), browse the [Grammar Index](/khmer-grammar-wiki/getting-started/grammar-index/), or suggest corrections and new notes on [Source Code & Feedback](/khmer-grammar-wiki/contributing/).

@@ -2,7 +2,7 @@
 title: "Doing Something With / To Someone: ជាមួយ (jia-muoy)"
 description: "How to express doing an action with or to someone else ('talk to', 'play with', 'hang out with') in Khmer using [Verb] + ជាមួយ (jia-muoy) + [Person]."
 khmer: "ជាមួយ"
-romanization: ["jia-muoy", "jea-muoy", "chea-muoy", "muoy"]
+romanization: ["jia-muoy", "jea-muoy", "muoy"]
 level: beginner
 tags: ["sentence-structure", "prepositions", "basics"]
 related:
@@ -21,7 +21,7 @@ Where English sometimes switches between *"to"* (*"talk **to** my teacher"*) and
 
 ## Spoken Pronunciation (Native Speed)
 
-- **Careful / Textbook:** `ជាមួយ` (*chea-muoy* / *jia-muoy*)
+- **Careful / Textbook:** `ជាមួយ` (*jea-muoy* / *jia-muoy*)
 - **Daily Conversation (Native Speed):** Spoken smoothly as **`jia-muoy`**, and very often shortened in casual speech to just **`muoy`** (e.g., `លេងជាមួយកូន` *lang jia-muoy koun* → *lang muoy koun*).
 
 ## Structure

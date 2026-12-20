@@ -1,0 +1,260 @@
+---
+import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
+import MobileMenuToggle from 'virtual:starlight/components/MobileMenuToggle';
+import Search from 'virtual:starlight/components/Search';
+import SiteTitle from 'virtual:starlight/components/SiteTitle';
+import SocialIcons from 'virtual:starlight/components/SocialIcons';
+import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+
+const { hasSidebar } = Astro.locals.starlightRoute;
+---
+
+<div class="kgw-header">
+  <div class="kgw-header-title">
+    <SiteTitle />
+  </div>
+
+  <div class="kgw-header-search print:hidden">
+    <Search />
+  </div>
+
+  <div class="kgw-header-actions print:hidden">
+    <LanguageSelect />
+    <ThemeSelect />
+    <SocialIcons />
+  </div>
+
+  {
+    hasSidebar && (
+      <div class="kgw-header-mobile-menu print:hidden">
+        <MobileMenuToggle />
+      </div>
+    )
+  }
+</div>
+
+<script>
+  const setupHeaderSearch = () => {
+    const siteSearch = document.querySelector('site-search');
+    if (!siteSearch) return;
+
+    const createSearchHint = () => {
+      const hint = document.createElement('p');
+      hint.className = 'kgw-search-hint';
+      hint.innerHTML =
+        'Tip: Search in English, Khmer script, or approximate romanization (for example: <code>knhom</code>).';
+      return hint;
+    };
+
+    const ensureSearchHint = () => {
+      const form = siteSearch.querySelector('.pagefind-ui__form');
+      if (!form || form.querySelector('.kgw-search-hint')) return;
+
+      const hint = createSearchHint();
+      const drawer = form.querySelector('.pagefind-ui__drawer');
+      if (drawer) {
+        form.insertBefore(hint, drawer);
+      } else {
+        form.appendChild(hint);
+      }
+    };
+
+    ensureSearchHint();
+
+    // Open search modal when pressing `/` outside editable fields.
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (
+        event.key !== '/' ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.altKey
+      ) {
+        return;
+      }
+
+      const target = event.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      const dialog = siteSearch.querySelector('dialog');
+      if (dialog?.open) return;
+
+      const openBtn = siteSearch.querySelector<HTMLButtonElement>(
+        'button[data-open-modal]',
+      );
+      if (openBtn && !openBtn.disabled) {
+        event.preventDefault();
+        openBtn.click();
+      }
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+
+    // Refine Pagefind excerpt highlights to match the exact typed phrase/substring
+    // rather than whole indexed words.
+    const escapeRegex = (str: string) =>
+      str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+    const highlightExactInExcerpt = (excerpt: HTMLElement, query: string) => {
+      if (!query || excerpt.dataset.kgwHighlighted === query) return;
+
+      const text = excerpt.textContent ?? '';
+      if (!text) return;
+
+      const exactRegex = new RegExp(escapeRegex(query), 'gi');
+      let regex: RegExp | null = null;
+
+      if (exactRegex.test(text)) {
+        exactRegex.lastIndex = 0;
+        regex = exactRegex;
+      } else {
+        const terms = query
+          .split(/\s+/)
+          .map((t) => t.trim())
+          .filter(Boolean)
+          .sort((a, b) => b.length - a.length);
+        if (terms.length > 0) {
+          const termsRegex = new RegExp(terms.map(escapeRegex).join('|'), 'gi');
+          if (termsRegex.test(text)) {
+            termsRegex.lastIndex = 0;
+            regex = termsRegex;
+          }
+        }
+      }
+
+      const fragment = document.createDocumentFragment();
+      if (regex) {
+        let lastIndex = 0;
+        let match: RegExpExecArray | null;
+        while ((match = regex.exec(text)) !== null) {
+          if (match.index > lastIndex) {
+            fragment.appendChild(
+              document.createTextNode(text.slice(lastIndex, match.index)),
+            );
+          }
+          const mark = document.createElement('mark');
+          mark.textContent = match[0];
+          fragment.appendChild(mark);
+          lastIndex = match.index + match[0].length;
+          if (match[0].length === 0) break;
+        }
+        if (lastIndex < text.length) {
+          fragment.appendChild(document.createTextNode(text.slice(lastIndex)));
+        }
+      } else {
+        fragment.appendChild(document.createTextNode(text));
+      }
+
+      excerpt.dataset.kgwHighlighted = query;
+      excerpt.replaceChildren(fragment);
+    };
+
+    const searchHost = siteSearch.querySelector('#starlight__search');
+    if (searchHost) {
+      const observer = new MutationObserver(() => {
+        ensureSearchHint();
+
+        const searchInput = searchHost.querySelector<HTMLInputElement>(
+          '.pagefind-ui__search-input, input[type="search"], input[type="text"]',
+        );
+        const query = searchInput?.value.trim() ?? '';
+        if (!query) return;
+
+        const excerpts = searchHost.querySelectorAll<HTMLElement>(
+          '.pagefind-ui__result-excerpt',
+        );
+        for (const excerpt of excerpts) {
+          highlightExactInExcerpt(excerpt, query);
+        }
+      });
+
+      observer.observe(searchHost, { childList: true, subtree: true });
+    }
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupHeaderSearch, {
+      once: true,
+    });
+  } else {
+    setupHeaderSearch();
+  }
+</script>
+
+<style>
+  .kgw-header {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 100%;
+    width: 100%;
+  }
+
+  .kgw-header-title {
+    display: flex;
+    align-items: center;
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .kgw-header-title :global(a) {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .kgw-header-search {
+    display: flex;
+    align-items: center;
+    flex: 1 1 8.5rem;
+    min-width: 7.5rem;
+  }
+
+  .kgw-header-actions {
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .kgw-header-mobile-menu {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+  }
+
+  @media (min-width: 50rem) {
+    .kgw-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(18rem, 30rem) minmax(0, 1fr);
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .kgw-header-title {
+      justify-self: start;
+    }
+
+    .kgw-header-search {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .kgw-header-actions {
+      display: flex;
+      justify-self: end;
+    }
+
+    .kgw-header-mobile-menu {
+      display: none;
+    }
+  }
+</style>

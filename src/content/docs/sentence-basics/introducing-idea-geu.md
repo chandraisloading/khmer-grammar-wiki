@@ -1,12 +1,12 @@
 ---
 title: "Introducing an Idea or Reveal ('...Is That...'): គឺ (geu)"
-description: "How standalone គឺ (geu) differs from គឺជា (geu chea): introducing an idea, explanation, or 'reveal' after a longer descriptive intro phrase."
+description: "How standalone គឺ (geu) differs from គឺជា (geu jea): introducing an idea, explanation, or 'reveal' after a longer descriptive intro phrase."
 khmer: "គឺ"
 romanization: ["geu", "keu", "ey dael ... geu"]
 level: intermediate
 tags: ["sentence-structure", "clauses", "emphasis"]
 related:
-  - sentence-basics/to-be-geu-chea
+  - sentence-basics/to-be-geu-jea
   - sentence-basics/word-order
   - conjunctions/doesnt-matter-ot-sum-kan-te
 sidebar:
@@ -15,7 +15,7 @@ sidebar:
 
 ## Meaning & Usage
 
-Unlike `ជា` (*jea*), standalone **`គឺ` (*geu*)** is **not** simply a shortened version of [`គឺជា` (*geu chea*)](/khmer-grammar-wiki/sentence-basics/to-be-geu-chea/).
+Unlike `ជា` (*jea*), standalone **`គឺ` (*geu*)** is **not** simply a shortened version of [`គឺជា` (*geu jea*)](/khmer-grammar-wiki/sentence-basics/to-be-geu-jea/).
 
 Instead, **`គឺ` (*geu*)** is used to **introduce an idea, topic, explanation, or answer**—carrying a **"reveal"** feeling right after a longer descriptive setup phrase (like *"What I want to say **is**..."* or *"The hard part **is**..."* in English).
 
@@ -40,7 +40,7 @@ Instead, **`គឺ` (*geu*)** is used to **introduce an idea, topic, explanation
 
 ## Notes & Common Mistakes
 
-- **`គឺ` (*geu*) vs. `គឺជា` / `ជា` (*geu chea* / *jea*):**
-  - Use **[`គឺជា` / `ជា` (*geu chea* / *jea*)](/khmer-grammar-wiki/sentence-basics/to-be-geu-chea/)** for direct **A = B** equivalence between nouns (`គាត់ជាគ្រូបង្រៀន` *kuot jea gruu b'rien*, *"He is a teacher"*).
+- **`គឺ` (*geu*) vs. `គឺជា` / `ជា` (*geu jea* / *jea*):**
+  - Use **[`គឺជា` / `ជា` (*geu jea* / *jea*)](/khmer-grammar-wiki/sentence-basics/to-be-geu-jea/)** for direct **A = B** equivalence between nouns (`គាត់ជាគ្រូបង្រៀន` *kuot jea gruu b'rien*, *"He is a teacher"*).
   - Use standalone **`គឺ` (*geu*)** to **spotlight or reveal** an explanation, full clause, or answer after a descriptive setup (`អីដែលពិបាកគឺ...` *ey dael bpii-baak geu...*).
-- **Works before full clauses too:** Unlike `គឺជា` (*geu chea*), which connects two nouns, **`គឺ` (*geu*)** can introduce an **entire clause or sentence** as the answer or explanation (e.g., `...គឺខ្ញុំចង់និយាយជាមួយគ្រួសារ` *...geu khnom jong niyeay jia-muoy kruo-saa*).
+- **Works before full clauses too:** Unlike `គឺជា` (*geu jea*), which connects two nouns, **`គឺ` (*geu*)** can introduce an **entire clause or sentence** as the answer or explanation (e.g., `...គឺខ្ញុំចង់និយាយជាមួយគ្រួសារ` *...geu khnom jong niyeay jia-muoy kruo-saa*).

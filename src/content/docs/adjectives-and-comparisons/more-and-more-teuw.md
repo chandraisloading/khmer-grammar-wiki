@@ -6,6 +6,7 @@ romanization: ["teuw ... teuw", "kdav teuw kdav teuw", "tlai teuw tlai teuw", "k
 level: beginner
 tags: ["adjectives", "degree", "comparison", "verbs"]
 related:
+  - adjectives-and-comparisons/even-more-kan-tae
   - adjectives-and-comparisons/comparisons-jeang
   - adjectives-and-comparisons/very-nah-men-ten
   - verbs-and-aspect/direction-maok-vs-teuw
@@ -44,5 +45,5 @@ Here, `ទៅ` (*teuw*, "to go / onward") signals ongoing progression forward in
 ## Notes & Common Mistakes
 
 - **No separate word for *"getting / becoming"* needed:** Just repeating `[Adjective] + ទៅ` (*[Adj] teuw*) already carries the meaning of *"getting more and more [adjective]"*.
-- **Related pattern with `កាន់តែ` (*kan tae*):** You'll also frequently hear **`កាន់តែ + [Adjective] + ទៅៗ`** (*kan tae [Adj] teuw-teuw*, e.g., `កាន់តែក្តៅទៅៗ` *kan tae kdav teuw-teuw*), which has the same *"more and more / increasingly"* meaning with slightly stronger emphasis.
+- **Related pattern with [`កាន់តែ` (*kan tae*)](/khmer-grammar-wiki/adjectives-and-comparisons/even-more-kan-tae/):** You'll also frequently hear **`កាន់តែ + [Adjective] + ទៅៗ`** (*kan tae [Adj] teuw-teuw*, e.g., `កាន់តែក្តៅទៅៗ` *kan tae kdav teuw-teuw*), which has the same *"more and more / increasingly"* meaning with slightly stronger emphasis.
 - **Gradual change vs. single comparison:** Use **`[Adj] ទៅ [Adj] ទៅ`** for ongoing gradual change (*"hotter and hotter"*). To compare two specific points like *"hotter than before"*, use [`ជាងមុន` (*jeang mun*)](/khmer-grammar-wiki/adjectives-and-comparisons/comparisons-jeang/).

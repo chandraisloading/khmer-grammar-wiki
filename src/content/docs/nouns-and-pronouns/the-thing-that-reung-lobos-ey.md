@@ -9,7 +9,7 @@ related:
   - nouns-and-pronouns/the-one-who-neak-dael
   - emotions-and-feelings/feelings-about-situation-reung
   - sentence-basics/introducing-idea-geu
-  - sentence-basics/to-be-geu-chea
+  - sentence-basics/to-be-geu-jea
 sidebar:
   order: 5
 ---

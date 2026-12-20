@@ -34,7 +34,7 @@ Even if no one else said the same thing first, pairing `ក៏` (*gaw*) with `�
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
 | ខ្ញុំក៏ចង់ទៅដែរ ប៉ុន្តែ... | *khnom gaw jong dteuw dae, bontae...* | I want to go too, but... |
-| ខ្ញុំក៏ចូលចិត្តឆ្មាដែរ ប៉ុន្តែខ្ញុំអាលែកហ្ស៊ីជាមួយឆ្មា។ | *khnom gaw jol-jet chmaa dae, bontae khnom a-leak-zee chea-muoy chmaa.* | I like cats too, but I'm allergic to cats. |
+| ខ្ញុំក៏ចូលចិត្តឆ្មាដែរ ប៉ុន្តែខ្ញុំអាលែកហ្ស៊ីជាមួយឆ្មា។ | *khnom gaw jol-jet chmaa dae, bontae khnom a-leak-zee jea-muoy chmaa.* | I like cats too, but I'm allergic to cats. |
 | ខ្ញុំក៏ចង់ជួយដែរ ប៉ុន្តែថ្ងៃនេះខ្ញុំរវល់ណាស់។ | *khnom gaw jong juoy dae, bontae thngai nih khnom l'vuul nah.* | I want to help too, but I'm really busy today. |
 | អាវនេះក៏ស្អាត ប៉ុន្តែថ្លៃពេក។ | *aav nih gaw s'aat, bontae tlai pek.* | This shirt is nice, but it's too expensive. |
 | ម្ហូបនេះក៏ឆ្ងាញ់ ប៉ុន្តែហឹរបន្តិច។ | *mahob nih gaw chnanh, bontae hael n'dtik.* | This food is delicious, but it's a little spicy. |

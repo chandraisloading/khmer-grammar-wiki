@@ -213,6 +213,8 @@ Khmer script uses stacked subscript consonants (*coeng*) and tall diacritics abo
 
 Keeping a consistent structure across `.md` files makes writing fast and makes future parsing/indexing predictable.
 
+> **Authoring Rule — Focus on One Grammatical Structure Per Page:** Each page should focus on **one distinct grammatical structure or meaning** (rather than bundling multiple unrelated uses of the same word onto one page). When a word has another distinct grammatical use—such as `អាច` (*aach*) for *"can do"* vs. *"possibility / forecasting"*, or `ដំបូង` (*dom-boung*) for *"the first time"* vs. `ដំបូងៗ` (*d'boung d'boung*) for *"originally / at first"*—split it into its own focused page and cross-link them via `related`.
+>
 > **Authoring Rule — Always Pair Khmer Script with Romanization:** Every occurrence of Khmer script across the site—including page titles, descriptions, structure patterns, example tables, and inline notes—**must** be paired with romanization (e.g., `កំពុង` (*kompong*)). This ensures the entire wiki remains fully accessible to heritage speakers and learners who cannot read Khmer script.
 
 ```markdown

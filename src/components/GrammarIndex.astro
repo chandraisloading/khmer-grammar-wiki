@@ -1,0 +1,726 @@
+---
+import { getCollection } from 'astro:content';
+
+interface IndexRow {
+  title: string;
+  khmer: string;
+  romanization: string;
+  level: string;
+  href: string;
+  searchBlob: string;
+}
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const toDocUrl = (id: string) => `${base}/${id.replace(/^\/|\/$/g, '')}/`;
+const sortKey = (title: string) => title.replace(/^['"`“”‘’]+/, '').toLowerCase();
+
+const allDocs = await getCollection('docs');
+const rows: IndexRow[] = allDocs
+  .filter((entry) => {
+    const id = entry.id.replace(/^\/|\/$/g, '');
+    return (
+      Boolean(id) &&
+      id !== 'index' &&
+      id !== 'contributing' &&
+      !id.startsWith('getting-started/') &&
+      !id.startsWith('reference/')
+    );
+  })
+  .map((entry) => {
+    const romanList = entry.data.romanization ?? [];
+    const tags = entry.data.tags ?? [];
+    const level = entry.data.level ?? '';
+    return {
+      title: entry.data.title,
+      khmer: entry.data.khmer ?? '',
+      romanization: romanList.slice(0, 3).join(' / '),
+      level,
+      href: toDocUrl(entry.id),
+      searchBlob: [
+        entry.data.title,
+        entry.data.khmer ?? '',
+        ...romanList,
+        entry.data.description ?? '',
+        ...tags,
+        level,
+      ]
+        .join(' ')
+        .toLowerCase(),
+    };
+  })
+  .sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
+
+const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
+  rows.some((r) => r.level === lvl),
+);
+---
+
+<div class="kgw-index not-content" data-kgw-index>
+  <div class="kgw-index__controls">
+    <div class="kgw-index__search-wrap">
+      <svg
+        class="kgw-index__search-icon"
+        xmlns="http://www.w3.org/2000/svg"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.34-4.34"></path>
+      </svg>
+      <input
+        type="search"
+        class="kgw-index__input"
+        placeholder="Filter by English, romanization, or Khmer..."
+        aria-label="Filter grammar index"
+        autocomplete="off"
+        spellcheck="false"
+        data-index-input
+      />
+      <button
+        type="button"
+        class="kgw-index__clear"
+        aria-label="Clear filter"
+        hidden
+        data-index-clear
+      >
+        &times;
+      </button>
+    </div>
+
+    {
+      availableLevels.length > 0 && (
+        <div
+          class="kgw-index__levels"
+          role="group"
+          aria-label="Filter by level"
+        >
+          <button
+            type="button"
+            class="kgw-index__pill"
+            aria-pressed="true"
+            data-index-level=""
+          >
+            All
+          </button>
+          {availableLevels.map((lvl) => (
+            <button
+              type="button"
+              class="kgw-index__pill"
+              aria-pressed="false"
+              data-index-level={lvl}
+            >
+              {lvl}
+            </button>
+          ))}
+        </div>
+      )
+    }
+  </div>
+
+  <div class="kgw-index__meta">
+    <p class="kgw-index__count" data-index-count>
+      Showing {rows.length} of {rows.length} grammar points
+    </p>
+
+    <label class="kgw-index__size-label">
+      <span>Show</span>
+      <select
+        class="kgw-index__size-select"
+        aria-label="Grammar points per page"
+        data-index-page-size
+      >
+        <option value="25" selected>25</option>
+        <option value="50">50</option>
+        <option value="0">All</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="kgw-index__table-wrap">
+    <table class="kgw-index__table">
+      <thead>
+        <tr>
+          <th scope="col">Grammar Point</th>
+          <th scope="col">Khmer</th>
+          <th scope="col">Romanization</th>
+          <th scope="col">Level</th>
+        </tr>
+      </thead>
+      <tbody data-index-tbody>
+        {
+          rows.map((row) => (
+            <tr data-search={row.searchBlob} data-level={row.level}>
+              <td class="kgw-index__cell-title">
+                <a href={row.href}>{row.title}</a>
+              </td>
+              <td class="kgw-index__cell-khmer">
+                {row.khmer ? (
+                  <span class="khmer" lang="km">
+                    {row.khmer}
+                  </span>
+                ) : (
+                  <span class="kgw-index__dash">—</span>
+                )}
+              </td>
+              <td class="kgw-index__cell-roman">
+                {row.romanization || <span class="kgw-index__dash">—</span>}
+              </td>
+              <td class="kgw-index__cell-level">
+                {row.level ? (
+                  <span class="kgw-index__badge">{row.level}</span>
+                ) : (
+                  <span class="kgw-index__dash">—</span>
+                )}
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <p class="kgw-index__empty" hidden data-index-empty>
+    No grammar points match that filter.
+  </p>
+
+  <nav
+    class="kgw-index__pagination"
+    aria-label="Grammar index pages"
+    hidden
+    data-index-pagination
+  >
+    <button
+      type="button"
+      class="kgw-index__nav-btn"
+      data-index-prev
+    >
+      &larr; Previous
+    </button>
+
+    <div class="kgw-index__pages" data-index-pages></div>
+    <span class="kgw-index__page-summary" data-index-page-summary></span>
+
+    <button
+      type="button"
+      class="kgw-index__nav-btn"
+      data-index-next
+    >
+      Next &rarr;
+    </button>
+  </nav>
+</div>
+
+<script>
+  const setupGrammarIndex = () => {
+    const root = document.querySelector<HTMLElement>('[data-kgw-index]');
+    if (!root) return;
+
+    const input = root.querySelector<HTMLInputElement>('[data-index-input]');
+    const clearBtn = root.querySelector<HTMLButtonElement>('[data-index-clear]');
+    const countEl = root.querySelector<HTMLElement>('[data-index-count]');
+    const emptyEl = root.querySelector<HTMLElement>('[data-index-empty]');
+    const tbody = root.querySelector<HTMLTableSectionElement>('[data-index-tbody]');
+    const pageSizeSelect = root.querySelector<HTMLSelectElement>(
+      '[data-index-page-size]',
+    );
+    const paginationNav = root.querySelector<HTMLElement>(
+      '[data-index-pagination]',
+    );
+    const prevBtn = root.querySelector<HTMLButtonElement>('[data-index-prev]');
+    const nextBtn = root.querySelector<HTMLButtonElement>('[data-index-next]');
+    const pagesContainer = root.querySelector<HTMLElement>('[data-index-pages]');
+    const pageSummaryEl = root.querySelector<HTMLElement>(
+      '[data-index-page-summary]',
+    );
+    const levelBtns = Array.from(
+      root.querySelectorAll<HTMLButtonElement>('[data-index-level]'),
+    );
+    if (
+      !input ||
+      !clearBtn ||
+      !countEl ||
+      !emptyEl ||
+      !tbody ||
+      !pageSizeSelect ||
+      !paginationNav ||
+      !prevBtn ||
+      !nextBtn ||
+      !pagesContainer ||
+      !pageSummaryEl
+    ) {
+      return;
+    }
+
+    const rows = Array.from(tbody.querySelectorAll<HTMLTableRowElement>('tr'));
+    const total = rows.length;
+    let activeLevel = '';
+    let pageSize = Number(pageSizeSelect.value) || 25;
+    let currentPage = 1;
+
+    const scrollToIndexTop = () => {
+      const rect = root.getBoundingClientRect();
+      if (rect.top < 80) {
+        const top = window.scrollY + rect.top - 90;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      }
+    };
+
+    const renderPagination = (totalPages: number) => {
+      if (totalPages <= 1) {
+        paginationNav.hidden = true;
+        return;
+      }
+
+      paginationNav.hidden = false;
+      prevBtn.disabled = currentPage <= 1;
+      nextBtn.disabled = currentPage >= totalPages;
+      pageSummaryEl.textContent = `Page ${currentPage} of ${totalPages}`;
+
+      pagesContainer.innerHTML = '';
+      for (let page = 1; page <= totalPages; page++) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'kgw-index__page-btn';
+        btn.textContent = String(page);
+        if (page === currentPage) {
+          btn.setAttribute('aria-current', 'page');
+        }
+        btn.addEventListener('click', () => {
+          if (page === currentPage) return;
+          currentPage = page;
+          applyFilters(false);
+          scrollToIndexTop();
+        });
+        pagesContainer.appendChild(btn);
+      }
+    };
+
+    const applyFilters = (resetPage = true) => {
+      const raw = input.value;
+      const query = raw.trim().toLowerCase();
+      clearBtn.hidden = raw.length === 0;
+
+      if (resetPage) {
+        currentPage = 1;
+      }
+
+      const matchedRows: HTMLTableRowElement[] = [];
+      for (const row of rows) {
+        const matchesLevel =
+          !activeLevel || (row.dataset.level ?? '') === activeLevel;
+        const matchesQuery =
+          !query || (row.dataset.search ?? '').includes(query);
+        if (matchesLevel && matchesQuery) {
+          matchedRows.push(row);
+        }
+        row.hidden = true;
+      }
+
+      const matchedCount = matchedRows.length;
+      const effectiveSize = pageSize > 0 ? pageSize : matchedCount || 1;
+      const totalPages = Math.max(1, Math.ceil(matchedCount / effectiveSize));
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      const start = (currentPage - 1) * effectiveSize;
+      const end = Math.min(start + effectiveSize, matchedCount);
+
+      for (let i = start; i < end; i++) {
+        matchedRows[i].hidden = false;
+      }
+
+      if (matchedCount === 0) {
+        countEl.textContent = `Showing 0 of ${total} grammar points`;
+      } else if (totalPages > 1) {
+        countEl.textContent = `Showing ${start + 1}–${end} of ${matchedCount} grammar points`;
+      } else {
+        countEl.textContent = `Showing ${matchedCount} of ${total} grammar points`;
+      }
+
+      emptyEl.hidden = matchedCount > 0;
+      renderPagination(totalPages);
+    };
+
+    input.addEventListener('input', () => applyFilters(true));
+
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && input.value) {
+        event.preventDefault();
+        input.value = '';
+        applyFilters(true);
+      }
+    });
+
+    clearBtn.addEventListener('click', () => {
+      input.value = '';
+      applyFilters(true);
+      input.focus();
+    });
+
+    pageSizeSelect.addEventListener('change', () => {
+      pageSize = Number(pageSizeSelect.value) || 0;
+      applyFilters(true);
+    });
+
+    prevBtn.addEventListener('click', () => {
+      if (currentPage <= 1) return;
+      currentPage--;
+      applyFilters(false);
+      scrollToIndexTop();
+    });
+
+    nextBtn.addEventListener('click', () => {
+      currentPage++;
+      applyFilters(false);
+      scrollToIndexTop();
+    });
+
+    for (const btn of levelBtns) {
+      btn.addEventListener('click', () => {
+        activeLevel = btn.dataset.indexLevel ?? '';
+        for (const other of levelBtns) {
+          other.setAttribute(
+            'aria-pressed',
+            other === btn ? 'true' : 'false',
+          );
+        }
+        applyFilters(true);
+      });
+    }
+
+    // Apply initial pagination on load.
+    applyFilters(true);
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupGrammarIndex, {
+      once: true,
+    });
+  } else {
+    setupGrammarIndex();
+  }
+</script>
+
+<style>
+  .kgw-index {
+    margin-top: 0.5rem;
+  }
+
+  .kgw-index__controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .kgw-index__search-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .kgw-index__search-icon {
+    position: absolute;
+    left: 0.75rem;
+    color: var(--sl-color-gray-3);
+    pointer-events: none;
+  }
+
+  .kgw-index__input {
+    width: 100%;
+    height: 2.5rem;
+    padding: 0.4rem 2.1rem 0.4rem 2.35rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.5rem;
+    background-color: var(--sl-color-black);
+    color: var(--sl-color-text);
+    font-size: 0.92rem;
+    font-family: var(--sl-font);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .kgw-index__input::placeholder {
+    color: var(--sl-color-gray-3);
+  }
+
+  .kgw-index__input:focus {
+    outline: none;
+    border-color: var(--sl-color-text-accent);
+    box-shadow: 0 0 0 2px var(--sl-color-accent-low);
+  }
+
+  .kgw-index__input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .kgw-index__clear {
+    position: absolute;
+    right: 0.45rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background: transparent;
+    color: var(--sl-color-gray-2);
+    font-size: 1.15rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .kgw-index__clear:hover {
+    color: var(--sl-color-text);
+    background-color: var(--sl-color-gray-6);
+  }
+
+  .kgw-index__clear[hidden] {
+    display: none;
+  }
+
+  .kgw-index__levels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .kgw-index__pill {
+    padding: 0.3rem 0.75rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 9999px;
+    background-color: transparent;
+    color: var(--sl-color-gray-2);
+    font-size: 0.82rem;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: border-color 150ms ease, background-color 150ms ease,
+      color 150ms ease;
+  }
+
+  .kgw-index__pill:hover {
+    border-color: var(--sl-color-text-accent);
+    color: var(--sl-color-text);
+  }
+
+  .kgw-index__pill[aria-pressed='true'] {
+    border-color: var(--sl-color-text-accent);
+    background-color: var(--sl-color-accent-low);
+    color: var(--sl-color-text-accent);
+    font-weight: 600;
+  }
+
+  .kgw-index__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    margin: 0 0 0.85rem;
+  }
+
+  .kgw-index__count {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--sl-color-gray-2);
+  }
+
+  .kgw-index__size-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.82rem;
+    color: var(--sl-color-gray-2);
+  }
+
+  .kgw-index__size-select {
+    height: 1.9rem;
+    padding: 0 0.5rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.4rem;
+    background-color: var(--sl-color-black);
+    color: var(--sl-color-text);
+    font-size: 0.82rem;
+    font-family: var(--sl-font);
+    cursor: pointer;
+  }
+
+  .kgw-index__size-select:focus {
+    outline: none;
+    border-color: var(--sl-color-text-accent);
+  }
+
+  .kgw-index__table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    border-radius: 0.6rem;
+  }
+
+  .kgw-index__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+    line-height: 1.35;
+    text-align: left;
+  }
+
+  .kgw-index__table th {
+    padding: 0.45rem 0.65rem;
+    border-bottom: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    background-color: var(--sl-color-gray-6);
+    color: var(--sl-color-text);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .kgw-index__table td {
+    padding: 0.4rem 0.65rem;
+    border-bottom: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-6));
+    vertical-align: middle;
+  }
+
+  .kgw-index__table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  .kgw-index__table tbody tr:hover {
+    background-color: var(--sl-color-accent-low);
+  }
+
+  .kgw-index__cell-title a {
+    font-weight: 500;
+    color: var(--sl-color-text);
+    text-decoration: none;
+  }
+
+  .kgw-index__cell-title a:hover {
+    color: var(--sl-color-text-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .kgw-index__cell-khmer {
+    max-width: 11rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .kgw-index__cell-khmer .khmer {
+    font-size: 1em;
+    line-height: 1.5;
+  }
+
+  .kgw-index__cell-roman {
+    max-width: 12rem;
+    font-style: italic;
+    color: var(--sl-color-gray-2);
+  }
+
+  .kgw-index__badge {
+    display: inline-block;
+    padding: 0.05rem 0.45rem;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    text-transform: capitalize;
+    background-color: var(--sl-color-gray-6);
+    color: var(--sl-color-text);
+    white-space: nowrap;
+  }
+
+  .kgw-index__dash {
+    color: var(--sl-color-gray-3);
+  }
+
+  .kgw-index__empty {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+    color: var(--sl-color-gray-2);
+  }
+
+  .kgw-index__empty[hidden] {
+    display: none;
+  }
+
+  .kgw-index__pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .kgw-index__pagination[hidden] {
+    display: none;
+  }
+
+  .kgw-index__pages {
+    display: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem;
+  }
+
+  .kgw-index__page-summary {
+    font-size: 0.85rem;
+    color: var(--sl-color-gray-2);
+  }
+
+  .kgw-index__nav-btn,
+  :global(.kgw-index__page-btn) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2rem;
+    height: 2rem;
+    padding: 0 0.65rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.4rem;
+    background-color: var(--sl-color-black);
+    color: var(--sl-color-text);
+    font-size: 0.85rem;
+    font-family: var(--sl-font);
+    cursor: pointer;
+    transition: border-color 150ms ease, background-color 150ms ease,
+      color 150ms ease;
+  }
+
+  .kgw-index__nav-btn:hover:not(:disabled),
+  :global(.kgw-index__page-btn:hover) {
+    border-color: var(--sl-color-text-accent);
+    color: var(--sl-color-text-accent);
+  }
+
+  .kgw-index__nav-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  :global(.kgw-index__page-btn[aria-current='page']) {
+    border-color: var(--sl-color-text-accent);
+    background-color: var(--sl-color-accent-low);
+    color: var(--sl-color-text-accent);
+    font-weight: 600;
+  }
+
+  @media (min-width: 32rem) {
+    .kgw-index__pages {
+      display: flex;
+    }
+
+    .kgw-index__page-summary {
+      display: none;
+    }
+  }
+</style>

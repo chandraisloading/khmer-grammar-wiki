@@ -16,6 +16,8 @@ sidebar:
 
 ## Meaning & Usage
 
+> **Quick rule:** Use **`បន្តិច` (*n'dtik*)** for *"a little"* with **descriptions and actions** (*a little spicy, wait a bit*), and **`តិចៗ` (*dtik dtik*)** for *"a little bit **of**"* a **noun/thing** (*a little bit of sugar, a little bit of Khmer*).
+
 Both `បន្តិច` (*baan-tik* / *n'dtik*) and `តិចៗ` (*dtik dtik*) translate to **"a little / a little bit"**, but they modify different parts of a sentence:
 
 | Word | Spoken Pronunciation | Used With | Meaning & Nuance |
@@ -42,32 +44,15 @@ Both `បន្តិច` (*baan-tik* / *n'dtik*) and `តិចៗ` (*dtik dtik
 
 ## Examples
 
-### 1. `បន្តិច` (*n'dtik*) with Adjectives ("a little [adjective]")
-
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ថ្ងៃនេះខ្ញុំចេញពីធ្វើការលឿនបន្តិចបានអត់? | *thngai nih khnom jinh bpii tweh gaa leun n'dtik baan ot?* | Can I leave work a little early today? |
-| ម្ហូបនេះហឹរបន្តិច។ | *mahob nih hael n'dtik.* | This food is a little spicy. |
-| ថ្ងៃនេះអាកាសធាតុត្រជាក់បន្តិច។ | *thngai nih a-gaas-thiet tro-jeak n'dtik.* | The weather is a little cool today. |
-| ធំជាងនេះបន្តិចបានអត់? | *tom jeang nih n'dtik baan ot?* | Could I get one a little bigger than this? |
-
-### 2. `បន្តិច` (*n'dtik*) with Verbs ("for a bit / a moment")
-
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ចាំខ្ញុំបន្តិច។ | *jam khnom n'dtik.* | Wait for me a little / a moment. |
-| ខ្ញុំសុំសម្រាកបន្តិច។ | *khnom som som-raak n'dtik.* | Let me rest a little bit. |
-| ជួយខ្ញុំបន្តិចបានអត់? | *juoy khnom n'dtik baan ot?* | Could you help me out for a bit? |
-
-### 3. `តិចៗ` (*dtik dtik*) with Things ("a small amount of [noun]")
-
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ដាក់ស្ករតិចៗបានហើយ។ | *dak skor dtik dtik baan haeuy.* | Just put a little bit of sugar, that's enough. |
-| ដាក់ម្ទេសតិចៗ។ | *dak m'teh dtik dtik.* | Put a little bit of chili. |
-| សុំទឹកតិចៗ។ | *som teuk dtik dtik.* | Can I have a little bit of water? |
-| ខ្ញុំញ៉ាំបាយតិចៗ។ | *khnom ngam baay dtik dtik.* | I eat just a small amount of rice. |
-| ខ្ញុំចេះនិយាយខ្មែរតិចៗ។ | *khnom jeh ni-yeay khmae dtik dtik.* | I can speak a little Khmer. |
+| Khmer | Romanization | English | Why this one? |
+| :--- | :--- | :--- | :--- |
+| ម្ហូបនេះហឹរបន្តិច។ | *mahob nih h'll n'dtik.* | This food is **a little spicy**. | **`បន្តិច` (*n'dtik*)** modifies the **adjective** `ហឹរ` (*hael*, spicy). |
+| ដាក់ម្ទេសតិចៗ។ | *dak m'teh dtik dtik.* | Put **a little bit of chili**. | **`តិចៗ` (*dtik dtik*)** gives a small **amount** of a **thing** (`ម្ទេស` *m'teh*, chili). |
+| កាហ្វេនេះផ្អែមបន្តិច។ | *kaafe nih p'aem n'dtik.* | This coffee is **a little sweet**. | **`បន្តិច` (*n'dtik*)** modifies the **adjective** `ផ្អែម` (*p'aem*, sweet). |
+| ដាក់ស្ករតិចៗបានហើយ។ | *dak skor dtik dtik baan haeuy.* | Just put **a little bit of sugar**, that's enough. | **`តិចៗ` (*dtik dtik*)** gives a small **amount** of a **thing** (`ស្ករ` *skor*, sugar). |
+| ចាំខ្ញុំបន្តិច។ | *jam khnom n'dtik.* | Wait for me **a bit**. | **`បន្តិច` (*n'dtik*)** softens/shortens the **action** `ចាំ` (*jam*, wait). |
+| ខ្ញុំញ៉ាំបាយតិចៗ។ | *khnom ngam baay dtik dtik.* | I eat **a small amount of rice**. | **`តិចៗ` (*dtik dtik*)** refers to a small **portion** of a **thing** (`បាយ` *baay*, rice). |
+| ខ្ញុំចេះនិយាយខ្មែរតែតិចៗទេ។ | *khnom jeh niyeay khmae ta dtik dtik te.* | I can only speak Khmer **a little bit**. | **`តិចៗ` (*dtik dtik*)** refers to a small **amount** of Khmer (paired with [`តែ ... ទេ` *ta ... te*](/khmer-grammar-wiki/sentence-basics/only-small-amount-tae-quantity-te/), *"only"*). |
 
 ## Notes & Common Mistakes
 

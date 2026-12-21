@@ -53,6 +53,7 @@ export default defineConfig({
       sidebar: [
         {
           label: 'Getting Started',
+          collapsed: false,
           items: [
             { label: 'Welcome!', link: '/' },
             { label: 'How to Use This Wiki', slug: 'getting-started/how-to-use' },
@@ -60,29 +61,59 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Sentence Basics & Word Order',
+          label: 'Sentence Basics',
           collapsed: true,
           autogenerate: { directory: 'sentence-basics' },
         },
         {
-          label: 'Questions',
+          label: 'People, Pronouns & Ownership',
           collapsed: true,
-          autogenerate: { directory: 'questions' },
+          autogenerate: { directory: 'people-pronouns-and-ownership' },
         },
         {
-          label: 'Verbs, Aspect & Time',
+          label: 'Asking Questions',
           collapsed: true,
-          autogenerate: { directory: 'verbs-and-aspect' },
+          autogenerate: { directory: 'asking-questions' },
         },
         {
-          label: 'Conjunctions & Sequence',
+          label: 'Counting & Amounts',
           collapsed: true,
-          autogenerate: { directory: 'conjunctions' },
+          autogenerate: { directory: 'counting-and-amounts' },
         },
         {
-          label: 'Adjectives, Degree & Comparisons',
+          label: 'Ability & Possibility',
           collapsed: true,
-          autogenerate: { directory: 'adjectives-and-comparisons' },
+          autogenerate: { directory: 'ability-and-possibility' },
+        },
+        {
+          label: 'Actions & Tenses',
+          collapsed: true,
+          autogenerate: { directory: 'actions-and-tenses' },
+        },
+        {
+          label: 'Direction & Placement',
+          collapsed: true,
+          autogenerate: { directory: 'direction-and-placement' },
+        },
+        {
+          label: 'Comparisons & Degree',
+          collapsed: true,
+          autogenerate: { directory: 'comparisons-and-degree' },
+        },
+        {
+          label: 'Time & Duration',
+          collapsed: true,
+          autogenerate: { directory: 'time-and-duration' },
+        },
+        {
+          label: 'Sequencing Events',
+          collapsed: true,
+          autogenerate: { directory: 'sequencing-events' },
+        },
+        {
+          label: 'Connecting Ideas & Conjunctions',
+          collapsed: true,
+          autogenerate: { directory: 'connecting-ideas-and-conjunctions' },
         },
         {
           label: 'Emotions & Feelings',
@@ -90,18 +121,19 @@ export default defineConfig({
           autogenerate: { directory: 'emotions-and-feelings' },
         },
         {
-          label: 'Nouns, Pronouns & Classifiers',
+          label: 'Suggestions, Advice & Requests',
           collapsed: true,
-          autogenerate: { directory: 'nouns-and-pronouns' },
+          autogenerate: { directory: 'suggestions-advice-and-requests' },
         },
         {
-          label: 'Conversational Particles & Phrases',
+          label: 'Tone, Emphasis & Reactions',
           collapsed: true,
-          autogenerate: { directory: 'conversation-and-particles' },
+          autogenerate: { directory: 'tone-emphasis-and-reactions' },
         },
         {
-          label: 'Contribution & Feedback',
-          slug: 'contributing',
+          label: 'Explaining & Framing Ideas',
+          collapsed: true,
+          autogenerate: { directory: 'explaining-and-framing-ideas' },
         },
       ],
     }),

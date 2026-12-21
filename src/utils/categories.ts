@@ -1,13 +1,30 @@
 export const CATEGORY_LABELS: Record<string, string> = {
   'sentence-basics': 'Sentence Basics',
-  questions: 'Questions',
-  'verbs-and-aspect': 'Verbs & Aspect',
-  conjunctions: 'Conjunctions',
-  'adjectives-and-comparisons': 'Adjectives & Comparisons',
+  'people-pronouns-and-ownership': 'People, Pronouns & Ownership',
+  'asking-questions': 'Asking Questions',
+  'counting-and-amounts': 'Counting & Amounts',
+  'ability-and-possibility': 'Ability & Possibility',
+  'actions-and-tenses': 'Actions & Tenses',
+  'direction-and-placement': 'Direction & Placement',
+  'comparisons-and-degree': 'Comparisons & Degree',
+  'time-and-duration': 'Time & Duration',
+  'sequencing-events': 'Sequencing Events',
+  'connecting-ideas-and-conjunctions': 'Connecting Ideas & Conjunctions',
   'emotions-and-feelings': 'Emotions & Feelings',
-  'nouns-and-pronouns': 'Nouns & Pronouns',
-  'conversation-and-particles': 'Conversation & Particles',
+  'suggestions-advice-and-requests': 'Suggestions, Advice & Requests',
+  'tone-emphasis-and-reactions': 'Tone, Emphasis & Reactions',
+  'explaining-and-framing-ideas': 'Explaining & Framing Ideas',
 };
+
+export function isGrammarNoteId(id: string): boolean {
+  const normalized = id.replace(/^\/|\/$/g, '');
+  return (
+    Boolean(normalized) &&
+    normalized !== 'index' &&
+    normalized !== 'contributing' &&
+    !normalized.startsWith('getting-started/')
+  );
+}
 
 export function getCategoryMeta(id: string): {
   categoryId: string;

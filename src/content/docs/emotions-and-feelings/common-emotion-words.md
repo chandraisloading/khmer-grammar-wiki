@@ -6,7 +6,7 @@ romanization: ["sabbay-jet", "pi-baak-jet", "bp'all", "p'nheak bp'all", "p'nheak
 level: A1
 tags: ["emotions", "feelings", "vocabulary", "reference"]
 sidebar:
-  order: 8
+  order: 1
 related:
   - emotions-and-feelings/emotional-states-with-objects
   - emotions-and-feelings/how-you-felt-mien-arom

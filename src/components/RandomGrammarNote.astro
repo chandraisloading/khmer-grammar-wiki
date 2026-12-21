@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { isGrammarNoteId } from '../utils/categories';
 
 interface SpotlightNote {
   title: string;
@@ -16,19 +17,11 @@ const guideHref = `${base}/getting-started/how-to-use/#cefr-difficulty-levels-a1
 
 const allDocs = await getCollection('docs');
 const notes: SpotlightNote[] = allDocs
-  .filter((entry) => {
-    const id = entry.id.replace(/^\/|\/$/g, '');
-    if (
-      !id ||
-      id === 'index' ||
-      id === 'contributing' ||
-      id.startsWith('getting-started/') ||
-      id.startsWith('reference/')
-    ) {
-      return false;
-    }
-    return Boolean(entry.data.khmer && entry.data.description);
-  })
+  .filter(
+    (entry) =>
+      isGrammarNoteId(entry.id) &&
+      Boolean(entry.data.khmer && entry.data.description),
+  )
   .map((entry) => ({
     title: entry.data.title,
     description: entry.data.description ?? '',

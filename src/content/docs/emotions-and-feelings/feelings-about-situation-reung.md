@@ -6,12 +6,12 @@ romanization: ["reung", "rueang", "roeung"]
 level: B1
 tags: ["sentence-structure", "emotions", "events"]
 sidebar:
-  order: 2
+  order: 6
 related:
   - emotions-and-feelings/emotional-states-with-objects
   - emotions-and-feelings/feelings-that-happening-baan
-  - sentence-basics/about-om-pii
-  - nouns-and-pronouns/the-thing-that-reung-lobos-ey
+  - explaining-and-framing-ideas/about-om-pii
+  - explaining-and-framing-ideas/the-thing-that-reung-lobos-ey
 ---
 
 ## Meaning & Usage

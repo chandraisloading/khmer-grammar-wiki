@@ -1,12 +1,56 @@
 ---
+import { getCategoryMeta, isGrammarNoteId } from '../utils/categories';
+import { CATEGORY_ICON_PATHS } from '../utils/category-icons';
+
 const entry = Astro.locals.starlightRoute.entry;
 const title = entry.data.title;
 const level = entry.data.level;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const guideHref = `${base}/getting-started/how-to-use/#cefr-difficulty-levels-a1b2`;
+
+const showCategory = isGrammarNoteId(entry.id);
+const { categoryId, categoryLabel } = showCategory
+  ? getCategoryMeta(entry.id)
+  : { categoryId: '', categoryLabel: '' };
+const categoryHref = showCategory
+  ? `${base}/getting-started/grammar-index/?category=${encodeURIComponent(categoryId)}`
+  : '';
+const categoryIconPaths = showCategory
+  ? (CATEGORY_ICON_PATHS[categoryId] ?? '')
+  : '';
 ---
 
-<h1 id="_top">
+{
+  showCategory && categoryLabel && (
+    <div class="kgw-page-category" data-pagefind-ignore>
+      <a
+        class="kgw-page-category__link"
+        href={categoryHref}
+        title={`Browse all notes in ${categoryLabel}`}
+      >
+        {categoryIconPaths && (
+          <svg
+            class="kgw-page-category__icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            set:html={categoryIconPaths}
+          />
+        )}
+        <span>{categoryLabel}</span>
+      </a>
+    </div>
+  )
+}
+
+<h1 id="_top" class:list={[{ 'kgw-page-title--with-category': showCategory }]}>
   {title}{
     level && (
       <a
@@ -31,6 +75,38 @@ const guideHref = `${base}/getting-started/how-to-use/#cefr-difficulty-levels-a1
       font-weight: 600;
       color: var(--sl-color-white);
     }
+  }
+
+  .kgw-page-category {
+    margin-top: 0.75rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .kgw-page-category__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--sl-color-text-accent);
+    text-decoration: none;
+    transition: opacity 150ms ease;
+  }
+
+  .kgw-page-category__icon {
+    flex-shrink: 0;
+  }
+
+  .kgw-page-category__link:hover {
+    opacity: 0.85;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .kgw-page-title--with-category {
+    margin-top: 0;
   }
 
   .kgw-page-title__level {

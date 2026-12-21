@@ -1,6 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
-import { CATEGORY_LABELS, getCategoryMeta } from '../utils/categories';
+import {
+  CATEGORY_LABELS,
+  getCategoryMeta,
+  isGrammarNoteId,
+} from '../utils/categories';
 
 interface IndexRow {
   title: string;
@@ -18,16 +22,7 @@ const sortKey = (title: string) => title.replace(/^['"`“”‘’]+/, '').toLo
 
 const allDocs = await getCollection('docs');
 const rows: IndexRow[] = allDocs
-  .filter((entry) => {
-    const id = entry.id.replace(/^\/|\/$/g, '');
-    return (
-      Boolean(id) &&
-      id !== 'index' &&
-      id !== 'contributing' &&
-      !id.startsWith('getting-started/') &&
-      !id.startsWith('reference/')
-    );
-  })
+  .filter((entry) => isGrammarNoteId(entry.id))
   .map((entry) => {
     const romanList = entry.data.romanization ?? [];
     const tags = entry.data.tags ?? [];
@@ -460,6 +455,13 @@ const availableCategories = Object.entries(CATEGORY_LABELS)
     });
 
     categorySelect?.addEventListener('change', () => {
+      const url = new URL(window.location.href);
+      if (categorySelect.value) {
+        url.searchParams.set('category', categorySelect.value);
+      } else {
+        url.searchParams.delete('category');
+      }
+      window.history.replaceState({}, '', url);
       applyFilters(true);
     });
 
@@ -524,6 +526,21 @@ const availableCategories = Object.entries(CATEGORY_LABELS)
         window.open(link.href, '_blank', 'noopener');
       }
     });
+
+    // Apply initial category from URL query string (e.g. ?category=verbs-and-aspect).
+    if (categorySelect) {
+      const initialCategory = new URLSearchParams(window.location.search).get(
+        'category',
+      );
+      if (
+        initialCategory &&
+        Array.from(categorySelect.options).some(
+          (opt) => opt.value === initialCategory,
+        )
+      ) {
+        categorySelect.value = initialCategory;
+      }
+    }
 
     // Apply initial pagination on load.
     applyFilters(true);

@@ -6,10 +6,10 @@ romanization: ["jom-nuah", "jom-nuahh", "chom-nuos", "jom-nuos"]
 level: B2
 tags: ["sentence-structure", "emotions", "prepositions"]
 sidebar:
-  order: 3
+  order: 8
 related:
   - emotions-and-feelings/emotional-states-with-objects
-  - sentence-basics/for-som-rap
+  - people-pronouns-and-ownership/for-som-rap
 ---
 
 ## Meaning & Usage

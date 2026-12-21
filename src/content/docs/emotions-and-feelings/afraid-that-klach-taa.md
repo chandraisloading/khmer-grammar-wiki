@@ -6,10 +6,10 @@ romanization: ["klach taa", "khlaach thaa", "klach"]
 level: B1
 tags: ["sentence-structure", "emotions", "clauses"]
 sidebar:
-  order: 4
+  order: 5
 related:
   - emotions-and-feelings/afraid-to-do-ot-hean
-  - conjunctions/in-case-gak-ra-nei
+  - connecting-ideas-and-conjunctions/in-case-gak-ra-nei
   - emotions-and-feelings/feelings-that-happening-baan
 ---
 

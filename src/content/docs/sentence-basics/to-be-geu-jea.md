@@ -6,9 +6,9 @@ romanization: ["geu jea", "jea", "keu jea"]
 level: A1
 tags: ["sentence-structure", "verbs", "basics"]
 sidebar:
-  order: 6
+  order: 3
 related:
-  - sentence-basics/introducing-idea-geu
+  - explaining-and-framing-ideas/introducing-idea-geu
 ---
 
 ## Meaning & Usage
@@ -38,7 +38,7 @@ related:
 
 - **Never use `គឺជា` / `ជា` before adjectives or locations:**
   - **Adjectives:** Skip *"is/am/are"* completely (`ខ្ញុំហត់` *khnom hot*, *"I am tired"* — never `ខ្ញុំជាហត់`).
-  - **Locations:** Use [`នៅ` (*neuw*)](/khmer-grammar-wiki/sentence-basics/object-placement-neuw/) instead (`ផ្ទះនៅទីនេះ` *pteah neuw tii nih*, *"The house is here"*).
+  - **Locations:** Use [`នៅ` (*neuw*)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuw/) instead (`ផ្ទះនៅទីនេះ` *pteah neuw tii nih*, *"The house is here"*).
 - **`ជា` (*jea*) vs. `គឺជា` (*geu jea*):** Use **`ជា` (*jea*)** in natural everyday conversation, and **`គឺជា` (*geu jea*)** in formal or professional contexts (presentations, writing, official definitions).
 - **Often dropped completely in casual speech:** In relaxed everyday conversation, speakers frequently drop **`ជា` (*jea*) / `គឺជា` (*geu jea*)** altogether when the equivalence is already obvious from context—for example, `នេះផ្ទះខ្ញុំ` (*nih pteah khnom*, *"This is my house"*) or `ម្នាក់នេះអ្នកដែលខ្ញុំប្រាប់បង` (*m'neak nih neak dael knhom brap bong*, *"This is the person that I told you about"*).
-- **Standalone `គឺ` (*geu*) is *different*:** Unlike `ជា` (*jea*), standalone **`គឺ` (*geu*)** is **not** simply a short form of `គឺជា` (*geu jea*). It is used to introduce an idea, explanation, or "reveal" after a longer descriptive phrase—continue to [Introducing an Idea or Reveal: គឺ (geu)](/khmer-grammar-wiki/sentence-basics/introducing-idea-geu/).
+- **Standalone `គឺ` (*geu*) is *different*:** Unlike `ជា` (*jea*), standalone **`គឺ` (*geu*)** is **not** simply a short form of `គឺជា` (*geu jea*). It is used to introduce an idea, explanation, or "reveal" after a longer descriptive phrase—continue to [Introducing an Idea or Reveal: គឺ (geu)](/khmer-grammar-wiki/explaining-and-framing-ideas/introducing-idea-geu/).

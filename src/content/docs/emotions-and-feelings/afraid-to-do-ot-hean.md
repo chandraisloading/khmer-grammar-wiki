@@ -6,7 +6,7 @@ romanization: ["ot-hean", "ot hean", "hean", "hien", "min hean"]
 level: A2
 tags: ["verbs", "emotions", "negation"]
 sidebar:
-  order: 5
+  order: 3
 related:
   - emotions-and-feelings/afraid-that-klach-taa
   - emotions-and-feelings/emotional-states-with-objects

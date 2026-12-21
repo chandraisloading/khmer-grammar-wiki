@@ -6,10 +6,10 @@ romanization: ["mien arom taa", "mien aa-rom taa", "mien arom", "mien arom mich-
 level: B1
 tags: ["emotions", "feelings", "questions"]
 sidebar:
-  order: 7
+  order: 4
 related:
   - emotions-and-feelings/common-emotion-words
-  - questions/how-is-it-mich-dae
+  - asking-questions/how-is-it-mich-dae
 ---
 
 ## Meaning & Usage
@@ -24,7 +24,7 @@ Because `អារម្មណ៍` (*arom*) is a noun, you **must include `ម�
 
 In **short, simple statements**, speakers normally drop `មានអារម្មណ៍ថា` (*mien arom taa*) and state the emotion directly (`ខ្ញុំសប្បាយចិត្ត` *khnom sabbay-jet*, *"I'm happy"*). **`មានអារម្មណ៍ថា` (*mien arom taa*)** is most natural in **longer, more descriptive sentences**—when sharing a full thought, gut feeling, impression, or emotional reaction to a situation.
 
-To ask **"How do / did you feel?"**, pair `មានអារម្មណ៍` (*mien arom*) with [`ម៉េចដែរ?` (*mich-dae?*, "how is it?")](/khmer-grammar-wiki/questions/how-is-it-mich-dae/) → **`មានអារម្មណ៍ម៉េចដែរ?` (*mien arom mich-dae?*)**.
+To ask **"How do / did you feel?"**, pair `មានអារម្មណ៍` (*mien arom*) with [`ម៉េចដែរ?` (*mich-dae?*, "how is it?")](/khmer-grammar-wiki/asking-questions/how-is-it-mich-dae/) → **`មានអារម្មណ៍ម៉េចដែរ?` (*mien arom mich-dae?*)**.
 
 ## Spoken Pronunciation (Native Speed)
 

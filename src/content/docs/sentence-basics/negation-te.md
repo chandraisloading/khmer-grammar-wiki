@@ -6,11 +6,11 @@ romanization: ["te", "teh", "ot te", "min te"]
 level: A1
 tags: ["particles", "negation"]
 sidebar:
-  order: 3
+  order: 2
 related:
-  - questions/question-ot
-  - adjectives-and-comparisons/not-really-not-very-ot-seuv-men-seuv
-  - conversation-and-particles/not-at-all-sawh
+  - asking-questions/question-ot
+  - comparisons-and-degree/not-really-not-very-ot-seuv-men-seuv
+  - tone-emphasis-and-reactions/not-at-all-sawh
 ---
 
 ## Meaning & Usage

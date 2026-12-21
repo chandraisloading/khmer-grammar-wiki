@@ -6,7 +6,7 @@ romanization: ["baan", "sabbay-jet baan"]
 level: B1
 tags: ["emotions", "clauses", "verbs"]
 sidebar:
-  order: 6
+  order: 7
 related:
   - emotions-and-feelings/feelings-about-situation-reung
   - emotions-and-feelings/emotional-states-with-objects

@@ -1,5 +1,6 @@
 ---
 import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
+import { SIDEBAR_LABEL_ICON_PATHS } from '../utils/category-icons';
 ---
 
 <div class="kgw-sidebar-filter print:hidden" data-kgw-sidebar-filter>
@@ -54,6 +55,104 @@ import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
 <div data-kgw-sidebar-list>
   <DefaultSidebar><slot /></DefaultSidebar>
 </div>
+
+<script is:inline define:vars={{ iconPaths: SIDEBAR_LABEL_ICON_PATHS }}>
+  (() => {
+    const listRoot = document.querySelector('[data-kgw-sidebar-list]');
+    if (!listRoot) return;
+
+    // Prepend monochrome Lucide icons to top-level sidebar categories before first paint.
+    const createIcon = (paths) => {
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('class', 'kgw-sidebar-cat-icon');
+      svg.setAttribute('width', '14');
+      svg.setAttribute('height', '14');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.setAttribute('fill', 'none');
+      svg.setAttribute('stroke', 'currentColor');
+      svg.setAttribute('stroke-width', '2');
+      svg.setAttribute('stroke-linecap', 'round');
+      svg.setAttribute('stroke-linejoin', 'round');
+      svg.setAttribute('aria-hidden', 'true');
+      svg.innerHTML = paths;
+      return svg;
+    };
+
+    const topItems = listRoot.querySelectorAll('ul.top-level > li');
+    for (const li of topItems) {
+      const groupLabel = li.querySelector(':scope > details > summary > .group-label');
+      if (groupLabel && !groupLabel.querySelector('.kgw-sidebar-cat-icon')) {
+        const text = groupLabel.textContent?.trim() || '';
+        const paths = iconPaths[text];
+        if (paths) groupLabel.prepend(createIcon(paths));
+        continue;
+      }
+      const directLink = li.querySelector(':scope > a');
+      if (directLink && !directLink.querySelector('.kgw-sidebar-cat-icon')) {
+        const text = directLink.textContent?.trim() || '';
+        const paths = iconPaths[text];
+        if (paths) {
+          directLink.classList.add('kgw-sidebar-direct-link');
+          directLink.prepend(createIcon(paths));
+        }
+      }
+    }
+
+    const activeLink = listRoot.querySelector('a[aria-current="page"]');
+    if (!activeLink) return;
+
+    let wasCollapsed = false;
+    let el = activeLink.parentElement;
+    const persistTarget = document.querySelector('sl-sidebar-state-persist');
+    const hash = persistTarget?.dataset.hash || '';
+    let storedState = null;
+    let stateDirty = false;
+    try {
+      const parsed = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '{}');
+      if (parsed && parsed.hash === hash) storedState = parsed;
+    } catch {}
+
+    while (el && el !== listRoot) {
+      if (el.tagName === 'DETAILS') {
+        if (!el.open) wasCollapsed = true;
+        el.open = true;
+        const restoreEl = el.querySelector('sl-sidebar-restore');
+        const idx = parseInt(restoreEl?.dataset.index || '', 10);
+        if (storedState && !Number.isNaN(idx) && storedState.open?.[idx] !== true) {
+          if (!Array.isArray(storedState.open)) storedState.open = [];
+          storedState.open[idx] = true;
+          stateDirty = true;
+        }
+      }
+      el = el.parentElement;
+    }
+
+    if (stateDirty && storedState) {
+      try {
+        sessionStorage.setItem('sl-sidebar-state', JSON.stringify(storedState));
+      } catch {}
+    }
+
+    const scroller = document.getElementById('starlight__sidebar');
+    if (!scroller || scroller.clientHeight === 0) return;
+
+    const filterRoot = document.querySelector('[data-kgw-sidebar-filter]');
+    const stickyOffset = filterRoot ? filterRoot.offsetHeight : 0;
+    const scrollerRect = scroller.getBoundingClientRect();
+    const linkRect = activeLink.getBoundingClientRect();
+    const isOffScreen =
+      linkRect.top < scrollerRect.top + stickyOffset ||
+      linkRect.bottom > scrollerRect.bottom;
+
+    if (wasCollapsed || isOffScreen) {
+      const visibleHeight = scroller.clientHeight - stickyOffset;
+      const relativeTop = linkRect.top - scrollerRect.top + scroller.scrollTop;
+      const targetScrollTop =
+        relativeTop - stickyOffset - visibleHeight / 2 + linkRect.height / 2;
+      scroller.scrollTop = Math.max(0, targetScrollTop);
+    }
+  })();
+</script>
 
 <script>
   const setupSidebarFilter = () => {
@@ -356,5 +455,30 @@ import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
     padding-top: 0;
     height: auto;
     min-height: 100%;
+  }
+
+  #starlight__sidebar ul.top-level > li > details > summary > .group-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  #starlight__sidebar a.kgw-sidebar-direct-link {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  #starlight__sidebar .kgw-sidebar-cat-icon {
+    flex-shrink: 0;
+    color: var(--sl-color-gray-3);
+    transition: color 150ms ease;
+  }
+
+  #starlight__sidebar ul.top-level > li > details[open] > summary .kgw-sidebar-cat-icon,
+  #starlight__sidebar ul.top-level > li > details > summary:hover .kgw-sidebar-cat-icon,
+  #starlight__sidebar a.kgw-sidebar-direct-link:hover .kgw-sidebar-cat-icon,
+  #starlight__sidebar a.kgw-sidebar-direct-link[aria-current='page'] .kgw-sidebar-cat-icon {
+    color: var(--sl-color-text-accent);
   }
 </style>

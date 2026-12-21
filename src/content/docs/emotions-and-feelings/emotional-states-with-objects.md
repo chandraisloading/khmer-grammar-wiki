@@ -6,7 +6,7 @@ romanization: ["keng", "toinh", "klach", "kawkh-jet neng", "khok-chet neng"]
 level: A2
 tags: ["sentence-structure", "emotions", "verbs"]
 sidebar:
-  order: 1
+  order: 2
 related:
   - emotions-and-feelings/feelings-about-situation-reung
   - emotions-and-feelings/feelings-for-someone-jom-nuah

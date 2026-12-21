@@ -1,16 +1,16 @@
 ---
 title: "Preferred Sequence ('Do A First, Then B'): សិន ហើយចាំ (sin haeuy cham)"
-description: "How to express a recommended or preferred sequence of actions in Khmer using [A] + សិន (sin) + ហើយចាំ (haeuy cham) + [B]."
+description: "How to recommend doing one action before another using សិន ហើយចាំ (sin haeuy cham)."
 khmer: "សិន ហើយចាំ"
 romanization: ["sin haeuy cham", "haeuy cham", "haey cham", "haeuy jam"]
-level: beginner
+level: B1
 tags: ["conjunctions", "sequence", "opinion"]
+sidebar:
+  order: 5
 related:
   - conjunctions/strict-sequence-haeuy-baan
   - conjunctions/first-sin-vs-mun
   - conjunctions/and-then-haeuy
-sidebar:
-  order: 5
 ---
 
 ## Meaning & Usage

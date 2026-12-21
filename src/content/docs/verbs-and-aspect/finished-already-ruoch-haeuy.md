@@ -1,15 +1,16 @@
 ---
 title: "Finished Already: រួចហើយ (rouech haeuy)"
-description: "How to express having completely finished an action already in Khmer using [Verb] + រួចហើយ (rouech haeuy)."
+description: "How to say you have completely finished an action already using រួចហើយ (rouech haeuy)."
 khmer: "រួចហើយ"
 romanization: ["rouech haeuy", "ruoch haeuy", "rouech haey", "rouech"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "past"]
-related:
-  - verbs-and-aspect/completed-haeuy
-  - verbs-and-aspect/progressive-kompong
 sidebar:
   order: 3
+related:
+  - verbs-and-aspect/completed-haeuy
+  - verbs-and-aspect/not-yet-ot-duoan
+  - verbs-and-aspect/action-and-result
 ---
 
 ## Meaning & Usage

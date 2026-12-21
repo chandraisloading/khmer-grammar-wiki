@@ -1,17 +1,15 @@
 ---
 title: "'It Doesn't Matter... The Important Thing Is...': អត់សំខាន់ទេ ... សំខាន់ (ot sum-kan te ... sum-kan)"
-description: "How to express 'It doesn't matter that/if...' and follow up with 'The important thing is...' in Khmer using [Condition] + អត់សំខាន់ទេ (ot sum-kan te). សំខាន់ (sum-kan), [What Matters]."
+description: "How to say 'it doesn't matter... the important thing is...' using អត់សំខាន់ទេ (ot sum-kan te)."
 khmer: "អត់សំខាន់ទេ / សំខាន់"
 romanization: ["ot sum-kan te", "ot sam-kan te", "sum-kan", "sam-kan", "min som-khan te"]
-level: intermediate
+level: B2
 tags: ["conjunctions", "clauses", "concession", "contrast"]
+sidebar:
+  order: 13
 related:
   - conjunctions/no-matter-gaw
   - conjunctions/even-if-still-gaw-daeoy
-  - sentence-basics/negation-te
-  - adjectives-and-comparisons/same-similar-different-knea
-sidebar:
-  order: 13
 ---
 
 ## Meaning & Usage

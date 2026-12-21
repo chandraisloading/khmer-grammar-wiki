@@ -7,14 +7,15 @@ export const collections = {
     loader: docsLoader(),
     schema: docsSchema({
       extend: z.object({
+        description: z.string().max(100).optional(),
         khmer: z.string().optional(),
         romanization: z
           .union([z.string(), z.array(z.string())])
           .transform((val) => (Array.isArray(val) ? val : [val]))
           .default([]),
-        level: z.enum(['beginner', 'intermediate', 'advanced']).optional(),
+        level: z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']).optional(),
         tags: z.array(z.string()).default([]),
-        related: z.array(reference('docs')).default([]),
+        related: z.array(reference('docs')).max(4).default([]),
       }),
     }),
   }),

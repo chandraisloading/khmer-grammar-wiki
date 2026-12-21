@@ -1,16 +1,16 @@
 ---
 title: "Asking 'How Is / How Was...?': ម៉េចដែរ (mich dae)"
-description: "How to ask about someone's experience or how something is going in Khmer using ម៉េចដែរ (mich dae)."
+description: "How to ask about someone's experience or how something is going using ម៉េចដែរ (mich dae)."
 khmer: "ម៉េចដែរ"
 romanization: ["mich dae", "mech dae", "mich haeuy"]
-level: beginner
+level: A1
 tags: ["sentence-structure", "questions"]
+sidebar:
+  order: 7
 related:
   - questions/how-to-do-mich
   - questions/what-using-mich
-  - verbs-and-aspect/completed-haeuy
-sidebar:
-  order: 7
+  - emotions-and-feelings/how-you-felt-mien-arom
 ---
 
 ## Meaning & Usage

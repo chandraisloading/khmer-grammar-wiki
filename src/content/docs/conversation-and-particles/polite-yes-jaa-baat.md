@@ -1,17 +1,16 @@
 ---
 title: "Polite 'Yes' & Agreement: ចាស (jaa) & បាទ (baat)"
-description: "How to say 'yes' and express polite agreement in Khmer using ចាស (jaa, spoken by women) and បាទ (baat, spoken by men)."
+description: "How to say 'yes' and agree politely using ចាស (jaa) for women and បាទ (baat) for men."
 khmer: "ចាស / បាទ"
 romanization: ["jaa", "jaah", "chas", "baat", "baht"]
-level: beginner
+level: A1
 tags: ["conversation", "particles", "politeness", "basics"]
-related:
-  - conversation-and-particles/agreement-neung-haeuy
-  - nouns-and-pronouns/titles-bong-oun
-  - questions/question-ot
-  - verbs-and-aspect/a-moment-m-plet
 sidebar:
   order: 10
+related:
+  - conversation-and-particles/agreement-neung-haeuy
+  - conversation-and-particles/polite-please-som
+  - nouns-and-pronouns/titles-bong-oun
 ---
 
 ## Meaning & Usage

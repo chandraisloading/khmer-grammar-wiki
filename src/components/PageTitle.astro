@@ -1,0 +1,57 @@
+---
+const entry = Astro.locals.starlightRoute.entry;
+const title = entry.data.title;
+const level = entry.data.level;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const guideHref = `${base}/getting-started/how-to-use/#cefr-difficulty-levels-a1b2`;
+---
+
+<h1 id="_top">
+  {title}{
+    level && (
+      <a
+        class="kgw-page-title__level kgw-level-badge"
+        data-level={level}
+        data-pagefind-ignore
+        href={guideHref}
+        title={`CEFR Level ${level} — view level guide`}
+      >
+        {level}
+      </a>
+    )
+  }
+</h1>
+
+<style>
+  @layer starlight.core {
+    h1 {
+      margin-top: 1rem;
+      font-size: var(--sl-text-h1);
+      line-height: var(--sl-line-height-headings);
+      font-weight: 600;
+      color: var(--sl-color-white);
+    }
+  }
+
+  .kgw-page-title__level {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    position: relative;
+    top: -0.12em;
+    margin-inline-start: 0.5rem;
+    padding: 0.12rem 0.55rem;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 150ms ease;
+  }
+
+  .kgw-page-title__level:hover {
+    opacity: 0.9;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+</style>

@@ -1,17 +1,15 @@
 ---
 title: "'Always' / 'All the Time': រហូត (lo'hoat)"
-description: "How to say something happens 'always', 'all the time', or 'continuously' in Khmer using រហូត (lo'hoat)."
+description: "How to say something happens 'always', 'all the time', or continuously using រហូត (lo'hoat)."
 khmer: "រហូត"
 romanization: ["lo'hoat", "lo-hoat", "ro-hoat"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "time", "frequency"]
-related:
-  - verbs-and-aspect/whole-time-period-pinh
-  - verbs-and-aspect/havent-in-a-long-time-kaan-yuu
-  - questions/degree-extent-bon-naa
-  - verbs-and-aspect/progressive-kompong
 sidebar:
   order: 6
+related:
+  - verbs-and-aspect/whole-time-period-pinh
+  - verbs-and-aspect/number-of-times-dong
 ---
 
 ## Meaning & Usage

@@ -1,16 +1,14 @@
 ---
 title: "Doing Something With / To Someone: ជាមួយ (jia-muoy)"
-description: "How to express doing an action with or to someone else ('talk to', 'play with', 'hang out with') in Khmer using [Verb] + ជាមួយ (jia-muoy) + [Person]."
+description: "How to say you do an action with or to someone else using ជាមួយ (jia-muoy)."
 khmer: "ជាមួយ"
 romanization: ["jia-muoy", "jea-muoy", "muoy"]
-level: beginner
+level: A1
 tags: ["sentence-structure", "prepositions", "basics"]
-related:
-  - sentence-basics/word-order
-  - nouns-and-pronouns/each-other-together-knea
-  - sentence-basics/object-placement-neuw
 sidebar:
   order: 4
+related:
+  - nouns-and-pronouns/each-other-together-knea
 ---
 
 ## Meaning & Usage

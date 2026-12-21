@@ -1,17 +1,15 @@
 ---
 title: "Action + Result (Resultative Verbs): [Action] + (អត់) + [Result]"
-description: "How Khmer pairs an action verb with a result verb (e.g., ស្ដាប់ឮ sdaap leu, គេងលក់ kaang luok, ញ៉ាំអស់ ngam awh) and inserts អត់ (ot) between them to show the action happened but the result was not achieved."
+description: "How to pair an action verb with a result verb, and negate the result using អត់ (ot)."
 khmer: "ស្ដាប់ឮ / គេងលក់ / មើលឃើញ / ញ៉ាំអស់ / ដើររួច / ប្រឡងជាប់"
 romanization: ["sdaap leu", "sdaap ot leu", "kaang luok", "keng luok", "meul keung", "meul kheunh", "rouk keung", "rouk ot keung", "kit keung", "kit ot keung", "ngam awh", "nyam awh", "dael roech", "dae roech", "b'long juop", "juop"]
-level: intermediate
+level: B2
 tags: ["verbs", "negation", "resultative", "sentence-structure"]
-related:
-  - sentence-basics/negation-te
-  - verbs-and-aspect/finished-already-ruoch-haeuy
-  - questions/question-ot
-  - conversation-and-particles/not-at-all-sawh
 sidebar:
   order: 12
+related:
+  - verbs-and-aspect/finished-already-ruoch-haeuy
+  - verbs-and-aspect/couldnt-cant-ot-baan
 ---
 
 ## Meaning & Usage

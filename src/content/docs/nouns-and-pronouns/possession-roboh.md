@@ -1,17 +1,15 @@
 ---
 title: "Possession ('My / Your / Mine'): [Noun] + [Owner] & របស់ (roboh)"
-description: "How to show possession in Khmer with the standard [Noun] + [Owner] structure, and when to use របស់ (roboh / loboh / boh)."
+description: "How to show possession by placing the owner after a noun, and when to add របស់ (roboh)."
 khmer: "របស់"
 romanization: ["roboh", "robos", "loboh", "lobos", "boh", "r'bah"]
-level: beginner
+level: A1
 tags: ["nouns", "pronouns", "possession", "basics"]
-related:
-  - nouns-and-pronouns/personal-pronouns-knhom-kuot
-  - questions/who-neak-naa
-  - nouns-and-pronouns/the-thing-that-reung-lobos-ey
-  - sentence-basics/word-order
 sidebar:
   order: 9
+related:
+  - nouns-and-pronouns/the-thing-that-reung-lobos-ey
+  - nouns-and-pronouns/personal-pronouns-knhom-kuot
 ---
 
 ## Meaning & Usage

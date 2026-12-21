@@ -1,16 +1,15 @@
 ---
 title: "'Including' (When Counting): ទាំង (tdeang)"
-description: "How to say 'including [X]...' when counting objects in Khmer using ទាំង (tdeang) before the included item followed by a counting phrase."
+description: "How to say 'including...' when counting people, days, or objects using ទាំង (tdeang)."
 khmer: "ទាំង"
 romanization: ["tdeang", "deang", "teang", "tdeang khnom", "tdeang auh"]
-level: beginner
+level: B1
 tags: ["nouns", "counting", "quantifiers"]
-related:
-  - nouns-and-pronouns/common-classifiers
-  - nouns-and-pronouns/each-other-together-knea
-  - questions/how-many-bon-maan
 sidebar:
   order: 6
+related:
+  - sentence-basics/besides-outside-of-kraow-pii
+  - nouns-and-pronouns/some-klah
 ---
 
 ## Meaning & Usage

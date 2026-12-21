@@ -1,15 +1,15 @@
 ---
 title: "Yes/No Questions: អត់ (ot) vs. មែន (men)"
-description: "How to form yes/no questions in modern Khmer—using អត់ (ot) for verbs and adjectives, and មែន (men) to ask if something IS something (nouns)."
+description: "How to ask yes/no questions using អត់ (ot) for verbs/adjectives and មែន (men) for nouns."
 khmer: "អត់ / មែន"
 romanization: ["ot", "awt", "men", "maen"]
-level: beginner
+level: A1
 tags: ["particles", "questions"]
-related:
-  - sentence-basics/negation-te
-  - questions/confirmation-men
 sidebar:
   order: 1
+related:
+  - questions/confirmation-men
+  - sentence-basics/negation-te
 ---
 
 ## Meaning & Usage

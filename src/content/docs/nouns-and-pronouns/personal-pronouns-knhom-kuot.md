@@ -1,16 +1,16 @@
 ---
 title: "Personal Pronouns: ខ្ញុំ (knhom), គាត់ (kuot), ពួកគាត់ (pu-kuot), & ពួកគេ (pu-ke)"
-description: "How everyday Khmer personal pronouns work: ខ្ញុំ (knhom / nhom), gender-neutral គាត់ (kuot), respectful ពួកគាត់ (pu-kuot), plural ពួកគេ (pu-ke / ke), and why textbook នាង (neang) is rarely spoken."
+description: "How to use everyday personal pronouns like ខ្ញុំ (knhom), គាត់ (kuot), and ពួកគេ (pu-ke)."
 khmer: "ខ្ញុំ / គាត់ / ពួកគាត់ / ពួកគេ / នាង"
 romanization: ["knhom", "khnom", "nhom", "kuot", "koat", "pu-kuot", "puok kuot", "pu-ke", "puok ke", "ke", "neang"]
-level: beginner
+level: A1
 tags: ["pronouns", "nouns", "conversation", "politeness"]
-related:
-  - nouns-and-pronouns/titles-bong-oun
-  - sentence-basics/word-order
-  - nouns-and-pronouns/the-one-who-neak-dael
 sidebar:
   order: 8
+related:
+  - nouns-and-pronouns/titles-bong-oun
+  - nouns-and-pronouns/possession-roboh
+  - questions/who-neak-naa
 ---
 
 ## Meaning & Usage

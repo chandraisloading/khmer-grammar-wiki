@@ -1,16 +1,17 @@
 ---
 title: "'So' / 'Therefore': អញ្ចឹង (an-jung)"
-description: "How to connect clauses with 'so' or 'therefore' in Khmer using អញ្ចឹង (an-jung / n'jung / jung)."
+description: "How to connect a cause to a result with 'so' or 'therefore' using អញ្ចឹង (an-jung)."
 khmer: "អញ្ចឹង"
 romanization: ["an-jung", "anh-jung", "n'jung", "jung"]
-level: beginner
+level: A2
 tags: ["conjunctions", "clauses"]
+sidebar:
+  order: 19
 related:
   - conjunctions/thats-why-an-jung-baan
   - conversation-and-particles/conversational-an-jung
+  - adjectives-and-comparisons/like-this-like-that-an-jeh-an-jung
   - conjunctions/because-pi-proah
-sidebar:
-  order: 19
 ---
 
 ## Meaning & Usage

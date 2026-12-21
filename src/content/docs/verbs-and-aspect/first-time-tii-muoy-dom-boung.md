@@ -1,19 +1,16 @@
 ---
 title: "'The First Time': ទីមួយ (tii muoy) / ដំបូង (dom-boung)"
-description: "How to express 'the first time that...' in Khmer using (លើក)ទីមួយដែល ((leuk) tii muoy dael) and (លើក)ដំបូងដែល ((leuk) dom-boung dael), plus 'when [event] happened for the first time' (ពេល ... ដំបូង)."
+description: "How to say 'the first time' using ទីមួយ (tii muoy) and ដំបូង (dom-boung)."
 khmer: "លើកទីមួយ / លើកដំបូង / ពេល ... ដំបូង"
 romanization: ["tii muoy", "leuk tii muoy", "leuk tii muoy dael", "dom-boung", "dom-bong", "d'boung", "leuk dom-boung", "leuk d'boung", "dom-boung dael", "pel ... dom-boung", "pel ... d'boung"]
-level: beginner
+level: B1
 tags: ["verbs", "time", "past", "sequence"]
+sidebar:
+  order: 28
 related:
   - verbs-and-aspect/originally-at-first-dom-boung
   - verbs-and-aspect/number-of-times-dong
-  - verbs-and-aspect/when-in-the-past-neuw
-  - verbs-and-aspect/have-ever-used-to-tloab
   - conjunctions/first-sin-vs-mun
-  - nouns-and-pronouns/the-one-who-neak-dael
-sidebar:
-  order: 28
 ---
 
 ## Meaning & Usage

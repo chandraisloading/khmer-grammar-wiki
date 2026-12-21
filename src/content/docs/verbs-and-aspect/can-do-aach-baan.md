@@ -1,18 +1,17 @@
 ---
 title: "'Can Do': (អាច) ... បាន ((aach) ... baan)"
-description: "How to express 'can' (availability, ability, permission) in Khmer using the full អាច ... បាន (aach ... baan) structure or the everyday spoken [Action] + បាន (baan)."
+description: "How to say 'can' for ability, availability, or permission using អាច ... បាន (aach ... baan)."
 khmer: "(អាច) ... បាន"
 romanization: ["aach ... baan", "aach baan", "baan"]
-level: beginner
+level: A1
 tags: ["verbs", "ability", "basics", "conversation"]
+sidebar:
+  order: 18
 related:
   - verbs-and-aspect/possibility-might-aach
-  - questions/can-you-baan-ot
   - verbs-and-aspect/know-how-to-jeh
   - verbs-and-aspect/couldnt-cant-ot-baan
   - verbs-and-aspect/able-to-manage-kaeut
-sidebar:
-  order: 18
 ---
 
 ## Meaning & Usage

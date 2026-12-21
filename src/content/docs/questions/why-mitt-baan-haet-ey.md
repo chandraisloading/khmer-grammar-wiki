@@ -1,17 +1,16 @@
 ---
 title: "Asking 'Why?': ម៉េចបាន (mitt baan) & ហេតុអី (haet ey)"
-description: "How to ask 'Why?' questions in Khmer using casual ម៉េច / ម៉េចបាន (mitt / mitt baan) and more formal ហេតុអី (haet ey), plus standalone 'Why?' (ម៉េចបានអញ្ចឹង? / ហេតុអី?)."
+description: "How to ask 'why?' using casual ម៉េចបាន (mitt baan) or more formal ហេតុអី (haet ey)."
 khmer: "ម៉េចបាន / ម៉េច / ហេតុអី"
 romanization: ["mitt baan", "mich baan", "mitt", "mitt an-jung", "mitt baan an-jung", "haet ey", "haet a-vey"]
-level: beginner
+level: A1
 tags: ["questions", "reasons", "basics"]
-related:
-  - conjunctions/because-pi-proah
-  - questions/what-using-mich
-  - questions/asking-about-points-trong-naa
-  - verbs-and-aspect/direction-maok-vs-teuw
 sidebar:
   order: 13
+related:
+  - conjunctions/because-pi-proah
+  - conjunctions/because-of-blame-maok-bpii
+  - conjunctions/thats-why-an-jung-baan
 ---
 
 ## Meaning & Usage

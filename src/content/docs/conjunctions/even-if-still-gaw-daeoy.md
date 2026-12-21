@@ -1,18 +1,17 @@
 ---
 title: "'Even If... Still': ក៏ដោយ ... ក៏ (gaw daeoy ... gaw)"
-description: "How to express 'even if [condition], [action] still happens' in Khmer using [Condition] + ក៏ដោយ (gaw daeoy), ក៏ (gaw) + [Action]."
+description: "How to say 'even if..., still...' using ក៏ដោយ (gaw daeoy) and ក៏ (gaw)."
 khmer: "ក៏ដោយ ... ក៏"
 romanization: ["gaw daeoy", "gaw daoey", "kor daoy", "gaw daeoy ... gaw", "neuw ta"]
-level: beginner
+level: B2
 tags: ["conjunctions", "concession", "clauses", "conditions"]
-related:
-  - conjunctions/although-men-bontae
-  - verbs-and-aspect/still-neuw-ta
-  - conjunctions/no-matter-gaw
-  - conjunctions/if-ba-sen-jea
-  - questions/degree-extent-bon-naa
 sidebar:
   order: 9
+related:
+  - conjunctions/although-men-bontae
+  - conjunctions/no-matter-gaw
+  - conjunctions/if-ba-sen-jea
+  - verbs-and-aspect/still-neuw-ta
 ---
 
 ## Meaning & Usage

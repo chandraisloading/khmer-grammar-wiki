@@ -1,16 +1,15 @@
 ---
 title: "'Did You Happen To...?' ('By Any Chance'): មាន ... អត់ (mien ... ot?)"
-description: "How to ask casual 'by any chance / did you happen to...?' questions in Khmer using មាន (mien) + [Action] + អត់ (ot?)."
+description: "How to ask a casual 'did you happen to...?' question using មាន ... អត់ (mien ... ot)."
 khmer: "មាន ... អត់?"
 romanization: ["mien ... ot", "mien ot", "mien keung ... ot"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "questions", "conversation"]
-related:
-  - questions/question-ot
-  - sentence-basics/negation-te
-  - sentence-basics/object-placement-neuw
 sidebar:
   order: 3
+related:
+  - questions/did-you-get-to-baan-ot
+  - questions/question-ot
 ---
 
 ## Meaning & Usage

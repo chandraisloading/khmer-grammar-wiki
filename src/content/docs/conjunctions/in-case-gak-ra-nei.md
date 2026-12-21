@@ -1,16 +1,15 @@
 ---
 title: "'In Case': ករណី (gak-ra-ney / gak-n'ney)"
-description: "How to say 'in case [something happens]' in Khmer using ករណី (gak-ra-ney, spoken gak-n'ney), and when everyday speakers prefer ខ្លាច (klach, 'afraid that...')."
+description: "How to say 'in case' when preparing for a possibility using ករណី (gak-ra-ney)."
 khmer: "ករណី"
 romanization: ["gak-ra-ney", "gak-n'ney", "gak-rih-ney", "ka-ra-ney"]
-level: intermediate
+level: B2
 tags: ["conjunctions", "clauses", "conditions"]
+sidebar:
+  order: 17
 related:
   - emotions-and-feelings/afraid-that-klach-taa
   - conjunctions/if-ba-sen-jea
-  - verbs-and-aspect/direction-maok-vs-teuw
-sidebar:
-  order: 17
 ---
 
 ## Meaning & Usage

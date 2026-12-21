@@ -1,17 +1,17 @@
 ---
 title: "'That's Why...': អញ្ចឹងបាន (an-jung baan)"
-description: "How to emphasize the reason something happened ('that's why...') and react to an explanation ('Ah, so that's why!') in Khmer using អញ្ចឹងបាន (an-jung baan / jung baan) and អញ្ចឹងបានអញ្ចឹង (jung baan an-jung!)."
+description: "How to say 'that's why...' and react to an explanation using អញ្ចឹងបាន (an-jung baan)."
 khmer: "អញ្ចឹងបាន / អញ្ចឹងបានអញ្ចឹង"
 romanization: ["an-jung baan", "anh-jung baan", "n'jung baan", "jung baan", "jung baan an-jung", "an-jung baan jea"]
-level: beginner
+level: B1
 tags: ["conjunctions", "reasons", "emphasis", "conversation"]
+sidebar:
+  order: 20
 related:
   - conjunctions/so-therefore-an-jung
   - conjunctions/because-of-blame-maok-bpii
   - conjunctions/because-pi-proah
-  - questions/why-mitt-baan-haet-ey
-sidebar:
-  order: 20
+  - conversation-and-particles/conversational-an-jung
 ---
 
 ## Meaning & Usage

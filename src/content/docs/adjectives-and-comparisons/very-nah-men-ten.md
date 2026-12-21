@@ -1,16 +1,16 @@
 ---
 title: "'Very / Really': ណាស់ (nah) & មែនទែន (men ten)"
-description: "How to emphasize adjectives and express 'very / very much / really' in Khmer using ណាស់ (nah) and មែនទែន (men ten)."
+description: "How to emphasize adjectives as 'very' or 'really' using ណាស់ (nah) and មែនទែន (men ten)."
 khmer: "ណាស់ / មែនទែន"
 romanization: ["nah", "nas", "men ten", "maen taen"]
-level: beginner
+level: A1
 tags: ["particles", "adjectives", "emphasis", "degree"]
-related:
-  - conversation-and-particles/emphasis-mong
-  - adjectives-and-comparisons/too-much-pek
-  - questions/confirmation-men
 sidebar:
   order: 1
+related:
+  - adjectives-and-comparisons/too-much-pek
+  - conversation-and-particles/emphasis-mong
+  - conversation-and-particles/frustration-meh
 ---
 
 ## Meaning & Usage

@@ -1,17 +1,14 @@
 ---
 title: "'Go Back / Come Back': ត្រឡប់ទៅ / ត្រឡប់មក (tro-lop teuw / tro-lop maok)"
-description: "How to say 'go back' and 'come back' (return) in Khmer using ត្រឡប់ទៅ (tro-lop teuw) and ត្រឡប់មក (tro-lop maok), with optional វិញ (vinh)."
+description: "How to say 'go back' and 'come back' using ត្រឡប់ទៅ (tro-lop teuw) and ត្រឡប់មក (tro-lop maok)."
 khmer: "ត្រឡប់ទៅ / ត្រឡប់មក"
 romanization: ["tro-lop teuw", "tro-lop maok", "tra-lop teuw", "tra-lop maok", "t'lop teuw", "t'lop mao", "tro-lop teuw vinh", "tro-lop maok vinh", "tro-lop"]
-level: beginner
+level: A2
 tags: ["verbs", "direction", "movement", "basics"]
-related:
-  - verbs-and-aspect/direction-maok-vs-teuw
-  - verbs-and-aspect/follow-afterward-taam-kraoy
-  - verbs-and-aspect/later-after-kraoy
-  - conjunctions/first-sin-vs-mun
 sidebar:
   order: 35
+related:
+  - verbs-and-aspect/direction-maok-vs-teuw
 ---
 
 ## Meaning & Usage

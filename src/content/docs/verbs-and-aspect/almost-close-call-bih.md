@@ -1,16 +1,14 @@
 ---
 title: "'Almost / That Was Close!': ប៊ិះ (bih)"
-description: "How to express 'That was close!' or that something almost happened (a close call or narrow miss) in Khmer using ប៊ិះ (bih)."
+description: "How to say something almost happened in a close call or narrow miss using ប៊ិះ (bih)."
 khmer: "ប៊ិះ"
 romanization: ["bih", "bih!", "bih-bih"]
-level: beginner
+level: B1
 tags: ["verbs", "aspect", "past", "conversation"]
-related:
-  - verbs-and-aspect/about-to-chet
-  - verbs-and-aspect/early-and-late-leun-yert
-  - nouns-and-pronouns/each-other-together-knea
 sidebar:
   order: 26
+related:
+  - verbs-and-aspect/about-to-chet
 ---
 
 ## Meaning & Usage

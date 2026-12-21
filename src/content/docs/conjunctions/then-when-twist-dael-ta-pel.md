@@ -1,17 +1,15 @@
 ---
 title: "'Then When / But When' (Storytelling Twist): ដល់តែពេល (dael-ta pel) & តែពេល (ta pel)"
-description: "How spoken Khmer uses ដល់តែពេល (dael-ta pel) and shorter តែពេល (ta pel) to introduce a turning point, contrast, or unexpected twist in a story."
+description: "How to introduce a turning point or twist in a story using ដល់តែពេល (dael-ta pel)."
 khmer: "ដល់តែពេល / តែពេល"
 romanization: ["dael-ta pel", "dol-tae pel", "dol-ta pel", "ta pel", "tae pel"]
-level: intermediate
+level: B2
 tags: ["conjunctions", "clauses", "time", "conversation", "contrast"]
-related:
-  - conjunctions/but-bontae
-  - conjunctions/although-men-bontae
-  - verbs-and-aspect/when-in-the-past-neuw
-  - conversation-and-particles/emphasis-mong
 sidebar:
   order: 15
+related:
+  - conjunctions/later-on-kraoy-maok
+  - verbs-and-aspect/when-in-the-past-neuw
 ---
 
 ## Meaning & Usage

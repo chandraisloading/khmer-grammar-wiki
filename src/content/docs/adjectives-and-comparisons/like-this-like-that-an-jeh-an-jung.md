@@ -1,16 +1,16 @@
 ---
 title: "'Like This' vs. 'Like That': អញ្ចេះ (an-jeh) & អញ្ចឹង (an-jung)"
-description: "How to say 'like this' (អញ្ចេះ an-jeh) for the current situation and 'like that' (អញ្ចឹង an-jung) for another or already-mentioned situation in Khmer."
+description: "How to contrast 'like this' with អញ្ចេះ (an-jeh) and 'like that' with អញ្ចឹង (an-jung)."
 khmer: "អញ្ចេះ / អញ្ចឹង"
 romanization: ["an-jeh", "anh-jeh", "n'jeh", "jeh", "an-jung", "anh-jung", "n'jung", "jung"]
-level: beginner
+level: A2
 tags: ["adjectives", "comparisons", "demonstratives", "conversation"]
-related:
-  - adjectives-and-comparisons/like-doech
-  - conversation-and-particles/conversational-an-jung
-  - conjunctions/so-therefore-an-jung
 sidebar:
   order: 10
+related:
+  - adjectives-and-comparisons/like-doech
+  - conjunctions/so-therefore-an-jung
+  - conversation-and-particles/conversational-an-jung
 ---
 
 ## Meaning & Usage

@@ -1,16 +1,16 @@
 ---
 title: "Direction Toward vs. Away: មក (maok) & ទៅ (teuw)"
-description: "How Khmer uses the directional words មក (maok / ma, 'toward the speaker / here') and ទៅ (teuw, 'away from the speaker / there') with verbs like មកលេង / ទៅលេង, មកដល់ / ទៅដល់, and ខលមក / ខលទៅ."
+description: "How to show direction toward or away from the speaker using មក (maok) and ទៅ (teuw)."
 khmer: "មក / ទៅ"
 romanization: ["maok", "mok", "mao", "ma", "teuw", "touv", "dteuw", "ma-lang", "ma-dael", "teuw lang", "teuw dael"]
-level: beginner
+level: A2
 tags: ["verbs", "direction", "basics"]
-related:
-  - sentence-basics/object-placement-neuw
-  - emotions-and-feelings/feelings-that-happening-baan
-  - sentence-basics/word-order
 sidebar:
   order: 9
+related:
+  - verbs-and-aspect/go-back-come-back-tro-lop
+  - verbs-and-aspect/follow-afterward-taam-kraoy
+  - conversation-and-particles/encouragement-teuv
 ---
 
 ## Meaning & Usage

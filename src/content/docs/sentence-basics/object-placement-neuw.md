@@ -1,15 +1,14 @@
 ---
 title: "Object Placement & Locations ('On, Under, Next To, Behind'): នៅ (neuw)"
-description: "How to describe where objects and places are in relation to each other in Khmer using នៅ (neuw) + spatial words (ជាប់ juob, មុខ mouk, ក្រោយ kraoy, លើ leu, ក្រោម kraom, ក្នុង knong, ក្រៅ kraow)."
+description: "How to describe where things are located relative to each other using នៅ (neuw)."
 khmer: "នៅជាប់ / នៅមុខ / នៅក្រោយ / នៅលើ / នៅក្រោម / នៅក្នុង / នៅក្រៅ / ខាងស្ដាំ / ខាងឆ្វេង"
 romanization: ["neuw juob", "neuw mouk", "neuw dul mouk", "neuw kraoy", "neuw kaang kraoy", "neuw leu", "neuw bpii leu", "neuw kraom", "neuw bpii kraom", "neuw knong", "neuw kaang knong", "neuw kraow", "neuw kaang kraow", "kaang s'dam", "neuw kaang s'dam", "kaang chvaeng", "neuw kaang chvaeng"]
-level: beginner
+level: A1
 tags: ["sentence-structure", "locations", "prepositions"]
-related:
-  - sentence-basics/word-order
-  - questions/what-ey-vs-mich
 sidebar:
   order: 2
+related:
+  - questions/where-neuw-naa
 ---
 
 ## Meaning & Usage

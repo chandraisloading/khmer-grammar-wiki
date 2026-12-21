@@ -1,16 +1,16 @@
 ---
 title: "Asking 'How to Do Something': ម៉េច (mich)"
-description: "How to ask how something is literally done or said in Khmer using [Verb] + ម៉េច (mich)."
+description: "How to ask how something is done, made, or said by placing ម៉េច (mich) after a verb."
 khmer: "ម៉េច"
 romanization: ["mich", "mech", "yaang mech", "taa mich"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "questions"]
+sidebar:
+  order: 6
 related:
   - questions/how-is-it-mich-dae
   - questions/what-using-mich
-  - questions/asking-about-points-trong-naa
-sidebar:
-  order: 6
+  - questions/what-ey-vs-mich
 ---
 
 ## Meaning & Usage

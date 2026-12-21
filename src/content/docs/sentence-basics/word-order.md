@@ -1,7 +1,7 @@
 ---
 title: "Basic Word Order (SVO)"
-description: "How Khmer sentences follow Subject–Verb–Object order, with modifiers placed after nouns."
-level: beginner
+description: "How Khmer sentences follow Subject-Verb-Object order with modifiers placed after nouns."
+level: A1
 tags: ["syntax", "word-order", "basics"]
 sidebar:
   order: 1

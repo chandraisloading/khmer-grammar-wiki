@@ -1,16 +1,15 @@
 ---
 title: "'Not Really / Not Very': អត់សូវ / មិនសូវ (ot seuv / men seuv)"
-description: "How to soften negation to say 'not really', 'not very', or 'not that [adj/verb]' in Khmer using អត់សូវ (ot seuv) and មិនសូវ (men seuv)."
+description: "How to soften negation to say 'not really' or 'not very' using អត់សូវ (ot seuv)."
 khmer: "អត់សូវ / មិនសូវ"
 romanization: ["ot seuv", "men seuv", "min seuv", "ot sov", "men sov", "seuv"]
-level: beginner
+level: A2
 tags: ["adjectives", "degree", "negation", "conversation", "basics"]
-related:
-  - sentence-basics/negation-te
-  - adjectives-and-comparisons/very-nah-men-ten
-  - conversation-and-particles/not-at-all-sawh
 sidebar:
   order: 13
+related:
+  - conversation-and-particles/not-at-all-sawh
+  - sentence-basics/negation-te
 ---
 
 ## Meaning & Usage

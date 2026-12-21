@@ -1,17 +1,15 @@
 ---
 title: "'Just / Merely' (Downplaying): គ្រាន់តែ ... ទេ (groan tae ... te)"
-description: "How to say 'just / merely' to downplay an action, intention, or situation in Khmer using គ្រាន់តែ ... ទេ (groan tae ... te → groan ta ... te), and how it differs from plain តែ ... ទេ (tae ... te)."
+description: "How to downplay an action as 'just' or 'merely' using គ្រាន់តែ ... ទេ (groan tae ... te)."
 khmer: "គ្រាន់តែ ... ទេ"
 romanization: ["groan tae ... te", "groan ta ... te", "kroan tae ... te", "kroan ta ... te", "groan tae", "groan ta"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "focus", "just", "only", "conversation", "basics"]
+sidebar:
+  order: 14
 related:
   - sentence-basics/only-tae-te
   - sentence-basics/only-small-amount-tae-quantity-te
-  - sentence-basics/negation-te
-  - conjunctions/first-sin-vs-mun
-sidebar:
-  order: 14
 ---
 
 ## Meaning & Usage

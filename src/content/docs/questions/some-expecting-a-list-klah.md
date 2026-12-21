@@ -1,17 +1,14 @@
 ---
 title: "Expecting a List in Questions: ខ្លះ (klah)"
-description: "How to use ខ្លះ (klah, lit. 'some') at the end of Khmer questions to imply you expect a list of multiple items, people, or activities rather than just one."
+description: "How to end a question with ខ្លះ (klah) when you expect a list of multiple answers."
 khmer: "ខ្លះ"
 romanization: ["klah", "khlah", "ey klah", "neak naa klah", "naa klah"]
-level: beginner
+level: B1
 tags: ["questions", "conversation", "basics"]
-related:
-  - nouns-and-pronouns/some-klah
-  - questions/what-ey-vs-mich
-  - questions/who-neak-naa
-  - questions/where-neuw-naa
 sidebar:
   order: 19
+related:
+  - nouns-and-pronouns/some-klah
 ---
 
 ## Meaning & Usage

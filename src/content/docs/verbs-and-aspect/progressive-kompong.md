@@ -1,14 +1,15 @@
 ---
 title: "Progressive Aspect: កំពុង (kompong)"
-description: "How to express ongoing actions in Khmer using កំពុង (kompong)."
+description: "How to say an action is happening right now using កំពុង (kompong)."
 khmer: "កំពុង"
 romanization: ["kompong", "pong"]
-level: beginner
+level: A1
 tags: ["verbs", "aspect", "present"]
-related:
-  - verbs-and-aspect/completed-haeuy
 sidebar:
   order: 1
+related:
+  - verbs-and-aspect/completed-haeuy
+  - verbs-and-aspect/still-neuw-ta
 ---
 
 ## Meaning & Usage

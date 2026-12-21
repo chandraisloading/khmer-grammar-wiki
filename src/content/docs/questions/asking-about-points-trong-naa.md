@@ -1,15 +1,15 @@
 ---
 title: "Asking 'What About / On Which Points?': ត្រង់ណា (trong naa)"
-description: "How to ask for specific reasons or aspects in Khmer using ត្រង់ណា (trong naa) and answer with ត្រង់ (trong) + [Reason]."
+description: "How to ask what someone likes or dislikes about something using ត្រង់ណា (trong naa)."
 khmer: "ត្រង់ណា / ត្រង់"
 romanization: ["trong naa", "trong", "trorng naa"]
-level: beginner
+level: B2
 tags: ["sentence-structure", "questions", "reasons"]
-related:
-  - conjunctions/because-pi-proah
-  - adjectives-and-comparisons/too-much-pek
 sidebar:
   order: 10
+related:
+  - questions/what-using-mich
+  - questions/why-mitt-baan-haet-ey
 ---
 
 ## Meaning & Usage

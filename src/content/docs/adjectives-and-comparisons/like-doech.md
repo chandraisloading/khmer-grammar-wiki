@@ -1,17 +1,16 @@
 ---
 title: "'Like / As / The Same': ដូច (doech)"
-description: "How to say 'like', 'similar to', 'the same' (ដូចគ្នា doech knea), 'like this' (ដូចអញ្ចេះ doech n'jeh), and 'like usual' (ដូចរាល់ដង doech roal-dong) in Khmer using ដូច (doech)."
+description: "How to compare things and say 'like', 'as', or 'similar to' using ដូច (doech)."
 khmer: "ដូច / ដូចគ្នា / ដូចអញ្ចេះ / ដូចរាល់ដង"
 romanization: ["doech", "doch", "doech knea", "doech n'jeh", "doech roal-dong"]
-level: beginner
+level: A2
 tags: ["conjunctions", "comparison", "similarity"]
-related:
-  - adjectives-and-comparisons/same-similar-different-knea
-  - adjectives-and-comparisons/comparisons-jeang
-  - questions/how-to-do-mich
-  - conversation-and-particles/agreement-neung-haeuy
 sidebar:
   order: 5
+related:
+  - adjectives-and-comparisons/same-similar-different-knea
+  - adjectives-and-comparisons/like-this-like-that-an-jeh-an-jung
+  - adjectives-and-comparisons/comparisons-jeang
 ---
 
 ## Meaning & Usage

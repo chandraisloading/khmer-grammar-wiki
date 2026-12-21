@@ -1,16 +1,17 @@
 ---
 title: "'Able To / Manage To': កើត (kaeut) & កើតអត់ (kaeut ot?)"
-description: "How to ask or say whether someone is able to do something given a difficult situation, health, time, or conditions in Khmer using កើត (kaeut), កើតអត់ (kaeut ot?), and អត់កើត (ot kaeut)."
+description: "How to say or ask whether someone can manage an action using កើត (kaeut)."
 khmer: "កើត / កើតអត់ / អត់កើត"
 romanization: ["kaeut", "kaeut ot", "ot kaeut", "ot kaeut te", "kert"]
-level: intermediate
+level: B2
 tags: ["verbs", "ability", "questions", "negation"]
-related:
-  - verbs-and-aspect/couldnt-cant-ot-baan
-  - verbs-and-aspect/action-and-result
-  - questions/question-ot
 sidebar:
   order: 17
+related:
+  - verbs-and-aspect/can-do-aach-baan
+  - verbs-and-aspect/couldnt-cant-ot-baan
+  - verbs-and-aspect/know-how-to-jeh
+  - questions/can-you-baan-ot
 ---
 
 ## Meaning & Usage

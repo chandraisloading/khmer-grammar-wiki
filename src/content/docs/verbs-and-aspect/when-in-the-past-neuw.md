@@ -1,17 +1,17 @@
 ---
 title: "'When I Was...' (Talking About the Past): ពេល / កាល ... នៅ (pel / kal ... neuw)"
-description: "How to talk about past stages of life, roles, or states ('when I was young', 'when I was a student', 'when he was sick') in Khmer using ពេល (pel) / កាល (kal) + [Subject] + នៅ (neuw), and why you drop នៅ (neuw) for feelings."
+description: "How to talk about past life stages and states like 'when I was...' using ពេល ... នៅ (pel ... neuw)."
 khmer: "ពេល ... នៅ / កាល ... នៅ"
 romanization: ["pel ... neuw", "kal ... neuw", "pel ... neuv", "kal ... neuv", "neuw", "neuv"]
-level: beginner
+level: B1
 tags: ["verbs", "aspect", "past", "time"]
-related:
-  - verbs-and-aspect/completed-haeuy
-  - verbs-and-aspect/progressive-kompong
-  - emotions-and-feelings/emotional-states-with-objects
-  - sentence-basics/with-someone-jia-muoy
 sidebar:
   order: 8
+related:
+  - verbs-and-aspect/before-in-the-past-pii-mun
+  - verbs-and-aspect/originally-at-first-dom-boung
+  - verbs-and-aspect/since-dtang-pii
+  - conjunctions/then-when-twist-dael-ta-pel
 ---
 
 ## Meaning & Usage

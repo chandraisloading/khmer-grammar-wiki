@@ -1,12 +1,17 @@
 ---
 title: "Because: ដោយសារ (daoy-saa) & ពីព្រោះ (pi proah)"
-description: "How to give reasons in Khmer using ដោយសារ (daoy-saa / d'saa) and ពីព្រោះ (pi proah / proah)."
+description: "How to give reasons with 'because' using ដោយសារ (daoy-saa) and ពីព្រោះ (pi proah)."
 khmer: "ដោយសារ / ពីព្រោះ"
 romanization: ["daoy-saa", "d'saa", "pi proah", "proah"]
-level: beginner
+level: A1
 tags: ["conjunctions", "reasons"]
 sidebar:
   order: 1
+related:
+  - conjunctions/because-of-blame-maok-bpii
+  - conjunctions/so-therefore-an-jung
+  - conjunctions/thats-why-an-jung-baan
+  - questions/why-mitt-baan-haet-ey
 ---
 
 ## Meaning & Usage

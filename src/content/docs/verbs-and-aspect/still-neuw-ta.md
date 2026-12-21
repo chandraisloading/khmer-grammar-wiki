@@ -1,17 +1,17 @@
 ---
 title: "'Still': នៅតែ (neuw tae / neuw ta)"
-description: "How to express 'still' (an ongoing state, habit, or action continuing even now or despite an obstacle) in Khmer using នៅតែ (neuw tae) + [Verb / Adjective]."
+description: "How to say an action or state is 'still' continuing using នៅតែ (neuw tae)."
 khmer: "នៅតែ"
 romanization: ["neuw ta", "nov tae", "neuw tae"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "time", "adverbs"]
-related:
-  - conjunctions/even-if-still-gaw-daeoy
-  - conjunctions/no-matter-gaw
-  - verbs-and-aspect/when-in-the-past-neuw
-  - verbs-and-aspect/progressive-kompong
 sidebar:
   order: 11
+related:
+  - verbs-and-aspect/not-yet-ot-duoan
+  - verbs-and-aspect/progressive-kompong
+  - conjunctions/even-if-still-gaw-daeoy
+  - sentence-basics/only-tae-te
 ---
 
 ## Meaning & Usage

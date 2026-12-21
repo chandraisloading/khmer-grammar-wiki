@@ -1,18 +1,16 @@
 ---
 title: "No Matter ('No Matter A, B'): ក៏ (gaw)"
-description: "How to express 'no matter...' or 'even if / regardless of...' in Khmer using the clause pattern A, ក៏ (gaw) B."
+description: "How to say 'no matter...' or 'regardless of...' between two clauses using ក៏ (gaw)."
 khmer: "ក៏"
 romanization: ["gaw", "kor", "ko"]
-level: beginner
+level: B2
 tags: ["conjunctions", "concession", "clauses"]
-related:
-  - conjunctions/even-if-still-gaw-daeoy
-  - verbs-and-aspect/still-neuw-ta
-  - questions/degree-extent-bon-naa
-  - conjunctions/and-then-haeuy
-  - sentence-basics/negation-te
 sidebar:
   order: 6
+related:
+  - conjunctions/even-if-still-gaw-daeoy
+  - conjunctions/doesnt-matter-ot-sum-kan-te
+  - conjunctions/as-long-as-aoy-ta
 ---
 
 ## Meaning & Usage

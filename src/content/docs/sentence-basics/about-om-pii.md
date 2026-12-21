@@ -1,19 +1,17 @@
 ---
 title: "'About' (Topics & Media): អំពី (om-pii) / ពី (pii)"
-description: "How to say 'about' for topics, books, movies, and subjects in Khmer using អំពី (om-pii) and its everyday spoken short form ពី (pii)—plus where English 'about' uses different words instead."
+description: "How to say 'about' for topics, books, and movies using អំពី (om-pii) or ពី (pii)."
 khmer: "អំពី / ពី"
 romanization: ["om-pii", "am-pii", "ombpii", "pii"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "prepositions", "topics", "basics"]
+sidebar:
+  order: 9
 related:
   - adjectives-and-comparisons/about-probably-bro-hael
   - questions/what-about-joh
   - emotions-and-feelings/feelings-about-situation-reung
-  - nouns-and-pronouns/the-thing-that-reung-lobos-ey
   - verbs-and-aspect/about-to-chet
-  - sentence-basics/for-som-rap
-sidebar:
-  order: 9
 ---
 
 ## Meaning & Usage

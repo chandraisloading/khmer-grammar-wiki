@@ -1,16 +1,15 @@
 ---
 title: "Having Someone Do Something ('Want / Make / Tell / Ask'): ឱ្យ (aoy)"
-description: "How to express wanting, making, telling, or asking someone to do something in Khmer using ចង់ឱ្យ (jong aoy), ធ្វើឱ្យ (twer aoy), ប្រាប់ ... ឱ្យ (brap ... aoy), and សុំ ... ឱ្យ (som ... aoy)."
+description: "How to use ឱ្យ (aoy) to say you want, make, tell, or ask someone to do something."
 khmer: "ចង់ឱ្យ / ត្រូវការឱ្យ / ធ្វើឱ្យ / ប្រាប់ ... ឱ្យ / សុំ ... ឱ្យ"
 romanization: ["jong aoy", "trov-kaa aoy", "twer aoy", "ter a", "brap aoy", "som aoy", "aoy"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "verbs", "requests", "causative"]
-related:
-  - conversation-and-particles/recommendations-aoy
-  - sentence-basics/word-order
-  - verbs-and-aspect/when-in-the-past-neuw
 sidebar:
   order: 5
+related:
+  - conversation-and-particles/recommendations-aoy
+  - conjunctions/in-order-to-dam-bei
 ---
 
 ## Meaning & Usage

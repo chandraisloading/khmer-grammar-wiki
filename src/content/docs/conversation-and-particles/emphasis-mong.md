@@ -1,15 +1,16 @@
 ---
 title: "Strong Emphasis & Directness: ហ្មង (mong)"
-description: "How to use the everyday spoken particle ហ្មង (mong, from តែម្ដង tae m'dong) for strong emphasis ('so delicious!') and directness ('went straight home')."
+description: "How to add strong emphasis or directness at the end of a phrase using ហ្មង (mong)."
 khmer: "ហ្មង (តែម្ដង)"
 romanization: ["mong", "h'mong", "tae m'dong", "tae mdong"]
-level: beginner
+level: B1
 tags: ["particles", "emphasis", "conversation"]
-related:
-  - adjectives-and-comparisons/too-much-pek
-  - conversation-and-particles/agreement-neung-haeuy
 sidebar:
   order: 3
+related:
+  - adjectives-and-comparisons/very-nah-men-ten
+  - adjectives-and-comparisons/too-much-pek
+  - conversation-and-particles/frustration-meh
 ---
 
 ## Meaning & Usage

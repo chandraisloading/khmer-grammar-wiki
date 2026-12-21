@@ -1,20 +1,17 @@
 ---
 title: "Emotions Toward Someone or Something: Subject + [Emotion] + [Object]"
-description: "How to express emotional states directed at someone or something ('angry with', 'annoyed with', 'scared of') in Khmer using Subject + [Emotion] + [Object], plus the exception ខកចិត្តនឹង (kawkh-jet neng, 'disappointed in')."
+description: "How to express feelings directed at someone or something, like 'angry with' or 'scared of'."
 khmer: "ខឹង / ធុញ / ខ្លាច / ខកចិត្តនឹង"
 romanization: ["keng", "toinh", "klach", "kawkh-jet neng", "khok-chet neng"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "emotions", "verbs"]
+sidebar:
+  order: 1
 related:
   - emotions-and-feelings/feelings-about-situation-reung
   - emotions-and-feelings/feelings-for-someone-jom-nuah
-  - emotions-and-feelings/afraid-to-do-ot-hean
-  - emotions-and-feelings/afraid-that-klach-taa
-  - sentence-basics/word-order
-  - questions/asking-about-points-trong-naa
-  - adjectives-and-comparisons/too-much-pek
-sidebar:
-  order: 1
+  - emotions-and-feelings/feelings-that-happening-baan
+  - emotions-and-feelings/common-emotion-words
 ---
 
 ## Meaning & Usage

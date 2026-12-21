@@ -1,16 +1,15 @@
 ---
 title: "'Not at All / Nothing at All': សោះ (sawh)"
-description: "How to emphasize total negation ('not at all', 'nothing at all') in Khmer by ending a negative sentence with the conversational particle សោះ (sawh), often paired with អី (ey)."
+description: "How to emphasize total negation as 'not at all' by ending a negative sentence with សោះ (sawh)."
 khmer: "សោះ"
 romanization: ["sawh", "soh", "saoh", "ey sawh", "ot ey sawh"]
-level: beginner
+level: B1
 tags: ["particles", "negation", "emphasis", "conversation"]
-related:
-  - sentence-basics/negation-te
-  - conversation-and-particles/emphasis-mong
-  - questions/what-ey-vs-mich
 sidebar:
   order: 8
+related:
+  - adjectives-and-comparisons/not-really-not-very-ot-seuv-men-seuv
+  - sentence-basics/negation-te
 ---
 
 ## Meaning & Usage

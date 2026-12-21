@@ -1,15 +1,10 @@
 ---
 title: "To Work Hard / Put in Effort: ខំ (kom)"
-description: "How to express doing something hard or putting in effort in Khmer using ខំ (kom) + [Verb], commonly used for studying, working, and practicing skills."
+description: "How to say you work hard or put effort into an action using ខំ (kom)."
 khmer: "ខំ / ខំប្រឹង"
 romanization: ["kom", "khom", "com", "kom preung", "khom breng"]
-level: beginner
+level: B1
 tags: ["verbs", "effort", "basics"]
-related:
-  - verbs-and-aspect/must-have-to-trov-tae
-  - verbs-and-aspect/know-how-to-jeh
-  - conversation-and-particles/encouragement-teuv
-  - adjectives-and-comparisons/more-and-more-teuw
 sidebar:
   order: 30
 ---

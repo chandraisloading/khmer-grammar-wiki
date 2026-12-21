@@ -1,18 +1,15 @@
 ---
 title: "Asking 'When?' & 'What Day/Year?': ពេលណា (pel naa) / កាលណា (kal naa)"
-description: "How to ask basic 'When?' questions in Khmer using ពេលណា (pel naa) and កាលណា (kal naa), plus 'What day?' (ថ្ងៃណា tngai naa), 'What month?' (ខែណា khae naa), and 'What year?' (ឆ្នាំណា chnam naa)."
+description: "How to ask 'when?' for general or future time using ពេលណា (pel naa) and កាលណា (kal naa)."
 khmer: "ពេលណា / កាលណា / ថ្ងៃណា / ឆ្នាំណា"
 romanization: ["pel naa", "kal naa", "tngai naa", "ngai naa", "khae naa", "chnam naa", "naa"]
-level: beginner
+level: A1
 tags: ["questions", "time", "basics"]
-related:
-  - questions/when-ang-kal-pel-naa
-  - questions/how-many-bon-maan
-  - questions/where-neuw-naa
-  - questions/who-neak-naa
-  - verbs-and-aspect/when-in-the-past-neuw
 sidebar:
   order: 17
+related:
+  - questions/when-ang-kal-pel-naa
+  - verbs-and-aspect/when-in-the-past-neuw
 ---
 
 ## Meaning & Usage

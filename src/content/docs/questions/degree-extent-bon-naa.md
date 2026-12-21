@@ -1,15 +1,15 @@
 ---
 title: "Degree & Extent ('How Much / This Much / That Much'): ប៉ុណ្ណា (bpon-naa), ប៉ុណ្ណេះ (bpon-nih), ប៉ុណ្ណឹង (bpon-neng)"
-description: "How to express degree, extent, uncountable amounts, and 'no matter how...' in Khmer using ប៉ុណ្ណា (bpon-naa), ប៉ុណ្ណេះ (bpon-nih), and ប៉ុណ្ណឹង (bpon-neng)."
+description: "How to ask or describe degree and uncountable amounts using ប៉ុណ្ណា (bpon-naa)."
 khmer: "ប៉ុណ្ណា / ប៉ុណ្ណេះ / ប៉ុណ្ណឹង"
 romanization: ["bpon-naa", "bon-naa", "bpon-nih", "bon-nih", "bpon-neng", "bon-neng"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "questions", "degree"]
-related:
-  - questions/how-many-bon-maan
-  - adjectives-and-comparisons/too-much-pek
 sidebar:
   order: 9
+related:
+  - questions/how-many-bon-maan
+  - nouns-and-pronouns/that-in-context-nung
 ---
 
 ## Meaning & Usage

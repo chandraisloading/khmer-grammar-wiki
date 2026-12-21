@@ -1,17 +1,16 @@
 ---
 title: "'The Thing That...': រឿង (rueng), របស់ (lobos), & អី (ey)"
-description: "How Khmer chooses between រឿង (rueng) for topics/matters, របស់ (lobos) for physical objects, and អី (ey) for general/abstract 'things' when saying 'the thing that...'."
+description: "How to choose between រឿង (rueng), របស់ (lobos), and អី (ey) to say 'the thing that...'."
 khmer: "រឿង / របស់ / អី / អានេះ / អាហ្នឹង"
 romanization: ["rueng", "lobos", "r'bah", "robos", "ey", "a-nih", "a-neng", "ombpii"]
-level: intermediate
+level: B2
 tags: ["nouns", "pronouns", "clauses", "relative-clauses"]
+sidebar:
+  order: 5
 related:
   - nouns-and-pronouns/the-one-who-neak-dael
   - emotions-and-feelings/feelings-about-situation-reung
-  - sentence-basics/introducing-idea-geu
-  - sentence-basics/to-be-geu-jea
-sidebar:
-  order: 5
+  - nouns-and-pronouns/possession-roboh
 ---
 
 ## Meaning & Usage

@@ -1,16 +1,15 @@
 ---
 title: "'The Whole [Day / Week / Month / Year]': ពេញ (pinh)"
-description: "How to say 'the whole day / week / month / year' in Khmer using មួយ [Time Unit] ពេញ (m'[Time Unit] pinh)."
+description: "How to say 'the whole day, week, month, or year' using ពេញ (pinh)."
 khmer: "ពេញ"
 romanization: ["pinh", "penh", "m'ngai pinh", "m'yup pinh", "m'atet pinh", "m'kae pinh", "m'chnam pinh"]
-level: beginner
+level: B1
 tags: ["verbs", "aspect", "time", "duration"]
-related:
-  - verbs-and-aspect/whole-time-lohoat-pinh
-  - verbs-and-aspect/havent-in-a-long-time-kaan-yuu
-  - verbs-and-aspect/number-of-times-dong
 sidebar:
   order: 14
+related:
+  - verbs-and-aspect/whole-time-lohoat-pinh
+  - verbs-and-aspect/duration-for-how-long-baan-haeuy
 ---
 
 ## Meaning & Usage

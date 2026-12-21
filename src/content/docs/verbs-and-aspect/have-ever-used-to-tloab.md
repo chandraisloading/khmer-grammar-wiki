@@ -1,17 +1,15 @@
 ---
 title: "'Have Ever / Never / Used To': ធ្លាប់ (tloab) & អត់ធ្លាប់ (ot tloab)"
-description: "How to express whether someone has done something before ('have ever', 'never', 'used to') in Khmer using ធ្លាប់ (tloab) and អត់ធ្លាប់ (ot tloab)."
+description: "How to express past experience or habits like 'have ever' and 'used to' using ធ្លាប់ (tloab)."
 khmer: "ធ្លាប់ / អត់ធ្លាប់ / ធ្លាប់ ... អត់?"
 romanization: ["tloab", "tloap", "tlop", "ot tloab", "ot tloap", "ot tlop", "tloab ... ot"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "past", "experience"]
-related:
-  - verbs-and-aspect/before-in-the-past-pii-mun
-  - verbs-and-aspect/number-of-times-dong
-  - verbs-and-aspect/not-yet-ot-duoan
-  - questions/question-ot
 sidebar:
   order: 23
+related:
+  - verbs-and-aspect/before-in-the-past-pii-mun
+  - verbs-and-aspect/not-yet-ot-duoan
 ---
 
 ## Meaning & Usage

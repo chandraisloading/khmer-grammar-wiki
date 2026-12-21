@@ -1,16 +1,16 @@
 ---
 title: "Blaming / Stressing the Cause ('Because of...!'): មកពី (maok bpii)"
-description: "How to stress the cause, defend yourself, or blame someone/something ('Because of the rain!', 'Because of them!') in Khmer using មកពី (maok bpii / maok pii)."
+description: "How to stress a cause or blame someone with 'because of' using មកពី (maok bpii)."
 khmer: "មកពី"
 romanization: ["maok bpii", "maok pii", "mao bpii", "mao-pi", "mok pii"]
-level: beginner
+level: B1
 tags: ["conjunctions", "reasons", "emphasis", "emotions"]
-related:
-  - conjunctions/because-pi-proah
-  - questions/why-mitt-baan-haet-ey
-  - verbs-and-aspect/direction-maok-vs-teuw
 sidebar:
   order: 7
+related:
+  - conjunctions/because-pi-proah
+  - conjunctions/thats-why-an-jung-baan
+  - questions/why-mitt-baan-haet-ey
 ---
 
 ## Meaning & Usage

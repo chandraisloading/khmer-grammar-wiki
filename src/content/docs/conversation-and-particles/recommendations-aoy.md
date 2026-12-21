@@ -1,16 +1,16 @@
 ---
 title: "Recommendations & Advice ('Make Sure To...'): ឱ្យ (aoy)"
-description: "How to give warm recommendations, suggestions, or advice in Khmer using [Verb] + ឱ្យ (aoy) + [Adjective / Manner], such as 'drink plenty of water!' (ផឹកទឹកឱ្យច្រើន) and 'get lots of rest!' (សម្រាកឱ្យច្រើន)."
+description: "How to give warm advice or suggestions like 'make sure to...' using ឱ្យ (aoy)."
 khmer: "ឱ្យ"
 romanization: ["aoy", "oy", "puk tuk aoy jreun", "som-rak aoy jreun"]
-level: beginner
+level: B1
 tags: ["conversation", "requests", "verbs", "adjectives"]
-related:
-  - conversation-and-particles/while-at-it-pong
-  - verbs-and-aspect/number-of-times-dong
-  - sentence-basics/word-order
 sidebar:
   order: 6
+related:
+  - conversation-and-particles/encouragement-teuv
+  - conversation-and-particles/while-at-it-pong
+  - sentence-basics/having-someone-do-aoy
 ---
 
 ## Meaning & Usage

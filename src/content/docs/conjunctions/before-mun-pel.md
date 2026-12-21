@@ -1,18 +1,17 @@
 ---
 title: "'Before' (Events & Timing): មុន (mun) & មុនពេល (mun pel)"
-description: "How to express 'before' when connecting events in Khmer using មុនពេល (mun pel) at the start of a sentence or មុន (mun) in the middle."
+description: "How to say 'before' when connecting events using មុន (mun) and មុនពេល (mun pel)."
 khmer: "មុន / មុនពេល / មុនហ្នឹង"
 romanization: ["mun", "mon", "mun pel", "mon pel", "mun nung", "mun neng"]
-level: beginner
+level: A2
 tags: ["conjunctions", "sequence", "time", "clauses"]
+sidebar:
+  order: 16
 related:
   - verbs-and-aspect/before-in-the-past-pii-mun
   - conjunctions/first-sin-vs-mun
-  - conjunctions/and-then-haeuy
-  - conjunctions/strict-sequence-haeuy-baan
-  - adjectives-and-comparisons/comparisons-jeang
-sidebar:
-  order: 16
+  - conjunctions/next-after-bon-top-maok-vs-bon-top-pii
+  - verbs-and-aspect/ago-the-other-day-mun
 ---
 
 ## Meaning & Usage

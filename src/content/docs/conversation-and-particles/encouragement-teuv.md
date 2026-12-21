@@ -1,17 +1,16 @@
 ---
 title: "Encouragement ('Go Ahead / Do It!'): ទៅ (teuv / -euv)"
-description: "How to express friendly encouragement ('go on!', 'go ahead!', 'do it!') in Khmer by adding ទៅ (teuv, spoken -euv) after a verb, like មើលទៅ! (meul'euv!) and ផឹកទៅ! (puk-euv!)."
+description: "How to encourage someone to go ahead and do something by adding ទៅ (teuv) after a verb."
 khmer: "ទៅ"
 romanization: ["teuv", "teuw", "-euv", "meul'euv", "puk-euv", "touv"]
-level: beginner
+level: A2
 tags: ["particles", "conversation", "requests", "verbs"]
+sidebar:
+  order: 7
 related:
   - conversation-and-particles/recommendations-aoy
   - conversation-and-particles/while-at-it-pong
   - verbs-and-aspect/direction-maok-vs-teuw
-  - conjunctions/first-sin-vs-mun
-sidebar:
-  order: 7
 ---
 
 ## Meaning & Usage

@@ -1,16 +1,14 @@
 ---
 title: "'To Need': ត្រូវការ (trov-gaa)"
-description: "How to say you 'need' something or need someone to do something in Khmer using ត្រូវការ (trov-gaa), and how it differs from ត្រូវ(តែ) (trov(-tae))."
+description: "How to say you need something or need someone to do something using ត្រូវការ (trov-gaa)."
 khmer: "ត្រូវការ"
 romanization: ["trov-gaa", "trov-kaa", "treuv gaa"]
-level: beginner
+level: A1
 tags: ["verbs", "necessity", "basics"]
-related:
-  - verbs-and-aspect/must-have-to-trov-tae
-  - sentence-basics/having-someone-do-aoy
-  - sentence-basics/negation-te
 sidebar:
   order: 20
+related:
+  - verbs-and-aspect/must-have-to-trov-tae
 ---
 
 ## Meaning & Usage

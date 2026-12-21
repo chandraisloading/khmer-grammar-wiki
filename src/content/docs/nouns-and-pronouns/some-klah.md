@@ -1,16 +1,15 @@
 ---
 title: "'Some': ខ្លះ (klah)"
-description: "How to say 'some [noun]' and 'sometimes' (ពេលខ្លះ pel klah) in Khmer statements by placing ខ្លះ (klah) after a noun."
+description: "How to say 'some' or 'sometimes' by placing ខ្លះ (klah) after a noun."
 khmer: "ខ្លះ"
 romanization: ["klah", "khlah", "pel klah", "m'nuh klah", "luoy klah"]
-level: beginner
+level: A2
 tags: ["nouns", "quantifiers", "basics"]
-related:
-  - questions/some-expecting-a-list-klah
-  - nouns-and-pronouns/including-tdaeng
-  - adjectives-and-comparisons/a-little-ntik-vs-dtik-dtik
 sidebar:
   order: 12
+related:
+  - questions/some-expecting-a-list-klah
+  - adjectives-and-comparisons/a-little-ntik-vs-dtik-dtik
 ---
 
 ## Meaning & Usage

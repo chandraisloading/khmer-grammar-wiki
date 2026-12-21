@@ -1,17 +1,16 @@
 ---
 title: "Afraid That (A Situation Will Happen): ខ្លាចថា (klach taa)"
-description: "How to say 'afraid that [a situation will happen / is true]' in Khmer using ខ្លាចថា (klach taa) + [Clause]."
+description: "How to say you're afraid or worried that a situation will happen using ខ្លាចថា (klach taa)."
 khmer: "ខ្លាចថា"
 romanization: ["klach taa", "khlaach thaa", "klach"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "emotions", "clauses"]
-related:
-  - emotions-and-feelings/afraid-to-do-ot-hean
-  - emotions-and-feelings/emotional-states-with-objects
-  - conjunctions/in-case-gak-ra-nei
-  - sentence-basics/word-order
 sidebar:
   order: 4
+related:
+  - emotions-and-feelings/afraid-to-do-ot-hean
+  - conjunctions/in-case-gak-ra-nei
+  - emotions-and-feelings/feelings-that-happening-baan
 ---
 
 ## Meaning & Usage

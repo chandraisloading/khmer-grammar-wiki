@@ -1,18 +1,17 @@
 ---
 title: "'Later On / Afterward' (Storytelling): ក្រោយមក (kraoy maok)"
-description: "How to move a story forward in Khmer with 'later on...' or 'afterward...' using ក្រោយមក (kraoy maok) for events happening after a prior event in context."
+description: "How to move a story forward with 'later on' or 'afterward' using ក្រោយមក (kraoy maok)."
 khmer: "ក្រោយមក"
 romanization: ["kraoy maok", "kraoy mok", "kraoy mao", "kraoy maok tiet"]
-level: beginner
+level: B1
 tags: ["conjunctions", "sequence", "time", "storytelling"]
+sidebar:
+  order: 21
 related:
   - conjunctions/next-after-bon-top-maok-vs-bon-top-pii
   - verbs-and-aspect/later-after-kraoy
   - verbs-and-aspect/originally-at-first-dom-boung
-  - conjunctions/and-then-haeuy
   - conjunctions/then-when-twist-dael-ta-pel
-sidebar:
-  order: 21
 ---
 
 ## Meaning & Usage

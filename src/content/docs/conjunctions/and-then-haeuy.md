@@ -1,16 +1,17 @@
 ---
 title: "And / And Then: ហើយ (haeuy)"
-description: "How to connect sequential actions or clauses in Khmer using ហើយ (haeuy) to mean 'and' or 'and then'."
+description: "How to connect actions in sequence as 'and' or 'and then' using ហើយ (haeuy)."
 khmer: "ហើយ"
 romanization: ["haeuy", "haey"]
-level: beginner
+level: A1
 tags: ["conjunctions", "sequence"]
-related:
-  - conjunctions/and-neng-vs-haeuy
-  - conjunctions/strict-sequence-haeuy-baan
-  - verbs-and-aspect/completed-haeuy
 sidebar:
   order: 2
+related:
+  - conjunctions/and-neng-vs-haeuy
+  - verbs-and-aspect/completed-haeuy
+  - conjunctions/strict-sequence-haeuy-baan
+  - conjunctions/preferred-sequence-haeuy-cham
 ---
 
 ## Meaning & Usage

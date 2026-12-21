@@ -1,16 +1,14 @@
 ---
 title: "Asking 'Where?': នៅណា (neuw naa)"
-description: "How to ask 'Where?' and 'Where is...?' in Khmer using នៅណា (neuw naa), placed at the end of the sentence."
+description: "How to ask 'where?' and 'where is...?' by placing នៅណា (neuw naa) at the end."
 khmer: "នៅណា / នៅឯណា"
 romanization: ["neuw naa", "nov naa", "neuw ae naa", "teuw naa", "naa"]
-level: beginner
+level: A1
 tags: ["questions", "locations", "basics"]
-related:
-  - sentence-basics/object-placement-neuw
-  - questions/what-ey-vs-mich
-  - verbs-and-aspect/direction-maok-vs-teuw
 sidebar:
   order: 11
+related:
+  - sentence-basics/object-placement-neuw
 ---
 
 ## Meaning & Usage

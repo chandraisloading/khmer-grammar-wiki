@@ -1,16 +1,16 @@
 ---
 title: "'While You're at It' (Favors & Suggestions): ផង (pong)"
-description: "How to use the sentence-ending particle ផង (pong) in Khmer to make friendly requests, favors, or suggestions with the nuance of 'while you're at it' or 'too'."
+description: "How to make friendly favors and suggestions with 'while you're at it' using ផង (pong)."
 khmer: "ផង"
 romanization: ["pong", "phong", "paong"]
-level: beginner
+level: A2
 tags: ["particles", "requests", "conversation"]
-related:
-  - conversation-and-particles/emphasis-mong
-  - conjunctions/first-sin-vs-mun
-  - conversation-and-particles/agreement-neung-haeuy
 sidebar:
   order: 5
+related:
+  - conversation-and-particles/recommendations-aoy
+  - conversation-and-particles/encouragement-teuv
+  - conversation-and-particles/polite-please-som
 ---
 
 ## Meaning & Usage

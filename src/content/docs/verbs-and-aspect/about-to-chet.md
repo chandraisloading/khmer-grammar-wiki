@@ -1,16 +1,16 @@
 ---
 title: "'About To / Almost': ជិត (chet)"
-description: "How to express that something is about to happen or almost done in Khmer using ជិត (chet)."
+description: "How to say something is about to happen or almost done using ជិត (chet)."
 khmer: "ជិត"
 romanization: ["chet", "jit", "jet"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "future"]
-related:
-  - verbs-and-aspect/almost-close-call-bih
-  - verbs-and-aspect/progressive-kompong
-  - verbs-and-aspect/completed-haeuy
 sidebar:
   order: 4
+related:
+  - verbs-and-aspect/almost-close-call-bih
+  - sentence-basics/about-om-pii
+  - adjectives-and-comparisons/about-probably-bro-hael
 ---
 
 ## Meaning & Usage

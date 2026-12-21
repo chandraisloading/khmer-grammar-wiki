@@ -1,17 +1,16 @@
 ---
 title: "Feelings That Something Is Happening: បាន (baan)"
-description: "How to express feeling happy, sad, angry, or glad that something is happening or happened in Khmer using [Emotion] + បាន (baan) + [Event / Clause]."
+description: "How to say you're happy, sad, or glad that something happened using បាន (baan)."
 khmer: "បាន"
 romanization: ["baan", "sabbay-jet baan"]
-level: beginner
+level: B1
 tags: ["emotions", "clauses", "verbs"]
+sidebar:
+  order: 6
 related:
   - emotions-and-feelings/feelings-about-situation-reung
   - emotions-and-feelings/emotional-states-with-objects
-  - emotions-and-feelings/feelings-for-someone-jom-nuah
   - emotions-and-feelings/afraid-that-klach-taa
-sidebar:
-  order: 6
 ---
 
 ## Meaning & Usage

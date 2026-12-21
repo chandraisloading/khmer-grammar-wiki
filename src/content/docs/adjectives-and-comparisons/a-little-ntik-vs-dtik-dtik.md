@@ -1,17 +1,16 @@
 ---
 title: "'A Little': បន្តិច (baan-tik / n'dtik) vs. តិចៗ (dtik dtik)"
-description: "The difference between បន្តិច (baan-tik / n'dtik) — modifying adjectives and verbs ('a little early', 'wait a bit') — and តិចៗ (dtik dtik) — referring to a small amount of a thing ('a little bit of sugar')."
+description: "How to choose between បន្តិច (n'dtik) for descriptions/actions and តិចៗ (dtik dtik) for amounts."
 khmer: "បន្តិច / តិចៗ"
 romanization: ["baan-tik", "bon-tech", "n'dtik", "n'tik", "dtik dtik", "tik tik", "tech tech"]
-level: beginner
+level: A1
 tags: ["adjectives", "adverbs", "degree", "quantity", "comparison"]
-related:
-  - adjectives-and-comparisons/at-least-yang-dtik
-  - adjectives-and-comparisons/very-nah-men-ten
-  - adjectives-and-comparisons/too-much-pek
-  - verbs-and-aspect/early-and-late-leun-yert
 sidebar:
   order: 7
+related:
+  - nouns-and-pronouns/some-klah
+  - verbs-and-aspect/a-moment-m-plet
+  - sentence-basics/only-small-amount-tae-quantity-te
 ---
 
 ## Meaning & Usage

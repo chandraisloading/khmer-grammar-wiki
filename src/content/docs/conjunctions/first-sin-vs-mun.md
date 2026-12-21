@@ -1,15 +1,16 @@
 ---
 title: "'First': សិន (sin) vs. មុន (mun)"
-description: "The difference between សិន (sin) — doing something first before other actions — and មុន (mun) — doing something first ahead of other people."
+description: "How to contrast សិន (sin) for doing an action first with មុន (mun) for going ahead of others."
 khmer: "សិន / មុន"
 romanization: ["sin", "sen", "mun", "mon"]
-level: beginner
+level: B1
 tags: ["particles", "sequence", "comparison"]
+sidebar:
+  order: 3
 related:
   - conjunctions/strict-sequence-haeuy-baan
   - conjunctions/preferred-sequence-haeuy-cham
-sidebar:
-  order: 3
+  - conjunctions/before-mun-pel
 ---
 
 ## Meaning & Usage

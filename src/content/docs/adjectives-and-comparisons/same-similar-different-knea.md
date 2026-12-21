@@ -1,17 +1,15 @@
 ---
 title: "'Same, Similar, & Different': ដូចគ្នា (doech knea), ស្រដៀងគ្នា (s'deang knea), ខុសគ្នា (koh knea)"
-description: "How to say things are the same (ដូចគ្នា doech knea), similar (ស្រដៀងគ្នា s'deang knea), or different (ខុសគ្នា koh knea) in Khmer."
+description: "How to say things are the same, similar, or different using phrases ending in គ្នា (knea)."
 khmer: "ដូចគ្នា / ស្រដៀងគ្នា / ខុសគ្នា"
 romanization: ["doech knea", "s'deang knea", "sro-dieng knea", "koh knea", "khoh knea"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "comparison", "adjectives"]
-related:
-  - nouns-and-pronouns/each-other-together-knea
-  - adjectives-and-comparisons/like-doech
-  - adjectives-and-comparisons/comparisons-jeang
-  - sentence-basics/word-order
 sidebar:
   order: 6
+related:
+  - adjectives-and-comparisons/like-doech
+  - nouns-and-pronouns/each-other-together-knea
 ---
 
 ## Meaning & Usage

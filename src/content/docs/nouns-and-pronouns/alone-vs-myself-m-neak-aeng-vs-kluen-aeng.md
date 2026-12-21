@@ -1,17 +1,14 @@
 ---
 title: "'By Myself' (Alone vs. Independently): ម្នាក់ឯង (m'neak aeng) vs. ខ្លួនឯង (kluen aeng)"
-description: "How to tell apart ម្នាក់ឯង (m'neak aeng, 'alone / solo') and ខ្លួនឯង (kluen aeng, 'independently / on one's own / oneself') in Khmer."
+description: "How to contrast 'alone' with ម្នាក់ឯង (m'neak aeng) and 'by myself' with ខ្លួនឯង (kluen aeng)."
 khmer: "ម្នាក់ឯង / ខ្លួនឯង"
 romanization: ["m'neak aeng", "mneak aeng", "kluen aeng", "khluon aeng", "daoy kluen aeng"]
-level: beginner
+level: A2
 tags: ["pronouns", "reflexive", "comparison", "basics"]
-related:
-  - nouns-and-pronouns/personal-pronouns-knhom-kuot
-  - nouns-and-pronouns/each-other-together-knea
-  - nouns-and-pronouns/possession-roboh
-  - nouns-and-pronouns/the-one-who-neak-dael
 sidebar:
   order: 11
+related:
+  - nouns-and-pronouns/each-other-together-knea
 ---
 
 ## Meaning & Usage

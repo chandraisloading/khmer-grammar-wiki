@@ -1,17 +1,15 @@
 ---
 title: "'That' (In Context): ហ្នឹង (nung) vs. នោះ (nuh)"
-description: "How to use ហ្នឹង (nung) in Khmer to refer back to something already established in conversation—including ពេលហ្នឹង (pel-nung), កាលហ្នឹង (kal-nung), អាហ្នឹង (a-nung), កន្លែងហ្នឹង (gon-laeng nung), and មានប៉ុណ្ណឹង (mien bon-nung)—and how it differs from នោះ (nuh)."
+description: "How to use ហ្នឹង (nung) to refer back to something already mentioned."
 khmer: "ហ្នឹង / អាហ្នឹង / ពេលហ្នឹង / កាលហ្នឹង / កន្លែងហ្នឹង / ប៉ុណ្ណឹង"
 romanization: ["nung", "neng", "neung", "a-nung", "pel-nung", "kal-nung", "gon-laeng nung", "bon-nung", "mien bon-nung", "nuh"]
-level: beginner
+level: B1
 tags: ["nouns", "pronouns", "demonstratives", "conversation"]
+sidebar:
+  order: 10
 related:
   - conversation-and-particles/agreement-neung-haeuy
   - questions/degree-extent-bon-naa
-  - verbs-and-aspect/when-in-the-past-neuw
-  - conjunctions/before-mun-pel
-sidebar:
-  order: 10
 ---
 
 ## Meaning & Usage

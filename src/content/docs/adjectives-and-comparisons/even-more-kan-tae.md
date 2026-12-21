@@ -1,16 +1,15 @@
 ---
 title: "'Even More / Increasingly': កាន់តែ (kan tae)"
-description: "How to express 'even more [adjective]' or 'increasingly [adjective]' in Khmer using កាន់តែ (kan tae) + [Adjective], as well as 'the more ..., the more ...' (កាន់តែ ... កាន់តែ ...)."
+description: "How to say 'even more' or 'the more..., the more...' using កាន់តែ (kan tae)."
 khmer: "កាន់តែ"
 romanization: ["kan tae", "gan tae", "kan ta", "kan tae ... kan tae"]
-level: beginner
+level: B1
 tags: ["adjectives", "degree", "comparison"]
+sidebar:
+  order: 12
 related:
   - adjectives-and-comparisons/more-and-more-teuw
   - adjectives-and-comparisons/comparisons-jeang
-  - adjectives-and-comparisons/very-nah-men-ten
-sidebar:
-  order: 12
 ---
 
 ## Meaning & Usage

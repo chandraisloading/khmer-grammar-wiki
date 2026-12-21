@@ -1,18 +1,16 @@
 ---
 title: "Conversational Uses of អញ្ចឹង (an-jung)"
-description: "Everyday conversational phrases with អញ្ចឹង (an-jung / n'jung / jung): 'Is that so?' (អញ្ចឹង!), 'stuff like that' (...អីអញ្ចឹង), and 'right?' (អញ្ចឹងឯងណា!)."
+description: "How to use អញ្ចឹង (an-jung) in everyday conversational phrases like 'is that so?'."
 khmer: "អញ្ចឹង"
 romanization: ["an-jung", "anh-jung", "n'jung", "jung", "ey an-jung", "jung-ae-naa"]
-level: beginner
+level: B1
 tags: ["conversation", "particles", "phrases"]
+sidebar:
+  order: 9
 related:
   - conjunctions/so-therefore-an-jung
   - conjunctions/thats-why-an-jung-baan
   - adjectives-and-comparisons/like-this-like-that-an-jeh-an-jung
-  - questions/why-mitt-baan-haet-ey
-  - conversation-and-particles/agreement-neung-haeuy
-sidebar:
-  order: 9
 ---
 
 ## Meaning & Usage

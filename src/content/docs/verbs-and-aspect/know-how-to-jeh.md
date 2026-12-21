@@ -1,17 +1,16 @@
 ---
 title: "'Know How To' (Skill): ចេះ (jeh)"
-description: "How to express having the skill or knowledge to do something in Khmer using ចេះ (jeh), and why ចេះ is preferred over បាន (baan) when asking about skills."
+description: "How to say you know how to do a learned skill using ចេះ (jeh)."
 khmer: "ចេះ"
 romanization: ["jeh", "ot jeh", "jeh ... ot"]
-level: beginner
+level: A1
 tags: ["verbs", "ability", "skills", "basics"]
-related:
-  - verbs-and-aspect/can-do-aach-baan
-  - questions/can-you-baan-ot
-  - verbs-and-aspect/couldnt-cant-ot-baan
-  - verbs-and-aspect/able-to-manage-kaeut
 sidebar:
   order: 19
+related:
+  - verbs-and-aspect/can-do-aach-baan
+  - verbs-and-aspect/able-to-manage-kaeut
+  - verbs-and-aspect/couldnt-cant-ot-baan
 ---
 
 ## Meaning & Usage

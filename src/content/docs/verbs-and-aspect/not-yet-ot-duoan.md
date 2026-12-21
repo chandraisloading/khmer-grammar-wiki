@@ -1,17 +1,17 @@
 ---
 title: "'Not Yet': អត់ទាន់ (ot duoan)"
-description: "How to express that an action has not happened yet in Khmer using អត់ទាន់ (ot duoan) or មិនទាន់ (min duoan) before the verb."
+description: "How to say an action hasn't happened yet using អត់ទាន់ (ot duoan) or មិនទាន់ (min duoan)."
 khmer: "អត់ទាន់ / មិនទាន់"
 romanization: ["ot duoan", "ot toan", "min duoan", "min toan", "neuw ot duoan", "duoan", "toan"]
-level: beginner
+level: A1
 tags: ["verbs", "aspect", "negation", "time"]
+sidebar:
+  order: 13
 related:
   - verbs-and-aspect/completed-haeuy
   - verbs-and-aspect/finished-already-ruoch-haeuy
   - verbs-and-aspect/still-neuw-ta
-  - sentence-basics/negation-te
-sidebar:
-  order: 13
+  - verbs-and-aspect/didnt-do-ot-baan
 ---
 
 ## Meaning & Usage

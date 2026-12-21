@@ -1,17 +1,16 @@
 ---
 title: "'Although' (Real / Past Facts): មែន ប៉ុន្តែ (men, bontae)"
-description: "How to express 'Although [A], [B]' for real facts or things that already happened in Khmer using [A] + មែន (men), ប៉ុន្តែ (bontae) + [B], and how it differs from 'even if' (ក៏ដោយ ... ក៏)."
+description: "How to say 'although' for real or past facts using មែន (men) and ប៉ុន្តែ (bontae)."
 khmer: "មែន ... ប៉ុន្តែ"
 romanization: ["men bontae", "men, bontae", "men", "bontae"]
-level: beginner
+level: B2
 tags: ["conjunctions", "concession", "clauses", "contrast"]
-related:
-  - questions/confirmation-men
-  - conjunctions/even-if-still-gaw-daeoy
-  - conjunctions/but-bontae
-  - verbs-and-aspect/still-neuw-ta
 sidebar:
   order: 12
+related:
+  - conjunctions/even-if-still-gaw-daeoy
+  - conjunctions/hesitance-but-gaw-bontae
+  - conjunctions/but-bontae
 ---
 
 ## Meaning & Usage

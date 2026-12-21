@@ -1,18 +1,17 @@
 ---
 title: "'Can You...?' / 'Is It Possible?': [Action] + បានអត់ (baan ot?)"
-description: "How to neutrally ask if something can or cannot be done in Khmer using [Action] + បានអត់ (baan ot?), and how it differs from បាន + [Action] + អត់ (baan ... ot?)."
+description: "How to ask 'can you...?' or 'is it possible?' by ending a phrase with បានអត់ (baan ot)."
 khmer: "... បានអត់?"
 romanization: ["baan ot", "twer baan ot", "baan te"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "questions", "ability", "conversation"]
-related:
-  - verbs-and-aspect/can-do-aach-baan
-  - questions/did-you-get-to-baan-ot
-  - verbs-and-aspect/couldnt-cant-ot-baan
-  - verbs-and-aspect/able-to-manage-kaeut
-  - questions/question-ot
 sidebar:
   order: 15
+related:
+  - questions/did-you-get-to-baan-ot
+  - verbs-and-aspect/can-do-aach-baan
+  - verbs-and-aspect/couldnt-cant-ot-baan
+  - verbs-and-aspect/able-to-manage-kaeut
 ---
 
 ## Meaning & Usage

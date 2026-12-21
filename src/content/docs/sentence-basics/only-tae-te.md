@@ -1,18 +1,16 @@
 ---
 title: "'Only / Just': តែ ... ទេ (tae ... te)"
-description: "How to say 'only' or 'just [thing / activity]' in Khmer using the តែ ... ទេ (tae ... te → ta ... te) frame."
+description: "How to say 'only' or 'just' a specific thing or activity using តែ ... ទេ (tae ... te)."
 khmer: "តែ ... ទេ"
 romanization: ["tae ... te", "ta ... te", "tae te", "ta te"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "focus", "only", "just", "basics"]
+sidebar:
+  order: 12
 related:
   - sentence-basics/only-small-amount-tae-quantity-te
   - sentence-basics/just-merely-groan-tae-te
-  - sentence-basics/negation-te
-  - sentence-basics/besides-outside-of-kraow-pii
   - verbs-and-aspect/still-neuw-ta
-sidebar:
-  order: 12
 ---
 
 ## Meaning & Usage

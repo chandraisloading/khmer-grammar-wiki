@@ -1,19 +1,17 @@
 ---
 title: "'Before / In the Past': ពីមុន (pii mun)"
-description: "How to express 'before', 'previously', or 'in the past' in Khmer using ពីមុន (pii mun), including when to place it at the beginning vs. the end of a sentence."
+description: "How to say 'before', 'previously', or 'in the past' using ពីមុន (pii mun)."
 khmer: "ពីមុន / កាលពីមុន"
 romanization: ["pii mun", "pi mun", "bpii mun", "kal pii mun", "pii mon"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "past", "time"]
-related:
-  - verbs-and-aspect/ago-the-other-day-mun
-  - verbs-and-aspect/have-ever-used-to-tloab
-  - conjunctions/before-mun-pel
-  - verbs-and-aspect/when-in-the-past-neuw
-  - verbs-and-aspect/know-how-to-jeh
-  - adjectives-and-comparisons/comparisons-jeang
 sidebar:
   order: 22
+related:
+  - verbs-and-aspect/ago-the-other-day-mun
+  - conjunctions/before-mun-pel
+  - verbs-and-aspect/when-in-the-past-neuw
+  - verbs-and-aspect/have-ever-used-to-tloab
 ---
 
 ## Meaning & Usage

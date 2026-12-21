@@ -1,16 +1,17 @@
 ---
 title: "Feelings About a Situation or Event: រឿង (reung)"
-description: "How to express feelings about a situation, event, or matter in Khmer using [Subject] + [Emotion] + រឿង (reung) + [Situation / Event]."
+description: "How to talk about your feelings toward a situation or event using រឿង (reung)."
 khmer: "រឿង"
 romanization: ["reung", "rueang", "roeung"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "emotions", "events"]
-related:
-  - emotions-and-feelings/emotional-states-with-objects
-  - emotions-and-feelings/feelings-for-someone-jom-nuah
-  - emotions-and-feelings/afraid-that-klach-taa
 sidebar:
   order: 2
+related:
+  - emotions-and-feelings/emotional-states-with-objects
+  - emotions-and-feelings/feelings-that-happening-baan
+  - sentence-basics/about-om-pii
+  - nouns-and-pronouns/the-thing-that-reung-lobos-ey
 ---
 
 ## Meaning & Usage

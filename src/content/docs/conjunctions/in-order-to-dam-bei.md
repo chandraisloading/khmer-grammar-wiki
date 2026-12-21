@@ -1,16 +1,15 @@
 ---
 title: "'In Order To' / 'So That': ដើម្បី (dam-bei) & ឱ្យ (aoy)"
-description: "How to express purpose ('in order to', 'to', 'so that') in Khmer using ដើម្បី (dam-bei), ដើម្បីឱ្យ (dam-bei aoy), and ឱ្យ (aoy)."
+description: "How to express purpose like 'in order to' or 'so that' using ដើម្បី (dam-bei) and ឱ្យ (aoy)."
 khmer: "ដើម្បី / ដើម្បីឱ្យ / ឱ្យ"
 romanization: ["dam-bei", "dambei", "daem-bei", "dom-bei", "dam-bei aoy", "aoy"]
-level: beginner
+level: A2
 tags: ["conjunctions", "clauses", "purpose"]
-related:
-  - conjunctions/because-pi-proah
-  - sentence-basics/having-someone-do-aoy
-  - conjunctions/as-long-as-aoy-ta
 sidebar:
   order: 18
+related:
+  - sentence-basics/for-som-rap
+  - sentence-basics/having-someone-do-aoy
 ---
 
 ## Meaning & Usage

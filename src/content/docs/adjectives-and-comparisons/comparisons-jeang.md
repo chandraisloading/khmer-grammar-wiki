@@ -1,15 +1,16 @@
 ---
 title: "Comparisons ('More Than' & 'The Most'): ជាង (jeang)"
-description: "How to make comparisons in Khmer using ជាង (jeang), including 'more than before' (ជាងមុន jeang mun) and superlatives 'the most' (ជាងគេ jeang ke)."
+description: "How to compare things and form superlatives like 'more than' and 'the most' using ជាង (jeang)."
 khmer: "ជាង / ជាងមុន / ជាងគេ"
 romanization: ["jeang", "chiang", "jeang mun", "jeang ke"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "adjectives", "comparison"]
-related:
-  - conjunctions/first-sin-vs-mun
-  - adjectives-and-comparisons/too-much-pek
 sidebar:
   order: 4
+related:
+  - adjectives-and-comparisons/even-more-kan-tae
+  - adjectives-and-comparisons/more-and-more-teuw
+  - adjectives-and-comparisons/like-doech
 ---
 
 ## Meaning & Usage

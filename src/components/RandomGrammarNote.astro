@@ -12,6 +12,7 @@ interface SpotlightNote {
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const toDocUrl = (id: string) => `${base}/${id.replace(/^\/|\/$/g, '')}/`;
+const guideHref = `${base}/getting-started/how-to-use/#cefr-difficulty-levels-a1b2`;
 
 const allDocs = await getCollection('docs');
 const notes: SpotlightNote[] = allDocs
@@ -53,13 +54,6 @@ const initialNote =
           <h2 id="kgw-spotlight-heading" class="kgw-spotlight__eyebrow">
             Grammar Note Spotlight
           </h2>
-          <span
-            class="kgw-spotlight__level"
-            data-spotlight-level
-            hidden={!initialNote.level}
-          >
-            {initialNote.level}
-          </span>
         </div>
 
         <button
@@ -102,8 +96,15 @@ const initialNote =
           </span>
         </div>
 
-        <h3 class="kgw-spotlight__title" data-spotlight-title>
-          {initialNote.title}
+        <h3 class="kgw-spotlight__title">
+          <span data-spotlight-title>{initialNote.title}</span><a
+            class="kgw-spotlight__level kgw-level-badge"
+            data-spotlight-level
+            data-level={initialNote.level || undefined}
+            href={guideHref}
+            title={initialNote.level ? `CEFR Level ${initialNote.level} — view level guide` : undefined}
+            hidden={!initialNote.level}
+          >{initialNote.level}</a>
         </h3>
 
         <p class="kgw-spotlight__desc" data-spotlight-desc>
@@ -192,6 +193,13 @@ const initialNote =
       if (levelEl) {
         levelEl.textContent = note.level;
         levelEl.hidden = !note.level;
+        if (note.level) {
+          levelEl.dataset.level = note.level;
+          levelEl.title = `CEFR Level ${note.level} — view level guide`;
+        } else {
+          delete levelEl.dataset.level;
+          levelEl.removeAttribute('title');
+        }
       }
       if (linkEl) linkEl.href = note.href;
     };
@@ -219,7 +227,7 @@ const initialNote =
 <style>
   .kgw-spotlight {
     max-width: 100%;
-    margin: 0 0 2rem;
+    margin: 1rem 0 1rem;
     padding: 1.25rem;
     border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
     border-radius: 0.75rem;
@@ -253,12 +261,29 @@ const initialNote =
   }
 
   .kgw-spotlight__level {
-    padding: 0.1rem 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    position: relative;
+    top: -0.08em;
+    margin-inline-start: 0.45rem;
+    padding: 0.08rem 0.5rem;
     border-radius: 9999px;
-    font-size: 0.75rem;
-    text-transform: capitalize;
-    background-color: var(--sl-color-gray-6);
-    color: var(--sl-color-text);
+    font-size: 0.72rem;
+    line-height: 1.35;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 150ms ease;
+  }
+
+  .kgw-spotlight__level:hover {
+    opacity: 0.9;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .kgw-spotlight__level[hidden] {
+    display: none;
   }
 
   .kgw-spotlight__shuffle {

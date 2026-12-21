@@ -1,18 +1,14 @@
 ---
 title: "'A Moment / A Second': មួយភ្លែត (m'plet)"
-description: "How to say 'a moment' or 'for a second' in everyday Khmer using មួយភ្លែត (muoy plet → m'plet), as in ចាំមួយភ្លែត (cham m'plet, 'wait a moment')."
+description: "How to say 'a moment' or 'for a second' after a verb using មួយភ្លែត (m'plet)."
 khmer: "មួយភ្លែត"
 romanization: ["m'plet", "m'pleat", "muoy plet", "muoy pleat", "cham m'plet", "plet"]
-level: beginner
+level: A1
 tags: ["verbs", "time", "duration", "conversation", "basics"]
-related:
-  - questions/can-you-baan-ot
-  - conjunctions/first-sin-vs-mun
-  - nouns-and-pronouns/each-other-together-knea
-  - verbs-and-aspect/number-of-times-dong
-  - adjectives-and-comparisons/a-little-ntik-vs-dtik-dtik
 sidebar:
   order: 34
+related:
+  - adjectives-and-comparisons/a-little-ntik-vs-dtik-dtik
 ---
 
 ## Meaning & Usage

@@ -1,17 +1,15 @@
 ---
 title: "Asking 'Who?': អ្នកណា (neak naa)"
-description: "How to ask 'Who?' and 'Whose?' in Khmer using អ្នកណា (neak naa) in subject, object, and possessive positions."
+description: "How to ask 'who?' and 'whose?' using អ្នកណា (neak naa)."
 khmer: "អ្នកណា / អ្នកណាគេ / ណាគេ"
 romanization: ["neak naa", "neak naa ke", "naa ke", "r'bah neak naa", "naa"]
-level: beginner
+level: A1
 tags: ["questions", "pronouns", "basics"]
-related:
-  - questions/where-neuw-naa
-  - questions/what-ey-vs-mich
-  - sentence-basics/with-someone-jia-muoy
-  - sentence-basics/negation-te
 sidebar:
   order: 12
+related:
+  - nouns-and-pronouns/personal-pronouns-knhom-kuot
+  - nouns-and-pronouns/titles-bong-oun
 ---
 
 ## Meaning & Usage

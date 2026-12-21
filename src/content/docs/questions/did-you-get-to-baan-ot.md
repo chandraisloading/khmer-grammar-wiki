@@ -1,18 +1,16 @@
 ---
 title: "'Did You Get To...?': បាន ... អត់ (baan ... ot?)"
-description: "How to ask if someone got the chance to do something in Khmer using បាន (baan) + [Action] + អត់ (ot?)."
+description: "How to ask if someone got the chance to do something using បាន ... អត់ (baan ... ot)."
 khmer: "បាន ... អត់?"
 romanization: ["baan ... ot", "baan ot", "baan dteuw ... ot"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "questions", "verbs", "conversation"]
-related:
-  - questions/can-you-baan-ot
-  - questions/question-ot
-  - questions/by-any-chance-mien-ot
-  - verbs-and-aspect/completed-haeuy
-  - verbs-and-aspect/not-yet-ot-duoan
 sidebar:
   order: 14
+related:
+  - questions/can-you-baan-ot
+  - questions/by-any-chance-mien-ot
+  - verbs-and-aspect/didnt-do-ot-baan
 ---
 
 ## Meaning & Usage

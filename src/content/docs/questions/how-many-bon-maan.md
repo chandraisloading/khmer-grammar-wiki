@@ -1,16 +1,15 @@
 ---
 title: "Asking 'How Many / How Much': ប៉ុន្មាន (bon-maan)"
-description: "How to ask about quantities, prices, age, days, and time in Khmer using ប៉ុន្មាន (bon-maan)."
+description: "How to ask about quantities, prices, age, days, and time using ប៉ុន្មាន (bon-maan)."
 khmer: "ប៉ុន្មាន"
 romanization: ["bon-maan", "pon-maan", "p'maan", "b'maan"]
-level: beginner
+level: A1
 tags: ["sentence-structure", "questions", "counting"]
+sidebar:
+  order: 8
 related:
   - questions/degree-extent-bon-naa
   - nouns-and-pronouns/common-classifiers
-  - questions/what-ey-vs-mich
-sidebar:
-  order: 8
 ---
 
 ## Meaning & Usage

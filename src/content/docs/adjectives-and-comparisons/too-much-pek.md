@@ -1,15 +1,16 @@
 ---
 title: "'Too / Too Much': ពេក (pek)"
-description: "How to express 'too' or 'too much' with adjectives in Khmer using ពេក (pek)."
+description: "How to say something is 'too' or 'too much' after an adjective with ពេក (pek)."
 khmer: "ពេក"
 romanization: ["pek", "peik"]
-level: beginner
+level: A1
 tags: ["particles", "adjectives", "degree"]
-related:
-  - questions/asking-about-points-trong-naa
-  - verbs-and-aspect/completed-haeuy
 sidebar:
   order: 2
+related:
+  - adjectives-and-comparisons/very-nah-men-ten
+  - conversation-and-particles/frustration-meh
+  - conversation-and-particles/emphasis-mong
 ---
 
 ## Meaning & Usage

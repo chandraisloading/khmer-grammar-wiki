@@ -1,6 +1,6 @@
 ---
 title: How to Use This Wiki
-description: How grammar pages are structured, including romanization conventions, native-speed speech notes, and scope.
+description: "How grammar pages are organized, including romanization, spoken pronunciation, and CEFR levels."
 pagefind: false
 tableOfContents: false
 sidebar:
@@ -16,11 +16,22 @@ Welcome to **Khmer Grammar Wiki**! Each page focuses on a single Khmer grammar p
 3. **Structure:** The sentence pattern with both Khmer script and romanization.
 4. **Examples:** Real sentences with Khmer script, romanization, and English translation.
 5. **Notes & Common Mistakes:** Nuances, emphasis variations, and pitfalls to watch out for.
-6. **Related Grammar Points:** Automatically linked cards at the bottom of the page for closely connected patterns.
+6. **Related Grammar Notes:** Automatically linked cards at the bottom of the page for closely connected patterns.
 
 ## Accessibility for Heritage Speakers
 
 You do **not** need to read Khmer script to use this site. Every Khmer word and example sentence is paired with romanization so you can read along and search by what you hear.
+
+## CEFR Difficulty Levels (A1–B2)
+
+Every grammar page is tagged with a [CEFR](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages) level so you can gauge where a pattern fits as you build conversational fluency:
+
+- **A1:** Core sentence foundations—basic word order, negation, essential questions, pronouns, titles, politeness, and everyday verbs.
+- **A2:** Everyday routines, timeframes, and comparisons—past/future markers, directional verbs, basic conditionals, classifiers, and high-frequency particles.
+- **B1:** Connected speech, storytelling, and nuance—sequencing, duration, relative clauses, complex feelings, degree patterns, and expressive conversational particles.
+- **B2:** Idiomatic fluency and discourse framing—concessives, polite hedging, resultative verbs, subtle semantic distinctions, and natural storytelling twists.
+
+Levels in this wiki top out at **B2** because academic, literary, and formal/royal registers (C1–C2) are outside its everyday spoken scope.
 
 ## Scope & Limitations
 

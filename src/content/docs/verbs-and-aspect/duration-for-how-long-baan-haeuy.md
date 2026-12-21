@@ -1,17 +1,16 @@
 ---
 title: "Duration ('For [Time]'): បាន + [Duration] (+ ហើយ) (baan ... haeuy)"
-description: "How to express how long something has been happening or lasted in Khmer using [Action] + បាន (baan) + [Duration] + (ហើយ haeuy)."
+description: "How to say how long something has lasted using បាន (baan) before a duration."
 khmer: "បាន ... ហើយ / បាន + [Duration]"
 romanization: ["baan ... haeuy", "baan ... haey", "baan"]
-level: beginner
+level: B1
 tags: ["verbs", "aspect", "time", "duration"]
-related:
-  - verbs-and-aspect/completed-haeuy
-  - verbs-and-aspect/since-dtang-pii
-  - verbs-and-aspect/havent-in-a-long-time-kaan-yuu
-  - verbs-and-aspect/whole-time-period-pinh
 sidebar:
   order: 27
+related:
+  - verbs-and-aspect/since-dtang-pii
+  - verbs-and-aspect/whole-time-period-pinh
+  - verbs-and-aspect/havent-in-a-long-time-kaan-yuu
 ---
 
 ## Meaning & Usage

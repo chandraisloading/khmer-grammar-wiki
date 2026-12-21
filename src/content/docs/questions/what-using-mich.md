@@ -1,16 +1,16 @@
 ---
 title: "Asking 'What' for Opinions, Speech, or Elaboration: ម៉េច (mich)"
-description: "How to ask intermediate 'What...?' questions about opinions, what someone said, solutions, or characteristics in Khmer using ម៉េច (mich) instead of អី (ey)."
+description: "How to ask 'what?' about opinions, speech, or elaboration using ម៉េច (mich)."
 khmer: "ម៉េច"
 romanization: ["kit mich", "taa mich", "tweh mich", "tweh mich la-or", "mich dae", "mich"]
-level: intermediate
+level: B2
 tags: ["sentence-structure", "questions", "comparison"]
+sidebar:
+  order: 5
 related:
   - questions/what-ey-vs-mich
   - questions/how-to-do-mich
   - questions/how-is-it-mich-dae
-sidebar:
-  order: 5
 ---
 
 ## Meaning & Usage

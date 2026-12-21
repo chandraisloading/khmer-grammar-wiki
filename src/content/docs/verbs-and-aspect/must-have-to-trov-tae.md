@@ -1,17 +1,14 @@
 ---
 title: "'Must / Have To': ត្រូវ(តែ) (trov(-tae))"
-description: "How to say you 'must' or 'have to' do something in Khmer using ត្រូវតែ (trov-tae) and its neutral everyday short form ត្រូវ (trov), and why ត្រូវ (trov) is not short for ត្រូវការ (trov-gaa)."
+description: "How to use ត្រូវតែ (trov-tae) to say you 'must' or 'have to'."
 khmer: "ត្រូវតែ / ត្រូវ"
 romanization: ["trov-tae", "treuv tae", "trov", "treuv"]
-level: beginner
+level: A1
 tags: ["verbs", "obligation", "necessity", "basics"]
-related:
-  - verbs-and-aspect/need-trov-gaa
-  - verbs-and-aspect/can-do-aach-baan
-  - conjunctions/in-order-to-dam-bei
-  - sentence-basics/negation-te
 sidebar:
   order: 21
+related:
+  - verbs-and-aspect/need-trov-gaa
 ---
 
 ## Meaning & Usage

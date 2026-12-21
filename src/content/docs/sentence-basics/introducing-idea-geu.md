@@ -1,16 +1,15 @@
 ---
 title: "Introducing an Idea or Reveal ('...Is That...'): គឺ (geu)"
-description: "How standalone គឺ (geu) differs from គឺជា (geu jea): introducing an idea, explanation, or 'reveal' after a longer descriptive intro phrase."
+description: "How to use standalone គឺ (geu) to introduce an explanation, idea, or reveal."
 khmer: "គឺ"
 romanization: ["geu", "keu", "ey dael ... geu"]
-level: intermediate
+level: B2
 tags: ["sentence-structure", "clauses", "emphasis"]
-related:
-  - sentence-basics/to-be-geu-jea
-  - sentence-basics/word-order
-  - conjunctions/doesnt-matter-ot-sum-kan-te
 sidebar:
   order: 7
+related:
+  - sentence-basics/to-be-geu-jea
+  - nouns-and-pronouns/the-one-who-neak-dael
 ---
 
 ## Meaning & Usage

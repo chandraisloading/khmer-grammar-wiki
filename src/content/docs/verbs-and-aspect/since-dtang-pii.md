@@ -1,17 +1,16 @@
 ---
 title: "'Since' (Time): តាំងពី (dtang pii)"
-description: "How to express 'since' with a starting point in time or past life stage in Khmer using តាំងពី (dtang pii)."
+description: "How to say 'since' with a starting time or past life stage using តាំងពី (dtang pii)."
 khmer: "តាំងពី"
 romanization: ["dtang pii", "dtang bpii", "tang pii", "dtang pii ... maok"]
-level: beginner
+level: B1
 tags: ["verbs", "aspect", "past", "time"]
-related:
-  - verbs-and-aspect/when-in-the-past-neuw
-  - verbs-and-aspect/before-in-the-past-pii-mun
-  - verbs-and-aspect/ago-the-other-day-mun
-  - conjunctions/because-pi-proah
 sidebar:
   order: 25
+related:
+  - verbs-and-aspect/duration-for-how-long-baan-haeuy
+  - verbs-and-aspect/when-in-the-past-neuw
+  - questions/when-ang-kal-pel-naa
 ---
 
 ## Meaning & Usage

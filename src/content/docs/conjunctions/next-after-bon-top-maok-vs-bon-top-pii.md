@@ -1,17 +1,16 @@
 ---
 title: "'Next / After That' vs. 'After [X]': បន្ទាប់មក (bon-top maok) & បន្ទាប់ពី (bon-top pii)"
-description: "How to sequence steps and narrate stories in Khmer using បន្ទាប់មក (bon-top maok, 'next / after that') and បន្ទាប់ពី (bon-top pii, 'after [event / noun]')."
+description: "How to sequence steps with បន្ទាប់មក (bon-top maok) and បន្ទាប់ពី (bon-top pii)."
 khmer: "បន្ទាប់មក / បន្ទាប់ពី"
 romanization: ["bon-top maok", "bon-toap maok", "bon-top pii", "bon-toap pii", "bon-top pii neng"]
-level: beginner
+level: A2
 tags: ["conjunctions", "sequence", "time", "storytelling"]
+sidebar:
+  order: 22
 related:
   - conjunctions/later-on-kraoy-maok
   - conjunctions/before-mun-pel
-  - conjunctions/and-then-haeuy
   - verbs-and-aspect/later-after-kraoy
-sidebar:
-  order: 22
 ---
 
 ## Meaning & Usage

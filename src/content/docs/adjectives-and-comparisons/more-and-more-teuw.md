@@ -1,17 +1,15 @@
 ---
 title: "'More and More' (Gradual Change): [Adj] ទៅ [Adj] ទៅ ([adj] teuw, [adj] teuw)"
-description: "How to express an adjective becoming 'more and more [adj]' over time in Khmer by repeating [Adjective] + ទៅ (teuw), [Adjective] + ទៅ (teuw)."
+description: "How to describe gradual 'more and more' change by repeating an adjective with ទៅ (teuw)."
 khmer: "[Adj] ទៅ [Adj] ទៅ"
 romanization: ["teuw ... teuw", "kdav teuw kdav teuw", "tlai teuw tlai teuw", "kan tae"]
-level: beginner
+level: B1
 tags: ["adjectives", "degree", "comparison", "verbs"]
+sidebar:
+  order: 9
 related:
   - adjectives-and-comparisons/even-more-kan-tae
   - adjectives-and-comparisons/comparisons-jeang
-  - adjectives-and-comparisons/very-nah-men-ten
-  - verbs-and-aspect/direction-maok-vs-teuw
-sidebar:
-  order: 9
 ---
 
 ## Meaning & Usage

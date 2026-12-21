@@ -1,14 +1,10 @@
 ---
 title: "'Early & Late' (Also 'Fast & Slow'): លឿន (leun) & យឺត (yert)"
-description: "How Khmer uses លឿន (leun, 'fast / early') and យឺត (yert, 'slow / late') to talk about earliness, lateness, and delays."
+description: "How to talk about early and late timing, or fast and slow speed, using លឿន (leun) and យឺត (yert)."
 khmer: "លឿន / យឺត"
 romanization: ["leun", "loeun", "yert", "yeut"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "time", "adjectives"]
-related:
-  - adjectives-and-comparisons/comparisons-jeang
-  - conjunctions/because-pi-proah
-  - emotions-and-feelings/feelings-about-situation-reung
 sidebar:
   order: 7
 ---

@@ -1,18 +1,16 @@
 ---
 title: "'Ago / The Other Day': ថ្ងៃមុន (tngai mun) & កាលពី ... មុន (kal pii ... mun)"
-description: "How to express 'the other day', 'a few days ago', and '[time] ago' in the distant past in Khmer using មុន (mun) and កាលពី ... មុន (kal pii ... mun)."
+description: "How to say 'the other day' and '[time] ago' using មុន (mun) and កាលពី ... មុន (kal pii ... mun)."
 khmer: "ថ្ងៃមុន / ប៉ុន្មានថ្ងៃមុន / កាលពី ... មុន"
 romanization: ["tngai mun", "bon-maan tngai mun", "kal pii ... mun", "kal bpii ... mun", "kal pii dop chnam mun", "mun"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "past", "time"]
+sidebar:
+  order: 24
 related:
   - verbs-and-aspect/later-after-kraoy
   - verbs-and-aspect/before-in-the-past-pii-mun
-  - verbs-and-aspect/when-in-the-past-neuw
   - conjunctions/before-mun-pel
-  - questions/how-many-bon-maan
-sidebar:
-  order: 24
 ---
 
 ## Meaning & Usage

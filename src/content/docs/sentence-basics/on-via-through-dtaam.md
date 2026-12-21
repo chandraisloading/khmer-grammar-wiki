@@ -1,17 +1,14 @@
 ---
 title: "'On / Via / Through / Along': តាម (dtaam)"
-description: "How to say 'on', 'via', 'through', and 'along' for routes, TV, apps, and platforms in Khmer using តាម (dtaam / taam)."
+description: "How to say 'on', 'via', 'through', or 'along' for routes, TV, and apps using តាម (dtaam)."
 khmer: "តាម / នៅតាមផ្លូវ"
 romanization: ["dtaam", "taam", "neuw dtaam pleuv"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "prepositions", "basics"]
-related:
-  - verbs-and-aspect/follow-afterward-taam-kraoy
-  - sentence-basics/object-placement-neuw
-  - sentence-basics/about-om-pii
-  - verbs-and-aspect/later-after-kraoy
 sidebar:
   order: 10
+related:
+  - verbs-and-aspect/follow-afterward-taam-kraoy
 ---
 
 ## Meaning & Usage

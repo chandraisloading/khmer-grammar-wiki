@@ -1,16 +1,16 @@
 ---
 title: "Titles & Addressing People: បង (bong), អូន (oun), & Family Titles"
-description: "How Khmer uses age-based and family titles like បង (bong), អូន (oun), អ៊ំ (om), ពូ (pu), and មីង (ming) in everyday conversation instead of textbook អ្នក (neak)."
+description: "How to address people with everyday age and family titles like បង (bong) and អូន (oun)."
 khmer: "បង / អូន (ប្អូន) / អ៊ំ / ពូ / មីង / តា / យាយ"
 romanization: ["bong", "oun", "p'oun", "neak", "paa", "mak", "om", "pu", "ming", "ee", "taa", "yeay", "gong", "maa"]
-level: beginner
+level: A1
 tags: ["pronouns", "titles", "politeness", "conversation"]
-related:
-  - questions/who-neak-naa
-  - nouns-and-pronouns/the-one-who-neak-dael
-  - sentence-basics/word-order
 sidebar:
   order: 7
+related:
+  - nouns-and-pronouns/personal-pronouns-knhom-kuot
+  - conversation-and-particles/polite-yes-jaa-baat
+  - questions/who-neak-naa
 ---
 
 ## Meaning & Usage

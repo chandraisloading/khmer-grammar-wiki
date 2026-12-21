@@ -1,17 +1,14 @@
 ---
 title: "'And': និង (neng) vs. ហើយ (haeuy)"
-description: "The difference between និង (neng, 'A and B' for nouns/items) and ហើយ (haeuy, 'A, and then B' for actions or adding items one by one while thinking, like ordering at a restaurant)."
+description: "How to contrast និង (neng) for joining nouns with ហើយ (haeuy) for chaining actions."
 khmer: "និង / ហើយ"
 romanization: ["neng", "neung", "haeuy", "haey", "haeuy neng"]
-level: beginner
+level: A1
 tags: ["conjunctions", "sequence", "comparison", "basics"]
-related:
-  - conjunctions/and-then-haeuy
-  - conjunctions/next-after-bon-top-maok-vs-bon-top-pii
-  - sentence-basics/with-someone-jia-muoy
-  - nouns-and-pronouns/including-tdaeng
 sidebar:
   order: 23
+related:
+  - conjunctions/and-then-haeuy
 ---
 
 ## Meaning & Usage

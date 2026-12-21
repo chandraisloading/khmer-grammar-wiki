@@ -1,16 +1,16 @@
 ---
 title: "Frustration & Disbelief ('Why So ...?!'): ម្ល៉េះ (meh)"
-description: "How to express frustration or disbelief about an adjective ('so long!', 'so lazy!') in Khmer using [Adjective] + ម្ល៉េះ (meh!)."
+description: "How to express frustration or disbelief after an adjective using ម្ល៉េះ (meh)."
 khmer: "ម្ល៉េះ"
 romanization: ["meh", "m'leh", "mleh"]
-level: beginner
+level: B2
 tags: ["particles", "adjectives", "emphasis", "emotions"]
+sidebar:
+  order: 4
 related:
   - adjectives-and-comparisons/too-much-pek
   - adjectives-and-comparisons/very-nah-men-ten
   - conversation-and-particles/emphasis-mong
-sidebar:
-  order: 4
 ---
 
 ## Meaning & Usage

@@ -1,15 +1,15 @@
 ---
 title: "Asking 'What' for Things & Activities: អី (ey)"
-description: "How to ask basic 'What...?' questions about things, objects, names, and activities in Khmer using អី (ey, formal អ្វី a-vey)."
+description: "How to ask basic 'what?' questions about things, names, and activities using អី (ey)."
 khmer: "អី (អ្វី)"
 romanization: ["ey", "a-vey", "ey ke"]
-level: beginner
+level: A1
 tags: ["sentence-structure", "questions"]
+sidebar:
+  order: 4
 related:
   - questions/what-using-mich
   - questions/how-to-do-mich
-sidebar:
-  order: 4
 ---
 
 ## Meaning & Usage

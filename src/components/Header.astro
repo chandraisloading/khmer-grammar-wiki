@@ -201,15 +201,21 @@ const { hasSidebar } = Astro.locals.starlightRoute;
   .kgw-header-title {
     display: flex;
     align-items: center;
-    flex: 0 1 auto;
+    flex: 0 0 auto;
     min-width: 0;
-    overflow: hidden;
   }
 
   .kgw-header-title :global(a) {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    display: block;
+    width: min-content;
+    font-size: 0.65rem;
+    line-height: 1.05;
+    white-space: normal;
+  }
+
+  .kgw-header-title :global(a span) {
+    font-size: inherit;
+    line-height: inherit;
   }
 
   .kgw-header-search {
@@ -241,6 +247,17 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 
     .kgw-header-title {
       justify-self: start;
+      flex: 0 1 auto;
+      overflow: hidden;
+    }
+
+    .kgw-header-title :global(a) {
+      width: auto;
+      font-size: 1.125rem;
+      line-height: 1.4;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .kgw-header-search {

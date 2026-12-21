@@ -1,17 +1,17 @@
 ---
 title: "'Can't' / 'Couldn't': [Action] + អត់បាន (ot baan)"
-description: "How to say you 'can't' or 'couldn't' do something in Khmer by placing អត់បាន (ot baan) after the action, and how it contrasts with អត់បាន + [Action] ('didn't')."
+description: "How to say you 'can't' or 'couldn't' do something by placing អត់បាន (ot baan) after an action."
 khmer: "អត់បាន"
 romanization: ["ot baan", "ot baan te", "min baan te"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "negation", "ability"]
-related:
-  - verbs-and-aspect/didnt-do-ot-baan
-  - sentence-basics/negation-te
-  - questions/did-you-get-to-baan-ot
-  - verbs-and-aspect/action-and-result
 sidebar:
   order: 16
+related:
+  - verbs-and-aspect/didnt-do-ot-baan
+  - verbs-and-aspect/can-do-aach-baan
+  - verbs-and-aspect/able-to-manage-kaeut
+  - questions/can-you-baan-ot
 ---
 
 ## Meaning & Usage

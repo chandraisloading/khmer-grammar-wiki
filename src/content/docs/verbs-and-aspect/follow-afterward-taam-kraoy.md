@@ -1,17 +1,16 @@
 ---
 title: "'Follow Afterward / Join Later': តាមក្រោយ (taam kraoy)"
-description: "How to say 'follow afterward' or 'join later' in Khmer using តាមក្រោយ (taam kraoy), combining តាម (dtaam, 'follow') and ក្រោយ (kraoy, 'behind / after')."
+description: "How to say 'follow afterward' or 'join later' using តាមក្រោយ (taam kraoy)."
 khmer: "តាមក្រោយ / ទៅតាមក្រោយ / មកតាមក្រោយ"
 romanization: ["taam kraoy", "dtaam kraoy", "teuw taam kraoy", "maok taam kraoy"]
-level: beginner
+level: B1
 tags: ["verbs", "sequence", "direction", "basics"]
-related:
-  - sentence-basics/on-via-through-dtaam
-  - verbs-and-aspect/later-after-kraoy
-  - conjunctions/first-sin-vs-mun
-  - verbs-and-aspect/direction-maok-vs-teuw
 sidebar:
   order: 32
+related:
+  - sentence-basics/on-via-through-dtaam
+  - verbs-and-aspect/direction-maok-vs-teuw
+  - verbs-and-aspect/later-after-kraoy
 ---
 
 ## Meaning & Usage

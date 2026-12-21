@@ -1,0 +1,120 @@
+---
+import Default from '@astrojs/starlight/components/TableOfContents.astro';
+import { getRelatedNotes } from '../utils/related-notes';
+
+const entry = Astro.locals.starlightRoute?.entry;
+const relatedNotes = await getRelatedNotes(entry);
+---
+
+<Default><slot /></Default>
+
+{
+  relatedNotes.length > 0 && (
+    <nav
+      class="kgw-toc-related"
+      aria-labelledby="kgw-toc-related-heading"
+      data-pagefind-ignore
+    >
+      <h2 id="kgw-toc-related-heading">Related grammar notes</h2>
+      <ul class="kgw-toc-related__list">
+        {relatedNotes.map((item) => (
+          <li class="kgw-toc-related__item">
+            <a class="kgw-toc-related__link" href={item.url}>
+              <div class="kgw-toc-related__top">
+                <span class="kgw-toc-related__title">{item.title}</span>
+                {item.level && (
+                  <span
+                    class="kgw-toc-related__level kgw-level-badge"
+                    data-level={item.level}
+                  >
+                    {item.level}
+                  </span>
+                )}
+              </div>
+              {item.description && (
+                <span class="kgw-toc-related__note">{item.description}</span>
+              )}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
+<style>
+  .kgw-toc-related {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--sl-color-hairline);
+  }
+
+  .kgw-toc-related h2 {
+    margin: 0 0 0.55rem;
+    color: var(--sl-color-white);
+    font-size: var(--sl-text-h5);
+    font-weight: 600;
+    line-height: var(--sl-line-height-headings);
+  }
+
+  .kgw-toc-related__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .kgw-toc-related__link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+    padding-block: 0.35rem;
+    font-size: var(--sl-text-xs);
+    line-height: 1.45;
+    color: var(--sl-color-gray-2);
+    text-decoration: none;
+    transition: color 150ms ease;
+  }
+
+  .kgw-toc-related__link:hover {
+    color: var(--sl-color-white);
+  }
+
+  .kgw-toc-related__top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.45rem;
+  }
+
+  .kgw-toc-related__title {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-weight: 500;
+  }
+
+  .kgw-toc-related__level {
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+    padding: 0.04rem 0.38rem;
+    border-radius: 9999px;
+    font-size: 0.65rem;
+    line-height: 1.35;
+  }
+
+  .kgw-toc-related__note {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    font-size: 0.72rem;
+    line-height: 1.4;
+    color: var(--sl-color-gray-3);
+  }
+
+  .kgw-toc-related__link:hover .kgw-toc-related__note {
+    color: var(--sl-color-gray-2);
+  }
+</style>

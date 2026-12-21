@@ -1,14 +1,15 @@
 ---
 title: "Haven't Done for a Long Time: ខាន ... យូរ (kaan ... yuu)"
-description: "How to say you haven't done something for a long time in Khmer using ខាន (kaan) + [Action] + យូរ (yuu)."
+description: "How to say you haven't done something for a long time using ខាន ... យូរ (kaan ... yuu)."
 khmer: "ខាន ... យូរ"
 romanization: ["kaan yuu", "khaan yuu", "kaan"]
-level: beginner
+level: B2
 tags: ["verbs", "aspect", "time"]
-related:
-  - verbs-and-aspect/completed-haeuy
 sidebar:
   order: 5
+related:
+  - verbs-and-aspect/duration-for-how-long-baan-haeuy
+  - verbs-and-aspect/since-dtang-pii
 ---
 
 ## Meaning & Usage

@@ -1,18 +1,17 @@
 ---
 title: "'Originally / At First': ដំបូងៗ (dom-boung dom-boung)"
-description: "How to say 'originally' or 'at first' in Khmer using reduplicated ដំបូងៗ (dom-boung dom-boung / d'boung d'boung) to describe how a situation started before changing."
+description: "How to say 'originally' or 'at first' using ដំបូងៗ (dom-boung dom-boung)."
 khmer: "ដំបូងៗ / ដំបូង"
 romanization: ["dom-boung dom-boung", "dom-bong dom-boung", "d'boung d'boung", "dom-boung", "d'boung"]
-level: beginner
+level: B1
 tags: ["verbs", "time", "past", "sequence"]
+sidebar:
+  order: 29
 related:
   - verbs-and-aspect/first-time-tii-muoy-dom-boung
   - verbs-and-aspect/before-in-the-past-pii-mun
   - verbs-and-aspect/when-in-the-past-neuw
-  - conjunctions/but-bontae
-  - conjunctions/first-sin-vs-mun
-sidebar:
-  order: 29
+  - conjunctions/later-on-kraoy-maok
 ---
 
 ## Meaning & Usage

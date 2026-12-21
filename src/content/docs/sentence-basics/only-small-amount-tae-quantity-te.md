@@ -1,17 +1,16 @@
 ---
 title: "'Only / Just [Small Amount]': តែ [Quantity] ទេ (tae ... te)"
-description: "How to emphasize a small amount, number, or duration ('only / just 2 napkins', 'only / just 3 hours') in Khmer using [Action] + តែ (tae / ta) + [Quantity] + ទេ (te)."
+description: "How to emphasize a small number, amount, or duration using តែ ... ទេ (tae ... te)."
 khmer: "[Action] + តែ [Quantity] ទេ"
 romanization: ["tae ... te", "ta ... te", "baan tae ... te", "tae pii te", "tae bey maong te"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "quantity", "degree", "only", "just", "basics"]
-related:
-  - sentence-basics/only-tae-te
-  - adjectives-and-comparisons/at-least-yang-dtik
-  - adjectives-and-comparisons/a-little-ntik-vs-dtik-dtik
-  - verbs-and-aspect/duration-for-how-long-baan-haeuy
 sidebar:
   order: 13
+related:
+  - sentence-basics/only-tae-te
+  - sentence-basics/just-merely-groan-tae-te
+  - adjectives-and-comparisons/at-least-yang-dtik
 ---
 
 ## Meaning & Usage

@@ -1,17 +1,15 @@
 ---
 title: "'At Least': យ៉ាងតិច (yang dtik)"
-description: "How to express 'at least [amount]' in Khmer using យ៉ាងតិច (yang dtik / yang-dik) + [Amount]."
+description: "How to say 'at least' before a number, time, or amount using យ៉ាងតិច (yang dtik)."
 khmer: "យ៉ាងតិច"
 romanization: ["yang dtik", "yang-dik", "yang tech", "yaang tech"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "quantity", "degree"]
-related:
-  - questions/how-many-bon-maan
-  - questions/degree-extent-bon-naa
-  - adjectives-and-comparisons/comparisons-jeang
-  - nouns-and-pronouns/common-classifiers
 sidebar:
   order: 3
+related:
+  - sentence-basics/only-small-amount-tae-quantity-te
+  - adjectives-and-comparisons/a-little-ntik-vs-dtik-dtik
 ---
 
 ## Meaning & Usage

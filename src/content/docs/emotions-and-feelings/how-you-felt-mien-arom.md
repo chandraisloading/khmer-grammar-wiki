@@ -1,18 +1,15 @@
 ---
 title: "'To Feel That' / How You Feel: មានអារម្មណ៍ថា (mien arom taa)"
-description: "How to say 'to feel that...' in Khmer using មានអារម្មណ៍ថា (mien arom taa, lit. 'to have a feeling that...')."
+description: "How to say 'to feel that...' and ask how someone feels using មានអារម្មណ៍ថា (mien arom taa)."
 khmer: "មានអារម្មណ៍ថា / មានអារម្មណ៍ម៉េចដែរ?"
 romanization: ["mien arom taa", "mien aa-rom taa", "mien arom", "mien arom mich-dae", "khnom mien arom taa", "arom"]
-level: beginner
+level: B1
 tags: ["emotions", "feelings", "questions"]
-related:
-  - emotions-and-feelings/common-emotion-words
-  - emotions-and-feelings/emotional-states-with-objects
-  - emotions-and-feelings/feelings-about-situation-reung
-  - emotions-and-feelings/feelings-that-happening-baan
-  - questions/how-is-it-mich-dae
 sidebar:
   order: 7
+related:
+  - emotions-and-feelings/common-emotion-words
+  - questions/how-is-it-mich-dae
 ---
 
 ## Meaning & Usage

@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightThemeNova from 'starlight-theme-nova';
 import { rehypeAudioLinks } from './src/plugins/rehype-audio-links.mjs';
+import { rehypeResponsiveTables } from './src/plugins/rehype-responsive-tables.mjs';
 
 const base = '/khmer-grammar-wiki';
 
@@ -9,19 +10,22 @@ export default defineConfig({
   site: 'https://chandraisloading.github.io',
   base,
   markdown: {
-    rehypePlugins: [[rehypeAudioLinks, { base }]],
+    rehypePlugins: [[rehypeAudioLinks, { base }], rehypeResponsiveTables],
   },
   integrations: [
     starlight({
       title: 'Khmer Grammar Wiki',
       description: 'A free, open-source learning resource for Khmer language grammar.',
       plugins: [starlightThemeNova()],
+      pagination: false,
       editLink: {
         baseUrl: 'https://github.com/chandraisloading/khmer-grammar-wiki/edit/main/',
       },
       components: {
         Header: './src/components/Header.astro',
+        PageTitle: './src/components/PageTitle.astro',
         Sidebar: './src/components/Sidebar.astro',
+        TableOfContents: './src/components/TableOfContents.astro',
         ThemeSelect: './src/components/ThemeSelect.astro',
         SocialIcons: './src/components/SocialIcons.astro',
         MarkdownContent: './src/components/MarkdownContent.astro',

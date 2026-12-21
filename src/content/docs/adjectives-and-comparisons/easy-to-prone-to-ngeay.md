@@ -1,14 +1,10 @@
 ---
 title: "'Easy To / Prone To': ងាយ (ngeay)"
-description: "How to say something is 'easy to [verb]' or 'prone to [getting dirty, breaking, losing]' in Khmer using ងាយ (ngeay) + [Verb / Adjective]."
+description: "How to say something is 'easy to' do or 'prone to' happening using ងាយ (ngeay)."
 khmer: "ងាយ"
 romanization: ["ngeay", "ngiey", "ngeay bat", "ngeay rok", "ngeay bro-lak"]
-level: beginner
+level: B1
 tags: ["adjectives", "verbs", "degree"]
-related:
-  - adjectives-and-comparisons/very-nah-men-ten
-  - nouns-and-pronouns/colors-bpoa
-  - sentence-basics/word-order
 sidebar:
   order: 8
 ---

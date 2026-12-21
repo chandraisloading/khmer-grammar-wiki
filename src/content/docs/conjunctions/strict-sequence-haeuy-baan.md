@@ -1,17 +1,16 @@
 ---
 title: "Strict Sequence ('First A, Only Then B'): សិន ហើយបាន (sin haeuy baan)"
-description: "How to express a strict sequence of events in Khmer using [A] + សិន (sin) + ហើយបាន (haeuy baan) + [B], implying B can only happen after A is completed first."
+description: "How to express 'first A, only then B' using សិន ហើយបាន (sin haeuy baan)."
 khmer: "សិន ហើយបាន"
 romanization: ["sin haeuy baan", "haeuy baan", "haey baan", "sin"]
-level: beginner
+level: B1
 tags: ["conjunctions", "sequence"]
+sidebar:
+  order: 4
 related:
   - conjunctions/preferred-sequence-haeuy-cham
   - conjunctions/first-sin-vs-mun
   - conjunctions/and-then-haeuy
-  - verbs-and-aspect/completed-haeuy
-sidebar:
-  order: 4
 ---
 
 ## Meaning & Usage

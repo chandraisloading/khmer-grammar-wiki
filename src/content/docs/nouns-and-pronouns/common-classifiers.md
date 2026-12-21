@@ -1,9 +1,9 @@
 ---
 title: "Common Classifiers: នាក់ (neak), ក្បាល (kbaal), ដើម (daeum), គ្រាប់ (kroap), គ្រឿង (kroeung)"
-description: "How Khmer classifiers work when counting people, animals, long objects, small round things, and electronics/transport."
+description: "How to use classifiers like នាក់ (neak) and ក្បាល (kbaal) when counting nouns."
 khmer: "នាក់ / ក្បាល / ដើម / គ្រាប់ / គ្រឿង"
 romanization: ["neak", "kbaal", "kbaa", "daeum", "kroap", "kroeung"]
-level: beginner
+level: A2
 tags: ["nouns", "classifiers", "counting"]
 sidebar:
   order: 1

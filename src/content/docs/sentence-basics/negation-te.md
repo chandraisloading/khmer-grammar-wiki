@@ -1,15 +1,16 @@
 ---
 title: "Negative Sentences: ទេ (te)"
-description: "How to close negative sentences in Khmer using ទេ (te) paired with អត់ (ot) or មិន (min)."
+description: "How to close negative sentences with ទេ (te) paired with អត់ (ot) or មិន (min)."
 khmer: "ទេ"
 romanization: ["te", "teh", "ot te", "min te"]
-level: beginner
+level: A1
 tags: ["particles", "negation"]
-related:
-  - questions/question-ot
-  - questions/confirmation-men
 sidebar:
   order: 3
+related:
+  - questions/question-ot
+  - adjectives-and-comparisons/not-really-not-very-ot-seuv-men-seuv
+  - conversation-and-particles/not-at-all-sawh
 ---
 
 ## Meaning & Usage

@@ -1,16 +1,16 @@
 ---
 title: "Agreement ('That's Right'): ហ្នឹងហើយ (nung haeuy)"
-description: "How to express agreement ('That's right / Exactly') in everyday Khmer using ហ្នឹងហើយ (nung haeuy), spoken rapidly as nung-ey."
+description: "How to agree with someone by saying 'that's right' or 'exactly' using ហ្នឹងហើយ (nung haeuy)."
 khmer: "ហ្នឹងហើយ"
 romanization: ["nung haeuy", "nung-ey", "neung haeuy", "neung-ey", "neng-ey"]
-level: beginner
+level: A2
 tags: ["phrases", "agreement", "conversation"]
-related:
-  - nouns-and-pronouns/that-in-context-nung
-  - questions/confirmation-men
-  - verbs-and-aspect/completed-haeuy
 sidebar:
   order: 1
+related:
+  - nouns-and-pronouns/that-in-context-nung
+  - conversation-and-particles/polite-yes-jaa-baat
+  - conversation-and-particles/confirmation-ta
 ---
 
 ## Meaning & Usage

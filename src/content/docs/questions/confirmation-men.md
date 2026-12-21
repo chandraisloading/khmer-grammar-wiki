@@ -1,15 +1,15 @@
 ---
 title: "Confirmation Questions ('..., Right?'): មែន (men)"
-description: "How to ask a confirmation question ('..., right?') in Khmer using មែន (men)."
+description: "How to end a sentence with មែន (men) to check if you're correct."
 khmer: "មែន"
 romanization: ["men", "men", "men ot", "men te"]
-level: beginner
+level: A2
 tags: ["particles", "questions"]
-related:
-  - questions/question-ot
-  - conversation-and-particles/agreement-neung-haeuy
 sidebar:
   order: 2
+related:
+  - questions/question-ot
+  - conversation-and-particles/confirmation-ta
 ---
 
 ## Meaning & Usage

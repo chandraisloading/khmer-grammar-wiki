@@ -1,17 +1,15 @@
 ---
 title: "Afraid to Do Something: អត់ហ៊ាន (ot-hean) & ហ៊ាន (hean)"
-description: "How to say 'afraid to [do something]' in Khmer using អត់ហ៊ាន (ot-hean) + [Verb], and 'not afraid to / dare to' using ហ៊ាន (hean) + [Verb]."
+description: "How to say 'afraid to' do something with អត់ហ៊ាន (ot-hean) and 'dare to' with ហ៊ាន (hean)."
 khmer: "អត់ហ៊ាន / ហ៊ាន"
 romanization: ["ot-hean", "ot hean", "hean", "hien", "min hean"]
-level: beginner
+level: A2
 tags: ["verbs", "emotions", "negation"]
+sidebar:
+  order: 5
 related:
   - emotions-and-feelings/afraid-that-klach-taa
   - emotions-and-feelings/emotional-states-with-objects
-  - sentence-basics/negation-te
-  - questions/question-ot
-sidebar:
-  order: 5
 ---
 
 ## Meaning & Usage

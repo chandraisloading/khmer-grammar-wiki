@@ -1,16 +1,15 @@
 ---
 title: "Confirming & Reassuring ('It Actually Is!'): តើ (ta)"
-description: "How to use the sentence-ending particle តើ (ta / taeu) in Khmer to confirm or agree with what someone just said—often with a reassuring or pleasantly surprised nuance."
+description: "How to end a reply with តើ (ta) to confirm or reassure someone."
 khmer: "តើ"
 romanization: ["ta", "taeu", "teu", "men ta"]
-level: beginner
+level: B2
 tags: ["particles", "agreement", "conversation"]
+sidebar:
+  order: 2
 related:
   - questions/confirmation-men
   - conversation-and-particles/agreement-neung-haeuy
-  - questions/question-ot
-sidebar:
-  order: 2
 ---
 
 ## Meaning & Usage

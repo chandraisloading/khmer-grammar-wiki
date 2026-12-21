@@ -1,20 +1,16 @@
 ---
 title: "Asking 'When?' (Past): ពីអង្កាល់ (pii ang-kal) / ពីពេលណា (pii pel naa)"
-description: "How to ask 'When did...?' questions about past events in Khmer using ពីអង្កាល់ (pii ang-kal) and ពីពេលណា (pii pel naa), plus the everyday spoken contraction pii-kal."
+description: "How to ask 'when did...?' about past events using ពីអង្កាល់ (pii ang-kal)."
 khmer: "ពីអង្កាល់ / ពីពេលណា"
 romanization: ["pii ang-kal", "bpii ang-kal", "pii-kal", "bpii-kal", "ang-kal", "pii pel naa", "bpii pel naa", "pel naa", "kal naa"]
-level: beginner
+level: A2
 tags: ["questions", "time", "past", "basics"]
-related:
-  - questions/when-pel-naa-kal-naa
-  - questions/where-neuw-naa
-  - questions/who-neak-naa
-  - questions/why-mitt-baan-haet-ey
-  - verbs-and-aspect/when-in-the-past-neuw
-  - verbs-and-aspect/since-dtang-pii
-  - verbs-and-aspect/before-in-the-past-pii-mun
 sidebar:
   order: 18
+related:
+  - questions/when-pel-naa-kal-naa
+  - verbs-and-aspect/since-dtang-pii
+  - verbs-and-aspect/before-in-the-past-pii-mun
 ---
 
 ## Meaning & Usage

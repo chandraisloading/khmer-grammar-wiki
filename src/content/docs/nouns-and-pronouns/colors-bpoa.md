@@ -1,14 +1,10 @@
 ---
 title: "Talking About Colors: ពណ៌ (bpoa)"
-description: "How to ask 'what color?' (ពណ៌អី bpoa ey?), name common colors in Khmer using ពណ៌ (bpoa), and describe light (ស្រាល sraal) and dark (ដិត dut) shades."
+description: "How to name colors, ask what color something is, and describe light or dark shades with ពណ៌ (bpoa)."
 khmer: "ពណ៌ / ស្រាល / ដិត"
 romanization: ["bpoa", "por", "bpoa ey", "sraal", "dut", "det"]
-level: beginner
+level: A1
 tags: ["nouns", "vocabulary", "adjectives", "colors"]
-related:
-  - questions/what-ey-vs-mich
-  - adjectives-and-comparisons/comparisons-jeang
-  - sentence-basics/word-order
 sidebar:
   order: 2
 ---

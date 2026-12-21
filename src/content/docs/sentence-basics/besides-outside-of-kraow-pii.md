@@ -1,17 +1,15 @@
 ---
 title: "'Besides / Outside Of': ក្រៅពី (kraow pii)"
-description: "How to say 'besides', 'outside of', 'apart from', or 'other than' in Khmer using ក្រៅពី (kraow pii)."
+description: "How to say 'besides', 'outside of', or 'apart from' using ក្រៅពី (kraow pii)."
 khmer: "ក្រៅពី"
 romanization: ["kraow pii", "kraov pii", "kraow pi", "kraow pii neng"]
-level: beginner
+level: B1
 tags: ["sentence-structure", "prepositions", "basics"]
-related:
-  - sentence-basics/about-om-pii
-  - sentence-basics/on-via-through-dtaam
-  - nouns-and-pronouns/including-tdaeng
-  - questions/some-expecting-a-list-klah
 sidebar:
   order: 11
+related:
+  - nouns-and-pronouns/including-tdaeng
+  - sentence-basics/only-tae-te
 ---
 
 ## Meaning & Usage

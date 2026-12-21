@@ -1,10 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
+import { CATEGORY_LABELS, getCategoryMeta } from '../utils/categories';
 
 interface IndexRow {
   title: string;
-  khmer: string;
-  romanization: string;
+  description: string;
+  categoryId: string;
+  categoryLabel: string;
   level: string;
   href: string;
   searchBlob: string;
@@ -30,17 +32,21 @@ const rows: IndexRow[] = allDocs
     const romanList = entry.data.romanization ?? [];
     const tags = entry.data.tags ?? [];
     const level = entry.data.level ?? '';
+    const { categoryId, categoryLabel } = getCategoryMeta(entry.id);
+    const description = entry.data.description ?? '';
     return {
       title: entry.data.title,
-      khmer: entry.data.khmer ?? '',
-      romanization: romanList.slice(0, 3).join(' / '),
+      description,
+      categoryId,
+      categoryLabel,
       level,
       href: toDocUrl(entry.id),
       searchBlob: [
         entry.data.title,
         entry.data.khmer ?? '',
         ...romanList,
-        entry.data.description ?? '',
+        description,
+        categoryLabel,
         ...tags,
         level,
       ]
@@ -50,9 +56,13 @@ const rows: IndexRow[] = allDocs
   })
   .sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
 
-const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
+const availableLevels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].filter((lvl) =>
   rows.some((r) => r.level === lvl),
 );
+
+const availableCategories = Object.entries(CATEGORY_LABELS)
+  .filter(([id]) => rows.some((r) => r.categoryId === id))
+  .map(([id, label]) => ({ id, label }));
 ---
 
 <div class="kgw-index not-content" data-kgw-index>
@@ -94,34 +104,52 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
       </button>
     </div>
 
-    {
-      availableLevels.length > 0 && (
-        <div
-          class="kgw-index__levels"
-          role="group"
-          aria-label="Filter by level"
-        >
-          <button
-            type="button"
-            class="kgw-index__pill"
-            aria-pressed="true"
-            data-index-level=""
+    <div class="kgw-index__filter-row">
+      {
+        availableLevels.length > 0 && (
+          <div
+            class="kgw-index__levels"
+            role="group"
+            aria-label="Filter by level"
           >
-            All
-          </button>
-          {availableLevels.map((lvl) => (
             <button
               type="button"
               class="kgw-index__pill"
-              aria-pressed="false"
-              data-index-level={lvl}
+              aria-pressed="true"
+              data-index-level=""
             >
-              {lvl}
+              All
             </button>
-          ))}
-        </div>
-      )
-    }
+            {availableLevels.map((lvl) => (
+              <button
+                type="button"
+                class="kgw-index__pill kgw-level-pill"
+                aria-pressed="false"
+                data-index-level={lvl}
+                data-level={lvl}
+              >
+                {lvl}
+              </button>
+            ))}
+          </div>
+        )
+      }
+
+      {
+        availableCategories.length > 0 && (
+          <select
+            class="kgw-index__cat-select"
+            aria-label="Filter by category"
+            data-index-category
+          >
+            <option value="">All categories</option>
+            {availableCategories.map((cat) => (
+              <option value={cat.id}>{cat.label}</option>
+            ))}
+          </select>
+        )
+      }
+    </div>
   </div>
 
   <div class="kgw-index__meta">
@@ -136,7 +164,9 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
         aria-label="Grammar points per page"
         data-index-page-size
       >
-        <option value="25" selected>25</option>
+        <option value="5">5</option>
+        <option value="10" selected>10</option>
+        <option value="25">25</option>
         <option value="50">50</option>
         <option value="0">All</option>
       </select>
@@ -145,36 +175,44 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
 
   <div class="kgw-index__table-wrap">
     <table class="kgw-index__table">
+      <colgroup>
+        <col class="kgw-index__col-level" />
+        <col class="kgw-index__col-title" />
+        <col class="kgw-index__col-desc" />
+      </colgroup>
       <thead>
         <tr>
-          <th scope="col">Grammar Point</th>
-          <th scope="col">Khmer</th>
-          <th scope="col">Romanization</th>
           <th scope="col">Level</th>
+          <th scope="col">Grammar Point</th>
+          <th scope="col">Description</th>
         </tr>
       </thead>
       <tbody data-index-tbody>
         {
           rows.map((row) => (
-            <tr data-search={row.searchBlob} data-level={row.level}>
-              <td class="kgw-index__cell-title">
-                <a href={row.href}>{row.title}</a>
-              </td>
-              <td class="kgw-index__cell-khmer">
-                {row.khmer ? (
-                  <span class="khmer" lang="km">
-                    {row.khmer}
+            <tr
+              data-search={row.searchBlob}
+              data-level={row.level}
+              data-category={row.categoryId}
+            >
+              <td class="kgw-index__cell-level">
+                {row.level ? (
+                  <span
+                    class="kgw-index__badge kgw-level-badge"
+                    data-level={row.level}
+                  >
+                    {row.level}
                   </span>
                 ) : (
                   <span class="kgw-index__dash">—</span>
                 )}
               </td>
-              <td class="kgw-index__cell-roman">
-                {row.romanization || <span class="kgw-index__dash">—</span>}
+              <td class="kgw-index__cell-title">
+                <a href={row.href}>{row.title}</a>
               </td>
-              <td class="kgw-index__cell-level">
-                {row.level ? (
-                  <span class="kgw-index__badge">{row.level}</span>
+              <td class="kgw-index__cell-desc">
+                {row.description ? (
+                  <p class="kgw-index__desc">{row.description}</p>
                 ) : (
                   <span class="kgw-index__dash">—</span>
                 )}
@@ -182,13 +220,12 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
             </tr>
           ))
         }
+        <tr class="kgw-index__empty-row" hidden data-index-empty>
+          <td colspan="3">No grammar points match that filter.</td>
+        </tr>
       </tbody>
     </table>
   </div>
-
-  <p class="kgw-index__empty" hidden data-index-empty>
-    No grammar points match that filter.
-  </p>
 
   <nav
     class="kgw-index__pagination"
@@ -242,6 +279,9 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
     const levelBtns = Array.from(
       root.querySelectorAll<HTMLButtonElement>('[data-index-level]'),
     );
+    const categorySelect = root.querySelector<HTMLSelectElement>(
+      '[data-index-category]',
+    );
     if (
       !input ||
       !clearBtn ||
@@ -258,10 +298,16 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
       return;
     }
 
-    const rows = Array.from(tbody.querySelectorAll<HTMLTableRowElement>('tr'));
+    const rows = Array.from(
+      tbody.querySelectorAll<HTMLTableRowElement>('tr[data-search]'),
+    );
     const total = rows.length;
-    let activeLevel = '';
-    let pageSize = Number(pageSizeSelect.value) || 25;
+    const activeLevels = new Set<string>();
+    const isMobile = window.matchMedia('(max-width: 49.999rem)').matches;
+    if (isMobile) {
+      pageSizeSelect.value = '5';
+    }
+    let pageSize = Number(pageSizeSelect.value) || (isMobile ? 5 : 10);
     let currentPage = 1;
 
     const scrollToIndexTop = () => {
@@ -270,6 +316,38 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
         const top = window.scrollY + rect.top - 90;
         window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
       }
+    };
+
+    const getPageItems = (
+      current: number,
+      totalPages: number,
+    ): Array<number | 'ellipsis'> => {
+      if (totalPages <= 7) {
+        return Array.from({ length: totalPages }, (_, i) => i + 1);
+      }
+      if (current <= 4) {
+        return [1, 2, 3, 4, 5, 'ellipsis', totalPages];
+      }
+      if (current >= totalPages - 3) {
+        return [
+          1,
+          'ellipsis',
+          totalPages - 4,
+          totalPages - 3,
+          totalPages - 2,
+          totalPages - 1,
+          totalPages,
+        ];
+      }
+      return [
+        1,
+        'ellipsis',
+        current - 1,
+        current,
+        current + 1,
+        'ellipsis',
+        totalPages,
+      ];
     };
 
     const renderPagination = (totalPages: number) => {
@@ -284,17 +362,25 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
       pageSummaryEl.textContent = `Page ${currentPage} of ${totalPages}`;
 
       pagesContainer.innerHTML = '';
-      for (let page = 1; page <= totalPages; page++) {
+      for (const item of getPageItems(currentPage, totalPages)) {
+        if (item === 'ellipsis') {
+          const span = document.createElement('span');
+          span.className = 'kgw-index__page-ellipsis';
+          span.textContent = '…';
+          span.setAttribute('aria-hidden', 'true');
+          pagesContainer.appendChild(span);
+          continue;
+        }
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'kgw-index__page-btn';
-        btn.textContent = String(page);
-        if (page === currentPage) {
+        btn.textContent = String(item);
+        if (item === currentPage) {
           btn.setAttribute('aria-current', 'page');
         }
         btn.addEventListener('click', () => {
-          if (page === currentPage) return;
-          currentPage = page;
+          if (item === currentPage) return;
+          currentPage = item;
           applyFilters(false);
           scrollToIndexTop();
         });
@@ -311,13 +397,16 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
         currentPage = 1;
       }
 
+      const activeCategory = categorySelect?.value ?? '';
       const matchedRows: HTMLTableRowElement[] = [];
       for (const row of rows) {
         const matchesLevel =
-          !activeLevel || (row.dataset.level ?? '') === activeLevel;
+          activeLevels.size === 0 || activeLevels.has(row.dataset.level ?? '');
+        const matchesCategory =
+          !activeCategory || (row.dataset.category ?? '') === activeCategory;
         const matchesQuery =
           !query || (row.dataset.search ?? '').includes(query);
-        if (matchesLevel && matchesQuery) {
+        if (matchesLevel && matchesCategory && matchesQuery) {
           matchedRows.push(row);
         }
         row.hidden = true;
@@ -337,8 +426,10 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
 
       if (matchedCount === 0) {
         countEl.textContent = `Showing 0 of ${total} grammar points`;
+      } else if (totalPages > 1 && matchedCount < total) {
+        countEl.textContent = `Showing ${start + 1}–${end} (${matchedCount} of ${total} grammar points)`;
       } else if (totalPages > 1) {
-        countEl.textContent = `Showing ${start + 1}–${end} of ${matchedCount} grammar points`;
+        countEl.textContent = `Showing ${start + 1}–${end} of ${total} grammar points`;
       } else {
         countEl.textContent = `Showing ${matchedCount} of ${total} grammar points`;
       }
@@ -368,6 +459,10 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
       applyFilters(true);
     });
 
+    categorySelect?.addEventListener('change', () => {
+      applyFilters(true);
+    });
+
     prevBtn.addEventListener('click', () => {
       if (currentPage <= 1) return;
       currentPage--;
@@ -381,18 +476,54 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
       scrollToIndexTop();
     });
 
+    const syncLevelButtons = () => {
+      for (const btn of levelBtns) {
+        const lvl = btn.dataset.indexLevel ?? '';
+        const isPressed =
+          lvl === '' ? activeLevels.size === 0 : activeLevels.has(lvl);
+        btn.setAttribute('aria-pressed', isPressed ? 'true' : 'false');
+      }
+    };
+
     for (const btn of levelBtns) {
       btn.addEventListener('click', () => {
-        activeLevel = btn.dataset.indexLevel ?? '';
-        for (const other of levelBtns) {
-          other.setAttribute(
-            'aria-pressed',
-            other === btn ? 'true' : 'false',
-          );
+        const lvl = btn.dataset.indexLevel ?? '';
+        if (lvl === '') {
+          activeLevels.clear();
+        } else if (activeLevels.has(lvl)) {
+          activeLevels.delete(lvl);
+        } else {
+          activeLevels.add(lvl);
         }
+        syncLevelButtons();
         applyFilters(true);
       });
     }
+
+    tbody.addEventListener('click', (event) => {
+      const target = event.target as HTMLElement | null;
+      if (!target || target.closest('a')) return;
+      if (window.getSelection()?.toString()) return;
+      const row = target.closest('tr');
+      const link = row?.querySelector<HTMLAnchorElement>('.kgw-index__cell-title a');
+      if (!link) return;
+      if (event.metaKey || event.ctrlKey || event.shiftKey) {
+        window.open(link.href, '_blank', 'noopener');
+      } else {
+        window.location.href = link.href;
+      }
+    });
+
+    tbody.addEventListener('auxclick', (event) => {
+      if (event.button !== 1) return;
+      const target = event.target as HTMLElement | null;
+      if (!target || target.closest('a')) return;
+      const row = target.closest('tr');
+      const link = row?.querySelector<HTMLAnchorElement>('.kgw-index__cell-title a');
+      if (link) {
+        window.open(link.href, '_blank', 'noopener');
+      }
+    });
 
     // Apply initial pagination on load.
     applyFilters(true);
@@ -487,31 +618,59 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
     display: none;
   }
 
+  .kgw-index__filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 0.75rem;
+  }
+
   .kgw-index__levels {
     display: flex;
     flex-wrap: wrap;
     gap: 0.45rem;
   }
 
-  .kgw-index__pill {
-    padding: 0.3rem 0.75rem;
+  .kgw-index__cat-select {
+    height: 2rem;
+    padding: 0 0.6rem;
     border: 1px solid var(--sl-color-gray-5);
-    border-radius: 9999px;
-    background-color: transparent;
-    color: var(--sl-color-gray-2);
+    border-radius: 0.45rem;
+    background-color: var(--sl-color-black);
+    color: var(--sl-color-text);
     font-size: 0.82rem;
-    text-transform: capitalize;
+    font-family: var(--sl-font);
     cursor: pointer;
-    transition: border-color 150ms ease, background-color 150ms ease,
-      color 150ms ease;
   }
 
-  .kgw-index__pill:hover {
+  .kgw-index__cat-select:focus {
+    outline: none;
+    border-color: var(--sl-color-text-accent);
+  }
+
+  .kgw-index__pill {
+    padding: 0.3rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 150ms ease, background-color 150ms ease,
+      color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .kgw-index__pill:not([data-level]) {
+    border: 1px solid var(--sl-color-gray-5);
+    background-color: transparent;
+    color: var(--sl-color-gray-2);
+  }
+
+  .kgw-index__pill:not([data-level]):hover {
     border-color: var(--sl-color-text-accent);
     color: var(--sl-color-text);
   }
 
-  .kgw-index__pill[aria-pressed='true'] {
+  .kgw-index__pill:not([data-level])[aria-pressed='true'] {
     border-color: var(--sl-color-text-accent);
     background-color: var(--sl-color-accent-low);
     color: var(--sl-color-text-accent);
@@ -567,10 +726,20 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
 
   .kgw-index__table {
     width: 100%;
+    min-width: 34rem;
+    table-layout: fixed;
     border-collapse: collapse;
     font-size: 0.82rem;
     line-height: 1.35;
     text-align: left;
+  }
+
+  .kgw-index__col-title {
+    width: 38%;
+  }
+
+  .kgw-index__col-level {
+    width: 4.5rem;
   }
 
   .kgw-index__table th {
@@ -586,9 +755,14 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
   }
 
   .kgw-index__table td {
-    padding: 0.4rem 0.65rem;
+    padding: 0.45rem 0.65rem;
     border-bottom: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-6));
     vertical-align: middle;
+    overflow-wrap: break-word;
+  }
+
+  .kgw-index__table tbody tr {
+    cursor: pointer;
   }
 
   .kgw-index__table tbody tr:last-child td {
@@ -605,37 +779,30 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
     text-decoration: none;
   }
 
-  .kgw-index__cell-title a:hover {
+  .kgw-index__table tbody tr:hover .kgw-index__cell-title a,
+  .kgw-index__cell-title a:focus-visible {
     color: var(--sl-color-text-accent);
     text-decoration: underline;
     text-underline-offset: 3px;
   }
 
-  .kgw-index__cell-khmer {
-    max-width: 11rem;
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-
-  .kgw-index__cell-khmer .khmer {
-    font-size: 1em;
-    line-height: 1.5;
-  }
-
-  .kgw-index__cell-roman {
-    max-width: 12rem;
-    font-style: italic;
+  .kgw-index__desc {
+    margin: 0;
+    font-size: 0.78rem;
+    line-height: 1.4;
     color: var(--sl-color-gray-2);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
   .kgw-index__badge {
     display: inline-block;
-    padding: 0.05rem 0.45rem;
+    padding: 0.08rem 0.5rem;
     border-radius: 9999px;
     font-size: 0.7rem;
-    text-transform: capitalize;
-    background-color: var(--sl-color-gray-6);
-    color: var(--sl-color-text);
+    line-height: 1.35;
     white-space: nowrap;
   }
 
@@ -643,13 +810,22 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
     color: var(--sl-color-gray-3);
   }
 
-  .kgw-index__empty {
-    margin: 1rem 0 0;
-    font-size: 0.9rem;
+  .kgw-index__table tbody tr.kgw-index__empty-row {
+    cursor: default;
+  }
+
+  .kgw-index__table tbody tr.kgw-index__empty-row:hover {
+    background-color: transparent;
+  }
+
+  .kgw-index__empty-row td {
+    padding: 1.5rem 0.75rem;
+    text-align: center;
+    font-size: 0.85rem;
     color: var(--sl-color-gray-2);
   }
 
-  .kgw-index__empty[hidden] {
+  .kgw-index__empty-row[hidden] {
     display: none;
   }
 
@@ -667,9 +843,21 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
 
   .kgw-index__pages {
     display: none;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    align-items: center;
     justify-content: center;
     gap: 0.35rem;
+  }
+
+  :global(.kgw-index__page-ellipsis) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.4rem;
+    height: 2rem;
+    color: var(--sl-color-gray-3);
+    font-size: 0.85rem;
+    user-select: none;
   }
 
   .kgw-index__page-summary {
@@ -714,7 +902,7 @@ const availableLevels = ['beginner', 'intermediate', 'advanced'].filter((lvl) =>
     font-weight: 600;
   }
 
-  @media (min-width: 32rem) {
+  @media (min-width: 38rem) {
     .kgw-index__pages {
       display: flex;
     }

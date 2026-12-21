@@ -1,17 +1,15 @@
 ---
 title: "Polite Requests ('Please / May I'): សុំ / សូម (som)"
-description: "How to make requests, orders, and questions polite in Khmer using សុំ (som, everyday spoken) and សូម (soum, formal)—like សុំនិយាយម្ដងទៀត (som niyeay m'dong tiet, 'please say that again')."
+description: "How to make requests and questions polite using សុំ (som) and formal សូម (soum)."
 khmer: "សុំ / សូម"
 romanization: ["som", "soum", "som niyeay m'dong tiet", "som toah", "som juoy"]
-level: beginner
+level: A1
 tags: ["conversation", "politeness", "requests", "basics"]
-related:
-  - conversation-and-particles/polite-yes-jaa-baat
-  - questions/can-you-baan-ot
-  - verbs-and-aspect/number-of-times-dong
-  - verbs-and-aspect/a-moment-m-plet
 sidebar:
   order: 11
+related:
+  - conversation-and-particles/while-at-it-pong
+  - conversation-and-particles/polite-yes-jaa-baat
 ---
 
 ## Meaning & Usage

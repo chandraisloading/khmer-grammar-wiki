@@ -1,17 +1,16 @@
 ---
 title: "'[Time] Later / Next': ក្រោយ (kraoy)"
-description: "How to express '[time amount] later' (like ដប់នាទីក្រោយ dop ni-tii kraoy, '10 minutes later') and 'next [week/month/year]' in Khmer using ក្រោយ (kraoy), the direct mirror of មុន (mun, 'ago')."
+description: "How to say '[time] later' and 'next week, month, or year' using ក្រោយ (kraoy)."
 khmer: "ក្រោយ"
 romanization: ["kraoy", "dop ni-tii kraoy", "pi tngai kraoy", "atet kraoy", "chnam kraoy"]
-level: beginner
+level: A2
 tags: ["verbs", "aspect", "time", "sequence"]
-related:
-  - verbs-and-aspect/ago-the-other-day-mun
-  - verbs-and-aspect/before-in-the-past-pii-mun
-  - conjunctions/before-mun-pel
-  - sentence-basics/object-placement-neuw
 sidebar:
   order: 31
+related:
+  - verbs-and-aspect/ago-the-other-day-mun
+  - conjunctions/later-on-kraoy-maok
+  - conjunctions/next-after-bon-top-maok-vs-bon-top-pii
 ---
 
 ## Meaning & Usage

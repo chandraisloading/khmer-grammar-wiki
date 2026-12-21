@@ -1,16 +1,17 @@
 ---
 title: "Completed Action: ហើយ (haeuy)"
-description: "How to express completed actions or 'already' in Khmer using ហើយ (haeuy)."
+description: "How to mark a completed action or say 'already' at the end of a phrase using ហើយ (haeuy)."
 khmer: "ហើយ"
 romanization: ["haeuy", "haey"]
-level: beginner
+level: A1
 tags: ["verbs", "aspect", "past"]
-related:
-  - verbs-and-aspect/finished-already-ruoch-haeuy
-  - verbs-and-aspect/progressive-kompong
-  - conjunctions/and-then-haeuy
 sidebar:
   order: 2
+related:
+  - verbs-and-aspect/finished-already-ruoch-haeuy
+  - verbs-and-aspect/not-yet-ot-duoan
+  - verbs-and-aspect/progressive-kompong
+  - conjunctions/and-then-haeuy
 ---
 
 ## Meaning & Usage

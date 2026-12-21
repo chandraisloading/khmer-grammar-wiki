@@ -1,17 +1,15 @@
 ---
 title: "Possibility / 'Might / Could' (Forecasting): អាច (aach)"
-description: "How to express possibility, predictions, and forecasting ('might', 'could', 'can get...') in Khmer using អាច (aach) without បាន (baan)."
+description: "How to express possibility, predictions, and forecasting like 'might' or 'could' using អាច (aach)."
 khmer: "អាច"
 romanization: ["aach", "pel yup aach dra-jeak"]
-level: beginner
+level: B1
 tags: ["verbs", "possibility", "predictions", "basics"]
+sidebar:
+  order: 33
 related:
   - verbs-and-aspect/can-do-aach-baan
   - adjectives-and-comparisons/about-probably-bro-hael
-  - verbs-and-aspect/about-to-chet
-  - questions/can-you-baan-ot
-sidebar:
-  order: 33
 ---
 
 ## Meaning & Usage

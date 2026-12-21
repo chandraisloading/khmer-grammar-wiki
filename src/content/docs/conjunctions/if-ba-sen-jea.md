@@ -1,16 +1,16 @@
 ---
 title: "'If': បើ (ba) & បើសិនជា (ba-sen jea)"
-description: "How to express 'if' conditions in Khmer using the full form បើសិនជា (ba-sen jea) and the everyday conversational form បើ (ba), at either the beginning or middle of a sentence."
+description: "How to express 'if' conditions using casual បើ (ba) and formal បើសិនជា (ba-sen jea)."
 khmer: "បើ / បើសិនជា / ប្រសិនជា"
 romanization: ["ba", "baeu", "ba-sen", "ba-sen jea", "baeu-sen jia", "pra-sen jea", "pro-sen jea"]
-level: beginner
+level: A2
 tags: ["conjunctions", "clauses", "conditions"]
-related:
-  - conjunctions/no-matter-gaw
-  - sentence-basics/having-someone-do-aoy
-  - conjunctions/because-pi-proah
 sidebar:
   order: 8
+related:
+  - conjunctions/as-long-as-aoy-ta
+  - conjunctions/even-if-still-gaw-daeoy
+  - conjunctions/in-case-gak-ra-nei
 ---
 
 ## Meaning & Usage

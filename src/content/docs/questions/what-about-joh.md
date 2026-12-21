@@ -1,17 +1,15 @@
 ---
 title: "'What About / How About...?': ចុះ (joh)"
-description: "How to ask 'What about...?', 'How about...?', and 'What if...?' in Khmer using ចុះ (joh)."
+description: "How to ask 'what about...?', 'how about...?', or 'what if...?' using ចុះ (joh)."
 khmer: "ចុះ"
 romanization: ["joh", "choh", "joh bong vinh", "joh ba"]
-level: beginner
+level: A2
 tags: ["questions", "conversation", "topics", "basics"]
+sidebar:
+  order: 16
 related:
   - sentence-basics/about-om-pii
   - questions/how-is-it-mich-dae
-  - conjunctions/if-ba-sen-jea
-  - nouns-and-pronouns/that-in-context-nung
-sidebar:
-  order: 16
 ---
 
 ## Meaning & Usage

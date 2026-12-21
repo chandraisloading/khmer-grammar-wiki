@@ -1,16 +1,16 @@
 ---
 title: "'Each Other / Together / Company': គ្នា (knea)"
-description: "How the versatile Khmer word គ្នា (knea) works in everyday patterns: [Verb] + គ្នា ('together / each other'), ទាំងអស់គ្នា (dtaeng auh knea, 'everyone'), ដូចគ្នា / ខុសគ្នា ('same / different'), and មានគ្នា (mien knea, 'with others / have company')."
+description: "How to use គ្នា (knea) to mean 'each other', 'together', or 'company'."
 khmer: "គ្នា"
 romanization: ["knea", "khnea", "mien knea", "jia-muoy knea", "dtaeng auh knea"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "pronouns", "reciprocity"]
-related:
-  - adjectives-and-comparisons/same-similar-different-knea
-  - adjectives-and-comparisons/like-doech
-  - sentence-basics/word-order
 sidebar:
   order: 3
+related:
+  - adjectives-and-comparisons/same-similar-different-knea
+  - sentence-basics/with-someone-jia-muoy
+  - nouns-and-pronouns/alone-vs-myself-m-neak-aeng-vs-kluen-aeng
 ---
 
 ## Meaning & Usage

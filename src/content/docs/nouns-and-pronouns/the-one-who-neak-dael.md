@@ -1,18 +1,15 @@
 ---
 title: "'The One Who / Place Where / Time When': ដែល (dael)"
-description: "How Khmer builds relative clauses for people (អ្នកដែល neak dael), places (កន្លែងដែល gon-laeng dael), and times (ពេលដែល pel dael), plus the 'this/that is the [X] that...' pattern."
+description: "How to say 'the one who', 'the place where', and 'the time when' using ដែល (dael)."
 khmer: "អ្នកដែល / កន្លែងដែល / ពេលដែល / ម្នាក់នេះ / ម្នាក់នោះ"
 romanization: ["dael", "dae", "neak dael", "neak dae", "m'neak nih", "m'neak nuh", "m'neak neng", "gon-laeng dael", "pel dael"]
-level: intermediate
+level: B1
 tags: ["pronouns", "people", "clauses", "relative-clauses"]
-related:
-  - nouns-and-pronouns/the-thing-that-reung-lobos-ey
-  - questions/who-neak-naa
-  - sentence-basics/introducing-idea-geu
-  - sentence-basics/to-be-geu-jea
-  - nouns-and-pronouns/common-classifiers
 sidebar:
   order: 4
+related:
+  - nouns-and-pronouns/the-thing-that-reung-lobos-ey
+  - sentence-basics/introducing-idea-geu
 ---
 
 ## Meaning & Usage

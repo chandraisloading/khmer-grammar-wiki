@@ -1,17 +1,14 @@
 ---
 title: "'Is / Are' (Direct Equivalence): គឺជា (geu jea) & ជា (jea)"
-description: "How to express direct equivalence (A = B) in Khmer using គឺជា (geu jea) and its everyday short form ជា (jea), and why it is never used before adjectives or locations."
+description: "How to link a subject to a role or identity using គឺជា (geu jea) and ជា (jea)."
 khmer: "គឺជា / ជា"
 romanization: ["geu jea", "jea", "keu jea"]
-level: beginner
+level: A1
 tags: ["sentence-structure", "verbs", "basics"]
-related:
-  - sentence-basics/introducing-idea-geu
-  - sentence-basics/word-order
-  - sentence-basics/object-placement-neuw
-  - questions/question-ot
 sidebar:
   order: 6
+related:
+  - sentence-basics/introducing-idea-geu
 ---
 
 ## Meaning & Usage

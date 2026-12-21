@@ -1,17 +1,15 @@
 ---
 title: "Number of Times ('Once, Twice, Every Time'): ដង (dong) & ម្ដង (m'dong)"
-description: "How to express how many times something happens in Khmer using ដង (dong), including the spoken contraction ម្ដង (m'dong), ម្ដងទៀត (m'dong tiet, 'one more time'), យូរៗម្ដង (yuu yuu m'dong, 'once in a while'), and រាល់ដង (roal-dong, 'every time')."
+description: "How to express how many times something happens using ដង (dong)."
 khmer: "ដង / ម្ដង / ម្ដងទៀត / យូរៗម្ដង / រាល់ដង"
 romanization: ["dong", "muoy dong", "m'dong", "pi dong", "pi bey dong", "roal-dong", "m'dong tiet", "yuu yuu m'dong", "bon-maan dong"]
-level: beginner
+level: A2
 tags: ["verbs", "time", "frequency", "counting"]
-related:
-  - questions/how-many-bon-maan
-  - verbs-and-aspect/whole-time-lohoat-pinh
-  - adjectives-and-comparisons/like-doech
-  - conversation-and-particles/emphasis-mong
 sidebar:
   order: 10
+related:
+  - verbs-and-aspect/first-time-tii-muoy-dom-boung
+  - verbs-and-aspect/whole-time-lohoat-pinh
 ---
 
 ## Meaning & Usage

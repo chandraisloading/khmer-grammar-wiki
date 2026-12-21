@@ -1,15 +1,15 @@
 ---
 title: "Feeling Something for Someone Else ('Happy/Excited for You'): ជំនួស (jom-nuah)"
-description: "How to express feeling an emotion on someone else's behalf ('happy for you', 'excited for you') in Khmer using [Emotion] + ជំនួស (jom-nuah) instead of សម្រាប់ (som-rab)."
+description: "How to say you feel happy or excited for someone else using ជំនួស (jom-nuah)."
 khmer: "ជំនួស"
 romanization: ["jom-nuah", "jom-nuahh", "chom-nuos", "jom-nuos"]
-level: beginner
+level: B2
 tags: ["sentence-structure", "emotions", "prepositions"]
-related:
-  - emotions-and-feelings/emotional-states-with-objects
-  - sentence-basics/word-order
 sidebar:
   order: 3
+related:
+  - emotions-and-feelings/emotional-states-with-objects
+  - sentence-basics/for-som-rap
 ---
 
 ## Meaning & Usage

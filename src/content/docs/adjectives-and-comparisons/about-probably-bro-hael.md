@@ -1,17 +1,16 @@
 ---
 title: "'About / Probably / Maybe': ប្រហែល (bro-hael)"
-description: "How to say 'about / approximately' (before numbers and times) and 'maybe / probably' (before statements) in Khmer using ប្រហែល (bro-hael), spoken as b'hael."
+description: "How to use ប្រហែល (bro-hael) to say 'about' with numbers or 'maybe / probably' with statements."
 khmer: "ប្រហែល"
 romanization: ["bro-hael", "b'hael", "pro-hael", "p'hael"]
-level: beginner
+level: A2
 tags: ["adjectives", "degree", "numbers", "conversation"]
+sidebar:
+  order: 11
 related:
   - sentence-basics/about-om-pii
   - verbs-and-aspect/about-to-chet
-  - adjectives-and-comparisons/at-least-yang-dtik
-  - questions/how-many-bon-maan
-sidebar:
-  order: 11
+  - verbs-and-aspect/possibility-might-aach
 ---
 
 ## Meaning & Usage

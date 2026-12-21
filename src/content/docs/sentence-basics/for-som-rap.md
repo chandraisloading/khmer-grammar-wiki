@@ -1,16 +1,15 @@
 ---
 title: "'For': សម្រាប់ (som-rap)"
-description: "How to use សម្រាប់ (som-rap) for 'for' in Khmer—and the common English 'for' sentences where Khmer uses other words instead."
+description: "How to use សម្រាប់ (som-rap) for 'for' with intended recipients or perspectives."
 khmer: "សម្រាប់"
 romanization: ["som-rap", "som-rab", "sam-rap", "s'rap"]
-level: beginner
+level: A2
 tags: ["sentence-structure", "prepositions", "basics"]
-related:
-  - emotions-and-feelings/feelings-for-someone-jom-nuah
-  - sentence-basics/having-someone-do-aoy
-  - conjunctions/in-order-to-dam-bei
 sidebar:
   order: 8
+related:
+  - emotions-and-feelings/feelings-for-someone-jom-nuah
+  - conjunctions/in-order-to-dam-bei
 ---
 
 ## Meaning & Usage

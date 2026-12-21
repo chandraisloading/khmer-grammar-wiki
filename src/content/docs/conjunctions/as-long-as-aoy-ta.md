@@ -1,17 +1,15 @@
 ---
 title: "'As Long As': ឱ្យតែ (aoy-tae / aoy-ta)"
-description: "How to express 'as long as [condition]' in Khmer using ឱ្យតែ (aoy-tae, spoken aoy-ta) at either the beginning or middle of a sentence."
+description: "How to say 'as long as' or 'provided that' using ឱ្យតែ (aoy-tae)."
 khmer: "ឱ្យតែ"
 romanization: ["aoy-ta", "aoy-tae", "oy-ta", "oy-tae"]
-level: beginner
+level: B1
 tags: ["conjunctions", "clauses", "conditions"]
-related:
-  - conjunctions/if-ba-sen-jea
-  - conjunctions/doesnt-matter-ot-sum-kan-te
-  - conjunctions/no-matter-gaw
-  - conversation-and-particles/encouragement-teuv
 sidebar:
   order: 14
+related:
+  - conjunctions/if-ba-sen-jea
+  - conjunctions/no-matter-gaw
 ---
 
 ## Meaning & Usage

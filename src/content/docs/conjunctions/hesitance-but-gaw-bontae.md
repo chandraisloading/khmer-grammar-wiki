@@ -1,17 +1,16 @@
 ---
 title: "Hesitance & Softening 'But...': ក៏ ... ដែរ ប៉ុន្តែ (gaw ... dae, bontae)"
-description: "How to express hesitance, reluctance, or a polite 'I want to / I do..., but...' in Khmer using [Subject] + ក៏ (gaw) + [A] + ដែរ (dae), ប៉ុន្តែ (bontae) + [B]."
+description: "How to soften a reluctant 'but...' using ក៏ ... ដែរ ប៉ុន្តែ (gaw ... dae, bontae)."
 khmer: "ក៏ ... ដែរ ប៉ុន្តែ"
 romanization: ["gaw bontae", "gaw dae bontae", "bontae", "gaw"]
-level: beginner
+level: B2
 tags: ["conjunctions", "clauses", "conversation", "contrast"]
-related:
-  - conjunctions/but-bontae
-  - conjunctions/no-matter-gaw
-  - conjunctions/even-if-still-gaw-daeoy
-  - sentence-basics/with-someone-jia-muoy
 sidebar:
   order: 10
+related:
+  - conjunctions/but-bontae
+  - conjunctions/although-men-bontae
+  - conjunctions/even-if-still-gaw-daeoy
 ---
 
 ## Meaning & Usage

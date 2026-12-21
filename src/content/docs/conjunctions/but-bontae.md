@@ -1,17 +1,15 @@
 ---
 title: "'But': ប៉ុន្តែ (bontae)"
-description: "How to connect contrasting ideas or clauses ('but / however') in Khmer using ប៉ុន្តែ (bontae)."
+description: "How to connect contrasting ideas with ប៉ុន្តែ (bontae)."
 khmer: "ប៉ុន្តែ"
 romanization: ["bontae", "pon-tae", "bon-tae"]
-level: beginner
+level: A1
 tags: ["conjunctions", "clauses", "contrast", "basics"]
-related:
-  - conjunctions/hesitance-but-gaw-bontae
-  - conjunctions/and-then-haeuy
-  - conjunctions/because-pi-proah
-  - conjunctions/even-if-still-gaw-daeoy
 sidebar:
   order: 11
+related:
+  - conjunctions/hesitance-but-gaw-bontae
+  - conjunctions/although-men-bontae
 ---
 
 ## Meaning & Usage

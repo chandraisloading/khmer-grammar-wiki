@@ -1,18 +1,15 @@
 ---
 title: "Common Emotion Words (Reference)"
-description: "Reference list of everyday Khmer emotion words—happy, sad, surprised, startled, bored, worried, upset, angry, stressed, frustrated, and annoyed—with Khmer script, romanization, and usage nuances."
+description: "Reference list of everyday Khmer emotion words with script, romanization, and usage notes."
 khmer: "សប្បាយចិត្ត / ពិបាកចិត្ត / ភ្ញាក់ផ្អើល / អផ្សុក / បារម្ភ / អន់ចិត្ត / ខឹង / ស្ត្រេស / តឹងចិត្ត / ធុញ / មួម៉ៅ"
 romanization: ["sabbay-jet", "pi-baak-jet", "bp'all", "p'nheak bp'all", "p'nheak", "op-sok", "ba'rom", "on-jet", "keng", "streh", "dtung-jet", "toinh", "mo maeu"]
-level: beginner
+level: A1
 tags: ["emotions", "feelings", "vocabulary", "reference"]
-related:
-  - emotions-and-feelings/emotional-states-with-objects
-  - emotions-and-feelings/feelings-about-situation-reung
-  - emotions-and-feelings/feelings-for-someone-jom-nuah
-  - emotions-and-feelings/feelings-that-happening-baan
-  - emotions-and-feelings/how-you-felt-mien-arom
 sidebar:
   order: 8
+related:
+  - emotions-and-feelings/emotional-states-with-objects
+  - emotions-and-feelings/how-you-felt-mien-arom
 ---
 
 ## Meaning & Usage

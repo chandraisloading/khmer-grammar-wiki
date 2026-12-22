@@ -8,7 +8,7 @@ tags: ["verbs", "aspect", "past", "conversation"]
 sidebar:
   order: 6
 related:
-  - actions-and-tenses/about-to-chet
+  - actions-and-tenses/about-to-jet
 ---
 
 ## Meaning & Usage
@@ -34,13 +34,13 @@ Said on its own as an exclamation—**`ប៊ិះ!` (*bih!*)**—it means **"T
 | :--- | :--- | :--- |
 | ប៊ិះ! | *bih!* | That was close! |
 | ប៊ិះឃើញគេបាញ់គ្នា! | *bih keung ke banh knea!* | Almost saw them shoot each other! |
-| ខ្ញុំប៊ិះភ្លេច។ | *khnom bih plech.* | I almost forgot. |
-| ខ្ញុំប៊ិះដួល។ | *khnom bih duol.* | I almost fell. |
-| ខ្ញុំប៊ិះទៅយឺត។ | *khnom bih dteuw yert.* | I was almost late. |
+| ខ្ញុំប៊ិះភ្លេច។ | *knhom bih plech.* | I almost forgot. |
+| ខ្ញុំប៊ិះដួល។ | *knhom bih duol.* | I almost fell. |
+| ខ្ញុំប៊ិះទៅយឺត។ | *knhom bih dteuv yeut.* | I was almost late. |
 
 ## Notes & Common Mistakes
 
-- **`ប៊ិះ` (*bih*) vs. [`ជិត` (*chet*)](/khmer-grammar-wiki/actions-and-tenses/about-to-chet/):** Both can translate to English *"almost"* or *"close"*, but they are not interchangeable:
+- **`ប៊ិះ` (*bih*) vs. [`ជិត` (*jet*)](/khmer-grammar-wiki/actions-and-tenses/about-to-jet/):** Both can translate to English *"almost"* or *"close"*, but they are not interchangeable:
   - Use **`ប៊ិះ` (*bih*)** for a **close call / narrow miss** (*"I almost fell"*, *"I almost forgot"*, *"That was close!"*).
-  - Use **`ជិត` (*chet*)** for **about to happen / approaching completion** (*"I'm almost there"* → `ខ្ញុំជិតដល់ហើយ` *khnom chet dal haeuy*) or **physical distance** (*"close to home"* → `ជិតផ្ទះ` *chet pteas*).
-- **Optional `តែ` (*tae*) or `នឹង` (*nung*) for extra emphasis:** You may also hear **`ប៊ិះតែ` (*bih tae*)** or **`ប៊ិះនឹង` (*bih nung*)** before a verb to emphasize how close the call was (*"came this close to..."*), though plain **`ប៊ិះ` (*bih*)** is the quickest everyday form.
+  - Use **`ជិត` (*jet*)** for **about to happen / approaching completion** (*"I'm almost there"* → `ខ្ញុំជិតដល់ហើយ` *knhom jet dol haeuy*) or **physical distance** (*"close to home"* → `ជិតផ្ទះ` *jet pteah*).
+- **Optional `តែ` (*dtae*) or `នឹង` (*neung*) for extra emphasis:** You may also hear **`ប៊ិះតែ` (*bih dtae*)** or **`ប៊ិះនឹង` (*bih neung*)** before a verb to emphasize how close the call was (*"came this close to..."*), though plain **`ប៊ិះ` (*bih*)** is the quickest everyday form.

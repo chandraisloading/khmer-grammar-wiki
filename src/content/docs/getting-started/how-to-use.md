@@ -2,7 +2,7 @@
 title: How to Use This Wiki
 description: "How grammar pages are organized, including romanization, spoken pronunciation, and CEFR levels."
 pagefind: false
-tableOfContents: false
+tableOfContents: true
 sidebar:
   order: 1
 ---
@@ -36,7 +36,7 @@ Levels in this wiki top out at **B2** because academic, literary, and formal/roy
 ## Scope & Limitations
 
 - **Standard Khmer (Battambang):** This guide is based on standard Khmer—specifically as spoken in Battambang province—and currently does not cover regional accents or dialects.
-- **Approximate, non-technical romanization:** Romanizations across this wiki are written informally to approximate how words sound to English readers—not using IPA or a strict academic transliteration system. Because many Khmer vowels and consonants do not map cleanly onto English spelling, treat the romanization as a rough guide rather than an exact phonetic transcription.
+- **Approximate, non-technical romanization:** Romanizations across this wiki are written to approximate how spoken Khmer sounds to English readers—not using IPA or a strict academic transliteration system. See the [Romanization Guide](/khmer-grammar-wiki/getting-started/romanization-guide/) for plain-English sound comparisons and examples.
 - **Grammar only, not vocabulary:** This wiki focuses specifically on **sentence structure, particles, and grammar patterns**. It is not intended to be a vocabulary list or dictionary.
 - **Pair with a tutor and real-world exposure:** To build vocabulary, sharpen your pronunciation, and develop natural fluency, use this guide alongside a Khmer tutor, conversations with native speakers, and regular listening exposure.
 

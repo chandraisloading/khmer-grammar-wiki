@@ -8,7 +8,7 @@ tags: ["particles", "adjectives", "emphasis", "degree"]
 sidebar:
   order: 1
 related:
-  - comparisons-and-degree/too-much-pek
+  - comparisons-and-degree/too-much-bpek
   - tone-emphasis-and-reactions/emphasis-mong
   - tone-emphasis-and-reactions/frustration-meh
 ---
@@ -40,16 +40,16 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
 | ថ្ងៃនេះក្តៅណាស់។ | *tngai nih kdav nah.* | Today is very hot. |
-| ម្ហូបនេះឆ្ងាញ់ណាស់! | *mahob nih chnanh nah!* | This food is very delicious! |
-| អាទិត្យនេះខ្ញុំរវល់ធ្វើការណាស់។ | *atet nih khnom l'vuul tweh gaa nah.* | This week I'm very busy with work. |
+| ម្ហូបនេះឆ្ងាញ់ណាស់! | *ma-hop nih chnganh nah!* | This food is very delicious! |
+| អាទិត្យនេះខ្ញុំរវល់ធ្វើការណាស់។ | *atet nih knhom l'vuul tveu kaa nah.* | This week I'm very busy with work. |
 
 ### 2. "Really / Truly" (`មែនទែន` *men ten*)
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ទីនេះស្អាតមែនទែន! | *tii nih s'aat men ten!* | This place is really beautiful! |
-| ខ្ញុំហត់មែនទែន។ | *khnom hot men ten.* | I'm really tired. |
-| អ្នកធ្វើការជាមួយខ្ញុំចិត្តល្អមែនទែន។ | *neak tweh gaa jia-muoy khnom la-or men ten.* | My coworkers are really great. |
+| ទីនេះស្អាតមែនទែន! | *dtii nih s'aat men ten!* | This place is really beautiful! |
+| ខ្ញុំហត់មែនទែន។ | *knhom hot men ten.* | I'm really tired. |
+| អ្នកធ្វើការជាមួយខ្ញុំចិត្តល្អមែនទែន។ | *neak tveu kaa jea-muoy knhom la-or men ten.* | My coworkers are really great. |
 
 ## Notes & Common Mistakes
 
@@ -58,7 +58,7 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
   - **`ណាស់` (*nah*)** = standard **"very"** (neutral, everyday)
   - **`មែនទែន` (*men ten*)** = heartfelt **"really / truly"**
   - [`ហ្មង` (*mong*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/emphasis-mong/) = casual, punchy **"so / seriously!"**
-  - [`ពេក` (*pek*)](/khmer-grammar-wiki/comparisons-and-degree/too-much-pek/) = excessive **"too / too much"**
+  - [`ពេក` (*bpek*)](/khmer-grammar-wiki/comparisons-and-degree/too-much-bpek/) = excessive **"too / too much"**
 - **Standalone `មែនទែន` (*men ten*):** Used on its own, `មែនទែន?` (*men ten?*) means *"Really? / For real?"* and `មែនទែន!` (*men ten!*) means *"For real! / Seriously!"*.
 
 :::note[Literal Meaning: "Real" vs. "Fake" — មែនទែន (men ten)]
@@ -67,5 +67,5 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
 | real | `មែនទែន` | *men ten* |
-| fake *(not real)* | `មិនមែនមែនទែនទេ` | *min men men ten te* |
+| fake *(not real)* | `មិនមែនមែនទែនទេ` | *min min min ten dte* |
 :::

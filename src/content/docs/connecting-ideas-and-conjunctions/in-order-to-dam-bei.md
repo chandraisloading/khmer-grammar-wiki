@@ -40,10 +40,10 @@ You can express purpose in two main ways:
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *khnom rien piesaa khmae dam-bei niyiey jia-muoy kruo-saa.* | I'm learning Khmer in order to speak with my family. |
-| គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy dam-bei dinh pteah.* | He/she is saving money to buy a house. |
-| ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *khnom twer nih dam-bei sok-piep l'aw.* | I'm doing this in order to have good health. |
-| ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh piesaa khmae, trov hat niyiey roal tngai.* | In order to know Khmer, you have to practice speaking every day. |
+| ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *knhom rean pea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | I'm learning Khmer in order to speak with my family. |
+| គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy dam-bei dtinh pteah.* | He/she is saving money to buy a house. |
+| ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *knhom tveu nih dam-bei sok-piep la-or.* | I'm doing this in order to have good health. |
+| ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh pea-saa khmae, trov hat ni-yeay roal tngai.* | In order to know Khmer, you have to practice speaking every day. |
 
 ### 2. So That (`ឱ្យ` *aoy*)
 
@@ -51,12 +51,12 @@ In everyday speech, just **`ឱ្យ` (*aoy*)** is used for *"so that"* (adding
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| សូមនិយាយយឺតៗ ឱ្យខ្ញុំយល់។ | *som niyiey yert-yert aoy khnom yol.* | Please speak slowly so that I can understand. |
-| ខ្ញុំសរសេរទុក ឱ្យគាត់ងាយស្រួលអាន។ | *khnom saw-seh tok aoy kuot ngeay-sruol aan.* | I wrote it down so that it's easy for him/her to read. |
+| សូមនិយាយយឺតៗ ឱ្យខ្ញុំយល់។ | *som ni-yeay yeut-yeut aoy knhom yol.* | Please speak slowly so that I can understand. |
+| ខ្ញុំសរសេរទុក ឱ្យគាត់ងាយស្រួលអាន។ | *knhom saw-seh tok aoy kuot ngeay-sruol aan.* | I wrote it down so that it's easy for him/her to read. |
 | បើកបង្អួច ឱ្យខ្យល់ចូល។ | *baek bong-uoch aoy kyal jol.* | Open the window so that air comes in. |
 
 ## Notes & Common Mistakes
 
-- **Often dropped after `ទៅ` (*teuw*, "go") and `មក` (*maok*, "come"):** In everyday speech, you usually don't need `ដើម្បី` (*dam-bei*) after motion verbs—just put the verbs back-to-back (e.g., `ខ្ញុំទៅផ្សារទិញបន្លែ` *khnom teuw psaa dinh bon-lae*, *"I'm going to the market to buy vegetables"*). Including `ដើម្បី` (*dam-bei*) is still grammatical, just more formal or deliberate.
-- **Shortening `ដើម្បីឱ្យ` (*dam-bei aoy*) to just `ឱ្យ` (*aoy*):** In casual conversation, native speakers frequently drop `ដើម្បី` (*dam-bei*) and use [`ឱ្យ` (*aoy*)](/khmer-grammar-wiki/suggestions-advice-and-requests/having-someone-do-aoy/) by itself (e.g., `និយាយយឺតៗឱ្យខ្ញុំយល់` *niyiey yert-yert aoy khnom yol*, *"Speak slowly so I can understand"*).
-- **Purpose (`ដើម្បី` *dam-bei*) vs. Reason (`ដោយសារ` *daoy-saa*):** `ដើម្បី` (*dam-bei*) points **forward** to a goal (*"in order to..."*), whereas [`ដោយសារ` (*daoy-saa*) / `ពីព្រោះ` (*pi proah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pi-proah/) points **backward** to a cause (*"because..."*).
+- **Often dropped after `ទៅ` (*dteuv*, "go") and `មក` (*maok*, "come"):** In everyday speech, you usually don't need `ដើម្បី` (*dam-bei*) after motion verbs—just put the verbs back-to-back (e.g., `ខ្ញុំទៅផ្សារទិញបន្លែ` *knhom dteuv psaa dtinh bon-lae*, *"I'm going to the market to buy vegetables"*). Including `ដើម្បី` (*dam-bei*) is still grammatical, just more formal or deliberate.
+- **Shortening `ដើម្បីឱ្យ` (*dam-bei aoy*) to just `ឱ្យ` (*aoy*):** In casual conversation, native speakers frequently drop `ដើម្បី` (*dam-bei*) and use [`ឱ្យ` (*aoy*)](/khmer-grammar-wiki/suggestions-advice-and-requests/having-someone-do-aoy/) by itself (e.g., `និយាយយឺតៗឱ្យខ្ញុំយល់` *ni-yeay yeut-yeut aoy knhom yol*, *"Speak slowly so I can understand"*).
+- **Purpose (`ដើម្បី` *dam-bei*) vs. Reason (`ដោយសារ` *daoy-saa*):** `ដើម្បី` (*dam-bei*) points **forward** to a goal (*"in order to..."*), whereas [`ដោយសារ` (*daoy-saa*) / `ពីព្រោះ` (*bpii broah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-bpii-broah/) points **backward** to a cause (*"because..."*).

@@ -8,8 +8,8 @@ tags: ["sentence-structure", "adjectives", "comparison"]
 sidebar:
   order: 4
 related:
-  - comparisons-and-degree/even-more-kan-tae
-  - comparisons-and-degree/more-and-more-teuw
+  - comparisons-and-degree/even-more-kan-dtae
+  - comparisons-and-degree/more-and-more-dteuv
   - comparisons-and-degree/like-doech
 ---
 
@@ -44,23 +44,23 @@ Khmer adjectives never change form (no *-er* or *-est* endings). Instead, `ជ�
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ថ្ងៃនេះក្តៅជាងម្សិលមិញ។ | *tngai nih kdav jeang m'sel-menh.* | Today is hotter than yesterday. |
-| គាត់ខ្ពស់ជាងខ្ញុំ។ | *kuot kpous jeang khnyom.* | He/she is taller than me. |
+| ថ្ងៃនេះក្តៅជាងម្សិលមិញ។ | *tngai nih kdav jeang mi-sil-minh.* | Today is hotter than yesterday. |
+| គាត់ខ្ពស់ជាងខ្ញុំ។ | *kuot kpous jeang knhom.* | He/she is taller than me. |
 
 ### 2. "More than before" (`ជាងមុន` *jeang mun*)
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ឥឡូវគាត់និយាយភាសាខ្មែរច្បាស់ជាងមុន។ | *ey-lov kuot niyeay phiesaa khmae chbah jeang mun.* | Now he/she speaks Khmer more clearly than before. |
+| ឥឡូវគាត់និយាយភាសាខ្មែរច្បាស់ជាងមុន។ | *ey-leuv kuot ni-yeay pea-saa khmae chbah jeang mun.* | Now he/she speaks Khmer more clearly than before. |
 | ទីក្រុងនេះស្អាតជាងមុន។ | *tii-krong nih s'aat jeang mun.* | This city is prettier than before. |
-| ខ្ញុំគ្រាន់បើជាងមុន។ | *khnyom gruoan-baeu jeang mun.* | I'm better (from a sickness) than before. |
+| ខ្ញុំគ្រាន់បើជាងមុន។ | *knhom gruoan-baeu jeang mun.* | I'm better (from a sickness) than before. |
 
 ### 3. "The most" / Superlative (`ជាងគេ` *jeang ke*)
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ខ្ញុំចូលចិត្តពណ៌ផ្កាឈូកជាងគេ។ | *khnyom jol-jet por pkaa-chook jeang ke.* | My favorite color is pink. *(lit. "I like pink the most.")* |
-| ភ្នំពេញធំជាងគេនៅស្រុកខ្មែរ។ | *phnom penh thom jeang ke nov srok khmae.* | Phnom Penh is the biggest [city] in Cambodia. |
+| ខ្ញុំចូលចិត្តពណ៌ផ្កាឈូកជាងគេ។ | *knhom jol-jet por pkaa-chook jeang ke.* | My favorite color is pink. *(lit. "I like pink the most.")* |
+| ភ្នំពេញធំជាងគេនៅស្រុកខ្មែរ។ | *phnom penh thom jeang ke neuv srok khmae.* | Phnom Penh is the biggest [city] in Cambodia. |
 
 ## Notes & Common Mistakes
 

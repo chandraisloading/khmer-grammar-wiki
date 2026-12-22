@@ -1,0 +1,76 @@
+---
+title: "Asking 'When?' & 'What Day/Year?': ពេលណា (bpel naa) / កាលណា (kal naa)"
+description: "How to ask 'when?' for general or future time using ពេលណា (bpel naa) and កាលណា (kal naa)."
+khmer: "ពេលណា / កាលណា / ថ្ងៃណា / ឆ្នាំណា"
+romanization: ["bpel naa", "pel naa", "kal naa", "tngai naa", "ngai naa", "khae naa", "chnam naa", "naa"]
+level: A1
+tags: ["questions", "time", "basics"]
+sidebar:
+  order: 7
+related:
+  - asking-questions/when-ang-kal-bpel-naa
+  - time-and-duration/when-in-the-past-neuv
+---
+
+## Meaning & Usage
+
+For **basic "When?" questions** (general or future time—not specifically marked as past tense with `ពី` *bpii*), Khmer uses **`កាលណា?` (*kal naa?*)** or **`ពេលណា?` (*bpel naa?*)**, combining a word for *"time"* (`កាល` *kal* / `ពេល` *bpel*) with **`ណា` (*naa*, "which")**.
+
+In daily conversation, **`កាលណា` (*kal naa*)** is more common than **`ពេលណា` (*bpel naa*)**, though both are completely fine—neither is more formal than the other.
+
+This same **`[Time Unit] + ណា?` (*naa?*)** pattern also lets you ask about specific units of time:
+
+| Khmer | Romanization | English |
+| :--- | :--- | :--- |
+| `ពេលណា?` / `កាលណា?` | *bpel naa?* / *kal naa?* | When? |
+| `ថ្ងៃណា?` | *tngai naa?* | What day? / Which day? |
+| `ខែណា?` | *khae naa?* | What month? / Which month? |
+| `ឆ្នាំណា?` | *chnam naa?* | What year? / Which year? |
+
+> Looking to ask **"When *did*...?"** specifically about a past event? Use [`ពីអង្កាល់` (*bpii ang-kal*) / `ពីពេលណា` (*bpii bpel naa*)](/khmer-grammar-wiki/asking-questions/when-ang-kal-bpel-naa/).
+
+## Spoken Pronunciation (Native Speed)
+
+- **Careful / Textbook:** `ពេលណា` (*bpel naa*), `កាលណា` (*kal naa*), `ថ្ងៃណា` (*tngai naa*), `ខែណា` (*khae naa*), `ឆ្នាំណា` (*chnam naa*)
+- **Daily Conversation (Native Speed):**
+  - `ពេលណា` (*bpel naa*) and `កាលណា` (*kal naa*) are spoken smoothly as two quick syllables.
+  - `ថ្ងៃណា` (*tngai naa*) often drops the initial *t-* sound in fast speech, sounding like **`ngai naa`**.
+
+## Structure
+
+> **Basic "When?" (start or end of question):**
+> `ពេលណា (*bpel naa*) / កាលណា (*kal naa*) + [Subject] + [Verb]... ?`
+> *or*
+> `[Subject] + [Verb] + ពេលណា? (*bpel naa?*) / កាលណា? (*kal naa?*)`
+>
+> **Specific time unit ("What day / month / year?"):**
+> `[Subject] + [Verb] + [Time Unit: ថ្ងៃ / ខែ / ឆ្នាំ] + ណា? (*naa?*)`
+
+## Examples
+
+### 1. Basic "When?" (`ពេលណា` *bpel naa* / `កាលណា` *kal naa*)
+
+| Khmer | Romanization | English |
+| :--- | :--- | :--- |
+| បងទៅពេលណា? / ពេលណាបងទៅ? | *bong dteuv bpel naa? / bpel naa bong dteuv?* | When are you going? |
+| ពេលណាបងមកដល់? | *bpel naa bong maok dol?* | When will you arrive? |
+| កាលណាបងទំនេរ? | *kal naa bong tom-nae?* | When are you free? |
+| កាលណាគេចាប់ផ្ដើម? | *kal naa ke jap-pdaem?* | When do they start? |
+
+### 2. Asking "What Day / Month / Year?" (`[Time Unit] + ណា` *naa*)
+
+| Khmer | Romanization | English |
+| :--- | :--- | :--- |
+| បងទៅថ្ងៃណា? | *bong dteuv tngai naa?* | What day are you going? |
+| ថ្ងៃណាបងទំនេរ? | *tngai naa bong tom-nae?* | What day are you free? |
+| ថ្ងៃកំណើតបងខែណា? | *tngai kom-naeut bong khae naa?* | What month is your birthday? |
+| បងកើតឆ្នាំណា? | *bong kaeut chnam naa?* | What year were you born? |
+| បងរៀនចប់ឆ្នាំណា? | *bong rean jop chnam naa?* | What year do you graduate? |
+
+## Notes & Common Mistakes
+
+- **`កាលណា` (*kal naa*) vs. `ពេលណា` (*bpel naa*):** `កាលណា` (*kal naa*) is more common in everyday conversation than `ពេលណា` (*bpel naa*), but both work equally well and neither is considered more formal.
+- **Past tense *"When did...?"* → add `ពី` (*bpii*):** When asking specifically about when something **already happened**, add `ពី` (*bpii*) at the end of the sentence: **[`ពីអង្កាល់` (*bpii ang-kal*) / `ពីពេលណា` (*bpii bpel naa*)](/khmer-grammar-wiki/asking-questions/when-ang-kal-bpel-naa/)**.
+- **Asking *"What time (o'clock)?"* uses `ប៉ុន្មាន` (*bpon-maan*), not `ណា` (*naa*):** While days, months, and years use `ណា` (*naa*), clock time uses [`ម៉ោងប៉ុន្មាន?` (*maong bpon-maan?*, lit. "how many o'clock?")](/khmer-grammar-wiki/asking-questions/how-many-bpon-maan/)—for example, `បងទៅម៉ោងប៉ុន្មាន?` (*bong dteuv maong bpon-maan?*, *"What time are you going?"*).
+- **Flexible placement:** Basic `ពេលណា` (*bpel naa*), `កាលណា` (*kal naa*), and `ថ្ងៃណា` (*tngai naa*) can appear at either the **beginning** or the **end** of the question (`ពេលណាបងទៅ?` *bpel naa bong dteuv?* or `បងទៅពេលណា?` *bong dteuv bpel naa?*).
+- **`កាលណា` (*kal naa*) outside of questions:** In statements (not questions), `កាលណា` (*kal naa*) can also act as a conjunction meaning *"when / whenever."*

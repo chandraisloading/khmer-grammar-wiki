@@ -8,7 +8,7 @@ tags: ["conjunctions", "sequence"]
 sidebar:
   order: 4
 related:
-  - sequencing-events/preferred-sequence-haeuy-cham
+  - sequencing-events/preferred-sequence-haeuy-jam
   - sequencing-events/first-sin-vs-mun
   - connecting-ideas-and-conjunctions/and-then-haeuy
 ---
@@ -25,7 +25,7 @@ Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy ba
 ## Spoken Pronunciation (Native Speed)
 
 - **Careful / Textbook:** `សិន ហើយបាន` (*sin haeuy baan*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as *sin haey baan* or *sen heuy baan*, with `សិន` (*sin*) closing clause A and `ហើយបាន` (*haey baan*) leading directly into clause B.
+- **Daily Conversation (Native Speed):** Spoken smoothly as *sin haey baan* or *sen heuy baan*, with `សិន` (*sin*) closing clause A and `ហើយបាន` (*haeuy baan*) leading directly into clause B.
 
 ## Structure
 
@@ -35,12 +35,12 @@ Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy ba
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *tveu kaa-ngie pteas sin haeuy baan meul tuu-r'toas.* | Finish your homework first, and only then watch TV. |
-| ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *khnyom nyam baay sin haeuy baan pheuk t'nam.* | I eat first, and only then take my medicine. |
-| គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *koat rien job sin haeuy baan rok kaa-ngie tveu.* | He/she finished studying first, and only then looked for a job. |
+| ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *tveu kaa-ngea pteah sin haeuy baan meul tuu-r'toas.* | Finish your homework first, and only then watch TV. |
+| ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan peuk t'nam.* | I eat first, and only then take my medicine. |
+| គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea tveu.* | He/she finished studying first, and only then looked for a job. |
 
 ## Notes & Common Mistakes
 
 - **Don't drop `សិន` (*sin*):** `សិន` (*sin*) is an important part of the pattern—it explicitly anchors Action A as the thing that must be done **first**.
 - **`សិន ហើយបាន` (*sin haeuy baan*) vs. plain `ហើយ` (*haeuy*):** Plain `ហើយ` (*haeuy*) simply links two events in order (*"and then"*). Using `សិន ហើយបាន` (*sin haeuy baan*) makes the order **strict**—Action A must be completed before Action B can happen.
-- **`សិន ហើយបាន` (*sin haeuy baan*) vs. `សិន ហើយចាំ` (*sin haeuy cham*):** `ហើយបាន` (*haeuy baan*) expresses a strict prerequisite, while `ហើយចាំ` (*haeuy cham*) carries the speaker's opinion that it's **better** to do B after A.
+- **`សិន ហើយបាន` (*sin haeuy baan*) vs. `សិន ហើយចាំ` (*sin haeuy jam*):** `ហើយបាន` (*haeuy baan*) expresses a strict prerequisite, while `ហើយចាំ` (*haeuy jam*) carries the speaker's opinion that it's **better** to do B after A.

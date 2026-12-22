@@ -34,14 +34,14 @@ Unlike English, Khmer keeps **`អី` (*ey*)** in the **same spot where the ans
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
 | នេះអីគេ? | *nih ey ke?* | What is this? |
-| អ្នកញ៉ាំអី? | *neak nyam ey?* | What are you eating? |
-| អ្នកកំពុងធ្វើអី? | *neak kompong tweh ey?* | What are you doing? |
-| អ្នកចង់ទិញអី? | *neak jong tinh ey?* | What do you want to buy? |
+| អ្នកញ៉ាំអី? | *neak nham ey?* | What are you eating? |
+| អ្នកកំពុងធ្វើអី? | *neak kom-bpong tveu ey?* | What are you doing? |
+| អ្នកចង់ទិញអី? | *neak jong dtinh ey?* | What do you want to buy? |
 | អ្នកឈ្មោះអី? | *neak chmuoh ey?* | What is your name? |
 
 ## Notes & Common Mistakes
 
-- **Keep `អី` (*ey*) at the end:** Don't move `អី` (*ey*) to the front like English *"What"*. Say `អ្នកញ៉ាំអី?` (*neak nyam ey?*, lit. "You eat what?").
+- **Keep `អី` (*ey*) at the end:** Don't move `អី` (*ey*) to the front like English *"What"*. Say `អ្នកញ៉ាំអី?` (*neak nham ey?*, lit. "You eat what?").
 - **Formal `អ្វី` (*a-vey*) vs. spoken `អី` (*ey*):** `អ្វី` (*a-vey*) appears in news, books, and formal speeches, while `អី` (*ey*) (or `អីគេ` *ey ke*) is standard in everyday conversation.
 
 :::note[Next: Asking 'What' for Opinions, Speech, or Elaboration]

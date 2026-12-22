@@ -41,14 +41,14 @@ related:
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| គាត់និយាយដូចខ្មែរ។ | *kuot ni-yeay doech khmer.* | He/she speaks like a Cambodian. |
-| ពីរនេះដូចគ្នា។ | *pii nih doech knea.* | These two are the same / alike. |
+| គាត់និយាយដូចខ្មែរ។ | *kuot ni-yeay doech khmae.* | He/she speaks like a Cambodian. |
+| ពីរនេះដូចគ្នា។ | *bpii nih doech knea.* | These two are the same / alike. |
 | ខ្ញុំគិតដូចគ្នា។ | *knhom kit doech knea.* | I agree. (literally: I think the same.) |
-| ធ្វើដូចអញ្ចេះ។ | *tweh doech n'jeh.* | Do it like this. |
-| ថ្ងៃនេះខ្ញុំផឹកកាហ្វេដូចរាល់ដង។ | *tngai nih knhom peuk kaafe doech roal-dong.* | Today I'm drinking coffee like usual. |
+| ធ្វើដូចអញ្ចេះ។ | *tveu doech n'jeh.* | Do it like this. |
+| ថ្ងៃនេះខ្ញុំផឹកកាហ្វេដូចរាល់ដង។ | *tngai nih knhom peuk kaa-fe doech roal-dong.* | Today I'm drinking coffee like usual. |
 
 ## Notes & Common Mistakes
 
 - **Saying *"Same here / Me too"*:** On its own, `ដូចគ្នា!` (*doech knea!*) is a super natural way to say *"Same!"* or *"Same here!"* in conversation.
-- **Showing how to do something:** `ធ្វើដូចអញ្ចេះ` (*tweh doech n'jeh*, "do it like this") is the natural answer to [`ធ្វើម៉េច?` (*tweh mich?*)](/khmer-grammar-wiki/asking-questions/how-to-do-mich/) when demonstrating something.
-- **Optional `ជា` (*jie*) for *"seems like"*:** Pairing `ដូច` (*doech*) with `ជា` (*jie*) as `ដូចជា` (*doech jie*) softens a statement to mean *"it seems like / looks like..."* (e.g., `ដូចជាភ្លៀង` *doech jie pleang*, "it looks like it's going to rain").
+- **Showing how to do something:** `ធ្វើដូចអញ្ចេះ` (*tveu doech n'jeh*, "do it like this") is the natural answer to [`ធ្វើម៉េច?` (*tveu mich?*)](/khmer-grammar-wiki/asking-questions/how-to-do-mich/) when demonstrating something.
+- **Optional `ជា` (*jea*) for *"seems like"*:** Pairing `ដូច` (*doech*) with `ជា` (*jea*) as `ដូចជា` (*doech jea*) softens a statement to mean *"it seems like / looks like..."* (e.g., `ដូចជាភ្លៀង` *doech jea pleang*, "it looks like it's going to rain").

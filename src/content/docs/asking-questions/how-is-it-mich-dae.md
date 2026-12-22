@@ -10,7 +10,7 @@ sidebar:
 related:
   - asking-questions/how-to-do-mich
   - asking-questions/what-using-mich
-  - emotions-and-feelings/how-you-felt-mien-arom
+  - emotions-and-feelings/how-you-felt-mean-aa-rom
 ---
 
 ## Meaning & Usage
@@ -30,12 +30,12 @@ related:
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ការងារថ្មីម៉េចដែរ? | *gaa-ngia thmey mich dae?* | How is your new job? |
-| ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *teuw leng srok khmer mich dae?* | How was your trip to Cambodia? |
-| ម្ហូបនេះម៉េចដែរ? | *mhoub nih mich dae?* | How is this food? |
+| ការងារថ្មីម៉េចដែរ? | *kaa-ngea thmey mich dae?* | How is your new job? |
+| ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *dteuv leng srok khmae mich dae?* | How was your trip to Cambodia? |
+| ម្ហូបនេះម៉េចដែរ? | *ma-hop nih mich dae?* | How is this food? |
 
 :::tip[Casual Phrase: ម៉េចហើយ? (mich haeuy?) — "How's it going?"]
-With **close friends, peers, or family**, you'll very commonly hear **`ម៉េចហើយ?` (*mich haeuy?* / *mich haey?*)** on its own as a casual *"How's it going?"* or *"How are things?"*.
+With **close friends, peers, or family**, you'll very commonly hear **`ម៉េចហើយ?` (*mich haeuy?* / *mich haeuy?*)** on its own as a casual *"How's it going?"* or *"How are things?"*.
 
 Keep `ម៉េចហើយ?` (*mich haeuy?*) for close relationships—with elders or strangers, a more polite greeting like `សុខសប្បាយអត់?` (*sok-sabbay ot?*) is better.
 :::

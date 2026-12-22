@@ -13,7 +13,7 @@ Like English, Khmer uses **Subject–Verb–Object (SVO)** word order for standa
 
 ## Spoken Pronunciation (Native Speed)
 
-In everyday conversation, subjects (especially `ខ្ញុំ` *khnyom*, "I" or `អ្នក` *neak*, "you") are frequently dropped once the context is clear.
+In everyday conversation, subjects (especially `ខ្ញុំ` *knhom*, "I" or `អ្នក` *neak*, "you") are frequently dropped once the context is clear.
 
 ## Structure
 
@@ -25,10 +25,10 @@ In everyday conversation, subjects (especially `ខ្ញុំ` *khnyom*, "I" o
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំបាយ។ | *khnyom nyam baay.* | I eat rice. |
-| គាត់ផឹកកាហ្វេត្រជាក់។ | *koat pheuk kaafe trojeak.* | He/she drinks iced coffee (lit. coffee cold). |
+| ខ្ញុំញ៉ាំបាយ។ | *knhom nham baay.* | I eat rice. |
+| គាត់ផឹកកាហ្វេត្រជាក់។ | *kuot peuk kaa-fe tro-jeak.* | He/she drinks iced coffee (lit. coffee cold). |
 
 ## Notes & Common Mistakes
 
-- Khmer verbs do **not** conjugate for person, number, or tense. Time and aspect are shown through context or aspect markers like `កំពុង` (*kompong*) and `ហើយ` (*haeuy*).
-- Adjectives follow nouns: `ផ្ទះធំ` (*pteas thom*) literally means "house big" ("a big house").
+- Khmer verbs do **not** conjugate for person, number, or tense. Time and aspect are shown through context or aspect markers like `កំពុង` (*kom-bpong*) and `ហើយ` (*haeuy*).
+- Adjectives follow nouns: `ផ្ទះធំ` (*pteah thom*) literally means "house big" ("a big house").

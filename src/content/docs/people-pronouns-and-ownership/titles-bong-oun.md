@@ -36,7 +36,7 @@ Family titles are used both for your own relatives and respectfully for older pe
 
 | Khmer | Romanization | Meaning | Notes |
 | :--- | :--- | :--- | :--- |
-| `ប៉ា` | *paa* | Dad | Everyday spoken word for father. |
+| `ប៉ា` | *bpaa* | Dad | Everyday spoken word for father. |
 | `ម៉ាក់` | *mak* | Mom | Everyday spoken word for mother. |
 | `អ៊ំ` | *om* | Aunt or uncle **older** than your parents | Gender-neutral. |
 | `ពូ` | *pu* | Uncle **younger** than your parents | Also commonly used for middle-aged men (e.g., drivers, vendors). |
@@ -47,7 +47,7 @@ Family titles are used both for your own relatives and respectfully for older pe
 
 ## Khmer-Chinese (*Khmer Gat Chen*) Family Titles
 
-These grandparent titles come from **Teochew Chinese** and are used specifically in **Khmer-Chinese (`ខ្មែរកាត់ចិន` *khmer gat chen*)** families:
+These grandparent titles come from **Teochew Chinese** and are used specifically in **Khmer-Chinese (`ខ្មែរកាត់ចិន` *khmae gat chen*)** families:
 
 | Khmer | Romanization | Meaning | Origin & Usage |
 | :--- | :--- | :--- | :--- |
@@ -58,11 +58,11 @@ These grandparent titles come from **Teochew Chinese** and are used specifically
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| បងញ៉ាំបាយហើយឬនៅ? | *bong ngam baay haeuy reu neuw?* | Have you eaten yet? *(to someone older)* |
-| អូនទៅណា? | *oun dteuw naa?* | Where are you going? *(to someone younger)* |
-| ពូ អានេះប៉ុន្មាន? | *pu, aa nih bon-maan?* | Uncle, how much is this? *(to an older man/vendor)* |
-| អ៊ី សុំកាហ្វេមួយកែវ។ | *ee, som kafae muoy kaew.* | Ma'am / Auntie, could I get a cup of coffee? *(politely to a female server)* |
-| មីងសុខសប្បាយអត់? | *ming sok sabay ot?* | Auntie, how are you doing? |
+| បងញ៉ាំបាយហើយឬនៅ? | *bong nham baay haeuy reu neuv?* | Have you eaten yet? *(to someone older)* |
+| អូនទៅណា? | *oun dteuv naa?* | Where are you going? *(to someone younger)* |
+| ពូ អានេះប៉ុន្មាន? | *pu, aa nih bpon-maan?* | Uncle, how much is this? *(to an older man/vendor)* |
+| អ៊ី សុំកាហ្វេមួយកែវ។ | *ee, som kaa-fe muoy kaew.* | Ma'am / Auntie, could I get a cup of coffee? *(politely to a female server)* |
+| មីងសុខសប្បាយអត់? | *ming sok sab-baay ot?* | Auntie, how are you doing? |
 
 ## Notes & Common Mistakes
 

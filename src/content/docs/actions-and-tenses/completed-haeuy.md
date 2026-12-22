@@ -9,8 +9,8 @@ sidebar:
   order: 2
 related:
   - actions-and-tenses/finished-already-ruoch-haeuy
-  - actions-and-tenses/not-yet-ot-duoan
-  - actions-and-tenses/progressive-kompong
+  - actions-and-tenses/not-yet-ot-dtuoan
+  - actions-and-tenses/progressive-kom-bpong
   - connecting-ideas-and-conjunctions/and-then-haeuy
 ---
 
@@ -31,9 +31,9 @@ related:
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំបាយហើយ។ | *khnyom nyam baay haeuy.* | I have already eaten rice. |
-| គាត់ទៅផ្ទះហើយ។ | *koat touv pteas haeuy.* | He/she already went home. |
+| ខ្ញុំញ៉ាំបាយហើយ។ | *knhom nham baay haeuy.* | I have already eaten rice. |
+| គាត់ទៅផ្ទះហើយ។ | *kuot dteuv pteah haeuy.* | He/she already went home. |
 
 ## Notes & Common Mistakes
 
-- To emphasize that an action is **completely finished already**, pair `ហើយ` (*haeuy*) with `រួច` (*rouech*)—see [Finished Already: រួចហើយ (rouech haeuy)](/khmer-grammar-wiki/actions-and-tenses/finished-already-ruoch-haeuy/).
+- To emphasize that an action is **completely finished already**, pair `ហើយ` (*haeuy*) with `រួច` (*ruoch*)—see [Finished Already: រួចហើយ (ruoch haeuy)](/khmer-grammar-wiki/actions-and-tenses/finished-already-ruoch-haeuy/).

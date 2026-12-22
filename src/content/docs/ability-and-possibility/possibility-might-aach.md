@@ -21,7 +21,7 @@ While everyday *"can [do]"* (ability, availability, permission) usually drops `�
 ## Spoken Pronunciation (Native Speed)
 
 - **Careful / Textbook:** `អាច` (*aach*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`aach`** (with a soft final *-ch*) right before the state or verb (`ពេលយប់អាចត្រជាក់` *pel yup aach dra-jeak*).
+- **Daily Conversation (Native Speed):** Spoken smoothly as **`aach`** (with a soft final *-ch*) right before the state or verb (`ពេលយប់អាចត្រជាក់` *bpel yup aach tro-jeak*).
 
 ## Structure
 
@@ -31,15 +31,15 @@ While everyday *"can [do]"* (ability, availability, permission) usually drops `�
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ពេលយប់អាចត្រជាក់។ | *pel yup aach dra-jeak.* | It can get cold at night. *(possibility / prediction)* |
-| ស្អែកអាចភ្លៀង។ | *s'aek aach pliang.* | It might rain tomorrow. |
+| ពេលយប់អាចត្រជាក់។ | *bpel yup aach tro-jeak.* | It can get cold at night. *(possibility / prediction)* |
+| ស្អែកអាចភ្លៀង។ | *s'aek aach pleang.* | It might rain tomorrow. |
 | ផ្លូវនេះអាចស្ទះ។ | *pleuv nih aach steh.* | This road might be congested / have traffic. |
-| គាត់អាចមកយឺត។ | *kuot aach maok yert.* | He/she might arrive late. |
+| គាត់អាចមកយឺត។ | *kuot aach maok yeut.* | He/she might arrive late. |
 
 ## Notes & Common Mistakes
 
-- **No `បាន` (*baan*) at the end:** Unlike ability or permission ([`(អាច) ... បាន` (*(aach) ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/)), possibility/forecasting sentences use **`អាច` (*aach*) alone**—don't add `បាន` (*baan*) at the end of `ពេលយប់អាចត្រជាក់` (*pel yup aach dra-jeak*).
+- **No `បាន` (*baan*) at the end:** Unlike ability or permission ([`(អាច) ... បាន` (*(aach) ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/)), possibility/forecasting sentences use **`អាច` (*aach*) alone**—don't add `បាន` (*baan*) at the end of `ពេលយប់អាចត្រជាក់` (*bpel yup aach tro-jeak*).
 - **Pairing with `ប្រហែល` (*bro-hael*, "probably / maybe"):** For guessing or estimating (*"probably / around"*), see ['About / Probably / Maybe': ប្រហែល (bro-hael)](/khmer-grammar-wiki/ability-and-possibility/about-probably-bro-hael/).
 - **Comparing with [`(អាច) ... បាន` (*(aach) ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/):**
-  - **Ability / permission ("can do"):** drop `អាច`, keep `បាន` (`ស្អែកខ្ញុំទៅបាន` *s'aek khnom dteuw baan*, *"I can go tomorrow"*).
-  - **Possibility / forecasting ("might / can get"):** keep `អាច`, no `បាន` (`ស្អែកអាចភ្លៀង` *s'aek aach pliang*, *"It might rain tomorrow"*).
+  - **Ability / permission ("can do"):** drop `អាច`, keep `បាន` (`ស្អែកខ្ញុំទៅបាន` *s'aek knhom dteuv baan*, *"I can go tomorrow"*).
+  - **Possibility / forecasting ("might / can get"):** keep `អាច`, no `បាន` (`ស្អែកអាចភ្លៀង` *s'aek aach pleang*, *"It might rain tomorrow"*).

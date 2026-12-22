@@ -11,7 +11,7 @@ related:
   - explaining-and-framing-ideas/thats-why-an-jung-baan
   - tone-emphasis-and-reactions/conversational-an-jung
   - explaining-and-framing-ideas/like-this-like-that-an-jeh-an-jung
-  - connecting-ideas-and-conjunctions/because-pi-proah
+  - connecting-ideas-and-conjunctions/because-bpii-broah
 ---
 
 ## Meaning & Usage
@@ -33,10 +33,10 @@ It is one of the most commonly used connectors in spoken Khmer.
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *pleang haeuy, n'jung khnom neuw pteah.* | It's raining, so I'm staying home. |
-| គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot tom-ne te, jung yeung teuw s'aek vinh.* | He/she isn't free, so let's go tomorrow instead. |
-| ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, n'jung yeung teuw haang pseng.* | This shop is closed, so let's go to another one. |
-| ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *khnom hot nah, jung khnom teuw geng mun haeuy.* | I'm really tired, so I'm going to sleep first. |
+| ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *pleang haeuy, n'jung knhom neuv pteah.* | It's raining, so I'm staying home. |
+| គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot tom-ne dte, jung yeung dteuv s'aek vinh.* | He/she isn't free, so let's go tomorrow instead. |
+| ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, n'jung yeung dteuv haang pseng.* | This shop is closed, so let's go to another one. |
+| ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, jung knhom dteuv keng mun haeuy.* | I'm really tired, so I'm going to sleep first. |
 
 ## Notes & Common Mistakes
 

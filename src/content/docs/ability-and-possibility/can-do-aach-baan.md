@@ -25,7 +25,7 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 ## Spoken Pronunciation (Native Speed)
 
 - **Full / More Formal:** `យប់នេះខ្ញុំអាចធ្វើម្ហូបបាន។` (*yup nih khnom aach twer mahob baan.* — *"I can cook tonight."*)
-- **Daily Conversation (Native Speed):** `យប់នេះខ្ញុំធ្វើម្ហូបបាន។` (*yup nih khnom twer mahob baan.*) — dropping `អាច` (*aach*) and leaving just `បាន` (*baan*) at the end.
+- **Daily Conversation (Native Speed):** `យប់នេះខ្ញុំធ្វើម្ហូបបាន។` (*yup nih knhom tveu ma-hop baan.*) — dropping `អាច` (*aach*) and leaving just `បាន` (*baan*) at the end.
 
 ## Structure
 
@@ -37,10 +37,10 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih khnom twer mahob baan.* | I can cook tonight. |
-| ស្អែកខ្ញុំទៅបាន។ | *s'aek khnom dteuw baan.* | I can go tomorrow. *(availability)* |
-| គាត់និយាយភាសាខ្មែរបាន។ | *kuot niyiey piesaa khmae baan.* | He/she can speak Khmer. *(ability)* |
-| បងអង្គុយទីនេះបាន។ | *bong ong-guoy tii nih baan.* | You can sit here. *(permission)* |
+| យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih knhom tveu ma-hop baan.* | I can cook tonight. |
+| ស្អែកខ្ញុំទៅបាន។ | *s'aek knhom dteuv baan.* | I can go tomorrow. *(availability)* |
+| គាត់និយាយភាសាខ្មែរបាន។ | *kuot ni-yeay pea-saa khmae baan.* | He/she can speak Khmer. *(ability)* |
+| បងអង្គុយទីនេះបាន។ | *bong ong-guoy dtii nih baan.* | You can sit here. *(permission)* |
 
 ## Notes & Common Mistakes
 

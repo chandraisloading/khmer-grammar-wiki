@@ -8,7 +8,7 @@ tags: ["conversation", "particles", "politeness", "basics"]
 sidebar:
   order: 4
 related:
-  - tone-emphasis-and-reactions/agreement-neung-haeuy
+  - tone-emphasis-and-reactions/agreement-nung-haeuy
   - suggestions-advice-and-requests/polite-please-som
   - people-pronouns-and-ownership/titles-bong-oun
 ---
@@ -39,10 +39,10 @@ In addition to answering *"yes"* on their own, both words are frequently tacked 
 
 | Khmer | Romanization | English | Speaker |
 | :--- | :--- | :--- | :--- |
-| ចាស អរគុណច្រើន។ | *jaa, aw-kun jraeun.* | Yes, thank you very much. | Woman |
-| បាទ អរគុណច្រើន។ | *baat, aw-kun jraeun.* | Yes, thank you very much. | Man |
+| ចាស អរគុណច្រើន។ | *jaa, aw-kun jreun.* | Yes, thank you very much. | Woman |
+| បាទ អរគុណច្រើន។ | *baat, aw-kun jreun.* | Yes, thank you very much. | Man |
 
 ## Notes & Common Mistakes
 
 - **Based on the *speaker*, not the listener:** A woman always says **`ចាស` (*jaa*)** whether speaking to a man or a woman, and a man always says **`បាទ` (*baat*)** whether speaking to a man or a woman.
-- **Agreeing with someone's statement:** To say *"That's right / Exactly"* in conversation, you can also use [`ហ្នឹងហើយ` (*neung haeuy*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/agreement-neung-haeuy/) (which is gender-neutral)—or combine them: `ចាស ហ្នឹងហើយ` (*jaa, neung haeuy*) / `បាទ ហ្នឹងហើយ` (*baat, neung haeuy*).
+- **Agreeing with someone's statement:** To say *"That's right / Exactly"* in conversation, you can also use [`ហ្នឹងហើយ` (*nung haeuy*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/agreement-nung-haeuy/) (which is gender-neutral)—or combine them: `ចាស ហ្នឹងហើយ` (*jaa, nung haeuy*) / `បាទ ហ្នឹងហើយ` (*baat, nung haeuy*).

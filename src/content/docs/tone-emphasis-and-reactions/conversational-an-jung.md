@@ -38,8 +38,8 @@ Beyond its role as the conjunction [*"so / therefore"*](/khmer-grammar-wiki/conn
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| **A:** ខែមុនខ្ញុំឈឺមួយខែពេញ!<br/>**B:** អញ្ចឹង! | **A:** *kae mun khnom cheu m'kae pinh!*<br/>**B:** *n'jung!* | **A:** I was sick all of last month!<br/>**B:** Is that so? / Really?! |
-| ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើអីអញ្ចឹង។ | *khnom jol-jet nyam plae cheu ey an-jung.* | I like eating fruit and stuff like that. |
+| **A:** ខែមុនខ្ញុំឈឺមួយខែពេញ!<br/>**B:** អញ្ចឹង! | **A:** *khae mun knhom cheu m'khae bpinh!*<br/>**B:** *n'jung!* | **A:** I was sick all of last month!<br/>**B:** Is that so? / Really?! |
+| ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើអីអញ្ចឹង។ | *knhom jol-jet nham plae cheu ey an-jung.* | I like eating fruit and stuff like that. |
 
 ## Notes & Common Mistakes
 

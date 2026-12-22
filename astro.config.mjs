@@ -57,6 +57,7 @@ export default defineConfig({
           items: [
             { label: 'Welcome!', link: '/' },
             { label: 'How to Use This Wiki', slug: 'getting-started/how-to-use' },
+            { label: 'Romanization Guide', slug: 'getting-started/romanization-guide' },
             { label: 'Grammar Index', slug: 'getting-started/grammar-index' },
           ],
         },

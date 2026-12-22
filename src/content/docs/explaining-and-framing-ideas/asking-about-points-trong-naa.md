@@ -37,26 +37,26 @@ In English, we often ask *"What do you like about X?"* or *"What's hard about X?
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
 | ចូលចិត្តស្រុកខ្មែរត្រង់ណា? | *jol-jet srok khmae trong naa?* | What do you like about Cambodia? *(lit. "You like Cambodia on which points?")* |
-| ចូលចិត្តស្រុកខ្មែរត្រង់ម្ហូបឆ្ងាញ់។ | *jol-jet srok khmae trong mhoub chngany.* | I like Cambodia because the food is delicious. |
-| អត់ចូលចិត្តកន្លែងនេះត្រង់ណា? | *ot jol-jet konlaeng nih trong naa?* | What do you dislike about this place? |
-| អត់ចូលចិត្តត្រង់វាអ៊ូអរពេក។ | *ot jol-jet trong vie oo-or pek.* | I dislike that it's too noisy. |
+| ចូលចិត្តស្រុកខ្មែរត្រង់ម្ហូបឆ្ងាញ់។ | *jol-jet srok khmae trong ma-hop chnganh.* | I like Cambodia because the food is delicious. |
+| អត់ចូលចិត្តកន្លែងនេះត្រង់ណា? | *ot jol-jet kon-laeng nih trong naa?* | What do you dislike about this place? |
+| អត់ចូលចិត្តត្រង់វាអ៊ូអរពេក។ | *ot jol-jet trong vea oo-or bpek.* | I dislike that it's too noisy. |
 
 ### 2. Reasons for finding something difficult
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| រៀនភាសាខ្មែរពិបាកត្រង់ណា? | *rien phiesaa khmae pibaak trong naa?* | What do you find difficult about learning Khmer? |
-| ពិបាកត្រង់អានអក្សរ។ | *pibaak trong aan aksaa.* | The difficult part is reading the script. |
+| រៀនភាសាខ្មែរពិបាកត្រង់ណា? | *rean pea-saa khmae bpi-baak trong naa?* | What do you find difficult about learning Khmer? |
+| ពិបាកត្រង់អានអក្សរ។ | *bpi-baak trong aan aksaa.* | The difficult part is reading the script. |
 
 ### 3. Reasons for wanting to do something
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| អ្នកចង់ធ្វើការនៅទីនេះត្រង់ណា? | *neak jong tveu kaa nov tii nih trong naa?* | What makes you want to work here? |
-| ចង់ធ្វើការនៅទីនេះត្រង់ជិតផ្ទះ។ | *jong tveu kaa nov tii nih trong jet pteas.* | I want to work here because it's close to home. |
+| អ្នកចង់ធ្វើការនៅទីនេះត្រង់ណា? | *neak jong tveu kaa neuv dtii nih trong naa?* | What makes you want to work here? |
+| ចង់ធ្វើការនៅទីនេះត្រង់ជិតផ្ទះ។ | *jong tveu kaa neuv dtii nih trong jet pteah.* | I want to work here because it's close to home. |
 
 ## Notes & Common Mistakes
 
 - **Think "which point", not "what":** `ត្រង់` (*trong*) literally means *"straight / at a specific spot"*, and `ណា` (*naa*) means *"which / where"*. That's why `ត្រង់ណា` (*trong naa*) pinpoints the exact aspect or reason you're asking about.
-- **Short natural answers:** In conversation, you don't need to repeat the whole question in your reply—you can even answer with just `ត្រង់` (*trong*) + `[Reason]` (e.g., `ត្រង់ម្ហូបឆ្ងាញ់` — *trong mhoub chngany*, "the delicious food").
+- **Short natural answers:** In conversation, you don't need to repeat the whole question in your reply—you can even answer with just `ត្រង់` (*trong*) + `[Reason]` (e.g., `ត្រង់ម្ហូបឆ្ងាញ់` — *trong ma-hop chnganh*, "the delicious food").
 - **`ត្រង់` (*trong*) vs. `ដោយសារ` (*daoy-saa*):** `ដោយសារ` (*daoy-saa*) gives a general cause (*"because"*), while `ត្រង់` (*trong*) highlights the **specific point or feature** of something that you like, dislike, or find hard.

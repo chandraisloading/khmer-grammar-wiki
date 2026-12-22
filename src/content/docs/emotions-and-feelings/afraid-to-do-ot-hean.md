@@ -8,7 +8,7 @@ tags: ["verbs", "emotions", "negation"]
 sidebar:
   order: 3
 related:
-  - emotions-and-feelings/afraid-that-klach-taa
+  - emotions-and-feelings/afraid-that-khlaach-taa
   - emotions-and-feelings/emotional-states-with-objects
 ---
 
@@ -28,7 +28,7 @@ related:
 
 ## Structure
 
-> **Afraid to do something:** `[Subject] + អត់ហ៊ាន (*ot-hean*) + [Verb] (+ ទេ te)`
+> **Afraid to do something:** `[Subject] + អត់ហ៊ាន (*ot-hean*) + [Verb] (+ ទេ dte)`
 >
 > **Not afraid / Dare to do something:** `[Subject] + ហ៊ាន (*hean*) + [Verb]`
 
@@ -38,21 +38,21 @@ related:
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ខ្ញុំអត់ហ៊ាននៅផ្ទះម្នាក់ឯង។ | *Khnom ot-hean neuw pteah m'neak aeng.* | I'm afraid to stay alone at home. |
-| ខ្ញុំអត់ហ៊ានបើកឡានលឿនពេលយប់។ | *Khnom ot-hean baek laan leun pel yup.* | I'm afraid to drive fast at night. |
-| ខ្ញុំអត់ហ៊ានសាកម្ហូបថ្មី។ | *Khnom ot-hean saak mahob thmey.* | I'm afraid to try new food. |
-| ខ្ញុំអត់ហ៊ានធ្វើម្ហូបនៅជិតម៉ា។ | *Khnom ot-hean tweh mahob neuw jet maa.* | I'm afraid to cook next to my mom. |
-| ខ្ញុំអត់ហ៊ាននិយាយ "អត់ទេ" ជាមួយគេ។ | *Khnom ot-hean ni-yeay "ot-teh" jia-muoy ke.* | I'm afraid to say no to people. |
-| ខ្ញុំអត់ហ៊ាននិយាយនៅមុខមនុស្សច្រើន។ | *Khnom ot-hean ni-yeay neuw mouk m-nuh jraeun.* | I'm afraid of talking in front of a lot of people. |
+| ខ្ញុំអត់ហ៊ាននៅផ្ទះម្នាក់ឯង។ | *Knhom ot-hean neuv pteah m'neak aeng.* | I'm afraid to stay alone at home. |
+| ខ្ញុំអត់ហ៊ានបើកឡានលឿនពេលយប់។ | *Knhom ot-hean baek laan leun bpel yup.* | I'm afraid to drive fast at night. |
+| ខ្ញុំអត់ហ៊ានសាកម្ហូបថ្មី។ | *Knhom ot-hean saak ma-hop thmey.* | I'm afraid to try new food. |
+| ខ្ញុំអត់ហ៊ានធ្វើម្ហូបនៅជិតម៉ា។ | *Knhom ot-hean tveu ma-hop neuv jet maa.* | I'm afraid to cook next to my mom. |
+| ខ្ញុំអត់ហ៊ាននិយាយ "អត់ទេ" ជាមួយគេ។ | *Knhom ot-hean ni-yeay "ot-teh" jea-muoy ke.* | I'm afraid to say no to people. |
+| ខ្ញុំអត់ហ៊ាននិយាយនៅមុខមនុស្សច្រើន។ | *Knhom ot-hean ni-yeay neuv mouk m'nuh jreun.* | I'm afraid of talking in front of a lot of people. |
 
 ### 2. Not afraid / Dare to (`ហ៊ាន` *hean*)
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ខ្ញុំហ៊ានសាកម្ហូបថ្មី។ | *Khnom hean saak mahob thmey.* | I'm not afraid to try new food. |
-| អ្នកហ៊ាននៅផ្ទះម្នាក់ឯងអត់? | *Neak hean neuw pteah m'neak aeng ot?* | Are you not afraid to stay home alone? |
+| ខ្ញុំហ៊ានសាកម្ហូបថ្មី។ | *Knhom hean saak ma-hop thmey.* | I'm not afraid to try new food. |
+| អ្នកហ៊ាននៅផ្ទះម្នាក់ឯងអត់? | *Neak hean neuv pteah m'neak aeng ot?* | Are you not afraid to stay home alone? |
 
 ## Notes & Common Mistakes
 
-- **`អត់ហ៊ាន` (*ot-hean*) vs. `ខ្លាច` (*klach*):** Use **`អត់ហ៊ាន` (*ot-hean*)** before a **verb** (*"afraid to drive"*, *"afraid to try"*). Use [`ខ្លាច` (*klach*)](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/) before a **noun/thing** (*"scared of the dark"*, `ខ្លាចងងឹត` *klach le nget*).
+- **`អត់ហ៊ាន` (*ot-hean*) vs. `ខ្លាច` (*khlaach*):** Use **`អត់ហ៊ាន` (*ot-hean*)** before a **verb** (*"afraid to drive"*, *"afraid to try"*). Use [`ខ្លាច` (*khlaach*)](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/) before a **noun/thing** (*"scared of the dark"*, `ខ្លាចងងឹត` *khlaach le nget*).
 - **Using `ហ៊ាន` (*hean*) alone:** Because `ហ៊ាន` (*hean*) already means *"dare / be brave enough"*, you don't need a double negative (*"not afraid"*)—just drop `អត់` (*ot*) and use **`ហ៊ាន` (*hean*)** directly before the verb.

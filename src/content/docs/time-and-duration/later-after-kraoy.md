@@ -6,7 +6,7 @@ romanization: ["kraoy", "dop ni-tii kraoy", "pi tngai kraoy", "atet kraoy", "chn
 level: A2
 tags: ["verbs", "aspect", "time", "sequence"]
 sidebar:
-  order: 5
+  order: 6
 related:
   - time-and-duration/ago-the-other-day-mun
   - sequencing-events/later-on-kraoy-maok

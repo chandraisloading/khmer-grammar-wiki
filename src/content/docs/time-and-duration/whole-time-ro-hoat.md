@@ -6,7 +6,7 @@ romanization: ["ro-hoat", "lo'hoat", "lo-hoat"]
 level: A2
 tags: ["verbs", "aspect", "time", "frequency"]
 sidebar:
-  order: 7
+  order: 8
 related:
   - time-and-duration/whole-time-period-bpinh
   - time-and-duration/number-of-times-dong

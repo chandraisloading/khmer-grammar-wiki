@@ -6,7 +6,7 @@ romanization: ["bpii mun", "pii mun", "pi mun", "kal pii mun", "pii mon"]
 level: A2
 tags: ["verbs", "aspect", "past", "time"]
 sidebar:
-  order: 3
+  order: 4
 related:
   - time-and-duration/ago-the-other-day-mun
   - sequencing-events/before-mun-bpel

@@ -6,7 +6,7 @@ romanization: ["leun", "loeun", "yert", "yeut"]
 level: A2
 tags: ["sentence-structure", "time", "adjectives"]
 sidebar:
-  order: 2
+  order: 3
 ---
 
 ## Meaning & Usage

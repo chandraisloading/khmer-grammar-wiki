@@ -6,7 +6,7 @@ romanization: ["tngai mun", "bon-maan tngai mun", "kal pii ... mun", "kal bpii .
 level: A2
 tags: ["verbs", "aspect", "past", "time"]
 sidebar:
-  order: 4
+  order: 5
 related:
   - actions-and-tenses/just-completed-dteup
   - time-and-duration/later-after-kraoy

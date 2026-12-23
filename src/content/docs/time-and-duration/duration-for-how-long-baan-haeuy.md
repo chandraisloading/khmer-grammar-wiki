@@ -6,7 +6,7 @@ romanization: ["baan ... haeuy", "baan ... haey", "baan"]
 level: B1
 tags: ["verbs", "aspect", "time", "duration"]
 sidebar:
-  order: 10
+  order: 11
 related:
   - time-and-duration/since-dtang-bpii
   - time-and-duration/whole-time-period-bpinh

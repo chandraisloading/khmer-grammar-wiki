@@ -6,7 +6,7 @@ romanization: ["muoy plet", "m'plet", "m'pleat", "muoy pleat", "cham m'plet", "p
 level: A1
 tags: ["verbs", "time", "duration", "conversation", "basics"]
 sidebar:
-  order: 1
+  order: 2
 related:
   - counting-and-amounts/a-little-bon-dtik-vs-dtik-dtik
 ---

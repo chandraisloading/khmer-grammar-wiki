@@ -8,6 +8,7 @@ tags: ["verbs", "aspect", "present"]
 sidebar:
   order: 1
 related:
+  - time-and-duration/now-ey-leuv
   - actions-and-tenses/completed-haeuy
   - actions-and-tenses/still-neuv-dta
 ---

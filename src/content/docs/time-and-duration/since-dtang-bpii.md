@@ -6,7 +6,7 @@ romanization: ["dtang bpii", "dtang pii", "tang pii", "dtang pii ... maok"]
 level: B1
 tags: ["verbs", "aspect", "past", "time"]
 sidebar:
-  order: 9
+  order: 10
 related:
   - time-and-duration/duration-for-how-long-baan-haeuy
   - time-and-duration/when-in-the-past-neuv

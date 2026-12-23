@@ -6,7 +6,7 @@ romanization: ["dong", "muoy dong", "m'dong", "pi dong", "pi bey dong", "roal-do
 level: A2
 tags: ["verbs", "time", "frequency", "counting"]
 sidebar:
-  order: 6
+  order: 7
 related:
   - sequencing-events/first-time-dtii-muoy-dom-boung
   - time-and-duration/whole-time-ro-hoat

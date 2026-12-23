@@ -6,7 +6,7 @@ romanization: ["bpinh", "pinh", "penh", "m'ngai pinh", "m'yup pinh", "m'atet pin
 level: B1
 tags: ["verbs", "aspect", "time", "duration"]
 sidebar:
-  order: 8
+  order: 9
 related:
   - time-and-duration/whole-time-ro-hoat
   - time-and-duration/duration-for-how-long-baan-haeuy

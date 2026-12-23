@@ -2,7 +2,7 @@
 title: "'Since' (Time): តាំងពី (dtang bpii)"
 description: "How to say 'since' with a starting time or past life stage using តាំងពី (dtang bpii)."
 khmer: "តាំងពី"
-romanization: ["dtang pii", "dtang bpii", "tang pii", "dtang pii ... maok"]
+romanization: ["dtang bpii", "dtang pii", "tang pii", "dtang pii ... maok"]
 level: B1
 tags: ["verbs", "aspect", "past", "time"]
 sidebar:
@@ -20,11 +20,6 @@ related:
 - **Specific times, dates, or years** (`តាំងពីឆ្នាំ២០១០` *dtang bpii chnam bpii poun dop*, *"since 2010"*; `តាំងពីព្រឹក` *dtang bpii breuk*, *"since this morning"*).
 - **Past stages or events** (`តាំងពីខ្ញុំនៅក្មេង` *dtang bpii knhom neuv kmeng*, *"since I was a kid"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `តាំងពី` (*tang bpii* / *dtang bpii*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`dtang bpii`** (or **`dtang bpii`**). When starting a sentence with `តាំងពី` (*dtang bpii*), speakers often close the time phrase with **`មក` (*maok*, literally "coming [up to now]")** (`តាំងពីព្រឹកមក` *dtang bpii breuk maok*).
-
 ## Structure
 
 > **At the beginning ("Since [time / event], ..."):** `តាំងពី (*dtang bpii*) + [Time / Past Event] (+ មក *maok*), [Clause]`
@@ -33,13 +28,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| តាំងពីខ្ញុំនៅក្មេង ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើ។ | *dtang bpii knhom neuv kmeng, knhom jol-jet nham plae cheu.* | Since I was a kid, I've liked eating fruit. |
-| ខ្ញុំរស់នៅទីនេះតាំងពីឆ្នាំ២០១០។ | *knhom roah neuv dtii nih dtang bpii chnam bpii poun dop.* | I've lived here since 2010. |
-| គាត់ធ្វើការនៅទីនេះតាំងពីឆ្នាំមុន។ | *kuot tveu-kaa neuv dtii nih dtang bpii chnam mun.* | He/she has worked here since last year. |
-| តាំងពីព្រឹកមក ខ្ញុំអត់ទាន់ញ៉ាំអីទេ។ | *dtang bpii breuk maok, knhom ot dtuoan nham ey dte.* | Since this morning, I haven't eaten anything yet. |
-| យើងស្គាល់គ្នាតាំងពីនៅរៀន។ | *yeung skoal knea dtang bpii neuv rean.* | We've known each other since we were in school. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| តាំងពីខ្ញុំនៅក្មេង ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើ។ | *dtang bpii knhom neuv kmeng, knhom jol-jet nham plae cheu.* | *dtang bpii nhom neuv kmeng, nhom jol-jet nham plae cheu.* | Since I was a kid, I've liked eating fruit. |
+| ខ្ញុំរស់នៅទីនេះតាំងពីឆ្នាំ២០១០។ | *knhom roah neuv dtii nih dtang bpii chnam bpii poun dop.* | *nhom roah neuv dtii nih dtang bpii chnam bpii poun dop.* | I've lived here since 2010. |
+| គាត់ធ្វើការនៅទីនេះតាំងពីឆ្នាំមុន។ | *kuot tveu-kaa neuv dtii nih dtang bpii chnam mun.* | — | He/she has worked here since last year. |
+| តាំងពីព្រឹកមក ខ្ញុំអត់ទាន់ញ៉ាំអីទេ។ | *dtang bpii breuk maok, knhom ot dtuoan nham ey dte.* | *dtang bpii breuk maok, nhom ot dtuoan nham ey dte.* | Since this morning, I haven't eaten anything yet. |
+| យើងស្គាល់គ្នាតាំងពីនៅរៀន។ | *yeung skoal knea dtang bpii neuv rean.* | — | We've known each other since we were in school. |
 
 ## Notes & Common Mistakes
 

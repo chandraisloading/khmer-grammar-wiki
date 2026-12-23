@@ -20,10 +20,7 @@ While Khmer dictionaries often translate **`អំពី` (*om-bpii*)** as **"ab
 
 In everyday spoken Khmer, **`អំពី` (*om-bpii*)** is very often shortened to just **`ពី` (*bpii*)** (`និយាយអំពី` *ni-yeay om-bpii* → `និយាយពី` *ni-yeay bpii*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `អំពី` (*om-bpii* / *om-bpii*)
-- **Daily Conversation (Native Speed):** Very frequently shortened to **`ពី` (*bpii*)** in casual speech (`រឿងនេះនិយាយពីអី?` *reung nih ni-yeay bpii ey?*). Full **`om-pii`** is kept when speaking more carefully or formally describing a subject.
+In casual speech, `អំពី` (*om-bpii*) is frequently shortened to **`ពី` (*bpii*)**.
 
 ## Structure
 
@@ -33,13 +30,13 @@ In everyday spoken Khmer, **`អំពី` (*om-bpii*)** is very often shortened
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| សៀវភៅនេះនិយាយអំពីប្រវត្តិសាស្ត្រខ្មែរ។ | *siev-peuv nih ni-yeay om-bpii bro-voat-te-sah khmae.* | This book is about Cambodian history. |
-| រឿងនេះនិយាយពីអី? | *reung nih ni-yeay bpii ey?* | What is this movie about? |
-| ថ្ងៃនេះ យើងនឹងរៀនអំពីវប្បធម៌ខ្មែរ។ | *tngai nih, yeung neung rean om-bpii voap-po-toa khmae.* | Today, we will learn about Cambodian culture. |
-| វីដេអូនេះនិយាយពីរបៀបធ្វើម្ហូបខ្មែរ។ | *vi-de-o nih ni-yeay bpii ro-bieb tveu ma-hop khmae.* | This video is about how to cook Khmer food. |
-| គ្រូកំពុងបង្រៀនអំពីវេយ្យាករណ៍ខ្មែរ។ | *kruu kom-bpong b'rean om-bpii vey-yaa-gaw khmae.* | The teacher is teaching about Khmer grammar. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| សៀវភៅនេះនិយាយអំពីប្រវត្តិសាស្ត្រខ្មែរ។ | *seav-peuv nih ni-yeay om-bpii bro-voat-dte-sah khmae.* | — | This book is about Cambodian history. |
+| រឿងនេះនិយាយពីអី? | *reung nih ni-yeay bpii ey?* | — | What is this movie about? |
+| ថ្ងៃនេះ យើងនឹងរៀនអំពីវប្បធម៌ខ្មែរ។ | *tngai nih, yeung neung rean om-bpii voap-bpo-toa khmae.* | *ngai nih, yeung neung rean om-bpii voap-bpo-toa khmae.* | Today, we will learn about Cambodian culture. |
+| វីដេអូនេះនិយាយពីរបៀបធ្វើម្ហូបខ្មែរ។ | *vi-de-o nih ni-yeay bpii ro-beap tveu ma-hop khmae.* | — | This video is about how to cook Khmer food. |
+| គ្រូកំពុងបង្រៀនអំពីវេយ្យាករណ៍ខ្មែរ។ | *kruu kom-bpong bong-rean om-bpii vey-yaa-kaw khmae.* | *kruu k'bpong b'rean om-bpii vey-yaa-kaw khmae.* | The teacher is teaching about Khmer grammar. |
 
 ## Notes & Common Mistakes
 
@@ -47,11 +44,11 @@ In everyday spoken Khmer, **`អំពី` (*om-bpii*)** is very often shortened
 
   | English "about" | Use in Khmer instead | Example |
   | :--- | :--- | :--- |
-  | **Approximately / around** *(numbers, time, cost)* | **[`ប្រហែល` (*bro-hael*)](/khmer-grammar-wiki/ability-and-possibility/about-probably-bro-hael/)** | `ប្រហែលម៉ោងបី` (*b'hael maong bey*, *"about 3 o'clock"*) |
+  | **Approximately / around** *(numbers, time, cost)* | **[`ប្រហែល` (*bro-hael*)](/khmer-grammar-wiki/ability-and-possibility/about-probably-bro-hael/)** | `ប្រហែលម៉ោងបី` (*bro-hael maong bey*, *"about 3 o'clock"*) |
   | **"About to [do]"** *(imminent action)* | **[`ជិត` (*jet*)](/khmer-grammar-wiki/actions-and-tenses/about-to-jet/)** | `ខ្ញុំជិតដល់ហើយ` (*knhom jet dol haeuy*, *"I'm about to arrive"*) |
   | **Feelings about a situation / event** *(or personal matters)* | **[`រឿង` (*reung*)](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/)** | `ខ្ញុំពិបាកចិត្តរឿងយប់មិញ` (*knhom bpi-baak-jet reung yup minh*, *"I feel sad about last night"*) |
   | **"What about / How about...?"** *(shifting topic)* | **[`ចុះ` (*joh*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/what-about-joh/)** | `ចុះបងវិញ?` (*joh, bong vinh?*, *"What about you?"*) |
 
 - **`អំពី` (*om-bpii*) / `ពី` (*bpii*) vs. `រឿង` (*reung*):** Use **`អំពី` (*om-bpii*) / `ពី` (*bpii*)** for **subjects, media, and topics** (*a book about history*, *a video about cooking*, *learning about culture*). For **personal matters, events, and feelings about a situation**, everyday speech prefers [`រឿង` (*reung*)](/khmer-grammar-wiki/explaining-and-framing-ideas/the-thing-that-reung-ro-boh-ey/) (`និយាយគ្នារឿងអី?` *ni-yeay knea reung ey?*, *"What are you guys talking about?"*).
 - **Media sentences often include `និយាយ` (*ni-yeay*, "talk/say"):** Where English says *"This book **is** about..."* or *"What **is** this movie about?"*, natural Khmer uses **`និយាយអំពី` (*ni-yeay om-bpii*)** or **`និយាយពី` (*ni-yeay bpii*)** (*lit. "talks about..."*).
-- **`ពី` (*bpii*, "about") vs. `ពី` (*bpii*, "from"):** The shortened `ពី` (*bpii*) is spelled and pronounced the same as `ពី` (*bpii*, "from", e.g., `មកពីភ្នំពេញ` *maok bpii phnom penh*, *"come from Phnom Penh"*). The verb in front makes the meaning immediately clear.
+- **`ពី` (*bpii*, "about") vs. `ពី` (*bpii*, "from"):** The shortened `ពី` (*bpii*) is spelled and pronounced the same as `ពី` (*bpii*, "from", e.g., `មកពីភ្នំពេញ` *maok bpii pnom bpinh*, *"come from Phnom Penh"*). The verb in front makes the meaning immediately clear.

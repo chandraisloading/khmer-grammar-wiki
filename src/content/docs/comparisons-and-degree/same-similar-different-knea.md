@@ -1,8 +1,8 @@
 ---
-title: "'Same, Similar, & Different': ដូចគ្នា (doech knea), ស្រដៀងគ្នា (s'deang knea), ខុសគ្នា (khoh knea)"
+title: "'Same, Similar, & Different': ដូចគ្នា (doech knea), ស្រដៀងគ្នា (sro-deang knea), ខុសគ្នា (khoh knea)"
 description: "How to say things are the same, similar, or different using phrases ending in គ្នា (knea)."
 khmer: "ដូចគ្នា / ស្រដៀងគ្នា / ខុសគ្នា"
-romanization: ["doech knea", "s'deang knea", "sro-dieng knea", "koh knea", "khoh knea"]
+romanization: ["doech knea", "sro-deang knea", "s'deang knea", "sro-dieng knea", "koh knea", "khoh knea"]
 level: A2
 tags: ["sentence-structure", "comparison", "adjectives"]
 sidebar:
@@ -19,32 +19,26 @@ Khmer expresses **"the same"**, **"similar"**, and **"different"** as a clean tr
 | Khmer | Romanization | Meaning | Literal Sense |
 | :--- | :--- | :--- | :--- |
 | `ដូចគ្នា` | *doech knea* | **the same / alike** | *"like each other"* |
-| `ស្រដៀងគ្នា` | *s'deang knea* | **similar** | *"similar to each other"* |
+| `ស្រដៀងគ្នា` | *sro-deang knea* | **similar** | *"similar to each other"* |
 | `ខុសគ្នា` | *khoh knea* | **different** | *"different from each other"* |
 
-## Spoken Pronunciation (Native Speed)
-
-- **`ដូចគ្នា` (*doech knea*):** Spoken smoothly as **`doech knea`**.
-- **`ស្រដៀងគ្នា` (*s'deang knea*):**
-  - **Careful / Textbook:** *sro-dieng knea*
-  - **Daily Conversation (Native Speed):** The initial `ស្រ-` (*sro-*) compresses rapidly to **`s'deang knea`**.
-- **`ខុសគ្នា` (*khoh knea*):** Final `ស` (*s*) in `ខុស` is a soft, airy *-h* sound (**`khoh knea`**).
+In casual speech, `ស្រដៀងគ្នា` (*sro-deang knea*) compresses its opening syllable to **`s'deang knea`**.
 
 ## Structure
 
-> **Comparing two things together:** `[A] ហើយនឹង (haeuy neung) / នឹង (neung) [B] + ដូចគ្នា (doech knea) / ស្រដៀងគ្នា (s'deang knea) / ខុសគ្នា (khoh knea)`
+> **Comparing two things together:** `[A] ហើយនឹង (haeuy neung) / នឹង (neung) [B] + ដូចគ្នា (doech knea) / ស្រដៀងគ្នា (sro-deang knea) / ខុសគ្នា (khoh knea)`
 >
-> **Referring to "these two" / "them":** `[Subject] + ដូចគ្នា (doech knea) / ស្រដៀងគ្នា (s'deang knea) / ខុសគ្នា (khoh knea)`
+> **Referring to "these two" / "them":** `[Subject] + ដូចគ្នា (doech knea) / ស្រដៀងគ្នា (sro-deang knea) / ខុសគ្នា (khoh knea)`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ពីរនេះដូចគ្នា។ | *bpii nih doech knea.* | These two are the same. |
-| ម្ហូបពីរនេះមានរសជាតិស្រដៀងគ្នា។ | *ma-hop bpii nih mean roas-jiet s'deang knea.* | These two dishes taste similar. |
-| ពណ៌ពីរនេះស្រដៀងគ្នាណាស់។ | *bpoa bpii nih s'deang knea nah.* | These two colors are very similar. |
-| ពាក្យពីរនេះមានន័យខុសគ្នា។ | *piek bpii nih mean ney khoh knea.* | These two words have different meanings. |
-| ខ្ញុំគិតខុសគ្នា។ | *knhom kit khoh knea.* | I think differently. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ពីរនេះដូចគ្នា។ | *bpii nih doech knea.* | — | These two are the same. |
+| ម្ហូបពីរនេះមានរសជាតិស្រដៀងគ្នា។ | *ma-hop bpii nih mean roah-jeat sro-deang knea.* | *ma-hop bpii nih mean roah-jeat s'deang knea.* | These two dishes taste similar. |
+| ពណ៌ពីរនេះស្រដៀងគ្នាណាស់។ | *bpoa bpii nih sro-deang knea nah.* | *bpoa bpii nih s'deang knea nah.* | These two colors are very similar. |
+| ពាក្យពីរនេះមានន័យខុសគ្នា។ | *bpeak bpii nih mean ney khoh knea.* | — | These two words have different meanings. |
+| ខ្ញុំគិតខុសគ្នា។ | *knhom kit khoh knea.* | *nhom kit khoh knea.* | I think differently. |
 
 ## Notes & Common Mistakes
 

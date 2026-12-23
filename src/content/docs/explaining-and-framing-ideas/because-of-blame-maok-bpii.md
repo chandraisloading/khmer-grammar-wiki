@@ -15,19 +15,16 @@ related:
 
 ## Meaning & Usage
 
-`មកពី` (*maok bpii* / *maok bpii*) literally means **"comes from"**, and is used as **"It's because of..."** when you want to **stress the cause**, **defend yourself**, or **blame someone or something**—often with a slightly agitated, frustrated, or emotional tone.
+`មកពី` (*maok bpii*) literally means **"comes from"**, and is used as **"It's because of..."** when you want to **stress the cause**, **defend yourself**, or **blame someone or something**—often with a slightly agitated, frustrated, or emotional tone.
 
 Compare it with neutral [`ដោយសារ` (*daoy-saa*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-bpii-broah/):
 
-| Scenario | Khmer | Romanization | Tone |
-| :--- | :--- | :--- | :--- |
-| Neutral explanation: *"I didn't go to the market because it was raining."* | `ខ្ញុំអត់បានទៅផ្សារដោយសារភ្លៀង។` | *knhom ot baan dteuv psaa daoy-saa pleang.* | Calm, matter-of-fact |
-| Mom asks why you didn't go, and you defend yourself: *"It's because of the rain!"* | `មកពីភ្លៀង!` | *maok bpii pleang!* | Pointed, defensive, stressing the cause |
+| Scenario | Khmer | Romanization | Casual | Tone |
+| :--- | :--- | :--- | :--- | :--- |
+| Neutral explanation: *"I didn't go to the market because it was raining."* | `ខ្ញុំអត់បានទៅផ្សារដោយសារភ្លៀង។` | *knhom ot baan dteuv psaa daoy-saa pleang.* | *nhom ot baan dteuv psaa d'saa pleang.* | Calm, matter-of-fact |
+| Mom asks why you didn't go, and you defend yourself: *"It's because of the rain!"* | `មកពីភ្លៀង!` | *maok bpii pleang!* | *mao-bpii pleang!* | Pointed, defensive, stressing the cause |
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `មកពី` (*maok bpii* / *maok bpii*)
-- **Daily Conversation (Native Speed):** Just like directional [`មក` (*maok*)](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-dteuv/), `មក` (*maok*) is spoken quickly and drops its final *-k* to **`mao`**—sounding like **`mao-bpii`** / **`mao-pi`** (e.g., `មកពីភ្លៀង!` → **`mao-bpii pleang!`**), though unlike `ma-dael` or `ma-lang`, it doesn't compress all the way down to *ma-*.
+In casual speech, `មក` (*maok*) drops its final *-k* so `មកពី` (*maok bpii*) is pronounced **`mao-bpii`**.
 
 ## Structure
 
@@ -37,13 +34,13 @@ Compare it with neutral [`ដោយសារ` (*daoy-saa*)](/khmer-grammar-wiki/
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| មកពីភ្លៀង! | *maok bpii pleang!* | Because of the rain! |
-| មកពីគាត់ហ្នឹង! | *maok bpii kuot nung!* | It's because of them / him / her! |
-| មកពីឯងហ្នឹង! | *maok bpii aeng nung!* | It's your fault! / Because of you! *(casual)* |
-| មកពីបងភ្លេចប្រាប់ខ្ញុំ! | *maok bpii bong plech brap knhom!* | It's because you forgot to tell me! |
-| មកពីស្ទះផ្លូវ បានជាខ្ញុំមកយឺត! | *maok bpii steah pleuv, baan jea knhom maok yeut!* | It's because of traffic that I arrived late! |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| មកពីភ្លៀង! | *maok bpii pleang!* | *mao-bpii pleang!* | Because of the rain! |
+| មកពីគាត់ហ្នឹង! | *maok bpii kuot nung!* | *mao-bpii kuot nung!* | It's because of them / him / her! |
+| មកពីឯងហ្នឹង! | *maok bpii aeng nung!* | *mao-bpii aeng nung!* | It's your fault! / Because of you! *(casual)* |
+| មកពីបងភ្លេចប្រាប់ខ្ញុំ! | *maok bpii bong plech brap knhom!* | *mao-bpii bong plech brap nhom!* | It's because you forgot to tell me! |
+| មកពីស្ទះផ្លូវ បានជាខ្ញុំមកយឺត! | *maok bpii steah pleuv, baan jea knhom maok yeut!* | *mao-bpii steah pleuv, baan jea nhom maok yeut!* | It's because of traffic that I arrived late! |
 
 ## Notes & Common Mistakes
 

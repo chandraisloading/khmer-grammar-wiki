@@ -17,27 +17,22 @@ related:
 
 `ម៉េចដែរ?` (*mich dae?*) is placed at the end of a topic or activity to ask about **someone's experience, impression, or how something is going** (like English *"How is...?"* or *"How was...?"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ម៉េចដែរ?` (*mech dae?*)
-- **Daily Conversation (Native Speed):** Spoken quickly as **`ម៉េចដែរ?` (*mich dae?*)**, with the final *-r* in `ដែរ` (*dae*) silent.
-
 ## Structure
 
 > **[Topic / Experience] + ម៉េចដែរ (*mich dae*)?**
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ការងារថ្មីម៉េចដែរ? | *kaa-ngea thmey mich dae?* | How is your new job? |
-| ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *dteuv leng srok khmae mich dae?* | How was your trip to Cambodia? |
-| ម្ហូបនេះម៉េចដែរ? | *ma-hop nih mich dae?* | How is this food? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ការងារថ្មីម៉េចដែរ? | *kaa-ngea tmai mich dae?* | — | How is your new job? |
+| ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *dteuv lang srok khmae mich dae?* | *dte-lang srok khmae mich dae?* | How was your trip to Cambodia? |
+| ម្ហូបនេះម៉េចដែរ? | *ma-hop nih mich dae?* | — | How is this food? |
 
 :::tip[Casual Phrase: ម៉េចហើយ? (mich haeuy?) — "How's it going?"]
-With **close friends, peers, or family**, you'll very commonly hear **`ម៉េចហើយ?` (*mich haeuy?* / *mich haeuy?*)** on its own as a casual *"How's it going?"* or *"How are things?"*.
+With **close friends, peers, or family**, you'll very commonly hear **`ម៉េចហើយ?` (*mich haeuy?*)** on its own as a casual *"How's it going?"* or *"How are things?"*.
 
-Keep `ម៉េចហើយ?` (*mich haeuy?*) for close relationships—with elders or strangers, a more polite greeting like `សុខសប្បាយអត់?` (*sok-sabbay ot?*) is better.
+Keep `ម៉េចហើយ?` (*mich haeuy?*) for close relationships—with elders or strangers, a more polite greeting like `សុខសប្បាយអត់?` (*sok-sab-baay ot?*) is better.
 :::
 
 ## Notes & Common Mistakes

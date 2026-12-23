@@ -2,7 +2,7 @@
 title: "Asking 'What' for Opinions, Speech, or Elaboration: ម៉េច (mich)"
 description: "How to ask 'what?' about opinions, speech, or elaboration using ម៉េច (mich)."
 khmer: "ម៉េច"
-romanization: ["kit mich", "taa mich", "tweh mich", "tweh mich la-or", "mich dae", "mich"]
+romanization: ["mich", "kit mich", "taa mich", "tweh mich", "tweh mich la-or", "mich dae"]
 level: B2
 tags: ["sentence-structure", "questions", "comparison"]
 sidebar:
@@ -31,11 +31,6 @@ Swapping `ម៉េច` (*mich*) and `អី` (*ey*) on the exact same verb chan
 | `គិតម៉េច?` (*kit mich?*) | *"What do you think?"* (asking for their opinion/view) | `គិតអី?` (*kit ey?*) | *"What are you thinking about?"* — or, with an annoyed tone, *"What were you thinking?!"* |
 | `ធ្វើម៉េច?` (*tveu mich?*) | *"What should I/we do?"* / *"How do you do it?"* (method or solution) | `ធ្វើអី?` (*tveu ey?*) | *"What are you doing?"* (asking what activity someone is doing) |
 
-## Spoken Pronunciation (Native Speed)
-
-- **`ម៉េច` (*mich*):** Spoken quickly and crisply at the end of the verb phrase (`គិតម៉េច?` *kit mich?*, `ថាម៉េច?` *taa mich?*, `ធ្វើម៉េចល្អ?` *tveu mich la-or?*).
-- **`ម៉េចដែរ` (*mich dae*):** Used when asking about the characteristics of a person or thing (`គាត់ម៉េចដែរ?` *kuot mich dae?*).
-
 ## Structure
 
 > **Opinions / Speech / Actions:** `[Subject] + [គិត kit / ថា taa / ធ្វើ tveu] + ម៉េច (mich)?`
@@ -48,7 +43,7 @@ Swapping `ម៉េច` (*mich*) and `អី` (*ey*) on the exact same verb chan
 | :--- | :--- | :--- |
 | គិតម៉េច? | *kit mich?* | What do you think? *(opinion)* |
 | គាត់ថាម៉េច? | *kuot taa mich?* | What did he/she say? |
-| គាត់ប្រាប់អ្នកថាម៉េច? | *kuot brap neak taa mich?* | What did he/she tell you? *(pattern: `ប្រាប់ [someone] ថាម៉េច?`)* |
+| គាត់ប្រាប់បងថាម៉េច? | *kuot brap bong taa mich?* | What did he/she tell you? *(pattern: `ប្រាប់ [someone] ថាម៉េច?`)* |
 | ធ្វើម៉េច? / ធ្វើម៉េចល្អ? | *tveu mich? / tveu mich la-or?* | What should I do? / How should I do it? *(lit. "do how [is] good?")* |
 | គាត់ម៉េចដែរ? | *kuot mich dae?* | What is he/she like? *(asking about characteristics)* |
 

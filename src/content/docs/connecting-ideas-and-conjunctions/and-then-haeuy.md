@@ -18,10 +18,7 @@ related:
 
 When placed **between** two verb phrases or clauses, `ហើយ` (*haeuy*) acts as a conjunction meaning **"and"** or **"and then"**, linking one action to the next in sequence.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** *haeuy*
-- **Daily Conversation (Native Speed):** Spoken quickly as *haey* or *heuy*, smoothly bridging the first clause into the second.
+In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`heuy`**.
 
 ## Structure
 
@@ -29,11 +26,11 @@ When placed **between** two verb phrases or clauses, `ហើយ` (*haeuy*) acts 
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំបាយហើយទៅគេង។ | *knhom nham baay haeuy dteuv keng.* | I ate rice and then went to sleep. |
-| គាត់ងូតទឹកហើយទៅធ្វើការ។ | *kuot ngoot dteuk haeuy dteuv tveu kaa.* | He/she showered and then went to work. |
-| យើងទៅផ្សារហើយញ៉ាំកាហ្វេ។ | *yeung dteuv psaa haeuy nham kaa-fe.* | We're going to the market and then having coffee. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំញ៉ាំបាយហើយទៅគេង។ | *knhom nham baay haeuy dteuv keng.* | *nhom nham baay haeuy dteuv keng.* | I ate rice and then went to sleep. |
+| គាត់ងូតទឹកហើយទៅធ្វើការ។ | *kuot nguut dteuk haeuy dteuv tveu kaa.* | — | He/she showered and then went to work. |
+| យើងទៅផ្សារហើយញ៉ាំកាហ្វេ។ | *yeung dteuv psaa haeuy nham kaa-fe.* | — | We're going to the market and then having coffee. |
 
 ## Notes & Common Mistakes
 

@@ -16,10 +16,7 @@ related:
 
 `អី` (*ey*) — the everyday spoken form of formal **`អ្វី` (*a-vey*)** — is the basic Khmer word for **"what"** when asking about a **thing, object, name, or specific activity**.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Formal / Written:** `អ្វី` (*a-vey*)
-- **Daily Conversation (Native Speed):** Almost always shortened to **`អី` (*ey*)**, and very frequently paired with `គេ` (*ke*) as **`អីគេ` (*ey ke*)** to sound softer and more natural (e.g., `នេះអីគេ?` *nih ey ke?*, "What is this?").
+In casual speech, formal `អ្វី` (*a-vey*) shortens to **`អី` (*ey*)** (often softened with `គេ` *ke* as **`អីគេ` *ey ke***).
 
 ## Structure
 
@@ -31,13 +28,13 @@ Unlike English, Khmer keeps **`អី` (*ey*)** in the **same spot where the ans
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| នេះអីគេ? | *nih ey ke?* | What is this? |
-| អ្នកញ៉ាំអី? | *neak nham ey?* | What are you eating? |
-| អ្នកកំពុងធ្វើអី? | *neak kom-bpong tveu ey?* | What are you doing? |
-| អ្នកចង់ទិញអី? | *neak jong dtinh ey?* | What do you want to buy? |
-| អ្នកឈ្មោះអី? | *neak chmuoh ey?* | What is your name? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| នេះអីគេ? | *nih ey ke?* | — | What is this? |
+| ញ៉ាំអី? | *nham ey?* | — | What are you eating? |
+| កំពុងធ្វើអី? | *kom-bpong tveu ey?* | *k'bpong tveu ey?* | What are you doing? |
+| បងចង់ទិញអី? | *bong jong dtinh ey?* | — | What do you want to buy? |
+| បងឈ្មោះអី? | *bong chmuoh ey?* | — | What is your name? |
 
 ## Notes & Common Mistakes
 

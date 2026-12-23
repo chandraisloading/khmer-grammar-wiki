@@ -26,24 +26,20 @@ While Khmer uses [age-based and family titles](/khmer-grammar-wiki/people-pronou
 | `ពួកគេ` | *bpuok ke* | They *(plural)* | Gender-neutral plural *"they"* for peers, strangers, or people in general. In daily conversation, it often gets truncated to just **`គេ` (*ke*)**. **Avoid** using it for parents or elders. |
 | `នាង` | *neang* | She *(dictionary / literary)* | Most dictionaries translate `នាង` (*neang*) as *"she."* While technically correct, it is **very rarely used in daily conversation**—use **`គាត់` (*kuot*)** instead. |
 
-## Spoken Pronunciation (Native Speed)
-
-- **`ខ្ញុំ` (*knhom* → *nhom*):** The initial *k-* often softens or drops completely in casual speech (`ខ្ញុំទៅផ្ទះ` *nhom dteuv pteah*, *"I'm going home"*).
-- **`ពួកយើង` (*bpuok yeung* → *yeung* / *bpu-yeung*):** Most native speakers drop `ពួក` (*bpuok*) entirely in everyday conversation and simply say **`យើង` (*yeung*)** (`យើងទៅញ៉ាំបាយ` *yeung dteuv nham baay*, *"We're going to eat"*). When `ពួកយើង` (*bpuok yeung*) is spoken in full, it blends smoothly into *bpu-yeung*.
-- **`ពួកគាត់` (*bpuok kuot* → *bpu-kuot*) & `ពួកគេ` (*bpuok ke* → *bpu-ke* / *ke*):** The plural prefix `ពួក` (*bpuok*) blends smoothly into the next consonant at natural speed, so `ពួកគាត់` (*bpuok kuot*) sounds like *bpu-kuot* and `ពួកគេ` (*bpuok ke*) sounds like *bpu-ke*. In fast everyday speech, `ពួកគេ` (*bpuok ke*) is also frequently shortened all the way down to **`គេ` (*ke*)**.
+In casual speech, `ខ្ញុំ` (*knhom*) drops its opening *k-* to **`nhom`**, and plural prefixes in `ពួកយើង` / `ពួកគាត់` / `ពួកគេ` blend into **`bpu-yeung`** (or just **`yeung`**), **`bpu-kuot`**, and **`bpu-ke`** (or just **`ke`**).
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំអត់ដឹងទេ។ | *knhom ot deung dte.* *(casual: nhom ot deung dte.)* | I don't know. |
-| យើងទៅផ្សារជាមួយគ្នា។ | *yeung dteuv psaa jea-muoy knea.* | We're going to the market together. |
-| ពួកយើងជាមិត្តភក្ដិ។ | *bpuok yeung jea mit-peak.* | We are friends. |
-| គាត់ជាមិត្តភក្ដិខ្ញុំ។ | *kuot jea mit-peak knhom.* | He/she is my friend. |
-| គាត់ទៅផ្ទះហើយ។ | *kuot dteuv pteah haeuy.* | He/she already went home. |
-| ពួកគាត់នៅផ្ទះ។ | *bpuok kuot neuv pteah.* | They are at home. *(respectful—e.g., parents, elders, partner, or grandparent)* |
-| ពួកគេទៅញ៉ាំបាយហើយ។ | *bpuok ke dteuv nham baay haeuy.* | They went to eat already. |
-| គេនិយាយថាឆ្ងាញ់ណាស់។ | *ke ni-yeay taa chnganh nah.* | They say it's really delicious. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំអត់ដឹងទេ។ | *knhom ot deung dte.* | *nhom ot deung dte.* | I don't know. |
+| យើងទៅផ្សារជាមួយគ្នា។ | *yeung dteuv psaa jea-muoy knea.* | — | We're going to the market together. |
+| ពួកយើងជាមិត្តភក្ដិ។ | *bpuok yeung jea mit-peak.* | *bpu-yeung jea mit-peak.* | We are friends. |
+| គាត់ជាមិត្តភក្ដិខ្ញុំ។ | *kuot jea mit-peak knhom.* | *kuot jea mit-peak nhom.* | He/she is my friend. |
+| គាត់ទៅផ្ទះហើយ។ | *kuot dteuv pteah haeuy.* | — | He/she already went home. |
+| ពួកគាត់នៅផ្ទះ។ | *bpuok kuot neuv pteah.* | *bpu-kuot neuv pteah.* | They are at home. *(respectful—e.g., parents, elders, partner, or grandparent)* |
+| ពួកគេទៅញ៉ាំបាយហើយ។ | *bpuok ke dteuv nham baay haeuy.* | *bpu-ke dteuv nham baay haeuy.* | They went to eat already. |
+| គេនិយាយថាឆ្ងាញ់ណាស់។ | *ke ni-yeay taa chnganh nah.* | — | They say it's really delicious. |
 
 ## Notes & Common Mistakes
 

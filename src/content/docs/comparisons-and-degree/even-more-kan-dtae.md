@@ -18,10 +18,7 @@ Placed directly **before an adjective** (or state verb), **`កាន់តែ` 
 
 When repeated across two clauses (**`កាន់តែ ... កាន់តែ ...`** *kan dtae ... kan dtae ...*), it also expresses **"the more ..., the more ..."** (e.g., *"the more you study, the more you understand"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `កាន់តែ` (*kan dtae*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`kan tae`** (or **`gan tae`** / **`kan ta`** in quick speech), with the main stress on the adjective that follows.
+In casual speech, unstressed `តែ` (*dtae*) often lightens to **`dta`**, so `កាន់តែ` (*kan dtae*) sounds like **`kan dta`**.
 
 ## Structure
 
@@ -31,14 +28,14 @@ When repeated across two clauses (**`កាន់តែ ... កាន់តែ .
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ថ្ងៃនេះមេឃកាន់តែក្តៅ។ | *tngai nih mek kan dtae kdav.* | Today the weather is even hotter. |
-| ភាសាខ្មែរកាន់តែស្រួល។ | *pea-saa khmae kan dtae sruol.* | Khmer is getting even easier. |
-| គាត់កាន់តែស្អាត។ | *kuot kan dtae s'aat.* | She is getting even prettier. |
-| ឥឡូវអីវ៉ាន់កាន់តែថ្លៃជាងមុន។ | *ey-leuv ey-van kan dtae tlai jeang mun.* | Nowadays things are even more expensive than before. |
-| កាន់តែរៀន កាន់តែយល់។ | *kan dtae rean, kan dtae yul.* | The more you study, the more you understand. |
-| កាន់តែញ៉ាំ កាន់តែឆ្ងាញ់។ | *kan dtae nham, kan dtae chnganh.* | The more you eat it, the more delicious it gets. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ថ្ងៃនេះមេឃកាន់តែក្តៅ។ | *tngai nih mek kan dtae kdav.* | *ngai nih mek kan dta kdav.* | Today the weather is even hotter. |
+| ភាសាខ្មែរកាន់តែស្រួល។ | *pea-saa khmae kan dtae sruol.* | *pea-saa khmae kan dta sruol.* | Khmer is getting even easier. |
+| គាត់កាន់តែស្អាត។ | *kuot kan dtae s'aat.* | *kuot kan dta s'aat.* | She is getting even prettier. |
+| ឥឡូវអីវ៉ាន់កាន់តែថ្លៃជាងមុន។ | *ey-leuv ey-van kan dtae tlai jeang mun.* | *ey-leuv ey-van kan dta tlai jeang mun.* | Nowadays things are even more expensive than before. |
+| កាន់តែរៀន កាន់តែយល់។ | *kan dtae rean, kan dtae yul.* | *kan dta rean, kan dta yul.* | The more you study, the more you understand. |
+| កាន់តែញ៉ាំ កាន់តែឆ្ងាញ់។ | *kan dtae nham, kan dtae chnganh.* | *kan dta nham, kan dta chnganh.* | The more you eat it, the more delicious it gets. |
 
 ## Notes & Common Mistakes
 

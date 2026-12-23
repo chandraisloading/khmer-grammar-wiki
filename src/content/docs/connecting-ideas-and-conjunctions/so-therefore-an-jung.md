@@ -6,7 +6,7 @@ romanization: ["an-jung", "anh-jung", "n'jung", "jung"]
 level: A2
 tags: ["conjunctions", "clauses"]
 sidebar:
-  order: 5
+  order: 6
 related:
   - explaining-and-framing-ideas/thats-why-an-jung-baan
   - tone-emphasis-and-reactions/conversational-an-jung
@@ -20,10 +20,7 @@ related:
 
 It is one of the most commonly used connectors in spoken Khmer.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `អញ្ចឹង` (*an-jung* / *anh-jung*)
-- **Daily Conversation (Native Speed):** Almost always shortened in natural speech to **`n'jung`** or just **`jung`**.
+In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and shortens to **`n'jung`** or **`jung`**.
 
 ## Structure
 
@@ -31,12 +28,12 @@ It is one of the most commonly used connectors in spoken Khmer.
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *pleang haeuy, n'jung knhom neuv pteah.* | It's raining, so I'm staying home. |
-| គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot tom-ne dte, jung yeung dteuv s'aek vinh.* | He/she isn't free, so let's go tomorrow instead. |
-| ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, n'jung yeung dteuv haang pseng.* | This shop is closed, so let's go to another one. |
-| ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, jung knhom dteuv keng mun haeuy.* | I'm really tired, so I'm going to sleep first. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *pleang haeuy, an-jung knhom neuv pteah.* | *pleang haeuy, n'jung nhom neuv pteah.* | It's raining, so I'm staying home. |
+| គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot dtom-ne dte, an-jung yeung dteuv s'aek vinh.* | *kuot ot dtom-ne dte, n'jung yeung dteuv s'aek vinh.* | He/she isn't free, so let's go tomorrow instead. |
+| ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, an-jung yeung dteuv haang pseng.* | *haang nih bet haeuy, n'jung yeung dteuv haang pseng.* | This shop is closed, so let's go to another one. |
+| ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, an-jung knhom dteuv keng mun haeuy.* | *nhom hot nah, n'jung nhom dteuv keng mun haeuy.* | I'm really tired, so I'm going to sleep first. |
 
 ## Notes & Common Mistakes
 

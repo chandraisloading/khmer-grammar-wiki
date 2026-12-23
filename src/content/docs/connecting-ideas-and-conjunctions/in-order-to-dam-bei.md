@@ -6,7 +6,7 @@ romanization: ["dam-bei", "dambei", "daem-bei", "dom-bei", "dam-bei aoy", "aoy"]
 level: A2
 tags: ["conjunctions", "clauses", "purpose"]
 sidebar:
-  order: 7
+  order: 8
 related:
   - people-pronouns-and-ownership/for-som-rap
   - suggestions-advice-and-requests/having-someone-do-aoy
@@ -21,11 +21,6 @@ You can express purpose in two main ways:
 - **With `ដើម្បី` (*dam-bei*) before a verb** (*"in order to [do something]"*) when the subject stays the same.
 - **With `ឱ្យ` (*aoy*) (or more formally `ដើម្បីឱ្យ` *dam-bei aoy*)** (*"so that [someone/something]..."*) when expressing a desired outcome or switching to a different subject.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ដើម្បី` (*daem-bei* / *dam-bei*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`dam-bei`** (sometimes sounding closer to **`dom-bei`**).
-
 ## Structure
 
 > **Same subject ("in order to"):** `[Action] + ដើម្បី (*dam-bei*) + [Purpose / Verb]`
@@ -38,22 +33,22 @@ You can express purpose in two main ways:
 
 ### 1. In Order To (`ដើម្បី` *dam-bei* + Verb)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *knhom rean pea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | I'm learning Khmer in order to speak with my family. |
-| គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy dam-bei dtinh pteah.* | He/she is saving money to buy a house. |
-| ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *knhom tveu nih dam-bei sok-piep la-or.* | I'm doing this in order to have good health. |
-| ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh pea-saa khmae, trov hat ni-yeay roal tngai.* | In order to know Khmer, you have to practice speaking every day. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *knhom rean pea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | *nhom rean pea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | I'm learning Khmer in order to speak with my family. |
+| គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy dam-bei dtinh pteah.* | — | He/she is saving money to buy a house. |
+| ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *knhom tveu nih dam-bei sok-peap la-or.* | *nhom tveu nih dam-bei sok-peap la-or.* | I'm doing this in order to have good health. |
+| ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh pea-saa khmae, trov hat ni-yeay roal tngai.* | *dam-bei jeh pea-saa khmae, trov hat ni-yeay roal ngai.* | In order to know Khmer, you have to practice speaking every day. |
 
 ### 2. So That (`ឱ្យ` *aoy*)
 
 In everyday speech, just **`ឱ្យ` (*aoy*)** is used for *"so that"* (adding `ដើម្បី` *dam-bei* in front as `ដើម្បីឱ្យ` *dam-bei aoy* is more formal/verbose). Literally, `ឱ្យ` (*aoy*) is the word for **"give"**, and here it carries the sense of **"to allow"** (e.g., *"open the window to allow air to come in"*):
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| សូមនិយាយយឺតៗ ឱ្យខ្ញុំយល់។ | *som ni-yeay yeut-yeut aoy knhom yol.* | Please speak slowly so that I can understand. |
-| ខ្ញុំសរសេរទុក ឱ្យគាត់ងាយស្រួលអាន។ | *knhom saw-seh tok aoy kuot ngeay-sruol aan.* | I wrote it down so that it's easy for him/her to read. |
-| បើកបង្អួច ឱ្យខ្យល់ចូល។ | *baek bong-uoch aoy kyal jol.* | Open the window so that air comes in. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| សូមនិយាយយឺតៗ ឱ្យខ្ញុំយល់។ | *som ni-yeay yeut-yeut aoy knhom yol.* | *som ni-yeay yeut-yeut aoy nhom yol.* | Please speak slowly so that I can understand. |
+| ខ្ញុំសរសេរទុក ឱ្យគាត់ងាយស្រួលអាន។ | *knhom saw-seh dtok aoy kuot ngeay-sruol aan.* | *nhom saw-seh dtok aoy kuot ngeay-sruol aan.* | I wrote it down so that it's easy for him/her to read. |
+| បើកបង្អួច ឱ្យខ្យល់ចូល។ | *baek bong-uoch aoy khyol jol.* | — | Open the window so that air comes in. |
 
 ## Notes & Common Mistakes
 

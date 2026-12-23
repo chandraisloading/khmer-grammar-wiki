@@ -26,11 +26,6 @@ For example:
 - **`ខ្ញុំញ៉ាំសិន`** (*knhom nham sin*) — *"I'll eat first"* (before doing other things).
 - **`ខ្ញុំញ៉ាំមុន`** (*knhom nham mun*) — *"I'll eat first"* (before everyone else eats).
 
-## Spoken Pronunciation (Native Speed)
-
-- **`សិន` (*sin*):** Pronounced quickly as *sin* or *sen* at the end of the phrase.
-- **`មុន` (*mun*):** Pronounced as *mun* or *mon* (often lightly clipped at the end of a casual sentence).
-
 ## Structure
 
 > **[Subject] + [Verb] (+ [Object]) + សិន (*sin*)** *(first before other actions)*
@@ -39,16 +34,16 @@ For example:
 
 ## Examples
 
-| Khmer | Romanization | English | Nuance |
-| :--- | :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំសិន។ | *knhom nham sin.* | I'll eat first. | Before doing other things |
-| ខ្ញុំញ៉ាំមុន។ | *knhom nham mun.* | I'll eat first. | Ahead of everyone else |
-| ខ្ញុំងូតទឹកសិន។ | *knhom ngoot dteuk sin.* | I'll shower first. | Before doing my next task |
-| អ្នកទៅមុនចុះ។ | *neak dteuv mun joh.* | You go ahead first. | Go ahead before me / the others |
-| ខ្ញុំទៅផ្ទះមុនហើយ។ | *knhom dteuv pteah mun haeuy.* | I'm heading home first. | Leaving before everyone else |
+| Khmer | Romanization | Casual | English | Nuance |
+| :--- | :--- | :--- | :--- | :--- |
+| ខ្ញុំញ៉ាំសិន។ | *knhom nham sin.* | *nhom nham sin.* | I'll eat first. | Before doing other things |
+| ខ្ញុំញ៉ាំមុន។ | *knhom nham mun.* | *nhom nham mun.* | I'll eat first. | Ahead of everyone else |
+| ខ្ញុំងូតទឹកសិន។ | *knhom nguut dteuk sin.* | *nhom nguut dteuk sin.* | I'll shower first. | Before doing my next task |
+| បងទៅមុនចុះ។ | *bong dteuv mun joh.* | — | You go ahead first. | Go ahead before me / the others |
+| ខ្ញុំទៅផ្ទះមុនហើយ។ | *knhom dteuv pteah mun haeuy.* | *nhom dteuv pteah mun haeuy.* | I'm heading home first. | Leaving before everyone else |
 
 ## Notes & Common Mistakes
 
 - **Pairing `សិន` (*sin*) with sequences:** Because `សិន` (*sin*) orders actions, it naturally pairs with `ហើយបាន` (*haeuy baan*) and `ហើយចាំ` (*haeuy jam*) to spell out what happens next (`[Action A] + សិន (sin) + ហើយបាន/ហើយចាំ + [Action B]`).
-- **Polite "for now" nuance of `សិន` (*sin*):** `សិន` (*sin*) also softens requests or statements like *"for now"* (e.g., `ចាំបន្តិចសិន` — *jam bontech sin*, "wait a moment first").
+- **Polite "for now" nuance of `សិន` (*sin*):** `សិន` (*sin*) also softens requests or statements like *"for now"* (e.g., `ចាំបន្តិចសិន` — *jam bon-dtik sin*, "wait a moment first").
 - **Other uses of `មុន` (*mun*):** Before a noun or time expression, `មុន` (*mun*) also means *"before"* (e.g., `មុនញ៉ាំបាយ` — *mun nham baay*, "before eating") or *"last / previous"* (e.g., `អាទិត្យមុន` — *aa-tet mun*, "last week").

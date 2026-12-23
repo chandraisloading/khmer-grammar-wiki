@@ -20,30 +20,25 @@ Placing **`បានអត់?` (*baan ot?*)** **at the end** of an action is th
 
 This is different from [`បាន + [Action] + អត់?` (*baan ... ot?*)](/khmer-grammar-wiki/actions-and-tenses/did-you-get-to-baan-ot/), where `បាន` (*baan*) comes **before** the action to ask whether someone *got the chance* to do something in the past.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `[Action] + បានទេ?` (*baan dte?*) / `[Action] + បានអត់?` (*baan ot?*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`[Action] + baan ot?`**, often dropping the pronoun *"you"* at the start (`ធ្វើបានអត់?` *tveu baan ot?*).
-
 ## Structure
 
 > **"Can [subject] do [action]?":** `([Subject]) + [Action] + បានអត់ (*baan ot*)?`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ធ្វើបានអត់? | *tveu baan ot?* | Can you do it? |
-| ជួយខ្ញុំបន្តិចបានអត់? | *juoy knhom n'dtik baan ot?* | Could you help me out for a bit? |
-| ស្អែកបងទៅបានអត់? | *s'aek bong dteuv baan ot?* | Can you go tomorrow? |
-| ខ្ញុំអង្គុយទីនេះបានអត់? | *knhom ong-guoy dtii nih baan ot?* | Can I sit here? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ធ្វើបានអត់? | *tveu baan ot?* | — | Can you do it? |
+| ជួយខ្ញុំបន្តិចបានអត់? | *juoy knhom bon-dtik baan ot?* | *juoy nhom n'dtik baan ot?* | Could you help me out for a bit? |
+| ស្អែកបងទៅបានអត់? | *s'aek bong dteuv baan ot?* | — | Can you go tomorrow? |
+| ខ្ញុំអង្គុយទីនេះបានអត់? | *knhom ong-guoy dtii nih baan ot?* | *nhom ng'guoy dtii nih baan ot?* | Can I sit here? |
 
 ## Word Order: `[Action] + បានអត់?` vs. `បាន + [Action] + អត់?`
 
 | Position | Khmer | Romanization | Meaning |
 | :--- | :--- | :--- | :--- |
-| **`បាន` AFTER action** | ទៅសៀមរាប**បានអត់**? | *dteuv siem riep **baan ot**?* | **Can** you go to Siem Reap? *(ability / possibility)* |
-| **`បាន` BEFORE action** | **បាន**ទៅសៀមរាប**អត់**? | ***baan** dteuv siem riep **ot**?* | **Did you (get to)** go to Siem Reap? *(past chance / experience)* |
+| **`បាន` AFTER action** | ទៅសៀមរាប**បានអត់**? | *dteuv seam reap **baan ot**?* | **Can** you go to Siem Reap? *(ability / possibility)* |
+| **`បាន` BEFORE action** | **បាន**ទៅសៀមរាប**អត់**? | ***baan** dteuv seam reap **ot**?* | **Did you (get to)** go to Siem Reap? *(past chance / experience)* |
 
 ## Notes & Common Mistakes
 

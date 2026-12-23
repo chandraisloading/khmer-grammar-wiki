@@ -27,11 +27,6 @@ related:
 | `កន្លែងហ្នឹង` | *kon-laeng nung* | **that place** |
 | `មានប៉ុណ្ណឹង!` | *mean bpon-nung!* | **That's all!** *(lit. "there is only that much")* |
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ហ្នឹង` (*nung* / *nung*), `ប៉ុណ្ណឹង` (*bpon-nung*)
-- **Daily Conversation (Native Speed):** Pronounced smoothly as **`nung`** (`អាហ្នឹង` *a-nung*, `ពេលហ្នឹង` *bpel-nung*, `កន្លែងហ្នឹង` *kon-laeng nung*, `មានប៉ុណ្ណឹង!` *mean bpon-nung!*).
-
 ## Structure
 
 > **Referring back to a known noun:** `[Noun / Time / Place] + ហ្នឹង (*nung*)`
@@ -44,13 +39,13 @@ related:
 
 Each example below sets up the context first, then refers back to it with **`ហ្នឹង` (*nung*)**:
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| បងឃើញទូរស័ព្ទខ្ញុំអត់? អាហ្នឹងថ្មីណាស់។ | *bong kheunh dtuu-r'sop knhom ot? a-nung tmey nah.* | Have you seen my phone? That one is brand new. |
-| ម្សិលមិញខ្ញុំទៅហាងកាហ្វេថ្មី។ កន្លែងហ្នឹងស្អាតណាស់! | *m'sel minh knhom dteuv haang kaa-fe tmey. kon-laeng nung s'aat nah!* | Yesterday I went to a new café. That place is really nice! |
-| យប់មិញភ្លៀងខ្លាំងណាស់។ ពេលហ្នឹងខ្ញុំនៅខាងក្រៅ។ | *yup minh pleang khlang nah. bpel-nung knhom neuv khaang krauv.* | Last night it rained heavily. At that time I was outside. |
-| ឆ្នាំមុនខ្ញុំទៅសៀមរាប។ កាលហ្នឹងអាកាសធាតុល្អណាស់។ | *chnam mun knhom dteuv siem riep. kal-nung a-kaah tiet la-or nah.* | Last year I went to Siem Reap. Back then the weather was great. |
-| មានអីទៀតអត់? — អត់ទេ មានប៉ុណ្ណឹង! | *mean ey dteat ot? — ot dte, mean bpon-nung!* | Is there anything else? — No, that's all! |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| បងឃើញទូរស័ព្ទខ្ញុំអត់? អាហ្នឹងថ្មីណាស់។ | *bong kheunh dtuu-ro-sop knhom ot? a-nung tmai nah.* | *bong kheunh dtuu-r'sop nhom ot? a-nung tmai nah.* | Have you seen my phone? That one is brand new. |
+| ម្សិលមិញខ្ញុំទៅហាងកាហ្វេថ្មី។ កន្លែងហ្នឹងស្អាតណាស់! | *mi-sil-minh knhom dteuv haang kaa-fe tmai. kon-laeng nung s'aat nah!* | *m'sil-minh nhom dteuv haang kaa-fe tmai. k'laeng nung s'aat nah!* | Yesterday I went to a new café. That place is really nice! |
+| យប់មិញភ្លៀងខ្លាំងណាស់។ ពេលហ្នឹងខ្ញុំនៅខាងក្រៅ។ | *yup minh pleang khlang nah. bpel-nung knhom neuv khaang kraov.* | *yup minh pleang khlang nah. bpel-nung nhom neuv khaang kraov.* | Last night it rained heavily. At that time I was outside. |
+| ឆ្នាំមុនខ្ញុំទៅសៀមរាប។ កាលហ្នឹងអាកាសធាតុល្អណាស់។ | *chnam mun knhom dteuv seam reap. kal-nung aa-kaah-teat la-or nah.* | *chnam mun nhom dteuv seam reap. kal-nung aa-kaah-teat la-or nah.* | Last year I went to Siem Reap. Back then the weather was great. |
+| មានអីទៀតអត់? — អត់ទេ មានប៉ុណ្ណឹង! | *mean ey dteat ot? — ot dte, mean bpon-nung!* | — | Is there anything else? — No, that's all! |
 
 ## Notes & Common Mistakes
 
@@ -58,5 +53,5 @@ Each example below sets up the context first, then refers back to it with **`ហ
   - Use **`នោះ` (*nuh*)** when there is **no prior context**—for example, pointing out something new over there for the first time (`ហាងនោះ` *haang nuh*, *"that shop over there"*).
   - Use **`ហ្នឹង` (*nung*)** when **context is already set up** and you are referring back to the exact thing, place, or time you're already talking about (`ហាងហ្នឹង` *haang nung*, *"that shop [we were just talking about]"*).
 - **Connection to [`ហ្នឹងហើយ` (*nung haeuy*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/agreement-nung-haeuy/):** The everyday agreement phrase **`ហ្នឹងហើយ` (*nung haeuy* / *nung-ey*)**—meaning **"Exactly!"** or **"That's right!"**—uses this same `ហ្នឹង` (*nung*). Literally meaning **"that's it"**, it refers directly back to what the other person just said.
-- **More on `ប៉ុណ្ណឹង` (*bpon-nung*):** For full usage of `ប៉ុណ្ណឹង` (*bon-nung* / *bpon-neng*, *"that much"*) alongside `ប៉ុណ្ណា` (*bpon-naa*, *"how much"*) and `ប៉ុណ្ណេះ` (*bpon-nih*, *"this much"*), see [Degree & Extent: ប៉ុណ្ណា / ប៉ុណ្ណេះ / ប៉ុណ្ណឹង](/khmer-grammar-wiki/comparisons-and-degree/degree-extent-bpon-naa/).
+- **More on `ប៉ុណ្ណឹង` (*bpon-nung*):** For full usage of `ប៉ុណ្ណឹង` (*bpon-nung*, *"that much"*) alongside `ប៉ុណ្ណា` (*bpon-naa*, *"how much"*) and `ប៉ុណ្ណេះ` (*bpon-nih*, *"this much"*), see [Degree & Extent: ប៉ុណ្ណា / ប៉ុណ្ណេះ / ប៉ុណ្ណឹង](/khmer-grammar-wiki/comparisons-and-degree/degree-extent-bpon-naa/).
 - **Keep `អាហ្នឹង` (*a-nung*) for objects and ideas:** `អា` (*a*) is casual and natural for things or situations (*"that one / that thing"*), but avoid using it for people unless you're joking with very close friends.

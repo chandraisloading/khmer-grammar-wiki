@@ -19,9 +19,9 @@ Placed **after** a time amount or unit, **`ក្រោយ` (*kraoy*, "after / l
 
 | Khmer | Romanization | Meaning | Mirror with `មុន` (*mun*) |
 | :--- | :--- | :--- | :--- |
-| `ដប់នាទីក្រោយ` | *dop nea-dtii kraoy* | **10 minutes later** | `ដប់នាទីមុន` (*dop ni-tii mun*, "10 minutes ago") |
-| `ពីរថ្ងៃក្រោយ` | *bpii tngai kraoy* | **2 days later** | `ពីរថ្ងៃមុន` (*pi tngai mun*, "2 days ago") |
-| `អាទិត្យក្រោយ` | *atet kraoy* | **next week** | `អាទិត្យមុន` (*atet mun*, "last week") |
+| `ដប់នាទីក្រោយ` | *dop nea-dtii kraoy* | **10 minutes later** | `ដប់នាទីមុន` (*dop nea-dtii mun*, "10 minutes ago") |
+| `ពីរថ្ងៃក្រោយ` | *bpii tngai kraoy* | **2 days later** | `ពីរថ្ងៃមុន` (*bpii tngai mun*, "2 days ago") |
+| `អាទិត្យក្រោយ` | *aa-tet kraoy* | **next week** | `អាទិត្យមុន` (*aa-tet mun*, "last week") |
 | `ឆ្នាំក្រោយ` | *chnam kraoy* | **next year** | `ឆ្នាំមុន` (*chnam mun*, "last year") |
 
 :::note[Why does `ក្រោយ` (*kraoy*, "behind") mean "later"?]
@@ -32,11 +32,6 @@ Think of events standing in a **line** rather than you looking forward down a ro
 English actually uses the same logic when we say *"the days **following**"*.
 :::
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ក្រោយ` (*kraoy*), `ដប់នាទីក្រោយ` (*dop nea-dtii kraoy*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`kraoy`** (often with a quick, light *r*), and **`dop ni-tii kraoy`**.
-
 ## Structure
 
 > **"[Time amount] later":** `[Time Amount] + ក្រោយ (*kraoy*), [Clause]`
@@ -45,13 +40,13 @@ English actually uses the same logic when we say *"the days **following**"*.
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ដប់នាទីក្រោយ គាត់មកដល់។ | *dop nea-dtii kraoy, kuot maok dol.* | Ten minutes later, he/she arrived. |
-| ពីរថ្ងៃក្រោយ មេឃឈប់ភ្លៀង។ | *bpii tngai kraoy, mek choup pleang.* | Two days later, it stopped raining. |
-| ប៉ុន្មានខែក្រោយ គេរៀបការ។ | *bpon-maan khae kraoy, ke riep-gaa.* | A few months later, they got married. |
-| អាទិត្យក្រោយ ខ្ញុំទៅសៀមរាប។ | *atet kraoy, knhom dteuv siem reap.* | Next week, I'm going to Siem Reap. |
-| ឆ្នាំក្រោយ បងរៀនចប់ហើយ។ | *chnam kraoy, bong rean jop haeuy.* | Next year, you'll graduate. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ដប់នាទីក្រោយ គាត់មកដល់។ | *dop nea-dtii kraoy, kuot maok dol.* | *dop nea-dtii kraoy, kuot ma'dol.* | Ten minutes later, he/she arrived. |
+| ពីរថ្ងៃក្រោយ មេឃឈប់ភ្លៀង។ | *bpii tngai kraoy, mek chop pleang.* | — | Two days later, it stopped raining. |
+| ប៉ុន្មានខែក្រោយ គេរៀបការ។ | *bpon-maan khae kraoy, ke reap-kaa.* | *b'maan khae kraoy, ke reap-kaa.* | A few months later, they got married. |
+| អាទិត្យក្រោយ ខ្ញុំទៅសៀមរាប។ | *aa-tet kraoy, knhom dteuv seam reap.* | *aa-tet kraoy, nhom dteuv seam reap.* | Next week, I'm going to Siem Reap. |
+| ឆ្នាំក្រោយ បងរៀនចប់ហើយ។ | *chnam kraoy, bong rean jop haeuy.* | — | Next year, you'll graduate. |
 
 ## Notes & Common Mistakes
 

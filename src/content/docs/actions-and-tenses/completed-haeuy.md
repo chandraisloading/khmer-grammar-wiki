@@ -18,10 +18,7 @@ related:
 
 `ហើយ` (*haeuy*) is placed at the end of a verb phrase or sentence to mark that an action has been completed (similar to English *"already"* or a completed past action).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** *haeuy*
-- **Daily Conversation (Native Speed):** *haey* or *heuy* (spoken quickly and lightly at the end of the phrase)
+In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`heuy`**.
 
 ## Structure
 
@@ -29,10 +26,10 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំបាយហើយ។ | *knhom nham baay haeuy.* | I have already eaten rice. |
-| គាត់ទៅផ្ទះហើយ។ | *kuot dteuv pteah haeuy.* | He/she already went home. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំញ៉ាំបាយហើយ។ | *knhom nham baay haeuy.* | *nhom nham baay haeuy.* | I have already eaten rice. |
+| គាត់ទៅផ្ទះហើយ។ | *kuot dteuv pteah haeuy.* | — | He/she already went home. |
 
 ## Notes & Common Mistakes
 

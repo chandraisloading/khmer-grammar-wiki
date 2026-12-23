@@ -1,0 +1,108 @@
+(() => {
+  const VALID_MODES = new Set(['careful', 'casual']);
+
+  function applyMode(block, mode) {
+    block.setAttribute('data-pron-mode', mode);
+    const buttons = block.querySelectorAll('.kgw-pron-btn');
+    buttons.forEach((btn) => {
+      const isSelected = btn.getAttribute('data-pron-value') === mode;
+      btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+    });
+  }
+
+  function setExpanded(help, expanded) {
+    const btn = help.querySelector('.kgw-pron-help__btn');
+    if (btn) btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+  }
+
+  function closeAllHelp(except, dismissHoverFocus = false) {
+    document.querySelectorAll('.kgw-pron-help').forEach((el) => {
+      if (el === except) return;
+      const isOpen = el.getAttribute('data-open') === 'true';
+      const isActive = dismissHoverFocus && (el.matches(':hover') || el.matches(':focus-within'));
+      if (isOpen) {
+        el.removeAttribute('data-open');
+      }
+      if (isActive) {
+        el.setAttribute('data-dismissed', 'true');
+      }
+      if (isOpen || isActive) {
+        setExpanded(el, false);
+      }
+    });
+  }
+
+  document.addEventListener('click', (event) => {
+    const helpBtn = event.target.closest('.kgw-pron-help__btn');
+    if (helpBtn) {
+      const help = helpBtn.closest('.kgw-pron-help');
+      if (!help) return;
+      const isOpen = help.getAttribute('data-open') === 'true';
+      closeAllHelp(help);
+      help.removeAttribute('data-dismissed');
+      if (isOpen) {
+        help.removeAttribute('data-open');
+        setExpanded(help, false);
+      } else {
+        help.setAttribute('data-open', 'true');
+        setExpanded(help, true);
+      }
+      return;
+    }
+
+    if (!event.target.closest('.kgw-pron-help')) {
+      closeAllHelp();
+    }
+
+    const button = event.target.closest('.kgw-pron-btn');
+    if (!button) return;
+
+    const block = button.closest('.kgw-pron-block');
+    if (!block) return;
+
+    const mode = button.getAttribute('data-pron-value');
+    if (!mode || !VALID_MODES.has(mode)) return;
+
+    applyMode(block, mode);
+  });
+
+  document.addEventListener('pointerover', (event) => {
+    const help = event.target.closest('.kgw-pron-help');
+    if (help && help.getAttribute('data-dismissed') !== 'true') {
+      setExpanded(help, true);
+    }
+  });
+
+  document.addEventListener('pointerout', (event) => {
+    const help = event.target.closest('.kgw-pron-help');
+    if (!help) return;
+    if (event.relatedTarget && help.contains(event.relatedTarget)) return;
+    help.removeAttribute('data-dismissed');
+    if (help.getAttribute('data-open') !== 'true' && !help.matches(':focus-within')) {
+      setExpanded(help, false);
+    }
+  });
+
+  document.addEventListener('focusin', (event) => {
+    const help = event.target.closest('.kgw-pron-help');
+    if (help && help.getAttribute('data-dismissed') !== 'true') {
+      setExpanded(help, true);
+    }
+  });
+
+  document.addEventListener('focusout', (event) => {
+    const help = event.target.closest('.kgw-pron-help');
+    if (!help) return;
+    if (event.relatedTarget && help.contains(event.relatedTarget)) return;
+    help.removeAttribute('data-dismissed');
+    if (help.getAttribute('data-open') !== 'true' && !help.matches(':hover')) {
+      setExpanded(help, false);
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      closeAllHelp(null, true);
+    }
+  });
+})();

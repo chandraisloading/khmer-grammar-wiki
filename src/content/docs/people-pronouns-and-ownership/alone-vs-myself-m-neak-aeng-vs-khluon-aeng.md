@@ -24,37 +24,30 @@ A quick way to feel the difference:
 - Use **`ម្នាក់ឯង` (*m'neak aeng*)** for **alone / solo**—nobody else is there with you (*staying home alone, eating alone, going solo*).
 - Use **`ខ្លួនឯង` (*khluon aeng*)** for **independently / on one's own**—doing it without help or doing it personally (even if other people are around). Because it literally means *"self / own,"* it is also used for **reflexives** (*take care of yourself*) and **possession** (*my own house*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ម្នាក់ឯង` (*mneak aeng*), `ខ្លួនឯង` (*khluon aeng*), `ដោយខ្លួនឯង` (*daoy khluon aeng*)
-- **Daily Conversation (Native Speed):**
-  - `ម្នាក់ឯង` flows smoothly as **`m'neak aeng`** (with a very light initial *m'*).
-  - `ខ្លួនឯង` is spoken crisply as **`khluon aeng`** (and in very casual speech, `ខ្លួន` *khluon* is occasionally dropped right after a verb, leaving just `ឯង` *aeng*, e.g. `ធ្វើឯង` *tveu aeng*, *"do it yourself"*).
-
 ## Structure
 
 > **Doing something alone / solo (no one else):** `[Subject] + [Verb] (+ [Object]) + ម្នាក់ឯង (*m'neak aeng*)`
 >
-> **Doing something by oneself / without help:** `[Subject] + [Verb] (+ [Object]) + (ដោយ) ខ្លួនឯង (*(daoy) kluen aeng*)`
+> **Doing something by oneself / without help:** `[Subject] + [Verb] (+ [Object]) + (ដោយ) ខ្លួនឯង (*(daoy) khluon aeng*)`
 >
 > **Reflexive ("myself / yourself / themselves"):** `[Subject] + [Verb] + ខ្លួនឯង (*khluon aeng*)`
 >
-> **"One's own [Noun]":** `[Noun] + (របស់) ខ្លួនឯង (*(roboh) kluen aeng*)`
+> **"One's own [Noun]":** `[Noun] + (របស់) ខ្លួនឯង (*(ro-boh) khluon aeng*)`
 
 ## Examples
 
-| Khmer | Romanization | English | Nuance |
-| :--- | :--- | :--- | :--- |
-| ខ្ញុំធ្វើម្ហូបម្នាក់ឯង។ | *knhom tveu ma-hop m'neak aeng.* | I'm cooking **alone**. | Nobody else is in the kitchen with me. |
-| ខ្ញុំធ្វើម្ហូបខ្លួនឯង។ | *knhom tveu ma-hop khluon aeng.* | I cooked it **myself**. | I made it myself (not bought or made by someone else). |
-| គាត់រៀនម្នាក់ឯង។ | *kuot rean m'neak aeng.* | He/she is studying **alone**. | Studying solo, without classmates or a partner. |
-| គាត់រៀនខ្លួនឯង។ | *kuot rean khluon aeng.* | He/she **self-studied** / learned it **on their own**. | Learned independently, without a teacher. |
-| ខ្ញុំធ្វើការម្នាក់ឯង។ | *knhom tveu kaa m'neak aeng.* | I'm working **alone**. | Working solo with no coworkers around. |
-| ខ្ញុំធ្វើការខ្លួនឯង។ | *knhom tveu kaa khluon aeng.* | I work **for myself** / do it **myself**. | Self-employed or handling the work independently. |
-| ខ្ញុំទៅផ្សារម្នាក់ឯង។ | *knhom dteuv psaa m'neak aeng.* | I'm going to the market **alone**. | Going solo with nobody accompanying me. |
-| ខ្ញុំទៅផ្សារខ្លួនឯង។ | *knhom dteuv psaa khluon aeng.* | I'm going to the market **myself**. | Going personally instead of sending someone else. |
-| កូនញ៉ាំបាយម្នាក់ឯង។ | *koun nham baay m'neak aeng.* | The child is eating **alone**. | Eating with nobody sitting with them. |
-| កូនញ៉ាំបាយខ្លួនឯង។ | *koun nham baay khluon aeng.* | The child eats **by themselves**. | Feeding themselves without needing to be spoon-fed. |
+| Khmer | Romanization | Casual | English | Nuance |
+| :--- | :--- | :--- | :--- | :--- |
+| ខ្ញុំធ្វើម្ហូបម្នាក់ឯង។ | *knhom tveu ma-hop m'neak aeng.* | *nhom tveu ma-hop m'neak aeng.* | I'm cooking **alone**. | Nobody else is in the kitchen with me. |
+| ខ្ញុំធ្វើម្ហូបខ្លួនឯង។ | *knhom tveu ma-hop khluon aeng.* | *nhom tveu ma-hop khluon aeng.* | I cooked it **myself**. | I made it myself (not bought or made by someone else). |
+| គាត់រៀនម្នាក់ឯង។ | *kuot rean m'neak aeng.* | — | He/she is studying **alone**. | Studying solo, without classmates or a partner. |
+| គាត់រៀនខ្លួនឯង។ | *kuot rean khluon aeng.* | — | He/she **self-studied** / learned it **on their own**. | Learned independently, without a teacher. |
+| ខ្ញុំធ្វើការម្នាក់ឯង។ | *knhom tveu kaa m'neak aeng.* | *nhom tveu kaa m'neak aeng.* | I'm working **alone**. | Working solo with no coworkers around. |
+| ខ្ញុំធ្វើការខ្លួនឯង។ | *knhom tveu kaa khluon aeng.* | *nhom tveu kaa khluon aeng.* | I work **for myself** / do it **myself**. | Self-employed or handling the work independently. |
+| ខ្ញុំទៅផ្សារម្នាក់ឯង។ | *knhom dteuv psaa m'neak aeng.* | *nhom dteuv psaa m'neak aeng.* | I'm going to the market **alone**. | Going solo with nobody accompanying me. |
+| ខ្ញុំទៅផ្សារខ្លួនឯង។ | *knhom dteuv psaa khluon aeng.* | *nhom dteuv psaa khluon aeng.* | I'm going to the market **myself**. | Going personally instead of sending someone else. |
+| កូនញ៉ាំបាយម្នាក់ឯង។ | *koun nham baay m'neak aeng.* | — | The child is eating **alone**. | Eating with nobody sitting with them. |
+| កូនញ៉ាំបាយខ្លួនឯង។ | *koun nham baay khluon aeng.* | — | The child eats **by themselves**. | Feeding themselves without needing to be spoon-fed. |
 
 ## Notes & Common Mistakes
 

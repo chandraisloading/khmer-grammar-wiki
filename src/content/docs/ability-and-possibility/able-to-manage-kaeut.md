@@ -6,7 +6,7 @@ romanization: ["kaeut ot?", "kaeut", "kaeut ot", "ot kaeut", "ot kaeut te", "ker
 level: B2
 tags: ["verbs", "ability", "questions", "negation"]
 sidebar:
-  order: 10
+  order: 11
 related:
   - ability-and-possibility/can-do-aach-baan
   - ability-and-possibility/couldnt-cant-ot-baan
@@ -21,11 +21,6 @@ Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manage
 - **`[Action] + កើតអត់?` (*kaeut ot?*):** *"Are you able to...? / Can you manage to...?"* (given the circumstances)
 - **`[Action] + អត់កើតទេ` (*ot kaeut dte*):** *"Can't manage to... / It's not doable / not viable."* With food, `ញ៉ាំអត់កើតទេ` (*nham ot kaeut dte*) means *"cannot be eaten"* (unsafe or gross).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `កើត` (*kaeut*)
-- **Daily Conversation (Native Speed):** Spoken cleanly as **`kaeut`** (similar to *kert* without a hard English *r*).
-
 ## Structure
 
 > **Asking ("Are you able to...?"):** `([Subject]) + [Action] + កើតអត់ (*kaeut ot*)?`
@@ -36,11 +31,11 @@ Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manage
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ដៃបងឈឺ ថ្ងៃនេះធ្វើម្ហូបកើតអត់? | *daai bong cheu, tngai nih tveu ma-hop kaeut ot?* | Your hands hurt. Can you cook today? |
-| ខ្ញុំទៅជាមួយបងអត់កើតទេ ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *knhom dteuv jea-muoy bong ot kaeut dte, tngai nih knhom mean kaa-ngea jreun.* | I cannot go with you, I have a lot of work today. |
-| ម្ហូបនេះញ៉ាំអត់កើតទេ។ | *ma-hop nih nham ot kaeut dte.* | This food cannot be eaten. *(whether for safety or because it's gross—implies it looks or seems bad)* |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ដៃបងឈឺ ថ្ងៃនេះធ្វើម្ហូបកើតអត់? | *daai bong cheu, tngai nih tveu ma-hop kaeut ot?* | *daai bong cheu, ngai nih tveu ma-hop kaeut ot?* | Your hands hurt. Can you cook today? |
+| ខ្ញុំទៅជាមួយបងអត់កើតទេ ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *knhom dteuv jea-muoy bong ot kaeut dte, tngai nih knhom mean kaa-ngea jreun.* | *nhom dteuv jea-muoy bong ot kaeut dte, ngai nih nhom mean kaa-ngea jreun.* | I cannot go with you, I have a lot of work today. |
+| ម្ហូបនេះញ៉ាំអត់កើតទេ។ | *ma-hop nih nham ot kaeut dte.* | — | This food cannot be eaten. *(whether for safety or because it's gross—implies it looks or seems bad)* |
 
 ## Notes & Common Mistakes
 

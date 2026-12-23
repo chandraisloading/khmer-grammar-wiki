@@ -17,11 +17,6 @@ related:
 
 Said on its own as an exclamation—**`ប៊ិះ!` (*bih!*)**—it means **"That was close!"**
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ប៊ិះ` (*bih*)
-- **Daily Conversation (Native Speed):** Spoken crisply as **`bih`**, with a short *-i-* vowel and airy final *-h*. Often said quickly as a standalone reaction (**`bih!`**) right after a narrow miss.
-
 ## Structure
 
 > **Exclamation ("That was close!"):** `ប៊ិះ! (*bih!*)`
@@ -30,13 +25,13 @@ Said on its own as an exclamation—**`ប៊ិះ!` (*bih!*)**—it means **"T
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ប៊ិះ! | *bih!* | That was close! |
-| ប៊ិះឃើញគេបាញ់គ្នា! | *bih keung ke banh knea!* | Almost saw them shoot each other! |
-| ខ្ញុំប៊ិះភ្លេច។ | *knhom bih plech.* | I almost forgot. |
-| ខ្ញុំប៊ិះដួល។ | *knhom bih duol.* | I almost fell. |
-| ខ្ញុំប៊ិះទៅយឺត។ | *knhom bih dteuv yeut.* | I was almost late. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ប៊ិះ! | *bih!* | — | That was close! |
+| ប៊ិះឃើញគេបាញ់គ្នា! | *bih kheunh ke banh knea!* | — | Almost saw them shoot each other! |
+| ខ្ញុំប៊ិះភ្លេច។ | *knhom bih plech.* | *nhom bih plech.* | I almost forgot. |
+| ខ្ញុំប៊ិះដួល។ | *knhom bih duol.* | *nhom bih duol.* | I almost fell. |
+| ខ្ញុំប៊ិះទៅយឺត។ | *knhom bih dteuv yeut.* | *nhom bih dteuv yeut.* | I was almost late. |
 
 ## Notes & Common Mistakes
 

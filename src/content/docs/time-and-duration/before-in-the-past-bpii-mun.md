@@ -2,7 +2,7 @@
 title: "'Before / In the Past': ពីមុន (bpii mun)"
 description: "How to say 'before', 'previously', or 'in the past' using ពីមុន (bpii mun)."
 khmer: "ពីមុន / កាលពីមុន"
-romanization: ["pii mun", "pi mun", "bpii mun", "kal pii mun", "pii mon"]
+romanization: ["bpii mun", "pii mun", "pi mun", "kal pii mun", "pii mon"]
 level: A2
 tags: ["verbs", "aspect", "past", "time"]
 sidebar:
@@ -20,11 +20,6 @@ related:
 
 Use it as a standalone time expression to talk about a **past state, habit, or situation**—especially when contrasting how things *used to be* with how they are now (*"Before, I didn't know how to speak Khmer [but now I do]"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ពីមុន` (*bpii mun* / *bpii mon*), `កាលពីមុន` (*kal bpii mun*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`bpii mun`**, with `ពី` (*bpii*) often slightly shortened to **`bpii mun`** in fast speech. With `កាល` (*kal*), it flows together as **`kal bpii mun`**.
-
 ## Structure
 
 > **At the beginning (most common — time frame, contrasts, negatives):** `ពីមុន (*bpii mun*) + [Subject] + [Verb / State]`
@@ -35,21 +30,21 @@ Use it as a standalone time expression to talk about a **past state, habit, or s
 
 ### 1. At the Beginning of a Sentence (Most Common)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ពីមុន ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។ | *bpii mun, knhom ot jeh ni-yeay khmae dte.* | Before, I didn't know how to speak Khmer. |
-| ពីមុន ខ្ញុំធ្លាប់នៅភ្នំពេញ។ | *bpii mun, knhom tloap neuv phnom penh.* | Before, I used to live in Phnom Penh. |
-| ពីមុន គាត់អត់ចូលចិត្តផឹកកាហ្វេទេ ប៉ុន្តែឥឡូវគាត់ផឹករាល់ថ្ងៃ។ | *bpii mun, kuot ot jol-jet peuk kaa-fe dte, bpon-dtae ey-leuv kuot peuk roal tngai.* | Before, he/she didn't like drinking coffee, but now he/she drinks it every day. |
-| កាលពីមុន គាត់ជាគ្រូបង្រៀន។ | *kal bpii mun, kuot jea kruu b'rean.* | Back in the past, he/she was a teacher. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ពីមុន ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។ | *bpii mun, knhom ot jeh ni-yeay khmae dte.* | *bpii mun, nhom ot jeh ni-yeay khmae dte.* | Before, I didn't know how to speak Khmer. |
+| ពីមុន ខ្ញុំធ្លាប់នៅភ្នំពេញ។ | *bpii mun, knhom tloap neuv pnom bpinh.* | *bpii mun, nhom tloap neuv pnom bpinh.* | Before, I used to live in Phnom Penh. |
+| ពីមុន គាត់អត់ចូលចិត្តផឹកកាហ្វេទេ ប៉ុន្តែឥឡូវគាត់ផឹករាល់ថ្ងៃ។ | *bpii mun, kuot ot jol-jet peuk kaa-fe dte, bpon-dtae ey-leuv kuot peuk roal tngai.* | — | Before, he/she didn't like drinking coffee, but now he/she drinks it every day. |
+| កាលពីមុន គាត់ជាគ្រូបង្រៀន។ | *kal bpii mun, kuot jea kruu bong-rean.* | *kal bpii mun, kuot jea kruu b'rean.* | Back in the past, he/she was a teacher. |
 
 ### 2. At the End of a Sentence (Positive Statements & Questions)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំធ្លាប់ជួបគាត់ពីមុន។ | *knhom tloap juop kuot bpii mun.* | I've met him/her before. |
-| ខ្ញុំធ្លាប់នៅទីនោះពីមុន។ | *knhom tloap neuv dtii nuh bpii mun.* | I used to live there before. |
-| គាត់ជាគ្រូបង្រៀនពីមុន។ | *kuot jea kruu b'rean bpii mun.* | He/she was a teacher before. |
-| បងធ្លាប់មកទីនេះពីមុនអត់? | *bong tloap maok dtii nih bpii mun ot?* | Have you ever been here before? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំធ្លាប់ជួបគាត់ពីមុន។ | *knhom tloap juop kuot bpii mun.* | *nhom tloap juop kuot bpii mun.* | I've met him/her before. |
+| ខ្ញុំធ្លាប់នៅទីនោះពីមុន។ | *knhom tloap neuv dtii nuh bpii mun.* | *nhom tloap neuv dtii nuh bpii mun.* | I used to live there before. |
+| គាត់ជាគ្រូបង្រៀនពីមុន។ | *kuot jea kruu bong-rean bpii mun.* | *kuot jea kruu b'rean bpii mun.* | He/she was a teacher before. |
+| បងធ្លាប់មកទីនេះពីមុនអត់? | *bong tloap maok dtii nih bpii mun ot?* | — | Have you ever been here before? |
 
 ## Notes & Common Mistakes
 

@@ -2,7 +2,7 @@
 title: "'Is / Are' (Direct Equivalence): គឺជា (keu jea) & ជា (jea)"
 description: "How to link a subject to a role or identity using គឺជា (keu jea) and ជា (jea)."
 khmer: "គឺជា / ជា"
-romanization: ["geu jea", "jea", "keu jea"]
+romanization: ["keu jea", "jea", "geu jea"]
 level: A1
 tags: ["sentence-structure", "verbs", "basics"]
 sidebar:
@@ -15,24 +15,19 @@ related:
 
 **`គឺជា` (*keu jea*)** and its shorter everyday form **`ជា` (*jea*)** mean **"is / am / are"**, and are used **only for direct equivalence (`A = B`)**—linking a person or thing to an **identity, role, profession, or definition** (Noun = Noun).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Formal / Professional:** `គឺជា` (*keu jea*)
-- **Natural Daily Speech:** Drop `គឺ` (*keu*) and simply use **`ជា` (*jea*)** (e.g., `គាត់ជាគ្រូបង្រៀន` *kuot jea gruu b'rean*).
-
 ## Structure
 
 > **Direct equivalence (`A = B`):** `[Noun A] + គឺជា (*keu jea*) / ជា (*jea*) + [Noun B]`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| គាត់ជាគ្រូបង្រៀន។ | *kuot jea gruu b'rean.* | He/she is a teacher. |
-| គាត់ជាមិត្តភក្តិខ្ញុំ។ | *kuot jea mit-peak knhom.* | He/she is my friend. |
-| នេះជាម្ហូបខ្មែរ។ | *nih jea ma-hop khmae.* | This is Khmer food. |
-| នេះគឺជាផ្ទះរបស់ខ្ញុំ។ | *nih keu jea pteah ro-boh knhom.* | This is my house. |
-| ភ្នំពេញគឺជារាជធានីនៃប្រទេសកម្ពុជា។ | *phnom penh keu jea riech-thea-nii ney bro-teh kam-bpu-jea.* | Phnom Penh is the capital of Cambodia. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| គាត់ជាគ្រូបង្រៀន។ | *kuot jea kruu bong-rean.* | *kuot jea kruu b'rean.* | He/she is a teacher. |
+| គាត់ជាមិត្តភក្តិខ្ញុំ។ | *kuot jea mit-peak knhom.* | *kuot jea mit-peak nhom.* | He/she is my friend. |
+| នេះជាម្ហូបខ្មែរ។ | *nih jea ma-hop khmae.* | — | This is Khmer food. |
+| នេះគឺជាផ្ទះរបស់ខ្ញុំ។ | *nih keu jea pteah ro-boh knhom.* | *nih keu jea pteah lo-boh nhom.* | This is my house. |
+| ភ្នំពេញគឺជារាជធានីនៃប្រទេសកម្ពុជា។ | *pnom bpinh keu jea reach-tea-nii ney bro-dteh kam-bpu-jea.* | — | Phnom Penh is the capital of Cambodia. |
 
 ## Notes & Common Mistakes
 

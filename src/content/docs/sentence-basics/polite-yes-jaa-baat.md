@@ -24,11 +24,6 @@ Both **`ចាស` (*jaa*)** and **`បាទ` (*baat*)** mean **"yes"** or poli
 
 In addition to answering *"yes"* on their own, both words are frequently tacked onto the **beginning or end** of a sentence to make it sound polite and respectful.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ចាស` (*jaah* — the final `ស` adds a soft breathy ending), `បាទ` (*baat* — unreleased final *-t*)
-- **Daily Conversation (Native Speed):** Spoken warmly as **`jaa`** (women) and **`baat`** (men). In very polite speech, speakers often lengthen the vowel slightly (*jaaa* / *baaat*).
-
 ## Structure
 
 > **Standalone "Yes / Okay":** `ចាស (*jaa*)` *(woman)* / `បាទ (*baat*)` *(man)*

@@ -19,31 +19,26 @@ Placing **`អត់បាន` (*ot baan*)** **before** an action means **"didn'
 
 **Word order is critical:** `អត់បាន` (*ot baan*) must come **before** the action to mean *"didn't"*. If you place `អត់បាន` (*ot baan*) **after** the action (`[Action] + អត់បាន`), the meaning changes to **"couldn't / can't"**—implying there was an obstacle or inability, not just that you didn't do it.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `មិនបាន ... ទេ` (*min baan ... dte*) / `អត់បាន ... ទេ` (*ot baan ... dte*)
-- **Daily Conversation (Native Speed):** Spoken as **`ot baan + [Action] + (te)`**.
-
 ## Structure
 
 > **"Didn't [do something]":** `([Time]) + [Subject] + អត់បាន (*ot baan*) + [Action] + (ទេ *dte*)`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ម្សិលមិញខ្ញុំអត់បានទៅកន្លែងហាត់ប្រាណទេ។ | *mi-sil-minh knhom ot baan dteuv kon-laeng haat praan dte.* | I didn't go to the gym yesterday. |
-| ព្រឹកមិញគាត់អត់បានញ៉ាំបាយព្រឹកទេ។ | *breuk minh kuot ot baan nham baay breuk dte.* | She didn't eat breakfast this morning. |
-| យប់មិញគាត់អត់បានខលមកទេ។ | *yup minh kuot ot baan call maok dte.* | He didn't call me last night. |
-| យើងអត់បានមើលរឿងទេ។ | *yeung ot baan meul reung dte.* | We didn't watch the movie. |
-| ខ្ញុំអត់បានធ្វើការងារចប់ទាន់ពេលទេ។ | *knhom ot baan tveu kaa-ngea jop dtuoan bpel dte.* | I didn't finish my work on time. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ម្សិលមិញខ្ញុំអត់បានទៅកន្លែងហាត់ប្រាណទេ។ | *mi-sil-minh knhom ot baan dteuv kon-laeng haat braan dte.* | *m'sil-minh nhom ot baan dteuv k'laeng haat braan dte.* | I didn't go to the gym yesterday. |
+| ព្រឹកមិញគាត់អត់បានញ៉ាំបាយព្រឹកទេ។ | *breuk minh kuot ot baan nham baay breuk dte.* | — | She didn't eat breakfast this morning. |
+| យប់មិញគាត់អត់បានខលមកទេ។ | *yup minh kuot ot baan call maok dte.* | — | He didn't call me last night. |
+| យើងអត់បានមើលរឿងទេ។ | *yeung ot baan meul reung dte.* | — | We didn't watch the movie. |
+| ខ្ញុំអត់បានធ្វើការងារចប់ទាន់ពេលទេ។ | *knhom ot baan tveu kaa-ngea jop dtuoan bpel dte.* | *nhom ot baan tveu kaa-ngea jop dtuoan bpel dte.* | I didn't finish my work on time. |
 
 ## Critical Word Order: `អត់បាន + [Action]` vs. `[Action] + អត់បាន`
 
-| Position | Khmer | Romanization | Meaning |
-| :--- | :--- | :--- | :--- |
-| **`អត់បាន` BEFORE action** | ខ្ញុំ**អត់បាន**ទៅទេ។ | *knhom **ot baan** dteuv dte.* | I **didn't** go. *(simply didn't happen)* |
-| **`អត់បាន` AFTER action** | ខ្ញុំទៅ**អត់បាន**ទេ។ | *knhom dteuv **ot baan** dte.* | I **couldn't / can't** go. *(there was an obstacle preventing it)* |
+| Position | Khmer | Romanization | Casual | Meaning |
+| :--- | :--- | :--- | :--- | :--- |
+| **`អត់បាន` BEFORE action** | ខ្ញុំ**អត់បាន**ទៅទេ។ | *knhom **ot baan** dteuv dte.* | *nhom **ot baan** dteuv dte.* | I **didn't** go. *(simply didn't happen)* |
+| **`អត់បាន` AFTER action** | ខ្ញុំទៅ**អត់បាន**ទេ។ | *knhom dteuv **ot baan** dte.* | *nhom dteuv **ot baan** dte.* | I **couldn't / can't** go. *(there was an obstacle preventing it)* |
 
 ## Notes & Common Mistakes
 

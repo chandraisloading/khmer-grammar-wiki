@@ -2,11 +2,11 @@
 title: "Because: ដោយសារ (daoy-saa) & ពីព្រោះ (bpii broah)"
 description: "How to give reasons with 'because' using ដោយសារ (daoy-saa) and ពីព្រោះ (bpii broah)."
 khmer: "ដោយសារ / ពីព្រោះ"
-romanization: ["bpii broah", "daoy-saa", "d'saa", "pi proah", "proah"]
+romanization: ["daoy-saa", "bpii broah", "d'saa", "pi proah", "proah"]
 level: A1
 tags: ["conjunctions", "reasons"]
 sidebar:
-  order: 4
+  order: 5
 related:
   - explaining-and-framing-ideas/because-of-blame-maok-bpii
   - connecting-ideas-and-conjunctions/so-therefore-an-jung
@@ -20,14 +20,7 @@ Both `ដោយសារ` (*daoy-saa*) and `ពីព្រោះ` (*bpii broah*
 
 In modern everyday conversation, **`ដោយសារ` (*daoy-saa* / *d'saa*) is actually more commonly used** than `ព្រោះ` (*broah*) or `ពីព្រោះ` (*bpii broah*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **`ដោយសារ` (*daoy-saa*):**
-  - **Careful / Textbook:** *daoy-saa*
-  - **Daily Conversation (Native Speed):** Commonly shortened to *d'saa*
-- **`ពីព្រោះ` (*bpii broah*):**
-  - **Careful / Textbook:** *pi proah*
-  - **Daily Conversation (Native Speed):** Usually shortened to `ព្រោះ` (*broah*), dropping the initial `ពី` (*bpii*) syllable.
+In casual speech, `ដោយសារ` (*daoy-saa*) compresses to **`d'saa`**, and `ពីព្រោះ` (*bpii broah*) is usually shortened to **`ព្រោះ` (*broah*)**.
 
 ## Structure
 
@@ -37,15 +30,13 @@ In modern everyday conversation, **`ដោយសារ` (*daoy-saa* / *d'saa*) i
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *knhom maok yeut daoy-saa steah pleuv.* | I arrived late because of traffic. |
-| ដោយសារភ្លៀងខ្លាំង ខ្ញុំអត់ទៅក្រៅទេ។ | *daoy-saa pleang khlang, knhom ot dteuv kraov dte.* | Because it's raining heavily, I'm not going out. |
-| គាត់អត់ទៅទេដោយសារគាត់ឈឺ។ | *kuot ot dteuv dte d'saa kuot cheu.* | He/she isn't going because he/she is sick. |
-| ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *knhom maok yeut daoy-saa steah pleuv.* | I arrived late because of traffic. |
-| គាត់អត់ទៅទេដោយសារគាត់ឈឺ។ | *kuot ot dteuv dte d'saa kuot cheu.* | He/she isn't going because he/she is sick. |
-| ខ្ញុំនៅផ្ទះពីព្រោះភ្លៀង។ | *knhom neuv pteah bpii broah pleang.* | I am staying home because it is raining. |
-| គាត់មិនទៅទេព្រោះគាត់ឈឺ។ | *kuot min dteuv dte broah kuot cheu.* | He/she is not going because he/she is sick. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *knhom maok yeut daoy-saa steah pleuv.* | *nhom maok yeut d'saa steah pleuv.* | I arrived late because of traffic. |
+| ដោយសារភ្លៀងខ្លាំង ខ្ញុំអត់ទៅក្រៅទេ។ | *daoy-saa pleang khlang, knhom ot dteuv kraov dte.* | *d'saa pleang khlang, nhom ot dteuv kraov dte.* | Because it's raining heavily, I'm not going out. |
+| គាត់អត់ទៅទេដោយសារគាត់ឈឺ។ | *kuot ot dteuv dte daoy-saa kuot cheu.* | *kuot ot dteuv dte d'saa kuot cheu.* | He/she isn't going because he/she is sick. |
+| ខ្ញុំនៅផ្ទះពីព្រោះភ្លៀង។ | *knhom neuv pteah bpii broah pleang.* | *nhom neuv pteah broah pleang.* | I am staying home because it is raining. |
+| គាត់មិនទៅទេព្រោះគាត់ឈឺ។ | *kuot min dteuv dte broah kuot cheu.* | — | He/she is not going because he/she is sick. |
 
 ## Notes & Common Mistakes
 

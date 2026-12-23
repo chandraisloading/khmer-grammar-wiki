@@ -21,11 +21,6 @@ Placing **`បាន` (*baan*, literally "got / reached")** before a length of t
 - **With `ហើយ` (*haeuy*):** **`បាន` (*baan*) + [Duration] + `ហើយ` (*haeuy*)** expresses an action that **has been going on for [duration] up to now** (*"I have been studying Khmer for 3 months"*).
 - **Without `ហើយ` (*haeuy*):** **`បាន` (*baan*) + [Duration]** expresses **how long a past action lasted** (*"I slept for 3–4 hours"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `បាន ... ហើយ` (*baan ... haeuy*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`baan ... haeuy`** (or **`baan ... haeuy`**), flowing directly from the verb into `បាន` (*baan*) and the time length (`រៀនខ្មែរបានបីខែហើយ` *rean khmae baan bey khae haeuy*).
-
 ## Structure
 
 > **Ongoing up to now ("have been [doing] for [duration]"):** `[Subject] + [Action] + បាន (*baan*) + [Duration] + ហើយ (*haeuy*)`
@@ -34,14 +29,14 @@ Placing **`បាន` (*baan*, literally "got / reached")** before a length of t
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំរៀនខ្មែរបានបីខែហើយ។ | *knhom rean khmae baan bey khae haeuy.* | I have studied Khmer for 3 months. |
-| ខ្ញុំគេងបានបីបួនម៉ោង។ | *knhom keng baan bey buon maong.* | I slept for 3–4 hours. |
-| មុនគេង មើលទូរស័ព្ទបានសាមសិបនាទី។ | *mun keng meul dtuu-r'sop baan sam-sep nea-dtii.* | Before I went to sleep, I was on my phone for 30 minutes. |
-| គាត់រស់នៅភ្នំពេញបានប្រាំឆ្នាំហើយ។ | *kuot roah neuv phnom penh baan bram chnam haeuy.* | He/she has lived in Phnom Penh for 5 years. |
-| ខ្ញុំចាំគាត់បានកន្លះម៉ោងហើយ។ | *knhom jam kuot baan kon-lah maong haeuy.* | I've been waiting for him/her for half an hour. |
-| បងធ្វើការនៅទីនេះបានប៉ុន្មានឆ្នាំហើយ? | *bong tveu-kaa neuv dtii nih baan bpon-maan chnam haeuy?* | How many years have you worked here? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំរៀនខ្មែរបានបីខែហើយ។ | *knhom rean khmae baan bey khae haeuy.* | *nhom rean khmae baan bey khae haeuy.* | I have studied Khmer for 3 months. |
+| ខ្ញុំគេងបានបីបួនម៉ោង។ | *knhom keng baan bey buon maong.* | *nhom keng baan bey buon maong.* | I slept for 3–4 hours. |
+| មុនគេង មើលទូរស័ព្ទបានសាមសិបនាទី។ | *mun keng meul dtuu-ro-sop baan sam-sep nea-dtii.* | *mun keng meul dtuu-r'sop baan sam-sep nea-dtii.* | Before I went to sleep, I was on my phone for 30 minutes. |
+| គាត់រស់នៅភ្នំពេញបានប្រាំឆ្នាំហើយ។ | *kuot roah neuv pnom bpinh baan bram chnam haeuy.* | — | He/she has lived in Phnom Penh for 5 years. |
+| ខ្ញុំចាំគាត់បានកន្លះម៉ោងហើយ។ | *knhom jam kuot baan kon-lah maong haeuy.* | *nhom jam kuot baan kon-lah maong haeuy.* | I've been waiting for him/her for half an hour. |
+| បងធ្វើការនៅទីនេះបានប៉ុន្មានឆ្នាំហើយ? | *bong tveu-kaa neuv dtii nih baan bpon-maan chnam haeuy?* | *bong tveu-kaa neuv dtii nih baan b'maan chnam haeuy?* | How many years have you worked here? |
 
 ## Notes & Common Mistakes
 

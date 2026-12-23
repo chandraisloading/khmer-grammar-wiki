@@ -22,13 +22,7 @@ related:
 
 Very often, speakers also add **`វិញ` (*vinh*, "back")** at the end of the phrase (`ត្រឡប់ទៅវិញ` *tro-lop dteuv vinh*, `ត្រឡប់មកវិញ` *tro-lop maok vinh*) to make it sound even more natural.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ត្រឡប់ទៅ` (*tro-lop dteuv*), `ត្រឡប់មក` (*tro-lop maok*)
-- **Daily Conversation (Native Speed):**
-  - `ត្រឡប់` (*tro-lop*) is often compressed quickly to **`t'lop`** (or **`tro-lop`** with a very light *r*).
-  - `ត្រឡប់ទៅ` → **`t'lop dteuv`** (or **`tro-lop dteuv`**)
-  - `ត្រឡប់មក` → **`t'lop mao`** (or **`tro-lop mao`**), with the final *-k* of `មក` (*maok*) softening in fast speech.
+In casual speech, `ត្រឡប់` (*tro-lop*) often compresses to **`t'lop`**, and `មក` (*maok*) drops its final *-k* to **`mao`** (`ត្រឡប់មក` → **`t'lop mao`**).
 
 ## Structure
 
@@ -40,14 +34,14 @@ Very often, speakers also add **`វិញ` (*vinh*, "back")** at the end of the
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ម៉ាក់ ខ្ញុំត្រឡប់ទៅផ្ទះហើយ។ | *mak, knhom tro-lop dteuv pteah haeuy.* | Mom, I'm going back home. *(away from speaker)* |
-| ពេលណាបងត្រឡប់មកវិញ? | *bpel naa bong tro-lop maok vinh?* | When are you coming back? *(toward speaker)* |
-| អាទិត្យក្រោយគាត់ត្រឡប់ទៅស្រុកខ្មែរ។ | *atet kraoy kuot tro-lop dteuv srok khmae.* | Next week he/she is going back to Cambodia. |
-| គាត់ត្រឡប់មកផ្ទះវិញហើយ។ | *kuot tro-lop maok pteah vinh haeuy.* | He/she has come back home already. |
-| ស្អែកខ្ញុំត្រូវត្រឡប់ទៅធ្វើការវិញ។ | *s'aek knhom trov tro-lop dteuv tveu kaa vinh.* | Tomorrow I have to go back to work. |
-| ចាំបន្តិច ខ្ញុំត្រឡប់មកវិញឥឡូវហើយ។ | *jam bon-dtik, knhom tro-lop maok vinh ey-leuv haeuy.* | Wait a bit, I'll be right back. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ម៉ាក់ ខ្ញុំត្រឡប់ទៅផ្ទះហើយ។ | *mak, knhom tro-lop dteuv pteah haeuy.* | *mak, nhom t'lop dteuv pteah haeuy.* | Mom, I'm going back home. *(away from speaker)* |
+| ពេលណាបងត្រឡប់មកវិញ? | *bpel naa bong tro-lop maok vinh?* | *bpel naa bong t'lop mao vinh?* | When are you coming back? *(toward speaker)* |
+| អាទិត្យក្រោយគាត់ត្រឡប់ទៅស្រុកខ្មែរ។ | *aa-tet kraoy kuot tro-lop dteuv srok khmae.* | *aa-tet kraoy kuot t'lop dteuv srok khmae.* | Next week he/she is going back to Cambodia. |
+| គាត់ត្រឡប់មកផ្ទះវិញហើយ។ | *kuot tro-lop maok pteah vinh haeuy.* | *kuot t'lop mao pteah vinh haeuy.* | He/she has come back home already. |
+| ស្អែកខ្ញុំត្រូវត្រឡប់ទៅធ្វើការវិញ។ | *s'aek knhom trov tro-lop dteuv tveu kaa vinh.* | *s'aek nhom trov t'lop dteuv tveu kaa vinh.* | Tomorrow I have to go back to work. |
+| ចាំបន្តិច ខ្ញុំត្រឡប់មកវិញឥឡូវហើយ។ | *jam bon-dtik, knhom tro-lop maok vinh ey-leuv haeuy.* | *jam n'dtik, nhom t'lop mao vinh ey-leuv haeuy.* | Wait a bit, I'll be right back. |
 
 ## Notes & Common Mistakes
 

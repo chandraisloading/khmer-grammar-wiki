@@ -6,7 +6,7 @@ romanization: ["ba", "baeu", "ba-sen", "ba-sen jea", "baeu-sen jia", "pra-sen je
 level: A2
 tags: ["conjunctions", "clauses", "conditions"]
 sidebar:
-  order: 6
+  order: 7
 related:
   - connecting-ideas-and-conjunctions/as-long-as-aoy-dta
   - connecting-ideas-and-conjunctions/even-if-still-kaw-daeoy
@@ -19,16 +19,13 @@ To express **"if"** in Khmer, there are three levels of formality—though in re
 
 | Form | Romanization | Register | Usage |
 | :--- | :--- | :--- | :--- |
-| `បើ` | *ba* *(or ba)* | **Daily Conversation** | Spoken quickly and unstressed—the default in everyday speech |
+| `បើ` | *ba* | **Daily Conversation** | Spoken quickly and unstressed—the default in everyday speech |
 | `បើសិនជា` | *ba-sen jea* | **Polite / Professional** | The standard complete form used in workplace or careful speech |
-| `ប្រសិនជា` | *pra-sen jea* | **Very Formal / Written** | The most formal version (common in news, speeches, and formal writing; rarely needed in casual speech) |
+| `ប្រសិនជា` | *bro-sen jea* | **Very Formal / Written** | The most formal version (common in news, speeches, and formal writing; rarely needed in casual speech) |
 
 Just like English *"if"*, `បើ` (*ba*) can go at the **beginning** or in the **middle** of a sentence.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Complete:** `បើសិនជា` (*ba-sen jea* / *baeu-sen jia*)
-- **Daily Conversation (Native Speed):** Almost always shortened to a quick, **unstressed `ba`** (or `baeu`), flowing directly into the condition that follows (`បើអត់ភ្លៀង` → **`ba ot pleang`**).
+In casual speech, `បើសិនជា` (*ba-sen jea*) is almost always shortened to a quick, unstressed **`បើ` (*ba*)**.
 
 ## Structure
 
@@ -40,20 +37,20 @@ Just like English *"if"*, `បើ` (*ba*) can go at the **beginning** or in the 
 
 ### 1. At the Beginning of a Sentence
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| បើត្រូវការឱ្យខ្ញុំជួយ ខលមកខ្ញុំបាន។ | *ba trov-kaa aoy knhom juoy, call maok knhom baan.* | If you need help, you can call me. |
-| បើមានពេល យើងទៅញ៉ាំបាយជាមួយគ្នា។ | *ba mean bpel, yeung dteuv nham baay jea-muoy knea.* | If we have time, let's go eat together. |
-| បើសិនជាភ្លៀង ខ្ញុំអត់ទៅក្រៅទេ។ | *ba-sen jea pleang, knhom ot dteuv kraov dte.* | If it rains, I won't go out. |
-| បើអ្នកហត់ សម្រាកសិនទៅ។ | *ba neak hot, som-raak sin dteuv.* | If you're tired, rest first. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| បើត្រូវការឱ្យខ្ញុំជួយ ខលមកខ្ញុំបាន។ | *ba trov-kaa aoy knhom juoy, call maok knhom baan.* | *ba trov-kaa aoy nhom juoy, call maok nhom baan.* | If you need help, you can call me. |
+| បើមានពេល យើងទៅញ៉ាំបាយជាមួយគ្នា។ | *ba mean bpel, yeung dteuv nham baay jea-muoy knea.* | — | If we have time, let's go eat together. |
+| បើសិនជាភ្លៀង ខ្ញុំអត់ទៅក្រៅទេ។ | *ba-sen jea pleang, knhom ot dteuv kraov dte.* | *ba-sen jea pleang, nhom ot dteuv kraov dte.* | If it rains, I won't go out. |
+| បើហត់ សម្រាកសិនទៅ។ | *ba hot, som-raak sin dteuv.* | — | If you're tired, rest first. |
 
 ### 2. In the Middle of a Sentence
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំទៅយកបើអត់ភ្លៀង។ | *knhom dteuv youk ba ot pleang.* | I'll go pick you up if it doesn't rain. |
-| ប្រាប់ខ្ញុំផងបើអ្នកមកដល់។ | *brap knhom pong ba neak ma-dol.* | Let me know if you arrive. |
-| យើងអាចទៅស្អែកបើថ្ងៃនេះអ្នករវល់។ | *yeung aach dteuv s'aek ba tngai nih neak l'vuul.* | We can go tomorrow if you're busy today. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំទៅយកបើអត់ភ្លៀង។ | *knhom dteuv youk ba ot pleang.* | *nhom dteuv youk ba ot pleang.* | I'll go pick you up if it doesn't rain. |
+| ប្រាប់ខ្ញុំផងបើបងមកដល់។ | *brap knhom pong ba bong maok dol.* | *brap nhom pong ba bong ma'dol.* | Let me know if you arrive. |
+| យើងអាចទៅស្អែកបើថ្ងៃនេះបងរវល់។ | *yeung aach dteuv s'aek ba tngai nih bong ro-vuol.* | *yeung aach dteuv s'aek ba ngai nih bong l'vuul.* | We can go tomorrow if you're busy today. |
 
 ## Notes & Common Mistakes
 

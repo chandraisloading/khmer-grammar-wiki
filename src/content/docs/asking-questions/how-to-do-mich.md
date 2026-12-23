@@ -17,10 +17,7 @@ related:
 
 `ម៉េច` (*mich*) placed **after a verb** asks **how something is literally done, made, or said** (equivalent to English *"how do you [verb]?"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Formal:** `យ៉ាងម៉េច` (*yaang mech*) or `ដូចម្តេច` (*doich mdech*)
-- **Daily Conversation (Native Speed):** Almost always shortened to a quick **`ម៉េច` (*mich*)** right after the verb.
+In casual speech, formal `យ៉ាងម៉េច` (*yaang mech*) / `ដូចម្តេច` (*doich mdech*) is almost always shortened to **`ម៉េច` (*mich*)**.
 
 ## Structure
 
@@ -35,7 +32,7 @@ related:
 | [ពាក្យ] ខ្មែរថាម៉េច? | *[word] khmae taa mich?* | How do you say [word] in Khmer? |
 | ធ្វើម៉េច? | *tveu mich?* | How do you do it? / What do we do? |
 | ម្ហូបនេះធ្វើម៉េច? | *ma-hop nih tveu mich?* | How do you make this dish? |
-| ពាក្យនេះអានម៉េច? | *piek nih aan mich?* | How do you read/pronounce this word? |
+| ពាក្យនេះអានម៉េច? | *bpeak nih aan mich?* | How do you read/pronounce this word? |
 
 ## Notes & Common Mistakes
 

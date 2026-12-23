@@ -29,12 +29,7 @@ This same **`[Time Unit] + ណា?` (*naa?*)** pattern also lets you ask about s
 
 > Looking to ask **"When *did*...?"** specifically about a past event? Use [`ពីអង្កាល់` (*bpii ang-kal*) / `ពីពេលណា` (*bpii bpel naa*)](/khmer-grammar-wiki/asking-questions/when-ang-kal-bpel-naa/).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ពេលណា` (*bpel naa*), `កាលណា` (*kal naa*), `ថ្ងៃណា` (*tngai naa*), `ខែណា` (*khae naa*), `ឆ្នាំណា` (*chnam naa*)
-- **Daily Conversation (Native Speed):**
-  - `ពេលណា` (*bpel naa*) and `កាលណា` (*kal naa*) are spoken smoothly as two quick syllables.
-  - `ថ្ងៃណា` (*tngai naa*) often drops the initial *t-* sound in fast speech, sounding like **`ngai naa`**.
+In casual speech, `ថ្ងៃណា` (*tngai naa*) often drops the opening *t-* and sounds like **`ngai naa`**.
 
 ## Structure
 
@@ -50,22 +45,22 @@ This same **`[Time Unit] + ណា?` (*naa?*)** pattern also lets you ask about s
 
 ### 1. Basic "When?" (`ពេលណា` *bpel naa* / `កាលណា` *kal naa*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| បងទៅពេលណា? / ពេលណាបងទៅ? | *bong dteuv bpel naa? / bpel naa bong dteuv?* | When are you going? |
-| ពេលណាបងមកដល់? | *bpel naa bong maok dol?* | When will you arrive? |
-| កាលណាបងទំនេរ? | *kal naa bong tom-nae?* | When are you free? |
-| កាលណាគេចាប់ផ្ដើម? | *kal naa ke jap-pdaem?* | When do they start? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| បងទៅពេលណា? / ពេលណាបងទៅ? | *bong dteuv bpel naa? / bpel naa bong dteuv?* | — | When are you going? |
+| ពេលណាបងមកដល់? | *bpel naa bong maok dol?* | *bpel naa bong ma'dol?* | When will you arrive? |
+| កាលណាបងទំនេរ? | *kal naa bong dtom-ne?* | — | When are you free? |
+| កាលណាគេចាប់ផ្ដើម? | *kal naa ke jap-pdaeum?* | — | When do they start? |
 
 ### 2. Asking "What Day / Month / Year?" (`[Time Unit] + ណា` *naa*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| បងទៅថ្ងៃណា? | *bong dteuv tngai naa?* | What day are you going? |
-| ថ្ងៃណាបងទំនេរ? | *tngai naa bong tom-nae?* | What day are you free? |
-| ថ្ងៃកំណើតបងខែណា? | *tngai kom-naeut bong khae naa?* | What month is your birthday? |
-| បងកើតឆ្នាំណា? | *bong kaeut chnam naa?* | What year were you born? |
-| បងរៀនចប់ឆ្នាំណា? | *bong rean jop chnam naa?* | What year do you graduate? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| បងទៅថ្ងៃណា? | *bong dteuv tngai naa?* | *bong dteuv ngai naa?* | What day are you going? |
+| ថ្ងៃណាបងទំនេរ? | *tngai naa bong dtom-ne?* | *ngai naa bong dtom-ne?* | What day are you free? |
+| ថ្ងៃកំណើតបងខែណា? | *tngai kom-naeut bong khae naa?* | — | What month is your birthday? |
+| បងកើតឆ្នាំណា? | *bong kaeut chnam naa?* | — | What year were you born? |
+| បងរៀនចប់ឆ្នាំណា? | *bong rean jop chnam naa?* | — | What year do you graduate? |
 
 ## Notes & Common Mistakes
 

@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightThemeNova from 'starlight-theme-nova';
 import { rehypeAudioLinks } from './src/plugins/rehype-audio-links.mjs';
+import { rehypeCasualPronunciation } from './src/plugins/rehype-casual-pronunciation.mjs';
 import { rehypeResponsiveTables } from './src/plugins/rehype-responsive-tables.mjs';
 
 const base = '/khmer-grammar-wiki';
@@ -10,12 +11,16 @@ export default defineConfig({
   site: 'https://chandraisloading.github.io',
   base,
   markdown: {
-    rehypePlugins: [[rehypeAudioLinks, { base }], rehypeResponsiveTables],
+    rehypePlugins: [
+      [rehypeAudioLinks, { base }],
+      [rehypeCasualPronunciation, { base }],
+      rehypeResponsiveTables,
+    ],
   },
   integrations: [
     starlight({
       title: 'Khmer Grammar Wiki',
-      description: 'A free, open-source learning resource for Khmer language grammar.',
+      description: 'A free learning resource for Khmer language grammar.',
       plugins: [starlightThemeNova()],
       pagination: false,
       editLink: {
@@ -35,6 +40,10 @@ export default defineConfig({
         {
           tag: 'script',
           attrs: { src: `${base}/scripts/audio-player.js`, defer: true },
+        },
+        {
+          tag: 'script',
+          attrs: { src: `${base}/scripts/pronunciation-toggle.js`, defer: true },
         },
       ],
       social: [
@@ -57,7 +66,9 @@ export default defineConfig({
           items: [
             { label: 'Welcome!', link: '/' },
             { label: 'How to Use This Wiki', slug: 'getting-started/how-to-use' },
+            { label: 'Spoken Khmer & Register', slug: 'getting-started/spoken-khmer-register' },
             { label: 'Romanization Guide', slug: 'getting-started/romanization-guide' },
+            { label: 'Casual Pronunciation Patterns', slug: 'getting-started/casual-pronunciation-patterns' },
             { label: 'Grammar Index', slug: 'getting-started/grammar-index' },
           ],
         },

@@ -13,14 +13,9 @@ related:
 
 ## Meaning & Usage
 
-The core meaning of **`តាម` (*dtaam / dtaam*)** is **"to follow / go along."** Used as a preposition, it translates to **"on," "via," "through,"** or **"along"** whenever something travels along a **route** (`នៅតាមផ្លូវ` *neuv dtaam pleuv*, *"on the way"*) or happens through a **medium, app, website, or platform** (TV, Preply, Instagram, phone, etc.).
+The core meaning of **`តាម` (*dtaam*)** is **"to follow / go along."** Used as a preposition, it translates to **"on," "via," "through,"** or **"along"** whenever something travels along a **route** (`នៅតាមផ្លូវ` *neuv dtaam pleuv*, *"on the way"*) or happens through a **medium, app, website, or platform** (TV, Preply, Instagram, phone, etc.).
 
 > Looking for **`តាមក្រោយ` (*dtaam kraoy*, "to follow afterward / join later")**? See ['Follow Afterward / Join Later': តាមក្រោយ (dtaam kraoy)](/khmer-grammar-wiki/direction-and-placement/follow-afterward-dtaam-kraoy/).
-
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `តាម` (*dtaam* / *dtaam*)
-- **Daily Conversation (Native Speed):** Spoken with a crisp, unaspirated *t/dt* sound as **`dtaam`** or **`dtaam`**. In `នៅតាមផ្លូវ` (*neuv dtaam pleuv*), it flows smoothly as one phrase.
 
 ## Structure
 
@@ -28,12 +23,12 @@ The core meaning of **`តាម` (*dtaam / dtaam*)** is **"to follow / go along
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| នៅតាមផ្លូវ | *neuv dtaam pleuv* | on the way *(lit. "at/along the road")* |
-| ខ្ញុំមើលរឿងនេះតាមទូរទស្សន៍។ | *knhom meul reung nih dtaam tu'r'tuah.* | I watched this movie on TV. |
-| ខ្ញុំរៀនខ្មែរតាម Preply។ | *knhom rean khmae dtaam Preply.* | I study Khmer on Preply. |
-| ខ្ញុំផ្ញើវីដេអូតាម Instagram។ | *knhom p'nhaeu video dtaam Instagram.* | I sent a video on Instagram. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| នៅតាមផ្លូវ | *neuv dtaam pleuv* | — | on the way *(lit. "at/along the road")* |
+| ខ្ញុំមើលរឿងនេះតាមទូរទស្សន៍។ | *knhom meul reung nih dtaam dtuu-ro-dtuah.* | *nhom meul reung nih dtaam dtuu-r'dtuah.* | I watched this movie on TV. |
+| ខ្ញុំរៀនខ្មែរតាម Preply។ | *knhom rean khmae dtaam Preply.* | *nhom rean khmae dtaam Preply.* | I study Khmer on Preply. |
+| ខ្ញុំផ្ញើវីដេអូតាម Instagram។ | *knhom pnhaeu video dtaam Instagram.* | *nhom pnhaeu video dtaam Instagram.* | I sent a video on Instagram. |
 
 ## Notes & Common Mistakes
 

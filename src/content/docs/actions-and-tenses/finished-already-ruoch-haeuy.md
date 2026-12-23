@@ -2,7 +2,7 @@
 title: "Finished Already: រួចហើយ (ruoch haeuy)"
 description: "How to say you have completely finished an action already using រួចហើយ (ruoch haeuy)."
 khmer: "រួចហើយ"
-romanization: ["rouech haeuy", "ruoch haeuy", "rouech haey", "rouech"]
+romanization: ["ruoch haeuy", "rouech haeuy", "rouech haey", "rouech"]
 level: A2
 tags: ["verbs", "aspect", "past"]
 sidebar:
@@ -18,10 +18,7 @@ related:
 
 `រួចហើយ` (*ruoch haeuy*) combines **`រួច` (*ruoch*, "finished / done")** with **`ហើយ` (*haeuy*, "already")**. Placed after a verb phrase, it expresses **having completely finished an action already**—stronger and more definitive than using `ហើយ` (*haeuy*) on its own.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `រួចហើយ` (*ruoch haeuy*)
-- **Daily Conversation (Native Speed):** Spoken quickly as *rouech haey* (often blending into *rouech-ey* at fast native speed).
+In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to **`ruoch haey`** or blends into **`ruoch-ey`**.
 
 ## Structure
 
@@ -29,12 +26,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំធ្វើការងារផ្ទះរួចហើយ។ | *knhom tveu kaa-ngea pteah ruoch haeuy.* | I've already finished my homework. |
-| ខ្ញុំញ៉ាំបាយរួចហើយ។ | *knhom nham baay ruoch haeuy.* | I've already finished eating. |
-| គាត់ងូតទឹករួចហើយ។ | *kuot ngoot dteuk ruoch haeuy.* | He/she has already finished showering. |
-| ខ្ញុំផ្ញើអ៊ីមែលរួចហើយ។ | *knhom pnyeu email ruoch haeuy.* | I've already sent the email. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំធ្វើការងារផ្ទះរួចហើយ។ | *knhom tveu kaa-ngea pteah ruoch haeuy.* | *nhom tveu kaa-ngea pteah ruoch haeuy.* | I've already finished my homework. |
+| ខ្ញុំញ៉ាំបាយរួចហើយ។ | *knhom nham baay ruoch haeuy.* | *nhom nham baay ruoch haeuy.* | I've already finished eating. |
+| គាត់ងូតទឹករួចហើយ។ | *kuot ngoot dteuk ruoch haeuy.* | — | He/she has already finished showering. |
+| ខ្ញុំផ្ញើអ៊ីមែលរួចហើយ។ | *knhom pnhaeu email ruoch haeuy.* | *nhom pnhaeu email ruoch haeuy.* | I've already sent the email. |
 
 ## Notes & Common Mistakes
 

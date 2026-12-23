@@ -34,13 +34,7 @@ To say **"This/that is the [person / place / time] that..."**, Khmer points to t
 | **Places** | `កន្លែងនេះ` / `កន្លែងនោះ` | *kon-laeng nih / nuh* | `កន្លែងនេះ កន្លែងដែល...` *(this is the place where...)* |
 | **Times** | `ពេលហ្នឹង` / `ពេលនោះ` | *bpel nung / nuh* | `ពេលហ្នឹង ពេលដែល...` *(that was the time when...)* |
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ដែល` (*dael*), `អ្នកដែល` (*neak dael*), `កន្លែងដែល` (*kon-laeng dael*), `ពេលដែល` (*bpel dael*), `ម្នាក់នេះ` (*m'neak nih*)
-- **Daily Conversation (Native Speed):**
-  - Final *-l* in `ដែល` (*dael*) softens or drops at natural speed, sounding like **`dae`** (e.g., `អ្នកដែល` → **`neak dae`**).
-  - With **places** (`កន្លែង` *kon-laeng*) and **times** (`ពេល` *bpel*), **`ដែល` (*dael*) is often dropped completely** in natural speech.
-  - `ម្នាក់` (*m'neak*, contraction of `មួយនាក់` *muoy neak*, "one person") is spoken as one tight syllable with a very light *m'*.
+In casual speech, `ដែល` (*dael*) drops its final *-l* to **`dae`** (e.g., `អ្នកដែល` → **`neak dae`**)—and is often omitted completely after `កន្លែង` (*kon-laeng*, "place") and `ពេល` (*bpel*, "time").
 
 ## Structure
 
@@ -54,29 +48,29 @@ To say **"This/that is the [person / place / time] that..."**, Khmer points to t
 
 ### 1. People — "The one who..." (`អ្នកដែល` *neak dael*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| អ្នកដែលធ្វើការងារចប់មុនជាអ្នកឈ្នះ។ | *neak dael tveu kaa-ngea jop mun jea neak ch'neah.* | The one who finishes the task first is the winner. |
-| គាត់ហ្នឹងអ្នកដែលជួយខ្ញុំម្សិលមិញ។ | *kuot nung neak dael juoy knhom mi-sil-minh.* | They are the one that helped me yesterday. |
-| ម្នាក់នេះអ្នកដែលខ្ញុំប្រាប់បង។ | *m'neak nih neak dael knhom brap bong.* | This is the person that I told you (about). |
-| អ្នកដែលចង់ទៅអាចប្រាប់ខ្ញុំបាន។ | *neak dael jong dteuv aach brap knhom baan.* | Anyone / the one who wants to go can let me know. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| អ្នកដែលធ្វើការងារចប់មុនជាអ្នកឈ្នះ។ | *neak dael tveu kaa-ngea jop mun jea neak chneah.* | *neak dae tveu kaa-ngea jop mun jea neak chneah.* | The one who finishes the task first is the winner. |
+| គាត់ហ្នឹងអ្នកដែលជួយខ្ញុំម្សិលមិញ។ | *kuot nung neak dael juoy knhom mi-sil-minh.* | *kuot nung neak dae juoy nhom m'sil-minh.* | They are the one that helped me yesterday. |
+| ម្នាក់នេះអ្នកដែលខ្ញុំប្រាប់បង។ | *m'neak nih neak dael knhom brap bong.* | *m'neak nih neak dae nhom brap bong.* | This is the person that I told you (about). |
+| អ្នកដែលចង់ទៅអាចប្រាប់ខ្ញុំបាន។ | *neak dael jong dteuv aach brap knhom baan.* | *neak dae jong dteuv aach brap nhom baan.* | Anyone / the one who wants to go can let me know. |
 
 ### 2. Places — "The place where..." (`កន្លែងដែល` *kon-laeng dael*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| កន្លែងនេះកន្លែងដែលយើងជួបគ្នាដំបូង។ | *kon-laeng nih kon-laeng dael yeung juop knea d'boung.* | This is the place where we first met. |
-| កន្លែងនោះកន្លែងដែលខ្ញុំធ្លាប់រៀន។ | *kon-laeng nuh kon-laeng dael knhom tloap rean.* | That's the place where I used to study. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| កន្លែងនេះកន្លែងដែលយើងជួបគ្នាដំបូង។ | *kon-laeng nih kon-laeng dael yeung juop knea dom-boung.* | *k'laeng nih k'laeng dae yeung juop knea d'boung.* | This is the place where we first met. |
+| កន្លែងនោះកន្លែងដែលខ្ញុំធ្លាប់រៀន។ | *kon-laeng nuh kon-laeng dael knhom tloap rean.* | *k'laeng nuh k'laeng dae nhom tloap rean.* | That's the place where I used to study. |
 
 ### 3. Times — "The time when..." (`ពេលដែល` *bpel dael*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ពេលហ្នឹងពេលដែលខ្ញុំសប្បាយចិត្តជាងគេ។ | *bpel nung bpel dael knhom sab-baay-jet jeang ke.* | That was the time when I felt happiest. |
-| ខ្ញុំនឹកពេលដែលយើងធ្លាប់ដើរលេង។ | *knhom nuk bpel daeu yeung tloap daeu laeng.* | I miss the times when we used to hang out. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ពេលហ្នឹងពេលដែលខ្ញុំសប្បាយចិត្តជាងគេ។ | *bpel nung bpel dael knhom sab-baay-jet jeang ke.* | *bpel nung bpel dae nhom sab-baay-jet jeang ke.* | That was the time when I felt happiest. |
+| ខ្ញុំនឹកពេលដែលយើងធ្លាប់ដើរលេង។ | *knhom neuk bpel dael yeung tloap daeu lang.* | *nhom neuk bpel dae yeung tloap daeu lang.* | I miss the times when we used to hang out. |
 
 ## Notes & Common Mistakes
 
-- **When `ដែល` (*dael*) can be dropped:** After `កន្លែង` (*kon-laeng*, "place") and `ពេល` (*bpel*, "time"), `ដែល` (*dael*) is very often omitted in casual speech (`ពេលយើងធ្លាប់ដើរលេង` *bpel yeung tloap daeu laeng*). With **people** (`អ្នកដែល` *neak dael*), keep `ដែល` (*dael*)—otherwise standalone `អ្នក` (*neak*) sounds like *"you"*.
+- **When `ដែល` (*dael*) can be dropped:** After `កន្លែង` (*kon-laeng*, "place") and `ពេល` (*bpel*, "time"), `ដែល` (*dael*) is very often omitted in casual speech (`ពេលយើងធ្លាប់ដើរលេង` *bpel yeung tloap daeu lang*). With **people** (`អ្នកដែល` *neak dael*), keep `ដែល` (*dael*)—otherwise standalone `អ្នក` (*neak*) sounds like *"you"*.
 - **Why the noun repeats (`កន្លែងនេះ កន្លែង...`, `ពេលហ្នឹង ពេល...`):** In English, we say *"This is **the place** where..."* with a bare *"this"*. Khmer usually attaches `នេះ` / `នោះ` / `ហ្នឹង` to the noun itself first (`កន្លែងនេះ` *"this place"*, `ពេលហ្នឹង` *"that time"*, `ម្នាក់នេះ` *"this person"*), then introduces the relative clause with the category noun again—often dropping `ជា` (*jea*) / `គឺជា` (*keu jea*) in between (see ['Is / Are': គឺជា (keu jea) & ជា (jea)](/khmer-grammar-wiki/sentence-basics/to-be-keu-jea/)).
 - **When to use `ម្នាក់នេះ` / `ម្នាក់នោះ` (*m'neak nih / nuh*):** Best for **unfamiliar or unnamed people** (e.g., pointing someone out in a photo or across the room). For someone you know or want to address respectfully, use `គាត់` (*kuot*, "he/she/they") or a kinship pronoun like `បង` (*bong*) instead (e.g., `គាត់ហ្នឹងអ្នកដែល...`).

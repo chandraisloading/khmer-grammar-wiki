@@ -10,18 +10,22 @@ Reference for the repository's directory layout, frontmatter schema, and standar
 khmer-grammar-wiki/
 ├── astro.config.mjs                   # Astro + Starlight config (sidebar, theme, rehype plugins, fonts)
 ├── CONTRIBUTING.md                    # Contributor guidelines & canonical Romanization Conventions table
+├── casual-pronunciation-reference.md  # Complete Careful → Casual reduction lookup table
 ├── README.md                          # Repo overview
 ├── scaffolding-plan.md                # This file (codebase layout & grammar note authoring template)
 ├── public/
 │   ├── favicon.svg
 │   ├── audio/<page-slug>/             # Optional mono MP3 clips (~48–64 kbps) organized by page slug
-│   └── scripts/audio-player.js        # Lightweight global audio player for inline play buttons
+│   └── scripts/
+│       ├── audio-player.js            # Lightweight global audio player for inline play buttons
+│       └── pronunciation-toggle.js    # Client toggle for Careful / Casual (defaults to Careful on load)
 └── src/
     ├── content.config.ts              # Astro content collection & Zod frontmatter schema
     ├── styles/
     │   └── custom.css                 # Khmer typography (Noto Sans Khmer) & theme overrides
     ├── plugins/
     │   ├── rehype-audio-links.mjs     # Converts .mp3/.m4a/.ogg/.wav links into inline play buttons
+    │   ├── rehype-casual-pronunciation.mjs # Converts optional `Casual` table column into Careful / Casual toggle
     │   └── rehype-responsive-tables.mjs # Wraps Markdown tables for mobile horizontal scrolling
     ├── utils/
     │   ├── categories.ts              # Category metadata, ordering, and labels
@@ -46,7 +50,8 @@ khmer-grammar-wiki/
             ├── contributing.md        # High-level source code & feedback page
             ├── getting-started/
             │   ├── how-to-use.md
-            │   ├── romanization-guide.md  # Learner-facing Pronunciation Guide
+            │   ├── romanization-guide.md      # Learner-facing Pronunciation Guide
+            │   ├── casual-pronunciation-patterns.md # Concise learner-facing Casual Pronunciation patterns guide
             │   └── grammar-index.mdx
             └── <category-slug>/       # 15 grammar topic directories (listed in Section 3)
 ```
@@ -68,16 +73,16 @@ Every grammar note in `src/content/docs/<category-slug>/` is validated at build 
 | `sidebar.order` | `number` | Contiguous `1..N` order within the category by frequency & A1 → B2 progression. |
 | `related` | `reference('docs')[]` (`max 4`) | Build-validated doc IDs (e.g., `actions-and-tenses/completed-haeuy`). Auto-rendered by `Footer.astro`. |
 
----
-
 ## 3. Grammar Note Authoring & Template Generation
 
 ### Core Authoring Rules
 
 - **One grammatical structure per page:** Focus each page on a single distinct structure or meaning. When the same Khmer word has another grammatical use (e.g., `អាច` *aach* for *"can do"* vs. *"might / forecasting"*), split it into its own page and cross-link via `related`.
 - **Always pair Khmer script with romanization:** Every occurrence of Khmer script—in `title`, `description`, structure formulas, example tables, and inline notes—must include romanization.
-- **Follow the standardized romanization rules:** Whenever generating new pages or example sentences, strictly follow the **Romanization Conventions** in [CONTRIBUTING.md](./CONTRIBUTING.md#romanization-conventions) (and the learner-facing [Pronunciation Guide](./src/content/docs/getting-started/romanization-guide.md)). Place the canonical spelling first in `romanization: [...]` and include common alternate/spoken spellings (e.g., `nhom`, `khnom`, `kompong`, `pel`) as search aliases.
+- **Avoid using `អ្នក` (*neak*) for "you" in examples:** In natural spoken Khmer, `អ្នក` (*neak*) is rarely used to address someone directly. When constructing example sentences, omit the subject when clear from context (e.g., `ញ៉ាំបាយហើយឬនៅ?` *nham baay haeuy reu neuv?*), or use natural relationship titles like `បង` (*bong*) or `អូន` (*oun*).
+- **Follow the standardized careful-first romanization rules:** Whenever generating new pages or example sentences, strictly follow the **Romanization Conventions** and **Careful vs. Casual Boundary** in [CONTRIBUTING.md](./CONTRIBUTING.md#romanization-conventions) (and the learner-facing [Pronunciation Guide](./src/content/docs/getting-started/romanization-guide.md)). Use careful/standard romanization in `title`, slugs, structure formulas, and the `Romanization` column (except for the narrow documented exception for sentence-final expressive particles like `តើ` *dta* and `ម្ល៉េះ` *meh*). Place the canonical careful spelling first in `romanization: [...]` and include common alternate/spoken spellings (e.g., `nhom`, `khnom`, `b'hael`, `n'dtik`, `lo'hoat`) as search aliases. If the target grammar term undergoes a clear phonetic shift in casual speech (matching [casual-pronunciation-reference.md](./casual-pronunciation-reference.md)), briefly note that shift in `## Meaning & Usage` and include a `Casual` column in `## Examples`.
 - **Keep `## Notes & Common Mistakes` concise and insightful:** Limit notes to a few genuinely useful points (typically 2–4 bullets)—such as common learner mistakes, subtle contrasts with easily confused patterns, or notable secondary uses. Avoid padding with points already obvious from `Structure` and `Examples`, or duplicating links that belong in frontmatter `related`.
+- **Select `related` notes intentionally (max 4 per grammar note):** Only add up to 4 entries in the frontmatter `related` array, and choose notes that are **similar to**, **contrasting with**, or **easy to confuse with** the current grammar point (e.g., overlapping meanings, opposite forms, or commonly mixed-up structures). Do not add a manual `## Related` section in the Markdown body—`Footer.astro` renders these automatically.
 
 ### Naming `title`, `description`, Slugs, and Categories
 
@@ -122,12 +127,7 @@ related:
 
 ## Meaning & Usage
 
-`កំពុង` (*kom-bpong*) is placed before a verb to indicate an action currently in progress (similar to English *"is/am/are -ing"*).
-
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `កំពុង` (*kom-bpong*)
-- **Daily Conversation (Native Speed):** Often compressed to **`k'bpong`** or **`bpong`** in rapid speech.
+`កំពុង` (*kom-bpong*) is placed before a verb to indicate an action currently in progress (similar to English *"is/am/are -ing"*). In casual speech, `កំពុង` (*kom-bpong*) often compresses to **`k'bpong`** (or **`bpong`**).
 
 ## Structure
 
@@ -135,10 +135,10 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំកំពុងញ៉ាំបាយ។ | *knhom kom-bpong nham baay.* | I am eating rice. |
-| គាត់កំពុងរៀនភាសាខ្មែរ។ | *kuot kom-bpong rean pea-saa khmae.* | He/she is studying Khmer. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំកំពុងញ៉ាំបាយ។ | *knhom kom-bpong nham baay.* | *nhom k'bpong nham baay.* | I am eating rice. |
+| គាត់កំពុងរៀនភាសាខ្មែរ។ | *kuot kom-bpong rean pea-saa khmae.* | *kuot k'bpong rean pea-saa khmae.* | He/she is studying Khmer. |
 
 ## Notes & Common Mistakes
 
@@ -148,5 +148,6 @@ related:
 
 ### Optional Features Supported Automatically
 
+- **Casual Pronunciation Toggle:** Add a `Casual` column next to `Romanization` in any `## Examples` table whenever sentences shorten or blend in natural speech (leave individual rows blank or `—` when they don't change). `src/plugins/rehype-casual-pronunciation.mjs` merges it into the `Romanization` column at build time and adds a **Careful | Casual** toggle above the table.
 - **Inline Audio Clips:** Add an `Audio` column to the example table with plain Markdown links like `[Play](/audio/<page-slug>/ex1.mp3)`. `src/plugins/rehype-audio-links.mjs` converts them into play buttons at build time and prepends the site `base` path automatically.
 - **Related Grammar Notes:** Do not add a manual `## Related` section in Markdown—`src/components/Footer.astro` reads the frontmatter `related` array and renders linked cards automatically.

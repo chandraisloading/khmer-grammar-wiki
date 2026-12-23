@@ -17,10 +17,7 @@ related:
 
 `ម្ល៉េះ` (*meh*) is placed after an **adjective** to express **frustration, disbelief, or exasperation**—similar to English **"Why so [adjective]?!"** or **"So [adjective]!"** (e.g., when something is taking way too long or someone is being unbelievably lazy).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ម្ល៉េះ` (*m'leh*)
-- **Daily Conversation (Native Speed):** Spoken quickly as **`meh`** with an expressive, exclamatory tone (e.g., `យូរម្ល៉េះ!` *yuu meh!*, `ខ្ជិលម្ល៉េះ!` *k'chel meh!*).
+While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `ម្ល៉េះ` is always pronounced **`meh`**.
 
 ## Structure
 
@@ -31,7 +28,7 @@ related:
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
 | យូរម្ល៉េះ! | *yuu meh!* | Why is it taking so long! / So slow! |
-| ខ្ជិលម្ល៉េះ! | *k'chel meh!* | Why so lazy! / So lazy! |
+| ខ្ជិលម្ល៉េះ! | *k'jel meh!* | Why so lazy! / So lazy! |
 
 *TODO: Add more examples.*
 

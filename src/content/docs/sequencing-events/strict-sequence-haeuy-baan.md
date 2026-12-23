@@ -22,22 +22,17 @@ related:
 
 Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy baan B*) implies that **B can only happen once A is completed first**.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `សិន ហើយបាន` (*sin haeuy baan*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as *sin haey baan* or *sen heuy baan*, with `សិន` (*sin*) closing clause A and `ហើយបាន` (*haeuy baan*) leading directly into clause B.
-
 ## Structure
 
 > **[Action A] + សិន (*sin*) + ហើយបាន (*haeuy baan*) + [Action B]**
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *tveu kaa-ngea pteah sin haeuy baan meul tuu-r'toas.* | Finish your homework first, and only then watch TV. |
-| ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan peuk t'nam.* | I eat first, and only then take my medicine. |
-| គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea tveu.* | He/she finished studying first, and only then looked for a job. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *tveu kaa-ngea pteah sin haeuy baan meul dtuu-ro-dtuah.* | *tveu kaa-ngea pteah sin haeuy baan meul dtuu-r'dtuah.* | Finish your homework first, and only then watch TV. |
+| ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan peuk t'nam.* | *nhom nham baay sin haeuy baan peuk t'nam.* | I eat first, and only then take my medicine. |
+| គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea tveu.* | — | He/she finished studying first, and only then looked for a job. |
 
 ## Notes & Common Mistakes
 

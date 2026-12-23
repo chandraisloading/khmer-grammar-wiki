@@ -14,12 +14,7 @@ related:
 
 ## Meaning & Usage
 
-`ខាន` (*kaan* — literally *"to miss / skip / go without doing"*) paired with `យូរ` (*yuu* — *"a long time"*) expresses that someone **hasn't done an action for a long time**.
-
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ខាន ... យូរ` (*khaan ... yuu*)
-- **Daily Conversation (Native Speed):** Pronounced smoothly as *kaan ... yuu*, very often closed with `ហើយ` (*haeuy* / *haeuy*, "already") as `ខាន ... យូរហើយ` (*khaan ... yuu haeuy*).
+`ខាន` (*khaan* — literally *"to miss / skip / go without doing"*) paired with `យូរ` (*yuu* — *"a long time"*) expresses that someone **hasn't done an action for a long time**.
 
 ## Structure
 
@@ -27,12 +22,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខានជួបគ្នាយូរ! | *khaan juop knea yuu!* | Haven't seen each other for a long time! / Long time no see! |
-| ខ្ញុំខានញ៉ាំម្ហូបខ្មែរយូរហើយ។ | *knhom khaan nham ma-hop khmae yuu haeuy.* | I haven't eaten Khmer food for a long time. |
-| ខ្ញុំខានទៅលេងស្រុកយូរហើយ។ | *knhom khaan dteuv leng srok yuu haeuy.* | I haven't visited home/the countryside for a long time. |
-| គាត់ខាននិយាយភាសាខ្មែរយូរ។ | *kuot khaan ni-yeay pea-saa khmae yuu.* | He/she hasn't spoken Khmer for a long time. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខានជួបគ្នាយូរ! | *khaan juop knea yuu!* | — | Haven't seen each other for a long time! / Long time no see! |
+| ខ្ញុំខានញ៉ាំម្ហូបខ្មែរយូរហើយ។ | *knhom khaan nham ma-hop khmae yuu haeuy.* | *nhom khaan nham ma-hop khmae yuu haeuy.* | I haven't eaten Khmer food for a long time. |
+| ខ្ញុំខានទៅលេងស្រុកយូរហើយ។ | *knhom khaan dteuv lang srok yuu haeuy.* | *nhom khaan dte-lang srok yuu haeuy.* | I haven't visited home/the countryside for a long time. |
+| គាត់ខាននិយាយភាសាខ្មែរយូរ។ | *kuot khaan ni-yeay pea-saa khmae yuu.* | — | He/she hasn't spoken Khmer for a long time. |
 
 ## Notes & Common Mistakes
 

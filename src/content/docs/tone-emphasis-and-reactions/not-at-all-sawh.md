@@ -20,11 +20,6 @@ related:
 - **With `អី` (*ey*, "anything"):** `អត់ ... អីសោះ` (*ot ... ey sawh*) means **"not ... anything at all / nothing at all"** (`ខ្ញុំអត់យល់អីសោះ!` *knhom ot yul ey sawh!*, *"I don't understand anything at all!"*).
 - **With any verb or adjective:** `អត់ [Verb/Adj] សោះ` (*ot ... sawh*) means **"not [verb/adjective] at all"** (`អត់ឆ្ងាញ់សោះ` *ot chnganh sawh*, *"Not delicious at all"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `សោះ` (*soh* / *saoh*)
-- **Daily Conversation (Native Speed):** Pronounced crisply as **`sawh`** with a short, abrupt breathy stop at the end—often with extra vocal punch when expressing frustration or disbelief (e.g., `អត់យល់អីសោះ!` *ot yul ey sawh!*).
-
 ## Structure
 
 > **Nothing at all:** `[Subject] + អត់ (*ot*) / មិន (*min*) + [Verb] + អី (*ey*) + សោះ (*sawh*)`
@@ -35,19 +30,19 @@ related:
 
 ### 1. "Nothing at all" (`អត់ ... អីសោះ` *ot ... ey sawh*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំអត់យល់អីសោះ! | *knhom ot yul ey sawh!* | I don't understand anything at all! |
-| ខ្ញុំអត់ដឹងអីសោះ។ | *knhom ot deung ey sawh.* | I don't know anything at all. |
-| អត់មានអីសោះ។ | *ot mean ey sawh.* | There's nothing at all. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំអត់យល់អីសោះ! | *knhom ot yul ey sawh!* | *nhom ot yul ey sawh!* | I don't understand anything at all! |
+| ខ្ញុំអត់ដឹងអីសោះ។ | *knhom ot deung ey sawh.* | *nhom ot deung ey sawh.* | I don't know anything at all. |
+| អត់មានអីសោះ។ | *ot mean ey sawh.* | — | There's nothing at all. |
 
 ### 2. "Not ... at all" (`អត់ ... សោះ` *ot ... sawh*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| អត់ឆ្ងាញ់សោះ។ | *ot chnganh sawh.* | Not delicious at all. |
-| ខ្ញុំអត់ចេះនិយាយខ្មែរសោះ។ | *knhom ot jeh ni-yeay khmae sawh.* | I can't speak Khmer at all. |
-| គាត់អត់ខ្វល់សោះ។ | *kuot ot kwol sawh.* | He/she doesn't care at all. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| អត់ឆ្ងាញ់សោះ។ | *ot chnganh sawh.* | — | Not delicious at all. |
+| ខ្ញុំអត់ចេះនិយាយខ្មែរសោះ។ | *knhom ot jeh ni-yeay khmae sawh.* | *nhom ot jeh ni-yeay khmae sawh.* | I can't speak Khmer at all. |
+| គាត់អត់ខ្វល់សោះ។ | *kuot ot khwol sawh.* | — | He/she doesn't care at all. |
 
 ## Notes & Common Mistakes
 

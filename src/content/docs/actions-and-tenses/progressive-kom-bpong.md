@@ -16,10 +16,7 @@ related:
 
 `កំពុង` (*kom-bpong*) is placed before a verb to indicate an action currently in progress (similar to English *"is/am/are -ing"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** *kompong*
-- **Daily Conversation (Native Speed):** *k'pong* or *pong* (the initial *kom-* syllable is often reduced or dropped entirely in rapid speech)
+In casual speech, `កំពុង` (*kom-bpong*) often compresses to **`k'bpong`** (or **`bpong`**).
 
 ## Structure
 
@@ -27,10 +24,10 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំកំពុងញ៉ាំបាយ។ | *knhom kom-bpong nham baay.* | I am eating rice. |
-| គាត់កំពុងរៀនភាសាខ្មែរ។ | *kuot kom-bpong rean pea-saa khmae.* | He/she is studying Khmer. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំកំពុងញ៉ាំបាយ។ | *knhom kom-bpong nham baay.* | *nhom k'bpong nham baay.* | I am eating rice. |
+| គាត់កំពុងរៀនភាសាខ្មែរ។ | *kuot kom-bpong rean pea-saa khmae.* | *kuot k'bpong rean pea-saa khmae.* | He/she is studying Khmer. |
 
 ## Notes & Common Mistakes
 

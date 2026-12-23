@@ -24,11 +24,6 @@ related:
 | `ដូចគ្នា` / `ស្រដៀងគ្នា` / `ខុសគ្នា` | *doech knea* / *s'deang knea* / *khoh knea* | **the same / similar / different** — see [Same, Similar, & Different](/khmer-grammar-wiki/comparisons-and-degree/same-similar-different-knea/) |
 | `មានគ្នា + [Verb]` | *mean knea + [Verb]* | to have company / do something **with others** (not alone) |
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `គ្នា` (*knea*), `ទាំងអស់គ្នា` (*dteang auh knea*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`knea`**, with `ទាំងអស់គ្នា` flowing quickly as **`dteang auh knea`** and `ជួបគ្នា` as **`juop knea`**.
-
 ## Structure
 
 > **Reciprocal / joint action ("together / each other"):** `[Verb] + គ្នា (*knea*)`
@@ -62,7 +57,7 @@ See [Same, Similar, & Different: ដូចគ្នា (doech knea), ស្រ�
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| មានគ្នាហាត់ប្រាណ។ | *mean knea haat bpraan.* | Having someone / others to work out with. |
+| មានគ្នាហាត់ប្រាណ។ | *mean knea haat braan.* | Having someone / others to work out with. |
 | មានគ្នាញ៉ាំបាយ។ | *mean knea nham baay.* | Having someone / others to eat with. |
 
 ## Notes & Common Mistakes

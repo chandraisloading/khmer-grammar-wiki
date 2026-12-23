@@ -16,10 +16,7 @@ related:
 
 `ប៉ុន្មាន` (*bpon-maan*) means **"how many"** or **"how much"** and is used to ask about any number or quantity—including **money/prices, age, days, time, and countable items**.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ប៉ុន្មាន` (*bpon-maan* / *bpon-maan*)
-- **Daily Conversation (Native Speed):** Very frequently compressed to **`p'maan`** or **`b'maan`** (the first syllable *bon-* is reduced to a quick consonant lead-in).
+In casual speech, `ប៉ុន្មាន` (*bpon-maan*) often compresses to **`b'maan`**.
 
 ## Structure
 
@@ -29,13 +26,13 @@ Just like a regular number, `ប៉ុន្មាន` (*bpon-maan*) sits in the
 
 ## Examples
 
-| Category | Khmer | Romanization | English |
-| :--- | :--- | :--- | :--- |
-| **Money / Price** | អានេះថ្លៃប៉ុន្មាន? | *aa-nih tlai bpon-maan?* | How much does this cost? |
-| **Age** | អ្នកអាយុប៉ុន្មាន? | *neak aa-yu bpon-maan?* | How old are you? |
-| **Days / Duration** | អ្នកទៅស្រុកខ្មែរប៉ុន្មានថ្ងៃ? | *neak dteuv srok khmae bpon-maan tngai?* | How many days are you going to Cambodia? |
-| **Time** | ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong bpon-maan haeuy?* | What time is it now? *(lit. "hour how many?")* |
-| **People** | មានប៉ុន្មាននាក់? | *mean bpon-maan neak?* | How many people are there? |
+| Category | Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- | :--- |
+| **Money / Price** | អានេះថ្លៃប៉ុន្មាន? | *aa-nih tlai bpon-maan?* | *aa-nih tlai b'maan?* | How much does this cost? |
+| **Age** | អូនអាយុប៉ុន្មាន? | *oun aa-yu bpon-maan?* | *oun aa-yu b'maan?* | How old are you? |
+| **Days / Duration** | បងទៅស្រុកខ្មែរប៉ុន្មានថ្ងៃ? | *bong dteuv srok khmae bpon-maan tngai?* | *bong dteuv srok khmae b'maan tngai?* | How many days are you going to Cambodia? |
+| **Time** | ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong bpon-maan haeuy?* | *ey-leuv maong b'maan haeuy?* | What time is it now? *(lit. "hour how many?")* |
+| **People** | មានប៉ុន្មាននាក់? | *mean bpon-maan neak?* | *mean b'maan neak?* | How many people are there? |
 
 ## Notes & Common Mistakes
 

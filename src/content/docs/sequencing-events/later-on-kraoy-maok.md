@@ -18,28 +18,25 @@ related:
 
 **`ក្រោយមក` (*kraoy maok*)** means **"later on..."** or **"afterward..."**—used in **storytelling** to move forward to events that happened after an earlier event already in context.
 
-It combines [`ក្រោយ` (*kraoy*, "after / behind")](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/) + `មក` (*maok*, "come", literally *"coming after"*), and pairs especially naturally with [`ដំបូងៗ` (*d'boung d'boung*, *"at first / originally"*)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/) to show how a story or situation unfolded over time.
+It combines [`ក្រោយ` (*kraoy*, "after / behind")](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/) + `មក` (*maok*, "come", literally *"coming after"*), and pairs especially naturally with [`ដំបូងៗ` (*dom-boung dom-boung*, *"at first / originally"*)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/) to show how a story or situation unfolded over time.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ក្រោយមក` (*kraoy maok*), `ក្រោយមកទៀត` (*kraoy maok dteat*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`kraoy maok`** or **`kraoy mao`** (with a light *r* and softened *-k*), usually with a brief pause before the next part of the story.
+In casual speech, `មក` (*maok*) often drops its final *-k* so `ក្រោយមក` (*kraoy maok*) sounds like **`kraoy mao`**.
 
 ## Structure
 
 > **Advancing a story ("Later on, ..."):** `ក្រោយមក (*kraoy maok*), [Next Event / Clause]`
 >
-> **Classic storytelling arc ("At first ..., later on ..."):** `ដំបូងៗ (*d'boung d'boung*) [Earlier Event], (តែ *dtae*) ក្រោយមក (*kraoy maok*) [Later Event]`
+> **Classic storytelling arc ("At first ..., later on ..."):** `ដំបូងៗ (*dom-boung dom-boung*) [Earlier Event], (តែ *dtae*) ក្រោយមក (*kraoy maok*) [Later Event]`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។ | *d'boung d'boung knhom ot jol-jet kaa-fe dte, dtae kraoy maok jol-jet vinh.* | At first I didn't like coffee, but later on I started liking it. |
-| ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *d'boung d'boung yeung krong dteuv siem reap, dtae kraoy maok b'do jet.* | Originally we planned to go to Siem Reap, but later on we changed our minds. |
-| ក្រោយមក គាត់បានផ្លាស់ទៅនៅភ្នំពេញ។ | *kraoy maok, kuot baan plah dteuv neuv phnom penh.* | Later on, he/she moved to Phnom Penh. |
-| ក្រោយមកទៀត ពួកយើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok dteat, bpuok yeung klay jea mit-peak jet-s'net.* | Later on after that, we became close friends. |
-| យើងឈ្លោះគ្នាបន្តិច តែក្រោយមកត្រូវគ្នាវិញ។ | *yeung chluoh knea n'dtik, dtae kraoy maok trov knea vinh.* | We argued a bit, but later on we made up. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។ | *dom-boung dom-boung knhom ot jol-jet kaa-fe dte, dtae kraoy maok jol-jet vinh.* | *d'boung d'boung nhom ot jol-jet kaa-fe dte, dta kraoy maok jol-jet vinh.* | At first I didn't like coffee, but later on I started liking it. |
+| ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong dteuv seam reap, dtae kraoy maok b'do jet.* | *d'boung d'boung yeung krong dteuv seam reap, dta kraoy maok b'do jet.* | Originally we planned to go to Siem Reap, but later on we changed our minds. |
+| ក្រោយមក គាត់បានផ្លាស់ទៅនៅភ្នំពេញ។ | *kraoy maok, kuot baan plah dteuv neuv pnom bpinh.* | — | Later on, he/she moved to Phnom Penh. |
+| ក្រោយមកទៀត ពួកយើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok dteat, bpuok yeung klaay jea mit-peak jet-s'net.* | — | Later on after that, we became close friends. |
+| យើងឈ្លោះគ្នាបន្តិច តែក្រោយមកត្រូវគ្នាវិញ។ | *yeung chluoh knea bon-dtik, dtae kraoy maok trov knea vinh.* | *yeung chluoh knea n'dtik, dta kraoy maok trov knea vinh.* | We argued a bit, but later on we made up. |
 
 ## Notes & Common Mistakes
 

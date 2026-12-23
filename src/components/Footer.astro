@@ -1,12 +1,71 @@
 ---
-import Default from '@astrojs/starlight/components/Footer.astro';
+import { Icon } from '@astrojs/starlight/components';
 import { getRelatedNotes } from '../utils/related-notes';
 
-const entry = Astro.locals.starlightRoute?.entry;
+const route = Astro.locals.starlightRoute;
+const entry = route?.entry;
+const editUrl = route?.editUrl;
 const relatedNotes = await getRelatedNotes(entry);
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const contributingUrl = `${base}/contributing/`;
+const acknowledgmentsUrl = `${base}/acknowledgments/`;
 ---
 
-<Default><slot /></Default>
+<footer class="kgw-footer" data-pagefind-ignore>
+  <div class="kgw-footer__contribute print:hidden">
+    {
+      editUrl && (
+        <a
+          href={editUrl}
+          class="kgw-footer__edit"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Icon name="pencil" size="1.05em" />
+          <span>Edit this page</span>
+        </a>
+      )
+    }
+    <p class="kgw-footer__help">
+      Spot a typo or have a suggestion? See{' '}
+      <a href={contributingUrl}>Contribution &amp; Feedback</a> or{' '}
+      <a
+        href="https://github.com/chandraisloading/khmer-grammar-wiki/issues/new"
+        target="_blank"
+        rel="noopener noreferrer">open an issue</a>.
+    </p>
+  </div>
+
+  <p class="kgw-footer__license">
+    Content &copy; 2026{' '}
+    <a
+      href="https://www.instagram.com/halfsweetstudio/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Half Sweet Studio
+    </a>{' '}
+    &amp; <a href={acknowledgmentsUrl}>contributors</a>, licensed under{' '}
+    <a
+      href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      CC BY-NC-SA 4.0
+    </a>{' '}
+    (free to share &amp; adapt for non-commercial use with attribution). Source
+    code is{' '}
+    <a
+      href="https://github.com/chandraisloading/khmer-grammar-wiki/blob/main/LICENSE"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      MIT
+    </a>{' '}
+    licensed.
+  </p>
+</footer>
 
 {
   relatedNotes.length > 0 && (
@@ -142,6 +201,64 @@ const relatedNotes = await getRelatedNotes(entry);
 </script>
 
 <style>
+  .kgw-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--sl-color-hairline);
+    font-size: var(--sl-text-xs);
+    line-height: 1.6;
+    color: var(--sl-color-gray-3);
+  }
+
+  .kgw-footer__contribute {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.25rem;
+    font-size: var(--sl-text-sm);
+  }
+
+  .kgw-footer__edit {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-weight: 500;
+    color: var(--sl-color-gray-2);
+    text-decoration: none;
+    transition: color 150ms ease;
+  }
+
+  .kgw-footer__edit:hover {
+    color: var(--sl-color-white);
+  }
+
+  :root[data-theme='light'] .kgw-footer__edit:hover {
+    color: var(--sl-color-text);
+  }
+
+  .kgw-footer__help,
+  .kgw-footer__license {
+    margin: 0;
+  }
+
+  .kgw-footer__help a,
+  .kgw-footer__license a {
+    color: var(--sl-color-gray-2);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    text-decoration-color: var(--sl-color-hairline-light, var(--sl-color-gray-4));
+    transition: color 150ms ease, text-decoration-color 150ms ease;
+  }
+
+  .kgw-footer__help a:hover,
+  .kgw-footer__license a:hover {
+    color: var(--sl-color-text-accent);
+    text-decoration-color: currentColor;
+  }
+
   @media (min-width: 72rem) {
     .kgw-bottom-drawer {
       display: none;

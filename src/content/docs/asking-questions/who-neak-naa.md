@@ -18,11 +18,6 @@ To ask **"Who?"**, Khmer uses **`អ្នកណា?` (*neak naa?*)**, combining
 
 Just like other Khmer question words, `អ្នកណា` (*neak naa*) stays in the exact same position in the sentence where the person's name would go in the answer—at the beginning when asking about the **subject**, or after the verb/preposition when asking about the **object**.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `អ្នកណា` (*neak naa*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`neak naa?`**, and very often softened casually with `គេ` (*ke*) as **`អ្នកណាគេ?` (*neak naa ke?*)**—or even shorter by dropping `អ្នក` (*neak*) completely to just **`ណាគេ?` (*naa ke?*)**.
-
 ## Structure
 
 > **Subject ("Who did...?"):** `អ្នកណា (*neak naa*) + [Verb]... ?`
@@ -31,17 +26,17 @@ Just like other Khmer question words, `អ្នកណា` (*neak naa*) stays in
 >
 > **Object ("...with/to whom?"):** `[Subject] + [Verb] + ជាមួយអ្នកណា? (*jea-muoy neak naa?*)`
 >
-> **Possessive ("Whose...?"):** `[Thing] + (របស់)អ្នកណា? (*(r'bah) neak naa?*)`
+> **Possessive ("Whose...?"):** `[Thing] + (របស់)អ្នកណា? (*(ro-boh) neak naa?*)`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| គាត់ជាអ្នកណា? | *kuot jea neak naa?* | Who is he/she? |
-| អ្នកណាខលមក? | *neak naa call maok?* | Who called? |
-| អ្នកណាធ្វើម្ហូបនេះ? | *neak naa tveu ma-hop nih?* | Who made this food? |
-| អ្នកទៅលេងជាមួយអ្នកណា? | *neak dteuv lang jea-muoy neak naa?* | Who are you going to hang out with? |
-| កាបូបនេះរបស់អ្នកណា? | *kaaboub nih ro-boh neak naa?* | Whose bag is this? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| គាត់ជាអ្នកណា? | *kuot jea neak naa?* | — | Who is he/she? |
+| អ្នកណាខលមក? | *neak naa call maok?* | — | Who called? |
+| អ្នកណាធ្វើម្ហូបនេះ? | *neak naa tveu ma-hop nih?* | — | Who made this food? |
+| បងទៅលេងជាមួយអ្នកណា? | *bong dteuv lang jea-muoy neak naa?* | *bong dte-lang jea-muoy neak naa?* | Who are you going to hang out with? |
+| កាបូបនេះរបស់អ្នកណា? | *kaa-boup nih ro-boh neak naa?* | *kaa-boup nih lo-boh neak naa?* | Whose bag is this? |
 
 ## Notes & Common Mistakes
 

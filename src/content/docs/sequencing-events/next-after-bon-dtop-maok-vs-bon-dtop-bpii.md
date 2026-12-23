@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-**`បន្ទាប់មក` (*bon-dtop maok*)** and **`បន្ទាប់ពី` (*bon-dtop bpii*)** (from `បន្ទាប់` *bon-dtop / bon-dtop*, *"next / following"*) are mainly used when **narrating stories, explaining steps or instructions** (recipes, directions, how-to guides), or laying out a clear timeline. In casual everyday conversation, people usually prefer [`ហើយ` (*haeuy*, *"and then"*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/and-then-haeuy/) to chain events together.
+**`បន្ទាប់មក` (*bon-dtop maok*)** and **`បន្ទាប់ពី` (*bon-dtop bpii*)** (from `បន្ទាប់` *bon-dtop*, *"next / following"*) are mainly used when **narrating stories, explaining steps or instructions** (recipes, directions, how-to guides), or laying out a clear timeline. In casual everyday conversation, people usually prefer [`ហើយ` (*haeuy*, *"and then"*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/and-then-haeuy/) to chain events together.
 
 > **Quick rule:** Use **`បន្ទាប់មក` (*bon-dtop maok*)** on its own to move to the **next step** (*"Next, ... / After that, ..."*), and **`បន្ទាប់ពី` (*bon-dtop bpii*)** directly **before an event or noun** (*"After [event], ..."*).
 
@@ -24,10 +24,7 @@ related:
 | `បន្ទាប់មក` | *bon-dtop maok* | **The next clause / step** | **Next, ... / Then, ... / After that, ...** |
 | `បន្ទាប់ពី` | *bon-dtop bpii* | **The earlier event or noun** | **After [event / noun], ...** |
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `បន្ទាប់មក` (*bon-dtop maok*), `បន្ទាប់ពី` (*bon-dtop bpii*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`bon-dtop maok`** (or **`bon-dtop mao`**) and **`bon-dtop bpii`** (and `បន្ទាប់ពីហ្នឹង` → **`bon-dtop bpii nung`**, *"after that"*).
+In casual speech, `មក` (*maok*) often drops its final *-k* so `បន្ទាប់មក` (*bon-dtop maok*) sounds like **`bon-dtop mao`**.
 
 ## Structure
 
@@ -37,13 +34,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ដំបូងដាក់ប្រេងឆាចូលខ្ទះ។ បន្ទាប់មក ដាក់ខ្ទឹមសចូល។ | *dom-boung dak preng chaa jol k'teah. bon-dtop maok, dak k'teum sor jol.* | First, put cooking oil in the pan. Next, add the garlic. *(recipe / steps)* |
-| បន្ទាប់ពីទឹកពុះ ដាក់មីចូល។ | *bon-dtop bpii dteuk puh, dak mii jol.* | After the water boils, put the noodles in. *(recipe / steps)* |
-| គាត់រៀនចប់សាកលវិទ្យាល័យ។ បន្ទាប់មក គាត់ផ្លាស់ទៅធ្វើការនៅភ្នំពេញ។ | *kuot rean jop saakol-vit-yea-lai. bon-dtop maok, kuot plah dteuv tveu kaa neuv phnom penh.* | He/she graduated from university. After that, he/she moved to Phnom Penh for work. *(storytelling)* |
-| បន្ទាប់ពីរៀនចប់ គាត់បើកហាងកាហ្វេមួយ។ | *bon-dtop bpii rean jop, kuot baek haang kaa-fe muoy.* | After graduating, he/she opened a coffee shop. *(storytelling)* |
-| បត់ស្ដាំនៅភ្លើងស្តុប។ បន្ទាប់ពីហ្នឹង ដើរត្រង់ប្រហែលប្រាំនាទី។ | *bot s'dam neuv pleung stop. bon-dtop bpii nung, daeu trong bro-hael bram nea-dtii.* | Turn right at the traffic light. After that, walk straight for about 5 minutes. *(directions)* |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ដំបូងដាក់ប្រេងឆាចូលខ្ទះ។ បន្ទាប់មក ដាក់ខ្ទឹមសចូល។ | *dom-boung dak breng chaa jol k'teah. bon-dtop maok, dak k'teum sor jol.* | *d'boung dak breng chaa jol k'teah. bon-dtop maok, dak k'teum sor jol.* | First, put cooking oil in the pan. Next, add the garlic. *(recipe / steps)* |
+| បន្ទាប់ពីទឹកពុះ ដាក់មីចូល។ | *bon-dtop bpii dteuk puh, dak mii jol.* | — | After the water boils, put the noodles in. *(recipe / steps)* |
+| គាត់រៀនចប់សាកលវិទ្យាល័យ។ បន្ទាប់មក គាត់ផ្លាស់ទៅធ្វើការនៅភ្នំពេញ។ | *kuot rean jop saa-kol-vit-yea-lai. bon-dtop maok, kuot plah dteuv tveu kaa neuv pnom bpinh.* | — | He/she graduated from university. After that, he/she moved to Phnom Penh for work. *(storytelling)* |
+| បន្ទាប់ពីរៀនចប់ គាត់បើកហាងកាហ្វេមួយ។ | *bon-dtop bpii rean jop, kuot baek haang kaa-fe muoy.* | — | After graduating, he/she opened a coffee shop. *(storytelling)* |
+| បត់ស្ដាំនៅភ្លើងស្តុប។ បន្ទាប់ពីហ្នឹង ដើរត្រង់ប្រហែលប្រាំនាទី។ | *bot s'dam neuv pleung stop. bon-dtop bpii nung, daeu trong bro-hael bram nea-dtii.* | *bot s'dam neuv pleung stop. bon-dtop bpii nung, daeu trong b'hael bram nea-dtii.* | Turn right at the traffic light. After that, walk straight for about 5 minutes. *(directions)* |
 
 ## Notes & Common Mistakes
 

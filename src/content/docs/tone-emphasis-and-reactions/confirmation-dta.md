@@ -18,10 +18,7 @@ related:
 
 It often carries a warm **reassuring** tone, or hints that **the speaker wasn't expecting to agree** (pleasant surprise or realization): *"Does it taste good?"* → **`ឆ្ងាញ់តើ!` (*chnganh dta!*)** (*"It actually does!"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `តើ` (*dtaeu*)
-- **Daily Conversation (Native Speed):** Spoken quickly and lightly as **`dta`** at the end of the phrase (e.g., `ឆ្ងាញ់តើ!` *chnganh dta!*, `មែនតើ!` *men dta!*).
+While its careful/textbook pronunciation is *dtaeu*, in this sentence-final role `តើ` is always pronounced **`dta`**.
 
 ## Structure
 
@@ -40,7 +37,7 @@ It often carries a warm **reassuring** tone, or hints that **the speaker wasn't 
 
 - **Unexpected agreement / reassurance:** Use `តើ` (*dta*) when confirming something the other person (or you yourself) might have been unsure about—it sounds much warmer and more conversational than a flat `ឆ្ងាញ់` (*chnganh*, "tasty").
 - **Don't confuse with `តែ` (*dtae*):** `តើ` (*dta*) at the end of a sentence is a confirmation particle, whereas `តែ` (*dtae*) means *"but"* or *"only"*.
-- **Compare with `មែន?` (*men?*) and `ហ្នឹងហើយ` (*nung-ey*):**
+- **Compare with `មែន?` (*men?*) and `ហ្នឹងហើយ` (*nung haeuy*):**
   - Use [`មែន?` (*men?*)](/khmer-grammar-wiki/asking-questions/confirmation-men/) to **ask** for confirmation (*"..., right?"*).
-  - Use [`ហ្នឹងហើយ` (*nung-ey*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/agreement-nung-haeuy/) as a standalone *"That's right / Exactly!"*.
+  - Use [`ហ្នឹងហើយ` (*nung haeuy*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/agreement-nung-haeuy/) as a standalone *"That's right / Exactly!"*.
   - Use **`តើ` (*dta*)** at the end of a reply (`ឆ្ងាញ់តើ!` *chnganh dta!*) to **confirm / reassure** (*"It actually does / is!"*).

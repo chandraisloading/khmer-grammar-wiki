@@ -20,24 +20,19 @@ Placing **`អត់បាន` (*ot baan*)** **after** an action phrase means **
 
 Because Khmer verbs don't change for tense, `[Action] + អត់បាន` works for both **present (*"can't"*)** and **past (*"couldn't"*)**—context or a time word like `យប់មិញ` (*yup minh*, *"last night"*) makes the timeframe clear.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `[Action] + មិនបានទេ` (*min baan dte*) / `[Action] + អត់បានទេ` (*ot baan dte*)
-- **Daily Conversation (Native Speed):** Spoken as **`[Action] + ot baan (te)`**.
-
 ## Structure
 
 > **"Can't / Couldn't [do something]":** `([Time]) + [Subject] + [Action] + អត់បាន (*ot baan*) + (ទេ *dte*)`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| យប់មិញគាត់ខលមកអត់បានទេ។ | *yup minh kuot call maok ot baan dte.* | He couldn't call me last night. |
-| ម្សិលមិញខ្ញុំទៅកន្លែងហាត់ប្រាណអត់បានទេ។ | *mi-sil-minh knhom dteuv kon-laeng haat praan ot baan dte.* | I couldn't go to the gym yesterday. |
-| ខ្ញុំធ្វើការងារចប់ទាន់ពេលអត់បានទេ។ | *knhom tveu kaa-ngea jop dtuoan bpel ot baan dte.* | I can't / couldn't finish my work on time. |
-| ថ្ងៃនេះខ្ញុំទៅអត់បានទេ ខ្ញុំរវល់។ | *tngai nih knhom dteuv ot baan dte, knhom l'vuul.* | I can't go today, I'm busy. |
-| ខ្ញុំគេងអត់បានទេ។ | *knhom keng ot baan dte.* | I can't / couldn't sleep. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| យប់មិញគាត់ខលមកអត់បានទេ។ | *yup minh kuot call maok ot baan dte.* | — | He couldn't call me last night. |
+| ម្សិលមិញខ្ញុំទៅកន្លែងហាត់ប្រាណអត់បានទេ។ | *mi-sil-minh knhom dteuv kon-laeng haat braan ot baan dte.* | *m'sil-minh nhom dteuv k'laeng haat braan ot baan dte.* | I couldn't go to the gym yesterday. |
+| ខ្ញុំធ្វើការងារចប់ទាន់ពេលអត់បានទេ។ | *knhom tveu kaa-ngea jop dtuoan bpel ot baan dte.* | *nhom tveu kaa-ngea jop dtuoan bpel ot baan dte.* | I can't / couldn't finish my work on time. |
+| ថ្ងៃនេះខ្ញុំទៅអត់បានទេ ខ្ញុំរវល់។ | *tngai nih knhom dteuv ot baan dte, knhom ro-vuol.* | *ngai nih nhom dteuv ot baan dte, nhom l'vuul.* | I can't go today, I'm busy. |
+| ខ្ញុំគេងអត់បានទេ។ | *knhom keng ot baan dte.* | *nhom keng ot baan dte.* | I can't / couldn't sleep. |
 
 ## Critical Word Order: `[Action] + អត់បាន` vs. `អត់បាន + [Action]`
 

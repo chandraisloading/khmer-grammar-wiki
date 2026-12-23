@@ -9,17 +9,12 @@ sidebar:
   order: 6
 related:
   - counting-and-amounts/only-small-amount-dtae-quantity-dte
-  - counting-and-amounts/a-little-n-dtik-vs-dtik-dtik
+  - counting-and-amounts/a-little-bon-dtik-vs-dtik-dtik
 ---
 
 ## Meaning & Usage
 
 `យ៉ាងតិច` (*yang dtik*) combines `យ៉ាង` (*yang*, "way / degree") and `តិច` (*dtik*, "little / few") to mean **"at least"** before a number, time, or quantity.
-
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `យ៉ាងតិច` (*yaang tech* / *yang dtik*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`yang dtik`** or **`yang-dtik`**, flowing directly into the number or amount that follows (e.g., `យ៉ាងតិចមួយ` *yang-dtik muoy*).
 
 ## Structure
 
@@ -29,12 +24,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| មួយភូមិមានវត្តយ៉ាងតិចមួយ។ | *muoy pom mean wat yang-dtik muoy.* | Each village has at least one wat (Buddhist temple). |
-| យ៉ាងតិចពីរម៉ោង។ | *yang dtik bpii maong.* | At least two hours. |
-| ត្រូវការលុយយ៉ាងតិចដប់ដុល្លារ។ | *trov-kaa luoy yang dtik dop do-laa.* | You need at least ten dollars. |
-| ខ្ញុំផឹកទឹកយ៉ាងតិចពីរលីត្រក្នុងមួយថ្ងៃ។ | *knhom peuk dteuk yang dtik bpii lit knong muoy tngai.* | I drink at least two liters of water a day. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| មួយភូមិមានវត្តយ៉ាងតិចមួយ។ | *muoy puum mean wat yang-dtik muoy.* | — | Each village has at least one wat (Buddhist temple). |
+| យ៉ាងតិចពីរម៉ោង។ | *yang dtik bpii maong.* | — | At least two hours. |
+| ត្រូវការលុយយ៉ាងតិចដប់ដុល្លារ។ | *trov-kaa luoy yang dtik dop do-laa.* | — | You need at least ten dollars. |
+| ខ្ញុំផឹកទឹកយ៉ាងតិចពីរលីត្រក្នុងមួយថ្ងៃ។ | *knhom peuk dteuk yang dtik bpii lit knong muoy tngai.* | *nhom peuk dteuk yang dtik bpii lit knong m'ngai.* | I drink at least two liters of water a day. |
 
 ## Notes & Common Mistakes
 

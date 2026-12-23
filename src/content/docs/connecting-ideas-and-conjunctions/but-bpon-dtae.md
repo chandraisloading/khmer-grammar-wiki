@@ -16,23 +16,19 @@ related:
 
 `ប៉ុន្តែ` (*bpon-dtae*) is the standard Khmer word for **"but"** (or **"however"**), placed between two contrasting ideas or clauses. It works naturally in both casual conversation and formal/professional speech.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Consistent across registers:** `ប៉ុន្តែ` (*bpon-dtae*) has no separate spoken variant—it is always pronounced **`bpon-dtae`** in both careful speech and everyday conversation.
-
 ## Structure
 
 > **[Clause A], ប៉ុន្តែ (*bpon-dtae*) + [Clause B]**
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំចង់ទៅ ប៉ុន្តែខ្ញុំរវល់ណាស់។ | *knhom jong dteuv, bpon-dtae knhom l'vuul nah.* | I want to go, but I'm very busy. |
-| ហាងនេះឆ្ងាញ់ ប៉ុន្តែថ្លៃបន្តិច។ | *haang nih chnganh, bpon-dtae tlai n'dtik.* | This restaurant is delicious, but a little expensive. |
-| ថ្ងៃនេះក្តៅ ប៉ុន្តែមានខ្យល់។ | *tngai nih kdav, bpon-dtae mean khyol.* | Today is hot, but it's breezy. |
-| គាត់រៀនខ្មែរថ្មីៗ ប៉ុន្តែនិយាយច្បាស់ណាស់។ | *kuot rean khmae thmey-thmey, bpon-dtae ni-yeay chbah nah.* | He/she just started learning Khmer, but speaks very clearly. |
-| ខ្ញុំខលទៅគាត់ ប៉ុន្តែគាត់អត់លើក។ | *knhom call dteuv kuot, bpon-dtae kuot ot leuk.* | I called him/her, but they didn't pick up. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំចង់ទៅ ប៉ុន្តែខ្ញុំរវល់ណាស់។ | *knhom jong dteuv, bpon-dtae knhom ro-vuol nah.* | *nhom jong dteuv, bpon-dtae nhom l'vuul nah.* | I want to go, but I'm very busy. |
+| ហាងនេះឆ្ងាញ់ ប៉ុន្តែថ្លៃបន្តិច។ | *haang nih chnganh, bpon-dtae tlai bon-dtik.* | *haang nih chnganh, bpon-dtae tlai n'dtik.* | This restaurant is delicious, but a little expensive. |
+| ថ្ងៃនេះក្តៅ ប៉ុន្តែមានខ្យល់។ | *tngai nih kdav, bpon-dtae mean khyol.* | *ngai nih kdav, bpon-dtae mean khyol.* | Today is hot, but it's breezy. |
+| គាត់រៀនខ្មែរថ្មីៗ ប៉ុន្តែនិយាយច្បាស់ណាស់។ | *kuot rean khmae tmai-tmai, bpon-dtae ni-yeay chbah nah.* | — | He/she just started learning Khmer, but speaks very clearly. |
+| ខ្ញុំខលទៅគាត់ ប៉ុន្តែគាត់អត់លើក។ | *knhom call dteuv kuot, bpon-dtae kuot ot leuk.* | *nhom call dteuv kuot, bpon-dtae kuot ot leuk.* | I called him/her, but they didn't pick up. |
 
 ## Notes & Common Mistakes
 

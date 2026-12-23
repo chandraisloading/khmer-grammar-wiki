@@ -25,11 +25,6 @@ Khmer adjectives never change form (no *-er* or *-est* endings). Instead, `ជ�
 | `[Adj] + ជាងមុន` | *[Adj] jeang mun* | more [adj] than before |
 | `[Adj] + ជាងគេ` | *[Adj] jeang ke* | the most [adj] *(lit. "more than others")* |
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ជាង` (*chiang* / *jeang*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`jeang`** (`ជាងមុន` *jeang mun*, `ជាងគេ` *jeang ke*).
-
 ## Structure
 
 > **Comparing A & B:** `A + [Adjective] + ជាង (jeang) + B`
@@ -42,25 +37,25 @@ Khmer adjectives never change form (no *-er* or *-est* endings). Instead, `ជ�
 
 ### 1. Comparing A and B (`A + [Adj] + ជាង (jeang) + B`)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ថ្ងៃនេះក្តៅជាងម្សិលមិញ។ | *tngai nih kdav jeang mi-sil-minh.* | Today is hotter than yesterday. |
-| គាត់ខ្ពស់ជាងខ្ញុំ។ | *kuot kpous jeang knhom.* | He/she is taller than me. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ថ្ងៃនេះក្តៅជាងម្សិលមិញ។ | *tngai nih kdav jeang mi-sil-minh.* | *ngai nih kdav jeang m'sil-minh.* | Today is hotter than yesterday. |
+| គាត់ខ្ពស់ជាងខ្ញុំ។ | *kuot khpuoh jeang knhom.* | *kuot khpuoh jeang nhom.* | He/she is taller than me. |
 
 ### 2. "More than before" (`ជាងមុន` *jeang mun*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ឥឡូវគាត់និយាយភាសាខ្មែរច្បាស់ជាងមុន។ | *ey-leuv kuot ni-yeay pea-saa khmae chbah jeang mun.* | Now he/she speaks Khmer more clearly than before. |
-| ទីក្រុងនេះស្អាតជាងមុន។ | *tii-krong nih s'aat jeang mun.* | This city is prettier than before. |
-| ខ្ញុំគ្រាន់បើជាងមុន។ | *knhom gruoan-baeu jeang mun.* | I'm better (from a sickness) than before. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ឥឡូវគាត់និយាយភាសាខ្មែរច្បាស់ជាងមុន។ | *ey-leuv kuot ni-yeay pea-saa khmae chbah jeang mun.* | — | Now he/she speaks Khmer more clearly than before. |
+| ទីក្រុងនេះស្អាតជាងមុន។ | *dtii-krong nih s'aat jeang mun.* | — | This city is prettier than before. |
+| ខ្ញុំគ្រាន់បើជាងមុន។ | *knhom kroan-baeu jeang mun.* | *nhom kroan-baeu jeang mun.* | I'm better (from a sickness) than before. |
 
 ### 3. "The most" / Superlative (`ជាងគេ` *jeang ke*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំចូលចិត្តពណ៌ផ្កាឈូកជាងគេ។ | *knhom jol-jet por pkaa-chook jeang ke.* | My favorite color is pink. *(lit. "I like pink the most.")* |
-| ភ្នំពេញធំជាងគេនៅស្រុកខ្មែរ។ | *phnom penh thom jeang ke neuv srok khmae.* | Phnom Penh is the biggest [city] in Cambodia. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំចូលចិត្តពណ៌ផ្កាឈូកជាងគេ។ | *knhom jol-jet bpoa pkaa-chuuk jeang ke.* | *nhom jol-jet bpoa pkaa-chuuk jeang ke.* | My favorite color is pink. *(lit. "I like pink the most.")* |
+| ភ្នំពេញធំជាងគេនៅស្រុកខ្មែរ។ | *pnom bpinh tom jeang ke neuv srok khmae.* | — | Phnom Penh is the biggest [city] in Cambodia. |
 
 ## Notes & Common Mistakes
 

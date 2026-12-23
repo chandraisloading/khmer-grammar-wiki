@@ -9,7 +9,7 @@ sidebar:
   order: 6
 related:
   - sequencing-events/first-time-dtii-muoy-dom-boung
-  - time-and-duration/whole-time-lo-hoat
+  - time-and-duration/whole-time-ro-hoat
 ---
 
 ## Meaning & Usage
@@ -25,11 +25,7 @@ To express **how many times** an action happens, Khmer uses **`ដង` (*dong*, 
 | `ម្ដងទៀត` | *m'dong dteat* | **one more time / again** |
 | `យូរៗម្ដង` | *yuu yuu m'dong* | **once in a while / occasionally** |
 
-## Spoken Pronunciation (Native Speed)
-
-- **`មួយដង` (*muoy dong*) → `ម្ដង` (*m'dong*):** Because *"one time"* is used so frequently, `មួយដង` (*muoy dong*) almost always condenses in spoken Khmer to **`m'dong`**—so common that it even has its own contracted spelling (`ម្ដង`).
-- **`ម្ដងទៀត` (*m'dong dteat*):** Spoken smoothly as **`m'dong dteat`** (*"one more time"*).
-- **`យូរៗម្ដង` (*yuu yuu m'dong*):** Literally *"long-long once"* — spoken quickly as **`yuu yuu m'dong`** (*"once in a while"*).
+In casual speech, `មួយដង` (*muoy dong*, "one time") compresses to **`m'dong`**—so standard that it has its own contracted Khmer spelling (`ម្ដង`).
 
 ## Structure
 
@@ -39,15 +35,15 @@ To express **how many times** an action happens, Khmer uses **`ដង` (*dong*, 
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំធ្លាប់ទៅកម្ពុជាពីរដង។ | *knhom tloap dteuv kam-bpu-jea bpii dong.* | I've been to Cambodia twice. |
-| ខ្ញុំមើលរឿងនេះពីរបីដងហើយ។ | *knhom meul reung nih bpii bey dong haeuy.* | I've watched this movie two or three times already. |
-| សុំនិយាយម្ដងទៀតបានអត់? | *som ni-yeay m'dong dteat baan ot?* | Could you say that one more time? |
-| យូរៗម្ដងខ្ញុំញ៉ាំកាហ្វេ។ | *yuu yuu m'dong knhom nham kaa-fe.* | Once in a while I drink coffee. |
-| រាល់ដងគាត់មកយឺត។ | *roal-dong kuot maok yeut.* | Every time he/she arrives late. |
-| អ្នកទៅទីនោះប៉ុន្មានដងហើយ? | *neak dteuv dtii nuh bpon-maan dong haeuy?* | How many times have you been there? |
-| លេបមួយថ្ងៃពីរដង លេបបីថ្ងៃ ហើយផឹកទឹកឱ្យច្រើន! | *lebp m'tngai bpii dong, lebp bey tngai, haeuy peuk dteuk aoy jreun!* | Take it *(medicine)* twice a day for 3 days, and drink plenty of water! |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំធ្លាប់ទៅកម្ពុជាពីរដង។ | *knhom tloap dteuv kam-bpu-jea bpii dong.* | *nhom tloap dteuv kam-bpu-jea bpii dong.* | I've been to Cambodia twice. |
+| ខ្ញុំមើលរឿងនេះពីរបីដងហើយ។ | *knhom meul reung nih bpii bey dong haeuy.* | *nhom meul reung nih bpii bey dong haeuy.* | I've watched this movie two or three times already. |
+| សុំនិយាយម្ដងទៀតបានអត់? | *som ni-yeay m'dong dteat baan ot?* | — | Could you say that one more time? |
+| យូរៗម្ដងខ្ញុំញ៉ាំកាហ្វេ។ | *yuu yuu m'dong knhom nham kaa-fe.* | *yuu yuu m'dong nhom nham kaa-fe.* | Once in a while I drink coffee. |
+| រាល់ដងគាត់មកយឺត។ | *roal-dong kuot maok yeut.* | — | Every time he/she arrives late. |
+| បងទៅទីនោះប៉ុន្មានដងហើយ? | *bong dteuv dtii nuh bpon-maan dong haeuy?* | *bong dteuv dtii nuh b'maan dong haeuy?* | How many times have you been there? |
+| លេបមួយថ្ងៃពីរដង លេបបីថ្ងៃ ហើយផឹកទឹកឱ្យច្រើន! | *lep muoy tngai bpii dong, lep bey tngai, haeuy peuk dteuk aoy jreun!* | *lep m'ngai bpii dong, lep bey tngai, haeuy peuk dteuk aoy jreun!* | Take it *(medicine)* twice a day for 3 days, and drink plenty of water! |
 
 ## Notes & Common Mistakes
 

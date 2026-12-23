@@ -16,11 +16,6 @@ related:
 
 **`ចុះ` (*joh*)** at the beginning of a question means **"What about...?"**, **"How about...?"**, or **"And...?"**—used to shift the conversation to another person, option, or follow-up question.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ចុះ` (*joh* / *joh*)
-- **Daily Conversation (Native Speed):** Spoken crisply as **`joh,`**, usually with a brief pause before continuing into the pronoun, topic, or follow-up question (`ចុះបងវិញ?` *joh, bong vinh?*, `ចុះស្អែក...?` *joh, s'aek...?*, `ចុះបើ...?` *joh, ba...?*).
-
 ## Structure
 
 > **Shifting to another person, thing, or option ("What about / How about [X]?"):** `ចុះ (*joh*) + [Person / Thing / Option]?`
@@ -29,13 +24,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំសុខសប្បាយទេ។ ចុះបងវិញ? | *knhom sok sab-baay dte. joh, bong vinh?* | I'm doing well. What about you? |
-| ចុះគាត់ទៅណាហើយ? | *joh, kuot dteuv naa haeuy?* | And where did he/she go? |
-| ចុះស្អែកយើងទៅម៉ោងប៉ុន្មាន? | *joh, s'aek yeung dteuv maong bpon-maan?* | And what time are we going tomorrow? |
-| ចុះអាហ្នឹងថ្លៃប៉ុន្មាន? | *joh, a-nung tlai bpon-maan?* | And how much is that one? |
-| ចុះបើមេឃភ្លៀង? | *joh, ba mek pleang?* | What if it rains? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំសុខសប្បាយទេ។ ចុះបងវិញ? | *knhom sok sab-baay dte. joh, bong vinh?* | *nhom sok sab-baay dte. joh, bong vinh?* | I'm doing well. What about you? |
+| ចុះគាត់ទៅណាហើយ? | *joh, kuot dteuv naa haeuy?* | — | And where did he/she go? |
+| ចុះស្អែកយើងទៅម៉ោងប៉ុន្មាន? | *joh, s'aek yeung dteuv maong bpon-maan?* | *joh, s'aek yeung dteuv maong b'maan?* | And what time are we going tomorrow? |
+| ចុះអាហ្នឹងថ្លៃប៉ុន្មាន? | *joh, a-nung tlai bpon-maan?* | *joh, a-nung tlai b'maan?* | And how much is that one? |
+| ចុះបើមេឃភ្លៀង? | *joh, ba mek pleang?* | — | What if it rains? |
 
 ## Notes & Common Mistakes
 

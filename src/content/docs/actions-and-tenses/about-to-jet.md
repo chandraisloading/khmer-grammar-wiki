@@ -2,7 +2,7 @@
 title: "'About To / Almost': ជិត (jet)"
 description: "How to say something is about to happen or almost done using ជិត (jet)."
 khmer: "ជិត"
-romanization: ["chet", "jit", "jet"]
+romanization: ["jet", "chet", "jit"]
 level: A2
 tags: ["verbs", "aspect", "future"]
 sidebar:
@@ -16,12 +16,7 @@ related:
 
 ## Meaning & Usage
 
-`ជិត` (*chet* — literally *"near / close"*) is placed **before a verb** to express that something is **"about to happen"** or **"almost"** at a point (similar to English *"about to..."* or *"almost..."*).
-
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ជិត` (*jit* / *jet*)
-- **Daily Conversation (Native Speed):** Spoken quickly as *chet* or *jet*, very frequently paired with `ហើយ` (*haeuy* / *haeuy*) at the end of the sentence (`ជិត ... ហើយ` — *chet ... haey*).
+`ជិត` (*jet* — literally *"near / close"*) is placed **before a verb** to express that something is **"about to happen"** or **"almost"** at a point (similar to English *"about to..."* or *"almost..."*).
 
 ## Structure
 
@@ -29,12 +24,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំជិតដល់ហើយ។ | *knhom jet dol haeuy.* | I'm about to arrive. / I'm almost there. |
-| មេឃជិតភ្លៀងហើយ។ | *mek jet pleang haeuy.* | It's about to rain. |
-| ខ្ញុំជិតធ្វើការចប់ហើយ។ | *knhom jet tveu kaa jop haeuy.* | I'm almost finished working. |
-| រឿងជិតចាប់ផ្តើមហើយ។ | *reung jet chap-pdaeum haeuy.* | The movie is about to start. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំជិតដល់ហើយ។ | *knhom jet dol haeuy.* | *nhom jet dol haeuy.* | I'm about to arrive. / I'm almost there. |
+| មេឃជិតភ្លៀងហើយ។ | *mek jet pleang haeuy.* | — | It's about to rain. |
+| ខ្ញុំជិតធ្វើការចប់ហើយ។ | *knhom jet tveu kaa jop haeuy.* | *nhom jet tveu kaa jop haeuy.* | I'm almost finished working. |
+| រឿងជិតចាប់ផ្តើមហើយ។ | *reung jet jap-pdaeum haeuy.* | — | The movie is about to start. |
 
 ## Notes & Common Mistakes
 

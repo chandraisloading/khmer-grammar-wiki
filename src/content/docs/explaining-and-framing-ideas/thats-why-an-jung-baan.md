@@ -18,27 +18,24 @@ related:
 
 `អញ្ចឹងបាន` (*an-jung baan* / *anh-jung baan*) means **"that's why..."**. It connects a cause to its result while **emphasizing the reason** something happened.
 
-When someone explains something to you and it suddenly clicks, you can also say **`អញ្ចឹងបានអញ្ចឹង!` (*jung baan an-jung!*)** — **"Ah, so that's why!"**
+When someone explains something to you and it suddenly clicks, you can also say **`អញ្ចឹងបានអញ្ចឹង!` (*an-jung baan an-jung!*)** — **"Ah, so that's why!"**
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `អញ្ចឹងបាន` (*an-jung baan* / *anh-jung baan*) or `អញ្ចឹងបានជា` (*an-jung baan jea*)
-- **Daily Conversation (Native Speed):** Commonly shortened to **`n'jung baan`** or **`jung baan`**. The standalone reaction `អញ្ចឹងបានអញ្ចឹង!` is spoken smoothly as **`jung baan an-jung!`**.
+In casual speech, `អញ្ចឹងបាន` (*an-jung baan*) drops its opening vowel and shortens to **`n'jung baan`** or **`jung baan`**.
 
 ## Structure
 
 > **Emphasizing the reason ("...that's why..."):** `[Reason], អញ្ចឹងបាន (*an-jung baan*) + [Result]`
 >
-> **Reacting to an explanation ("Ah, so that's why!"):** `អញ្ចឹងបានអញ្ចឹង! (*jung baan an-jung!*)`
+> **Reacting to an explanation ("Ah, so that's why!"):** `អញ្ចឹងបានអញ្ចឹង! (*an-jung baan an-jung!*)`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ពេលព្រឹកខ្ញុំឈឺក្បាល អញ្ចឹងបានអត់បានទៅរៀន។ | *bpel breuk knhom cheu k'baal, an-jung baan ot baan dteuv rean.* | I had a headache this morning, that's why I missed class. |
-| អញ្ចឹងបានអញ្ចឹង! | *jung baan an-jung!* | Ah, so that's why! *(when you get the explanation for something)* |
-| ផ្លូវស្ទះខ្លាំងណាស់ អញ្ចឹងបានខ្ញុំមកយឺត។ | *pleuv steah khlang nah, n'jung baan knhom maok yeut.* | Traffic was super jammed, that's why I arrived late. |
-| គាត់គេងអត់លក់យប់មិញ អញ្ចឹងបានថ្ងៃនេះហត់។ | *kuot keng ot luok yup minh, jung baan tngai nih hot.* | He/she couldn't sleep last night, that's why they're tired today. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ពេលព្រឹកខ្ញុំឈឺក្បាល អញ្ចឹងបានអត់បានទៅរៀន។ | *bpel breuk knhom cheu kbaal, an-jung baan ot baan dteuv rean.* | *bpel breuk nhom cheu kbaa, n'jung baan ot baan dteuv rean.* | I had a headache this morning, that's why I missed class. |
+| អញ្ចឹងបានអញ្ចឹង! | *an-jung baan an-jung!* | *n'jung baan n'jung!* | Ah, so that's why! *(when you get the explanation for something)* |
+| ផ្លូវស្ទះខ្លាំងណាស់ អញ្ចឹងបានខ្ញុំមកយឺត។ | *pleuv steah khlang nah, an-jung baan knhom maok yeut.* | *pleuv steah khlang nah, n'jung baan nhom maok yeut.* | Traffic was super jammed, that's why I arrived late. |
+| គាត់គេងអត់លក់យប់មិញ អញ្ចឹងបានថ្ងៃនេះហត់។ | *kuot keng ot luok yup minh, an-jung baan tngai nih hot.* | *kuot keng ot luok yup minh, n'jung baan ngai nih hot.* | He/she couldn't sleep last night, that's why they're tired today. |
 
 ## Notes & Common Mistakes
 

@@ -2,7 +2,7 @@
 title: "Doing Something With / To Someone: ជាមួយ (jea-muoy)"
 description: "How to say you do an action with or to someone else using ជាមួយ (jea-muoy)."
 khmer: "ជាមួយ"
-romanization: ["jia-muoy", "jea-muoy", "muoy"]
+romanization: ["jea-muoy", "jia-muoy", "muoy"]
 level: A1
 tags: ["sentence-structure", "prepositions", "basics"]
 sidebar:
@@ -17,10 +17,7 @@ To express doing an action **with** or **to** another person—such as *talking 
 
 Where English sometimes switches between *"to"* (*"talk **to** my teacher"*) and *"with"* (*"play **with** my kids"*), Khmer consistently uses **`ជាមួយ` (*jea-muoy*)** for both.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ជាមួយ` (*jea-muoy* / *jea-muoy*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`jea-muoy`**, and very often shortened in casual speech to just **`muoy`** (e.g., `លេងជាមួយកូន` *lang jea-muoy koun* → *lang muoy koun*).
+In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just **`muoy`** (e.g., `លេងជាមួយកូន` → *lang muoy koun*).
 
 ## Structure
 
@@ -30,12 +27,12 @@ Where English sometimes switches between *"to"* (*"talk **to** my teacher"*) and
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំនិយាយជាមួយគ្រូបង្រៀនកូនស្រីខ្ញុំ។ | *knhom ni-yeay jea-muoy kruu bong-rean koun srey knhom.* | I talked to my daughter's teacher. |
-| ខ្ញុំនិយាយខ្មែរជាមួយអ្នកលក់នៅផ្សារ។ | *knhom ni-yeay khmae jea-muoy neak luok neuv psaa.* | I speak Khmer with the sellers at the market. |
-| ខ្ញុំលេងជាមួយកូនខ្ញុំ។ | *knhom lang jea-muoy koun knhom.* | I played with my children. |
-| សៅរ៍អាទិត្យមុនខ្ញុំដើរលេងជាមួយមិត្តភក្តិខ្ញុំ។ | *sauv-atet mun knhom daeu leng jea-muoy mit-peak knhom.* | I hung out with my friends last weekend. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំនិយាយជាមួយគ្រូបង្រៀនកូនស្រីខ្ញុំ។ | *knhom ni-yeay jea-muoy kruu bong-rean koun srey knhom.* | *nhom ni-yeay jea-muoy kruu b'rean koun srey nhom.* | I talked to my daughter's teacher. |
+| ខ្ញុំនិយាយខ្មែរជាមួយអ្នកលក់នៅផ្សារ។ | *knhom ni-yeay khmae jea-muoy neak luok neuv psaa.* | *nhom ni-yeay khmae jea-muoy neak luok neuv psaa.* | I speak Khmer with the sellers at the market. |
+| ខ្ញុំលេងជាមួយកូនខ្ញុំ។ | *knhom lang jea-muoy koun knhom.* | *nhom lang jea-muoy koun nhom.* | I played with my children. |
+| សៅរ៍អាទិត្យមុនខ្ញុំដើរលេងជាមួយមិត្តភក្តិខ្ញុំ។ | *sauv-aa-tet mun knhom daeu lang jea-muoy mit-peak knhom.* | *sauv-aa-tet mun nhom daeu lang jea-muoy mit-peak nhom.* | I hung out with my friends last weekend. |
 
 ## Notes & Common Mistakes
 

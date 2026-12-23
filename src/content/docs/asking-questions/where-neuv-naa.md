@@ -17,11 +17,6 @@ To ask **"Where?"** or **"Where is [something / someone]?"**, Khmer uses **`ន�
 
 Just like other Khmer question words, `នៅណា?` (*neuv naa?*) stays **at the end of the sentence** (in the exact spot where the location goes in the answer).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `នៅណា` (*neuv naa*) or `នៅឯណា` (*neuv ae naa*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`neuv naa?`** (the `ឯ` *ae* in `នៅឯណា` is almost always dropped in everyday speech).
-
 ## Structure
 
 > **Where is [something / someone]?:** `[Subject / Thing] + នៅណា? (*neuv naa?*)`
@@ -30,14 +25,14 @@ Just like other Khmer question words, `នៅណា?` (*neuv naa?*) stays **at t
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| អ្នកនៅណា? | *neak neuv naa?* | Where are you? |
-| បន្ទប់ទឹកនៅណា? | *bon-top dteuk neuv naa?* | Where is the bathroom? |
-| ផ្ទះអ្នកនៅណា? | *pteah neak neuv naa?* | Where is your house? |
-| ទូរស័ព្ទខ្ញុំនៅណា? | *dtuu-r'sop knhom neuv naa?* | Where is my phone? |
-| អ្នកធ្វើការនៅណា? | *neak tveu kaa neuv naa?* | Where do you work? |
-| អ្នកញ៉ាំបាយនៅណា? | *neak nham baay neuv naa?* | Where are you eating? |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| បងនៅណា? | *bong neuv naa?* | — | Where are you? |
+| បន្ទប់ទឹកនៅណា? | *bon-dtop dteuk neuv naa?* | *b'dtop dteuk neuv naa?* | Where is the bathroom? |
+| ផ្ទះបងនៅណា? | *pteah bong neuv naa?* | — | Where is your house? |
+| ទូរស័ព្ទខ្ញុំនៅណា? | *dtuu-ro-sop knhom neuv naa?* | *dtuu-r'sop nhom neuv naa?* | Where is my phone? |
+| បងធ្វើការនៅណា? | *bong tveu kaa neuv naa?* | — | Where do you work? |
+| ញ៉ាំបាយនៅណា? | *nham baay neuv naa?* | — | Where are you eating? |
 
 ## Notes & Common Mistakes
 

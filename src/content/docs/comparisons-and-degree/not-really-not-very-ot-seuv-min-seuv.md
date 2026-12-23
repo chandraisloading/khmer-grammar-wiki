@@ -23,11 +23,6 @@ They **soften** plain negation so your statement sounds polite and natural rathe
 | `អត់សូវ` | *ot seuv* | Everyday casual speech (most common in daily conversation) |
 | `មិនសូវ` | *min seuv* | Slightly more polite, neutral, or formal (also common in general statements/advice) |
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `អត់សូវ` (*ot seuv*), `មិនសូវ` (*min seuv*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`ot seuv`** and **`min seuv`**, flowing straight into the adjective or verb (`អត់សូវចូលចិត្ត` *ot seuv jol-jet*, `មិនសូវល្អទេ` *min seuv la-or dte*).
-
 ## Structure
 
 > **With an adjective ("not very / not that [adj]"):** `[Subject] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Adjective] (+ ទេ *dte*)`
@@ -36,14 +31,14 @@ They **soften** plain negation so your statement sounds polite and natural rathe
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំអត់សូវចូលចិត្តភ្លៀងទេ។ | *knhom ot seuv jol-jet pleang dte.* | I don't really like rain. |
-| គេងយឺតមិនសូវល្អទេ។ | *keng yeut min seuv la-or dte.* | Sleeping late isn't very good (for you). |
-| ថ្ងៃនេះខ្ញុំអត់សូវស្រួលខ្លួនទេ។ | *tngai nih knhom ot seuv sruol khluon dte.* | Today I'm not feeling very well. |
-| ម្ហូបនេះអត់សូវឆ្ងាញ់ទេ។ | *ma-hop nih ot seuv chnganh dte.* | This food isn't very delicious. *(softer than calling it bad)* |
-| ខ្ញុំអត់សូវដឹងទេ។ | *knhom ot seuv deung dte.* | I don't really know. |
-| គាត់មិនសូវនិយាយច្រើនទេ។ | *kuot min seuv ni-yeay jreun dte.* | He/she doesn't really talk much. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំអត់សូវចូលចិត្តភ្លៀងទេ។ | *knhom ot seuv jol-jet pleang dte.* | *nhom ot seuv jol-jet pleang dte.* | I don't really like rain. |
+| គេងយឺតមិនសូវល្អទេ។ | *keng yeut min seuv la-or dte.* | — | Sleeping late isn't very good (for you). |
+| ថ្ងៃនេះខ្ញុំអត់សូវស្រួលខ្លួនទេ។ | *tngai nih knhom ot seuv sruol khluon dte.* | *ngai nih nhom ot seuv sruol khluon dte.* | Today I'm not feeling very well. |
+| ម្ហូបនេះអត់សូវឆ្ងាញ់ទេ។ | *ma-hop nih ot seuv chnganh dte.* | — | This food isn't very delicious. *(softer than calling it bad)* |
+| ខ្ញុំអត់សូវដឹងទេ។ | *knhom ot seuv deung dte.* | *nhom ot seuv deung dte.* | I don't really know. |
+| គាត់មិនសូវនិយាយច្រើនទេ។ | *kuot min seuv ni-yeay jreun dte.* | — | He/she doesn't really talk much. |
 
 ## Notes & Common Mistakes
 

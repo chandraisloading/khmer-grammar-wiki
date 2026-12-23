@@ -6,7 +6,7 @@ romanization: ["aach", "pel yup aach dra-jeak"]
 level: B1
 tags: ["verbs", "possibility", "predictions", "basics"]
 sidebar:
-  order: 8
+  order: 9
 related:
   - ability-and-possibility/can-do-aach-baan
   - ability-and-possibility/about-probably-bro-hael
@@ -18,23 +18,18 @@ When expressing **possibility, predictions, or forecasting** (*"might"*, *"could
 
 While everyday *"can [do]"* (ability, availability, permission) usually drops `អាច` (*aach*) and keeps [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/), **`អាច` (*aach*) is the word used for forecasting and possibility**.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `អាច` (*aach*)
-- **Daily Conversation (Native Speed):** Spoken smoothly as **`aach`** (with a soft final *-ch*) right before the state or verb (`ពេលយប់អាចត្រជាក់` *bpel yup aach tro-jeak*).
-
 ## Structure
 
 > **Possibility / prediction / forecasting:** `[Subject / Time] + អាច (*aach*) + [Adjective / Verb]`
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ពេលយប់អាចត្រជាក់។ | *bpel yup aach tro-jeak.* | It can get cold at night. *(possibility / prediction)* |
-| ស្អែកអាចភ្លៀង។ | *s'aek aach pleang.* | It might rain tomorrow. |
-| ផ្លូវនេះអាចស្ទះ។ | *pleuv nih aach steh.* | This road might be congested / have traffic. |
-| គាត់អាចមកយឺត។ | *kuot aach maok yeut.* | He/she might arrive late. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ពេលយប់អាចត្រជាក់។ | *bpel yup aach tro-jeak.* | *bpel yup aach d'jiek.* | It can get cold at night. *(possibility / prediction)* |
+| ស្អែកអាចភ្លៀង។ | *s'aek aach pleang.* | — | It might rain tomorrow. |
+| ផ្លូវនេះអាចស្ទះ។ | *pleuv nih aach steh.* | — | This road might be congested / have traffic. |
+| គាត់អាចមកយឺត។ | *kuot aach maok yeut.* | — | He/she might arrive late. |
 
 ## Notes & Common Mistakes
 

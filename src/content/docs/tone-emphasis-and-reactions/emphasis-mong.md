@@ -20,10 +20,7 @@ related:
 1. **Strong emphasizer (with adjectives):** Adds punchy, enthusiastic emphasis—like English **"so..."**, **"super..."**, or **"seriously...!"** (`ឆ្ងាញ់ហ្មង!` *chnganh mong!*, *"So delicious!"*).
 2. **Directness / "straightaway" (with actions):** Emphasizes doing something **directly, immediately, or with no detours**—like English **"just straight..."** or **"right away"** (`ខ្ញុំទៅផ្ទះហ្មង` *knhom dteuv pteah mong*, *"I just went straight home"*).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Formal / Written Origin:** `តែម្ដង` (*dtae m'dong*)
-- **Daily Conversation (Native Speed):** Compressed all the way down to a single snappy syllable: **`ហ្មង` (*mong*)**. It is so standard in everyday speech that native speakers routinely write `ហ្មង` in casual messages.
+`ហ្មង` (*mong*) is the casual contraction of formal `តែម្ដង` (*dtae m'dong*), compressed into a single syllable.
 
 ## Structure
 
@@ -43,10 +40,10 @@ related:
 
 ### 2. Directness (`[Action] + ហ្មង` *mong*)
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| ខ្ញុំទៅផ្ទះហ្មង។ | *knhom dteuv pteah mong.* | I just went straight home. |
-| ញ៉ាំឥឡូវហ្មង! | *nham ey-leuv mong!* | Let's just eat right now! |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំទៅផ្ទះហ្មង។ | *knhom dteuv pteah mong.* | *nhom dteuv pteah mong.* | I just went straight home. |
+| ញ៉ាំឥឡូវហ្មង! | *nham ey-leuv mong!* | — | Let's just eat right now! |
 
 ## Notes & Common Mistakes
 

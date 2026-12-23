@@ -4,7 +4,7 @@ description: "An overview of how this guide handles the romanization of Khmer ph
 pagefind: false
 tableOfContents: true
 sidebar:
-  order: 2
+  order: 3
 ---
 
 Khmer doesn't have one single universal way to spell words in English letters. If you've ever looked up Khmer online, you've probably seen the exact same word spelled four different ways—like `ខ្ញុំ` written as *khnom*, *knhom*, *khnyom*, or *nhom*.
@@ -13,16 +13,15 @@ This page explains how the romanization in **Khmer Grammar Wiki** works, with si
 
 ## How to Read This Wiki's Romanization
 
-Our romanization is **spoken-first** (based on everyday Battambang Khmer) and follows a few simple rules:
+Our romanization is **careful-first, spoken-friendly** (based on everyday Battambang Khmer) and follows a few simple rules:
 
-- **One sound, one spelling:** The same sound is spelled the same way across every page.
 - **No `th` or `ph` traps:** Instead of `th` and `ph`, we separate soft vs. airy stops using **`dt` vs. `t`** and **`bp` vs. `p`**.
-- **Hyphens (`-`) split syllables:** Multi-syllable words are broken into bite-sized pieces (like `ni-yeay`, `ro-boh`, `pea-saa`, `bpon-dtae`).
-- **Apostrophes (`'`) show swallowed syllables:** In natural speech, short unstressed syllables are often clipped (`m'neak`, `d'boung`, `b'hael`, `s'aek`).
+- **Hyphens (`-`) split syllables:** Multi-syllable words are broken into bite-sized pieces (like `ni-yeay`, `ro-boh`, `bpon-dtae`, `bro-hael`).
+- **Apostrophes (`'`) show tight presyllables & swallowed vowels:** Used for inherent Khmer presyllables (`m'neak`, `m'dong`, `s'aek`) and—when you toggle **Casual**—for everyday speech compressions (`d'boung`, `b'hael`, `n'dtik`).
 - **Double vowels (`aa`, `ii`, `uu`) mean hold it longer:** A doubled vowel isn't a different sound—just hold it a beat longer than a single vowel (`bpii`, `kaa-fe`, `kruu`).
 
 :::tip[Search Still Accepts Other Spellings]
-You don't need to memorize our spelling to use the search bar! Every grammar page also indexes common alternate spellings (like *khnom*, *nhom*, *teuw*, *pii*, or *roboh*) in the background so you can search however you naturally spell a word.
+You don't need to memorize our way of spelling to use the search bar. Every grammar page also indexes common alternate spellings (like *khnom*, *nhom*, *teuw*, *pii*, or *roboh*) in the background so you can search however you naturally spell a word.
 :::
 
 ---
@@ -61,8 +60,6 @@ Khmer treats those as **two completely different sounds**. Here's how we spell t
 | **Final `-h`** | Soft breath at the end (whispered **h**, never *"s"*) | `pteah` (`ផ្ទះ`, house), `ro-boh` (`របស់`, of/thing) |
 | **Final `-p`, `-t`, `-k`** | Stopped cleanly with no air release (closed *"sto**p**"*, *"ca**t**"*) | `jop` (`ចប់`, finish), `maok` (`មក`, come) |
 
----
-
 ## Vowel Sounds
 
 Khmer has more vowel sounds than English, so a few combinations (`eu`, `ea`, `uo`, `euv`) represent glides that don't have a single letter.
@@ -90,23 +87,7 @@ Khmer has more vowel sounds than English, so a few combinations (`eu`, `ea`, `uo
 | **`aeuy`** | Smooth **"uh-ee"** glide | `haeuy` (`ហើយ`, already/and) |
 | **`ey` / `ay` / `aay`** | **`ey`**: *"h**ey**"*; **`ay`/`aay`**: *"b**ye**"* (`aay` held longer) | `ey` (`អី`, what), `baay` (`បាយ`, rice) |
 
----
-
-## Careful Speech vs. Native Speed
-
-Just like English speakers turn *"going to"* into *"gonna"* or *"did you eat?"* into *"d'jeet?"*, native Khmer speakers naturally shorten and blend words in daily conversation:
-
-- `ខ្ញុំ` (*knhom*) often shortens to **`nhom`**
-- `ដែល` (*dael*) often drops the final *l* to **`dae`**
-- `ប្រហែល` (*bro-hael*) often compresses to **`b'hael`**
-- `ដំបូង` (*dom-boung*) often compresses to **`d'boung`**
-- `តែ` (*dtae*) often lightens to **`dta`**
-
-That's why every grammar page includes a **Spoken Pronunciation (Native Speed)** section—showing you both the clear, careful pronunciation and how it actually sounds in everyday conversation.
-
----
-
-## About Official Cambodian Romanization
+## What About Official Cambodian Romanization?
 
 Cambodia does have an official national romanization standard—the **Geographic Department of Cambodia system** (1995, updated 1997)—used on Cambodian maps, street signs, and place names like *Phnom Penh* and *Siem Reap*. It is documented by the [UN Group of Experts on Geographical Names (UNGEGN)](https://www.eki.ee/wgrs/) alongside older academic systems like UNGEGN/BGN/PCGN (1972) and ALA-LC (see [Romanization of Khmer on Wikipedia](https://en.wikipedia.org/wiki/Romanization_of_Khmer) for full comparison tables).
 

@@ -19,11 +19,6 @@ related:
 
 Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/) is about general ability, availability, or permission, **`ចេះ` (*jeh*)** is specifically about **having the skill** to perform an action. Because of this, `ចេះ` (*jeh*) is preferred when asking whether someone has the skill or knowledge for a task.
 
-## Spoken Pronunciation (Native Speed)
-
-- **Careful / Textbook:** `ចេះ` (*jeh*)
-- **Daily Conversation (Native Speed):** Spoken crisply as **`jeh`**, with a short *-eh* vowel and airy final *-h*.
-
 ## Structure
 
 > **Positive ("know how to"):** `[Subject] + ចេះ (*jeh*) + [Action / Skill]`
@@ -34,13 +29,13 @@ Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| គាត់ចេះនិយាយខ្មែរ។ | *kuot jeh ni-yeay khmae.* | He/she knows how to speak Khmer. / He/she speaks Khmer. |
-| បងចេះធ្វើម្ហូបខ្មែរអត់? | *bong jeh tveu ma-hop khmae ot?* | Do you know how to cook Khmer food? |
-| ខ្ញុំអត់ចេះហែលទឹកទេ។ | *knhom ot jeh hael dteuk dte.* | I don't know how to swim. |
-| គាត់ចេះបើកឡាន។ | *kuot jeh baek laan.* | He/she knows how to drive a car. |
-| ខ្ញុំអត់ទាន់ចេះអានខ្មែរទេ។ | *knhom ot dtuoan jeh aan khmae dte.* | I don't know how to read Khmer yet. |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| គាត់ចេះនិយាយខ្មែរ។ | *kuot jeh ni-yeay khmae.* | — | He/she knows how to speak Khmer. / He/she speaks Khmer. |
+| បងចេះធ្វើម្ហូបខ្មែរអត់? | *bong jeh tveu ma-hop khmae ot?* | — | Do you know how to cook Khmer food? |
+| ខ្ញុំអត់ចេះហែលទឹកទេ។ | *knhom ot jeh hael dteuk dte.* | *nhom ot jeh hael dteuk dte.* | I don't know how to swim. |
+| គាត់ចេះបើកឡាន។ | *kuot jeh baeuk laan.* | — | He/she knows how to drive a car. |
+| ខ្ញុំអត់ទាន់ចេះអានខ្មែរទេ។ | *knhom ot dtuoan jeh aan khmae dte.* | *nhom ot dtuoan jeh aan khmae dte.* | I don't know how to read Khmer yet. |
 
 ## Notes & Common Mistakes
 

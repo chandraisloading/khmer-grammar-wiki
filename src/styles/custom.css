@@ -350,3 +350,228 @@
   background-color: var(--kgw-lvl-active-bg);
   box-shadow: 0 0 0 1px var(--kgw-lvl-active-border);
 }
+
+/* Interactive Careful / Casual toggle on example tables */
+.sl-markdown-content .kgw-pron-block:not(:where(.not-content *)) {
+  margin-top: 0.75rem;
+}
+
+/* Lock column widths on pronunciation-toggle tables so switching modes never shifts columns */
+.sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:not(:where(.not-content *)) {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.sl-markdown-content .kgw-pron-block .kgw-table-wrap :is(th, td):not(:where(.not-content *)) {
+  overflow-wrap: break-word;
+}
+
+.sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(1) {
+  width: 30%;
+}
+
+.sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(2) {
+  width: 38%;
+}
+
+.sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(3) {
+  width: 32%;
+}
+
+@media (max-width: 49.999rem) {
+  .sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:not(:where(.not-content *)) {
+    width: 38rem;
+    min-width: 100%;
+  }
+
+  .sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(4):last-child):not(:where(.not-content *)) {
+    width: 48rem;
+  }
+}
+
+.sl-markdown-content .kgw-pron-toolbar:not(:where(.not-content *)) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.65rem;
+  margin-bottom: 0.5rem;
+}
+
+.sl-markdown-content .kgw-pron-toolbar__label:not(:where(.not-content *)) {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--sl-color-gray-2);
+  letter-spacing: 0.01em;
+}
+
+.sl-markdown-content .kgw-pron-pills:not(:where(.not-content *)) {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem;
+  border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+  border-radius: 9999px;
+  background: var(--sl-color-bg-nav, transparent);
+  gap: 0.15rem;
+}
+
+.sl-markdown-content .kgw-pron-btn:not(:where(.not-content *)) {
+  appearance: none;
+  margin: 0;
+  padding: 0.22rem 0.65rem;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--sl-color-gray-2);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.25;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.sl-markdown-content .kgw-pron-btn:hover:not(:where(.not-content *)) {
+  color: var(--sl-color-text);
+}
+
+.sl-markdown-content .kgw-pron-btn:focus-visible:not(:where(.not-content *)) {
+  outline: 2px solid var(--sl-color-text-accent);
+  outline-offset: 1px;
+}
+
+.sl-markdown-content .kgw-pron-btn[aria-pressed='true']:not(:where(.not-content *)) {
+  border-color: var(--sl-color-text-accent);
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-text-accent);
+  font-weight: 600;
+}
+
+/* Pronunciation help (?) tooltip */
+.sl-markdown-content .kgw-pron-help:not(:where(.not-content *)) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+}
+
+.sl-markdown-content .kgw-pron-help__btn:not(:where(.not-content *)) {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+  border-radius: 9999px;
+  background: var(--sl-color-bg-nav, transparent);
+  color: var(--sl-color-gray-2);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
+}
+
+.sl-markdown-content .kgw-pron-help__btn:hover:not(:where(.not-content *)),
+.sl-markdown-content .kgw-pron-help[data-open='true'] .kgw-pron-help__btn:not(:where(.not-content *)) {
+  border-color: var(--sl-color-text-accent);
+  color: var(--sl-color-text-accent);
+  background: var(--sl-color-accent-low);
+}
+
+.sl-markdown-content .kgw-pron-help__btn:focus-visible:not(:where(.not-content *)) {
+  outline: 2px solid var(--sl-color-text-accent);
+  outline-offset: 2px;
+}
+
+.sl-markdown-content .kgw-pron-help__tooltip:not(:where(.not-content *)) {
+  position: absolute;
+  bottom: calc(100% + 0.5rem);
+  left: 50%;
+  transform: translateX(-50%) translateY(2px);
+  z-index: 40;
+  width: 15.5rem;
+  max-width: calc(100vw - 2rem);
+  margin: 0;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+  border-radius: 0.5rem;
+  background-color: var(--sl-color-bg);
+  color: var(--sl-color-text);
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.45;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 140ms ease, transform 140ms ease, visibility 140ms ease;
+}
+
+/* Invisible hover bridge so moving the cursor onto the tooltip link never closes it */
+.sl-markdown-content .kgw-pron-help__tooltip::before {
+  content: '';
+  position: absolute;
+  bottom: -0.6rem;
+  left: 0;
+  right: 0;
+  height: 0.6rem;
+}
+
+.sl-markdown-content .kgw-pron-help:not([data-dismissed='true']):hover .kgw-pron-help__tooltip:not(:where(.not-content *)),
+.sl-markdown-content .kgw-pron-help:not([data-dismissed='true']):focus-within .kgw-pron-help__tooltip:not(:where(.not-content *)),
+.sl-markdown-content .kgw-pron-help[data-open='true'] .kgw-pron-help__tooltip:not(:where(.not-content *)) {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (max-width: 36rem) {
+  .sl-markdown-content .kgw-pron-help__tooltip:not(:where(.not-content *)) {
+    left: auto;
+    right: -2rem;
+    width: 15rem;
+    transform: translateY(2px);
+  }
+
+  .sl-markdown-content .kgw-pron-help:not([data-dismissed='true']):hover .kgw-pron-help__tooltip:not(:where(.not-content *)),
+  .sl-markdown-content .kgw-pron-help:not([data-dismissed='true']):focus-within .kgw-pron-help__tooltip:not(:where(.not-content *)),
+  .sl-markdown-content .kgw-pron-help[data-open='true'] .kgw-pron-help__tooltip:not(:where(.not-content *)) {
+    transform: translateY(0);
+  }
+}
+
+.sl-markdown-content .kgw-pron-help__link:not(:where(.not-content *)) {
+  color: var(--sl-color-text-accent);
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  border-radius: 2px;
+}
+
+.sl-markdown-content .kgw-pron-help__link:hover:not(:where(.not-content *)) {
+  text-decoration: underline;
+}
+
+.sl-markdown-content .kgw-pron-help__link:focus-visible:not(:where(.not-content *)) {
+  outline: 2px solid var(--sl-color-text-accent);
+  outline-offset: 2px;
+}
+
+/* Visibility states for Careful / Casual */
+/* Mode: careful (default) */
+.kgw-pron-block[data-pron-mode='careful'] .kgw-rom-casual {
+  display: none;
+}
+
+/* Mode: casual */
+.kgw-pron-block[data-pron-mode='casual'] .kgw-rom-cell:not([data-same='true']) .kgw-rom-careful {
+  display: none;
+}
+
+.kgw-pron-block[data-pron-mode='casual'] .kgw-rom-casual {
+  display: inline;
+}

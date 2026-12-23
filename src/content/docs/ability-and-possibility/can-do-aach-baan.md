@@ -22,11 +22,6 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 
 > Looking for **possibility / forecasting** (*"it can get cold / might rain"*) using `អាច` (*aach*) on its own? See [Possibility / 'Might / Could' (Forecasting): អាច (aach)](/khmer-grammar-wiki/ability-and-possibility/possibility-might-aach/).
 
-## Spoken Pronunciation (Native Speed)
-
-- **Full / More Formal:** `យប់នេះខ្ញុំអាចធ្វើម្ហូបបាន។` (*yup nih khnom aach twer mahob baan.* — *"I can cook tonight."*)
-- **Daily Conversation (Native Speed):** `យប់នេះខ្ញុំធ្វើម្ហូបបាន។` (*yup nih knhom tveu ma-hop baan.*) — dropping `អាច` (*aach*) and leaving just `បាន` (*baan*) at the end.
-
 ## Structure
 
 > **Everyday spoken ("can [do]"):** `[Subject] + [Action] + បាន (*baan*)`
@@ -35,12 +30,12 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 
 ## Examples
 
-| Khmer | Romanization | English |
-| :--- | :--- | :--- |
-| យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih knhom tveu ma-hop baan.* | I can cook tonight. |
-| ស្អែកខ្ញុំទៅបាន។ | *s'aek knhom dteuv baan.* | I can go tomorrow. *(availability)* |
-| គាត់និយាយភាសាខ្មែរបាន។ | *kuot ni-yeay pea-saa khmae baan.* | He/she can speak Khmer. *(ability)* |
-| បងអង្គុយទីនេះបាន។ | *bong ong-guoy dtii nih baan.* | You can sit here. *(permission)* |
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih knhom tveu ma-hop baan.* | *yup nih nhom tveu ma-hop baan.* | I can cook tonight. |
+| ស្អែកខ្ញុំទៅបាន។ | *s'aek knhom dteuv baan.* | *s'aek nhom dteuv baan.* | I can go tomorrow. *(availability)* |
+| គាត់និយាយភាសាខ្មែរបាន។ | *kuot ni-yeay pea-saa khmae baan.* | — | He/she can speak Khmer. *(ability)* |
+| បងអង្គុយទីនេះបាន។ | *bong ong-guoy dtii nih baan.* | *bong ng'guoy dtii nih baan.* | You can sit here. *(permission)* |
 
 ## Notes & Common Mistakes
 

@@ -1,6 +1,36 @@
+# License
+
+Khmer Grammar Wiki is dual-licensed: its **written content and media** are licensed under **CC BY-NC-SA 4.0**, and its **site source code** is licensed under the **MIT License**.
+
+---
+
+## Content License (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 Half Sweet Studio and contributors
+
+All written content, grammar notes, examples, and audio recordings (including files in `src/content/` and `public/audio/`) are licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**.
+
+Under this license, you are free to:
+- **Share** — copy and redistribute the material in any medium or format
+- **Adapt** — remix, transform, and build upon the material
+
+Under the following terms:
+- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
+- **NonCommercial** — You may not use the material for commercial purposes without prior permission.
+- **ShareAlike** — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+
+- Human-readable summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+---
+
+## Code License (MIT)
+
+All site source code (Astro configuration, components, plugins, scripts, and stylesheets) is licensed under the MIT License:
+
 MIT License
 
-Copyright (c) 2026 Chandra Burnham
+Copyright (c) 2026 Half Sweet Studio
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

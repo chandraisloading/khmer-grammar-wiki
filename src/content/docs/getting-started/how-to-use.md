@@ -7,7 +7,7 @@ sidebar:
   order: 1
 ---
 
-Welcome to **Khmer Grammar Wiki**! Each page covers one everyday grammar point for quick lookup or topic-by-topic study. This guide focuses on natural, conversational Khmer rather than formal textbook registers—see [Spoken Khmer & Register](/khmer-grammar-wiki/getting-started/spoken-khmer-register/) for details. This works best if you're already familiar with Khmer sounds and basic everyday words (such as heritage speakers or active learners).
+Welcome to **Khmer Grammar Wiki**! This guide focuses on conversational Khmer specifically for English-speaking learners—see [Spoken Khmer & Register](/khmer-grammar-wiki/getting-started/spoken-khmer-register/) for details. Each page covers one grammar point for quick lookup or topic-by-topic study. This guide works best if you're already familiar with Khmer sounds and basic everyday words (such as heritage speakers or active learners).
 
 ## What You'll Find on Every Grammar Page
 
@@ -23,14 +23,14 @@ You do **not** need to read Khmer script to use this site—every Khmer word and
 
 ## CEFR Difficulty Levels (A1–B2)
 
-Each grammar page has a [CEFR](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages) tag to show where it fits in building conversational fluency:
+Each grammar page has a [CEFR](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages) tag which roughly indicates where it fits in building conversational fluency:
 
-- **A1:** Core foundations—word order, negation, basic questions, pronouns, titles, politeness, and everyday verbs.
-- **A2:** Routines, timeframes, and comparisons—past/future markers, directional verbs, basic conditionals, classifiers, and common particles.
-- **B1:** Connected speech, storytelling, and nuance—sequencing, duration, relative clauses, complex feelings, degree patterns, and expressive particles.
-- **B2:** Idiomatic fluency and discourse framing—concessives, polite hedging, resultative verbs, subtle distinctions, and storytelling twists.
+- **A1:** Foundational
+- **A2:** Beginner
+- **B1:** Intermediate
+- **B2:** Upper-intermediate
 
-Levels stop at **B2**, since academic, literary, and formal/royal registers (C1–C2) are outside this wiki's everyday spoken scope.
+Levels currently stop at **B2**, with higher levels still a work-in-progress.
 
 ## Scope & Limitations
 

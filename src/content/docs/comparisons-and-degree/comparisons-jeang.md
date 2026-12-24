@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-`ជាង` (*jeang*) is placed **after an adjective** (or verb like `ចូលចិត្ត` *jol-jet*, "to like") to make comparisons—equivalent to English **"-er / more ... than"**.
+`ជាង` (*jeang*) is placed **after an adjective** (or verb like `ចូលចិត្ត` *jol-jet*, "to like") to make comparisons, equivalent to English **"-er / more ... than"**.
 
 Khmer adjectives never change form (no *-er* or *-est* endings). Instead, `ជាង` (*jeang*) combines with different words for three everyday patterns:
 
@@ -60,5 +60,5 @@ Khmer adjectives never change form (no *-er* or *-est* endings). Instead, `ជ�
 ## Notes & Common Mistakes
 
 - **Why `ជាងគេ` (*jeang ke*) means "the most":** `គេ` (*ke*) means *"others / everyone else"*, so `[Adj] + ជាងគេ` (*jeang ke*) literally means *"more [adj] than everyone else"*.
-- **Saying "favorite":** Khmer doesn't need a separate word for *"favorite"*—just use `ចូលចិត្ត [X] ជាងគេ` (*jol-jet [X] jeang ke*, "like [X] the most").
-- **With numbers ("more than / over"):** Placed before a number or time, `ជាង` (*jeang*) means *"more than / over"* (e.g., `ជាងមួយម៉ោង` — *jeang muoy maong*, "more than an hour").
+- **Saying "favorite":** Khmer doesn't need a separate word for *"favorite"*. Just use `ចូលចិត្ត [X] ជាងគេ` (*jol-jet [X] jeang ke*, "like [X] the most").
+- **With numbers ("more than / over"):** Placed before a number or time, `ជាង` (*jeang*) means *"more than / over"* (e.g., `ជាងមួយម៉ោង` *jeang muoy maong*, "more than an hour").

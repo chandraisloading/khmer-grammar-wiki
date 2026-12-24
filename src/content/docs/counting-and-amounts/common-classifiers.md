@@ -41,14 +41,14 @@ In casual speech, the final *-l* in `ក្បាល` (*kbaal*) often drops to *
 
 ## Tricky Case: When the Noun Matches Its Classifier
 
-Some Khmer nouns are the **exact same word** as their own classifier—for example, `គ្រាប់` (*kroap*) means *"seed"* and is also the classifier for small round objects. Because repeating `គ្រាប់` (*kroap*) twice (`គ្រាប់ពីរគ្រាប់` — *kroap pii kroap*) sounds redundant, Khmer handles *"I have 2 seeds"* in two different ways depending on context:
+Some Khmer nouns are the **exact same word** as their own classifier. For example, `គ្រាប់` (*kroap*) means *"seed"* and is also the classifier for small round objects. Because repeating `គ្រាប់` (*kroap*) twice (`គ្រាប់ពីរគ្រាប់`, *kroap pii kroap*) sounds redundant, Khmer handles *"I have 2 seeds"* in two different ways depending on context:
 
 | Situation | Khmer | Romanization | Casual | What Gets Omitted |
 | :--- | :--- | :--- | :--- | :--- |
 | **No prior context** (introducing the seeds) | ខ្ញុំមានគ្រាប់ពីរ។ | *knhom mean kroap pii.* | *nhom mean kroap pii.* | Classifier is omitted (`[Noun] + [Number]`) |
 | **With prior context** (already talking about the seeds) | ខ្ញុំមានពីរគ្រាប់។ | *knhom mean pii kroap.* | *nhom mean pii kroap.* | Object/noun is omitted (`[Number] + [Classifier]`) |
 
-**Why this doesn't work for other nouns:** If a noun's name does **not** match its classifier (like `ប៊ិច` *bich*, "pen", which uses `ដើម` *daeum*), you cannot say `ខ្ញុំមានពីរដើម` (*knhom mean pii daeum*) out of nowhere—without prior context, the listener only hears *"I have two long things"* and won't know whether you mean pens, trees, or sticks.
+**Why this doesn't work for other nouns:** If a noun's name does **not** match its classifier (like `ប៊ិច` *bich*, "pen", which uses `ដើម` *daeum*), you cannot say `ខ្ញុំមានពីរដើម` (*knhom mean pii daeum*) out of nowhere. Without prior context, the listener only hears *"I have two long things"* and won't know whether you mean pens, trees, or sticks.
 
 ## Notes & Common Mistakes
 

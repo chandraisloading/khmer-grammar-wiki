@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-`មកពី` (*maok pii*) literally means **"comes from"**, and is used as **"It's because of..."** when you want to **stress the cause**, **defend yourself**, or **blame someone or something**—often with a slightly agitated, frustrated, or emotional tone.
+`មកពី` (*maok pii*) literally means **"comes from"**, and is used as **"It's because of..."** when you want to **stress the cause**, **defend yourself**, or **blame someone or something**, often with a slightly agitated, frustrated, or emotional tone.
 
 Compare it with neutral [`ដោយសារ` (*daoy-saa*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/):
 
@@ -44,6 +44,6 @@ In casual speech, `មក` (*maok*) drops its final *-k* so `មកពី` (*mao
 
 ## Notes & Common Mistakes
 
-- **Adding `ហ្នឹង` (*nung*) for extra finger-pointing:** Pairing `មកពី` (*maok pii*) with `ហ្នឹង` (*nung*, *"that one / right there"*) at the end—like `មកពីគាត់ហ្នឹង!` (*maok pii kuot nung!*)—adds punchy emphasis, similar to *"It's all because of them!"*.
+- **Adding `ហ្នឹង` (*nung*) for extra finger-pointing:** Pairing `មកពី` (*maok pii*) with `ហ្នឹង` (*nung*, *"that one / right there"*) at the end, like `មកពីគាត់ហ្នឹង!` (*maok pii kuot nung!*), adds punchy emphasis, similar to *"It's all because of them!"*.
 - **`មកពី` (*maok pii*) vs. `ដោយសារ` (*daoy-saa*):** Use [`ដោយសារ` (*daoy-saa*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/) for everyday neutral reasons. Switch to **`មកពី` (*maok pii*)** when you want to put the spotlight (or blame) squarely on the cause.
-- **Same words as *"from"*:** `មកពី` (*maok pii*) also literally means *"come from"* in location sentences like `មកពីណា?` (*maok pii naa?*, *"Where are you from?"*)—context makes the meaning immediately clear.
+- **Same words as *"from"*:** `មកពី` (*maok pii*) also literally means *"come from"* in location sentences like `មកពីណា?` (*maok pii naa?*, *"Where are you from?"*). Context makes the meaning immediately clear.

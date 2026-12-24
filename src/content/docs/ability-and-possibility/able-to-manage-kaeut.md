@@ -16,7 +16,7 @@ related:
 
 ## Meaning & Usage
 
-Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manageable"**, or **"doable"**—specifically acknowledging a **difficult situation, health issue, lack of time, or poor conditions** rather than using neutral `បាន` (*baan*).
+Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manageable"**, or **"doable"**. Unlike neutral `បាន` (*baan*), it specifically acknowledges a **difficult situation, health issue, lack of time, or poor conditions**.
 
 - **`[Action] + កើតអត់?` (*kaeut ot?*):** *"Are you able to...? / Can you manage to...?"* (given the circumstances)
 - **`[Action] + អត់កើតទេ` (*ot kaeut te*):** *"Can't manage to... / It's not doable / not viable."* With food, `ញ៉ាំអត់កើតទេ` (*nham ot kaeut te*) means *"cannot be eaten"* (unsafe or gross).
@@ -35,10 +35,10 @@ Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manage
 | :--- | :--- | :--- | :--- |
 | ដៃបងឈឺ ថ្ងៃនេះធ្វើម្ហូបកើតអត់? | *daai bong cheu, thngai nih thveu ma-hop kaeut ot?* | *daai bong cheu, ngai nih thveu ma-hop kaeut ot?* | Your hands hurt. Can you cook today? |
 | ខ្ញុំទៅជាមួយបងអត់កើតទេ ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *knhom teuv jea-muoy bong ot kaeut te, thngai nih knhom mean kaa-ngea jreun.* | *nhom teuv jea-muoy bong ot kaeut te, ngai nih nhom mean kaa-ngea jreun.* | I cannot go with you, I have a lot of work today. |
-| ម្ហូបនេះញ៉ាំអត់កើតទេ។ | *ma-hop nih nham ot kaeut te.* | — | This food cannot be eaten. *(whether for safety or because it's gross—implies it looks or seems bad)* |
+| ម្ហូបនេះញ៉ាំអត់កើតទេ។ | *ma-hop nih nham ot kaeut te.* | — | This food cannot be eaten. *(for safety or because it's gross; implies it looks or seems bad)* |
 
 ## Notes & Common Mistakes
 
-- **`កើត` (*kaeut*) vs. `បាន` (*baan*):** Use [`បាន` / `អត់បាន` (*baan* / *ot baan*)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/) for general ability or permission. Switch to **`កើត` (*kaeut*)** when you want to acknowledge **difficult conditions**—pain, illness, a packed schedule, or whether something is even viable.
-- **With food (`ញ៉ាំកើតអត់?` *nham kaeut ot?*):** Pairing `ញ៉ាំ` (*nham*, *"eat"*) with `កើត` (*kaeut*) carries the sense of **"edible"**—asking `ញ៉ាំកើតអត់?` (*nham kaeut ot?*) means *"Is this edible?"*, and `ម្ហូបនេះញ៉ាំអត់កើតទេ` (*ma-hop nih nham ot kaeut te*) means *"This food isn't edible / can't be eaten."*
+- **`កើត` (*kaeut*) vs. `បាន` (*baan*):** Use [`បាន` / `អត់បាន` (*baan* / *ot baan*)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/) for general ability or permission. Switch to **`កើត` (*kaeut*)** when you want to acknowledge **difficult conditions**, such as pain, illness, a packed schedule, or whether something is even viable.
+- **With food (`ញ៉ាំកើតអត់?` *nham kaeut ot?*):** Pairing `ញ៉ាំ` (*nham*, *"eat"*) with `កើត` (*kaeut*) carries the sense of **"edible"**. Asking `ញ៉ាំកើតអត់?` (*nham kaeut ot?*) means *"Is this edible?"*, and `ម្ហូបនេះញ៉ាំអត់កើតទេ` (*ma-hop nih nham ot kaeut te*) means *"This food isn't edible / can't be eaten."*
 - **How to answer `កើតអត់?` (*kaeut ot?*):** Reply with **`កើត` (*kaeut*)** (*"Yes, I can manage"*) or **`អត់កើតទេ` (*ot kaeut te*)** (*"No, I can't"*).

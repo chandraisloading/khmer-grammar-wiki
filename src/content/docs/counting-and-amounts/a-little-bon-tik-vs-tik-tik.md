@@ -49,6 +49,6 @@ In casual speech, `បន្តិច` (*bon-tik*) drops its opening *b-* and is
 ## Notes & Common Mistakes
 
 - **Quick rule of thumb:** If you're adjusting a **quality** (`លឿន` *leun*, "early"; `ហឹរ` *heul*, "spicy") or an **action** (`ចាំ` *jam*, "wait"; `សម្រាក` *som-raak*, "rest"), use **`បន្តិច` (*bon-tik*)**. If you're talking about a **small quantity of a thing** (`ស្ករ` *skaw*, "sugar"; `ម្ទេស` *m'teh*, "chili"; `ទឹក` *teuk*, "water"), use **`តិចៗ` (*tik tik*)**.
-- **Softening requests with `បន្តិច` (*bon-tik*):** Adding `បន្តិច` (*bon-tik*, spoken *n'tik*) to a request (like `ជួយខ្ញុំបន្តិច` *juoy knhom bon-tik* or `លឿនបន្តិចបានអត់?` *leun bon-tik baan ot?*) makes it sound noticeably politer and more casual—similar to saying *"just a bit"* in English.
+- **Softening requests with `បន្តិច` (*bon-tik*):** Adding `បន្តិច` (*bon-tik*, spoken *n'tik*) to a request (like `ជួយខ្ញុំបន្តិច` *juoy knhom bon-tik* or `លឿនបន្តិចបានអត់?` *leun bon-tik baan ot?*) makes it sound noticeably politer and more casual, similar to saying *"just a bit"* in English.
 - **Combining with `លឿន` (*leun*):** See ['Early & Late': លឿន (leun) & យឺត (yeut)](/khmer-grammar-wiki/time-and-duration/early-and-late-leun-yeut/) for more on using `លឿន` (*leun*) for leaving or arriving early.
 - **Related `តិច` (*tik*) pattern:** To say *"at least [amount]"*, see ['At Least': យ៉ាងតិច (yang tik)](/khmer-grammar-wiki/counting-and-amounts/at-least-yang-tik/).

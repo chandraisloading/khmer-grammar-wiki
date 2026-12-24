@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-`ម្ល៉េះ` (*meh*) is placed after an **adjective** to express **frustration, disbelief, or exasperation**—similar to English **"Why so [adjective]?!"** or **"So [adjective]!"** (e.g., when something is taking way too long or someone is being unbelievably lazy).
+`ម្ល៉េះ` (*meh*) is placed after an **adjective** to express **frustration, disbelief, or exasperation**, similar to English **"Why so [adjective]?!"** or **"So [adjective]!"** (e.g., when something is taking way too long or someone is being unbelievably lazy).
 
 While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `ម្ល៉េះ` is always pronounced **`meh`**.
 
@@ -35,5 +35,5 @@ While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `�
 ## Notes & Common Mistakes
 
 - **Used in the moment:** `ម្ល៉េះ` (*meh*) is an immediate reaction used **while the event is happening right now**, rather than when recalling or recounting something that happened in the past.
-- **Tone of frustration or disbelief:** Unlike neutral intensifiers like [`ណាស់` (*nah*)](/khmer-grammar-wiki/comparisons-and-degree/very-nah-men-ten/), `ម្ល៉េះ` (*meh*) carries a strong emotional reaction—often exasperation, disbelief, or teasing.
+- **Tone of frustration or disbelief:** Unlike neutral intensifiers like [`ណាស់` (*nah*)](/khmer-grammar-wiki/comparisons-and-degree/very-nah-men-ten/), `ម្ល៉េះ` (*meh*) carries a strong emotional reaction, often exasperation, disbelief, or teasing.
 - **Compare with `ពេក` (*pek*):** [`ពេក` (*pek*)](/khmer-grammar-wiki/comparisons-and-degree/too-much-pek/) states that something is *"too [adjective]"* (`យូរពេក` *yuu pek*, "too long"), while **`ម្ល៉េះ` (*meh*)** exclaims it out loud in frustration or disbelief (`យូរម្ល៉េះ!` *yuu meh!*).

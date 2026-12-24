@@ -19,8 +19,8 @@ To talk about **the first time** an event happened, Khmer uses **`ទីមួ�
 
 | Pattern | Romanization | Meaning & Where It Goes |
 | :--- | :--- | :--- |
-| `(លើក)ទីមួយដែល ...` / `(លើក)ដំបូងដែល ...` | *(leuk) tii muoy dael ...* / *(leuk) dom-boung dael ...* | **"the first time that..."** — often used in the **middle of a sentence** to describe something as being the first time |
-| `ពេល [Event] ដំបូង` | *pel [event] dom-boung* → *pel [event] d'boung* | **"when [event] happened for the first time..."** — usually used to **start a sentence** |
+| `(លើក)ទីមួយដែល ...` / `(លើក)ដំបូងដែល ...` | *(leuk) tii muoy dael ...* / *(leuk) dom-boung dael ...* | **"the first time that..."** (often used in the **middle of a sentence** to describe something as the first time) |
+| `ពេល [Event] ដំបូង` | *pel [event] dom-boung* → *pel [event] d'boung* | **"when [event] happened for the first time..."** (usually used to **start a sentence**) |
 
 > Looking for **"originally / at first"** (`ដំបូងៗ` *dom-boung dom-boung*)? See ['Originally / At First': ដំបូងៗ (dom-boung dom-boung)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/).
 
@@ -50,8 +50,8 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ពេលខ្ញុំមកស្រុកខ្មែរដំបូង ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។ | *pel knhom maok srok khmae dom-boung, knhom ot jeh ni-yeay khmae te.* | *pel nhom maok srok khmae d'boung, nhom ot jeh ni-yeay khmae te.* | When I came to Cambodia for the first time, I didn't know how to speak Khmer. |
-| ពេលយើងជួបគ្នាដំបូង គាត់ខ្មាសអៀនណាស់។ | *pel yeung juop knea dom-boung, kuot khmah-ean nah.* | *pel yeung juop knea d'boung, kuot khmah-ean nah.* | When we first met, he/she was very shy. |
-| ពេលខ្ញុំចាប់ផ្ដើមធ្វើការដំបូង ខ្ញុំភ័យណាស់។ | *pel knhom jap-phdaem thveu kaa dom-boung, knhom phey nah.* | *pel nhom jap-phdaem thveu kaa d'boung, nhom phey nah.* | When I first started working, I was very nervous. |
+| ពេលយើងជួបគ្នាដំបូង គាត់ខ្មាសអៀនណាស់! | *pel yeung juop knea dom-boung, kuot khmah-ean nah!* | *pel yeung juop knea d'boung, kuot khmah-ean nah!* | When we first met, he/she was very shy! |
+| ពេលខ្ញុំចាប់ផ្ដើមធ្វើការដំបូង ខ្ញុំភ័យណាស់! | *pel knhom jap-phdaem thveu kaa dom-boung, knhom phey nah!* | *pel nhom jap-phdaem thveu kaa d'boung, nhom phey nah!* | When I first started working, I was very nervous! |
 
 ## Notes & Common Mistakes
 
@@ -59,5 +59,5 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
   - Use **`(លើក)ទីមួយដែល` (*(leuk) tii muoy dael*)** or **`(លើក)ដំបូងដែល` (*(leuk) dom-boung dael*)** in the **middle of a sentence** to label an event as the first time (*"This is **the first time that**..."*).
   - Use **`ពេល [Event] ដំបូង` (*pel [event] dom-boung*)** at the **start of a sentence** to set the scene for what happened the first time (*"**When** I first came to Cambodia, ..."*).
 - **`លើក` (*leuk*) vs. `ដង` (*dong*):** Both mean *"time / occurrence,"* but when counting ordinals like **"the first time"**, **"the second time"**, etc., Khmer uses **`លើក` (*leuk*)** (`លើកទីមួយ` *leuk tii muoy*, `លើកទីពីរ` *leuk tii pii*) rather than [`ដង` (*dong*)](/khmer-grammar-wiki/time-and-duration/number-of-times-dong/), which is used for counting how many times (*"once, twice"*).
-- **Reduplicated `ដំបូងៗ` (*dom-boung dom-boung*) = *"originally / at first"*:** Doubling `ដំបូង` (*dom-boung*) shifts the meaning to *"originally / at first"*—see ['Originally / At First': ដំបូងៗ (dom-boung dom-boung)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/).
+- **Reduplicated `ដំបូងៗ` (*dom-boung dom-boung*) = *"originally / at first"*:** Doubling `ដំបូង` (*dom-boung*) shifts the meaning to *"originally / at first"*. See ['Originally / At First': ដំបូងៗ (dom-boung dom-boung)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/).
 - **Don't confuse with `សិន` (*sin*) / `មុន` (*mun*):** For *"do X first"* (before other tasks or before other people), see ['First': សិន (sin) vs. មុន (mun)](/khmer-grammar-wiki/sequencing-events/first-sin-vs-mun/).

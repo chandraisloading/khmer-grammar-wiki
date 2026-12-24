@@ -41,4 +41,4 @@ Just like other Khmer question words, `នៅណា?` (*neuv naa?*) stays **at t
 - **With movement verbs, drop `នៅ` (*neuv*):** When asking *"Where are you going?"* or *"Where are you from?"*, replace `នៅ` (*neuv*) with the movement verb instead:
   - **`ទៅណា?`** (*teuv naa?*) = *"Where are you going?"*
   - **`មកពីណា?`** (*maok pii naa?*) = *"Where are you from?"*
-- **Answering `នៅណា?` (*neuv naa?*):** Simply replace `ណា` (*naa*) with the location—see [Object Placement & Locations: នៅ (neuv)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuv/).
+- **Answering `នៅណា?` (*neuv naa?*):** Simply replace `ណា` (*naa*) with the location. See [Object Placement & Locations: នៅ (neuv)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuv/).

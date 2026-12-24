@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-**`ចុះ` (*joh*)** at the beginning of a question means **"What about...?"**, **"How about...?"**, or **"And...?"**—used to shift the conversation to another person, option, or follow-up question.
+**`ចុះ` (*joh*)** at the beginning of a question means **"What about...?"**, **"How about...?"**, or **"And...?"**. It is used to shift the conversation to another person, option, or follow-up question.
 
 ## Structure
 

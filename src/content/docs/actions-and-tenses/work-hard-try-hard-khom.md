@@ -15,9 +15,9 @@ To say **"to work hard at [doing something]"** or **"to put real effort into [ve
 
 It is most commonly used for **studying**, **working**, and **practicing skills**:
 
-- **`ខំរៀន`** (*khom rean*) — to study hard
-- **`ខំធ្វើការ`** (*khom thveu kaa*) — to work hard
-- **`ខំហាត់`** (*khom hat*) — to practice hard
+- **`ខំរៀន`** (*khom rean*): to study hard
+- **`ខំធ្វើការ`** (*khom thveu kaa*): to work hard
+- **`ខំហាត់`** (*khom hat*): to practice hard
 
 ## Structure
 
@@ -27,14 +27,14 @@ It is most commonly used for **studying**, **working**, and **practicing skills*
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| គាត់ខំរៀនណាស់។ | *kuot khom rean nah.* | — | He/she studies very hard. |
+| គាត់ខំរៀនណាស់! | *kuot khom rean nah!* | — | He/she studies very hard! |
 | ខ្ញុំត្រូវតែខំធ្វើការ។ | *knhom trov-tae khom thveu kaa.* | *nhom trov-ta khom thveu kaa.* | I have to work hard. |
 | បងខំហាត់និយាយខ្មែររាល់ថ្ងៃ។ | *bong khom hat ni-yeay khmae roal thngai.* | — | You practice speaking Khmer hard every day. |
-| គាត់ខំហាត់ប្រាណដើម្បីឱ្យមានសុខភាពល្អ។ | *kuot khom haat praan dam-bei aoy mean sok-pheap la-or.* | — | He/she works out hard in order to be healthy. |
+| គាត់ខំហាត់ប្រាណដើម្បីឱ្យមានសុខភាពល្អ។ | *kuot khom haat praan dam-bei aoy mean sok-pheap la-aw.* | — | He/she works out hard in order to be healthy. |
 | ខំរៀនទៅ! | *khom rean teuv!* | — | Study hard! *(encouraging someone)* |
 
 ## Notes & Common Mistakes
 
 - **Don't confuse `ខំ` (*khom*, "try hard") with `កុំ` (*kom*, "don't"):** Although both are often romanized as *kom*, they are different words in Khmer: **`ខំ`** starts with an **aspirated *kh-*** (a puff of air, like English *c* in *come*) and means *"put in effort,"* while **`កុំ`** starts with an **unaspirated *k-*** (no puff of air) and means *"don't"* (e.g., `កុំទៅ` *kom teuv*, *"don't go"*).
 - **Stronger emphasis with `ខំប្រឹង` (*khom preung*):** You will also hear **`ខំប្រឹង` (*khom preung*)** (*lit. "strive and push yourself"*) when emphasizing extra-hard effort (e.g., `គាត់ខំប្រឹងធ្វើការណាស់` *kuot khom preung thveu kaa nah*, *"He/she works really hard"*).
-- **Pairing with [`ទៅ` (*teuv*)](/khmer-grammar-wiki/suggestions-advice-and-requests/encouragement-teuv/):** Adding `ទៅ` (*teuv*) at the end turns `ខំ` (*khom*) into warm encouragement—like **`ខំរៀនទៅ!`** (*khom rean teuv!*, *"Study hard!"*) or **`ខំធ្វើការទៅ!`** (*khom thveu kaa teuv!*, *"Keep working hard!"*).
+- **Pairing with [`ទៅ` (*teuv*)](/khmer-grammar-wiki/suggestions-advice-and-requests/encouragement-teuv/):** Adding `ទៅ` (*teuv*) at the end turns `ខំ` (*khom*) into warm encouragement, like **`ខំរៀនទៅ!`** (*khom rean teuv!*, *"Study hard!"*) or **`ខំធ្វើការទៅ!`** (*khom thveu kaa teuv!*, *"Keep working hard!"*).

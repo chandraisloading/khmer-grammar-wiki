@@ -17,7 +17,7 @@ related:
 
 `ផង` (*phong*) is placed at the **end** of a request, favor, or suggestion to convey **"while you're at it"** or **"too / as well"**.
 
-It is one of the most natural ways to ask someone for a small favor—especially when they are already going somewhere or doing something—and it softens the request so it sounds warm and friendly rather than demanding.
+It is one of the most natural ways to ask someone for a small favor, especially when they are already going somewhere or doing something. It also softens the request so it sounds warm and friendly rather than demanding.
 
 ## Structure
 
@@ -29,7 +29,7 @@ It is one of the most natural ways to ask someone for a small favor—especially
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំទៅផ្សារ។ — ទិញបន្លែផង! | *knhom teuv phsaa. — tinh bon-lae phong!* | *nhom teuv phsaa. — tinh bon-lae phong!* | I'm going to the market. — Buy some veggies while you're at it! |
+| ខ្ញុំទៅផ្សារ។<br>ទិញបន្លែផង! | *knhom teuv phsaa.*<br>*tinh bon-lae phong!* | *nhom teuv phsaa.*<br>*tinh bon-lae phong!* | I'm going to the market.<br>Buy some veggies while you're at it! |
 | បងនៅហាងកាហ្វេ? ទិញឲ្យផង។ | *bong neuv haang kaa-fe? tinh aoy phong.* | — | You're at the cafe? Get me (something) too. |
 | ជួយមើលផង។ | *juoy meul phong.* | — | Please help take a look too (when you get a chance). |
 | ប្រាប់គាត់ផង។ | *prap kuot phong.* | — | Let him/her know too (while you're at it). |

@@ -34,7 +34,7 @@ They **soften** plain negation so your statement sounds polite and natural rathe
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំអត់សូវចូលចិត្តភ្លៀងទេ។ | *knhom ot seuv jol-jet phleang te.* | *nhom ot seuv jol-jet phleang te.* | I don't really like rain. |
-| គេងយឺតមិនសូវល្អទេ។ | *keng yeut min seuv la-or te.* | — | Sleeping late isn't very good (for you). |
+| គេងយឺតមិនសូវល្អទេ។ | *keng yeut min seuv la-aw te.* | — | Sleeping late isn't very good (for you). |
 | ថ្ងៃនេះខ្ញុំអត់សូវស្រួលខ្លួនទេ។ | *thngai nih knhom ot seuv sruol khluon te.* | *ngai nih nhom ot seuv sruol khluon te.* | Today I'm not feeling very well. |
 | ម្ហូបនេះអត់សូវឆ្ងាញ់ទេ។ | *ma-hop nih ot seuv chnganh te.* | — | This food isn't very delicious. *(softer than calling it bad)* |
 | ខ្ញុំអត់សូវដឹងទេ។ | *knhom ot seuv deung te.* | *nhom ot seuv deung te.* | I don't really know. |
@@ -42,6 +42,6 @@ They **soften** plain negation so your statement sounds polite and natural rathe
 
 ## Notes & Common Mistakes
 
-- **Always pair `សូវ` (*seuv*) with `អត់` (*ot*) or `មិន` (*min*):** `សូវ` (*seuv*) is only used in negative phrases—never on its own in a positive sentence.
-- **Polite indirectness:** Saying `អត់សូវល្អទេ` (*ot seuv la-or te*, *"not very good"*) or `អត់សូវឆ្ងាញ់ទេ` (*ot seuv chnganh te*, *"not very delicious"*) is the natural, polite way to express mild criticism in Khmer.
+- **Always pair `សូវ` (*seuv*) with `អត់` (*ot*) or `មិន` (*min*):** `សូវ` (*seuv*) is only used in negative phrases, never on its own in a positive sentence.
+- **Polite indirectness:** Saying `អត់សូវល្អទេ` (*ot seuv la-aw te*, *"not very good"*) or `អត់សូវឆ្ងាញ់ទេ` (*ot seuv chnganh te*, *"not very delicious"*) is the natural, polite way to express mild criticism in Khmer.
 - **Softening vs. strengthening negation:** `អត់សូវ` (*ot seuv*) **softens** a negative (*"not really"*), whereas adding [`សោះ` (*sawh*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/not-at-all-sawh/) at the end **strengthens** it (*"not at all"*).

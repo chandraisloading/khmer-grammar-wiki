@@ -36,6 +36,6 @@ Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy ba
 
 ## Notes & Common Mistakes
 
-- **Don't drop `សិន` (*sin*):** `សិន` (*sin*) is an important part of the pattern—it explicitly anchors Action A as the thing that must be done **first**.
-- **`សិន ហើយបាន` (*sin haeuy baan*) vs. plain `ហើយ` (*haeuy*):** Plain `ហើយ` (*haeuy*) simply links two events in order (*"and then"*). Using `សិន ហើយបាន` (*sin haeuy baan*) makes the order **strict**—Action A must be completed before Action B can happen.
+- **Don't drop `សិន` (*sin*):** `សិន` (*sin*) is an important part of the pattern. It explicitly anchors Action A as the thing that must be done **first**.
+- **`សិន ហើយបាន` (*sin haeuy baan*) vs. plain `ហើយ` (*haeuy*):** Plain `ហើយ` (*haeuy*) simply links two events in order (*"and then"*). Using `សិន ហើយបាន` (*sin haeuy baan*) makes the order **strict**: Action A must be completed before Action B can happen.
 - **`សិន ហើយបាន` (*sin haeuy baan*) vs. `សិន ហើយចាំ` (*sin haeuy jam*):** `ហើយបាន` (*haeuy baan*) expresses a strict prerequisite, while `ហើយចាំ` (*haeuy jam*) carries the speaker's opinion that it's **better** to do B after A.

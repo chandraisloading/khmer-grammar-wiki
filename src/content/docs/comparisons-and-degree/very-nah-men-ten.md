@@ -19,8 +19,8 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 
 | Particle | Romanization | Meaning & Nuance |
 | :--- | :--- | :--- |
-| `ណាស់` | *nah* | **very / very much** — the standard, everyday intensifier |
-| `មែនទែន` | *men ten* | **really / truly / very much** — stronger and more heartfelt *(lit. "truly / genuinely")* |
+| `ណាស់` | *nah* | **very / very much:** the standard, everyday intensifier |
+| `មែនទែន` | *men ten* | **really / truly / very much:** stronger and more heartfelt *(lit. "truly / genuinely")* |
 
 ## Structure
 
@@ -32,9 +32,9 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះក្តៅណាស់។ | *thngai nih kdav nah.* | *ngai nih kdav nah.* | Today is very hot. |
+| ថ្ងៃនេះក្តៅណាស់! | *thngai nih kdav nah!* | *ngai nih kdav nah!* | Today is very hot! |
 | ម្ហូបនេះឆ្ងាញ់ណាស់! | *ma-hop nih chnganh nah!* | — | This food is very delicious! |
-| អាទិត្យនេះខ្ញុំរវល់ធ្វើការណាស់។ | *aa-tet nih knhom ro-vuol thveu kaa nah.* | *aa-tet nih nhom l'vuul thveu kaa nah.* | This week I'm very busy with work. |
+| អាទិត្យនេះខ្ញុំរវល់ធ្វើការណាស់! | *aa-tet nih knhom ro-vuol thveu kaa nah!* | *aa-tet nih nhom l'vuul thveu kaa nah!* | This week I'm very busy with work! |
 
 ### 2. "Really / Truly" (`មែនទែន` *men ten*)
 
@@ -42,7 +42,7 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 | :--- | :--- | :--- | :--- |
 | ទីនេះស្អាតមែនទែន! | *tii nih s'aat men ten!* | — | This place is really beautiful! |
 | ខ្ញុំហត់មែនទែន។ | *knhom hot men ten.* | *nhom hot men ten.* | I'm really tired. |
-| អ្នកធ្វើការជាមួយខ្ញុំចិត្តល្អមែនទែន។ | *neak thveu kaa jea-muoy knhom jet la-or men ten.* | *neak thveu kaa jea-muoy nhom jet la-or men ten.* | My coworkers are really great. |
+| អ្នកធ្វើការជាមួយខ្ញុំចិត្តល្អមែនទែន។ | *neak thveu kaa jea-muoy knhom jet la-aw men ten.* | *neak thveu kaa jea-muoy nhom jet la-aw men ten.* | My coworkers are really great. |
 
 ## Notes & Common Mistakes
 
@@ -54,7 +54,7 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
   - [`ពេក` (*pek*)](/khmer-grammar-wiki/comparisons-and-degree/too-much-pek/) = excessive **"too / too much"**
 - **Standalone `មែនទែន` (*men ten*):** Used on its own, `មែនទែន?` (*men ten?*) means *"Really? / For real?"* and `មែនទែន!` (*men ten!*) means *"For real! / Seriously!"*.
 
-:::note[Literal Meaning: "Real" vs. "Fake" — មែនទែន (men ten)]
+:::note[Literal Meaning: "Real" vs. "Fake" (មែនទែន men ten)]
 `មែនទែន` (*men ten*) literally means **"real"**, so you can also use it directly to say whether something is real or fake:
 
 | English | Khmer | Romanization |

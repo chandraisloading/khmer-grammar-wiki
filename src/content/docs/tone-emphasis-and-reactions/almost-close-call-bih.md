@@ -13,9 +13,9 @@ related:
 
 ## Meaning & Usage
 
-**`ប៊ិះ` (*bih*)** means **"almost"** or **"nearly"**—specifically for a **close call or narrow miss** (something that *almost* happened, usually accidental, surprising, or unwanted, but didn't).
+**`ប៊ិះ` (*bih*)** means **"almost"** or **"nearly"**, specifically for a **close call or narrow miss** (something that *almost* happened, usually accidental, surprising, or unwanted, but didn't).
 
-Said on its own as an exclamation—**`ប៊ិះ!` (*bih!*)**—it means **"That was close!"**
+Said on its own as an exclamation, **`ប៊ិះ!` (*bih!*)** means **"That was close!"**
 
 ## Structure
 

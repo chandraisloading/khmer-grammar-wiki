@@ -7,7 +7,7 @@ sidebar:
   order: 1
 ---
 
-Welcome to **Khmer Grammar Wiki**! This guide focuses on conversational Khmer specifically for English-speaking learners—see [Spoken Khmer & Register](/khmer-grammar-wiki/getting-started/spoken-khmer-register/) for details. Each page covers one grammar point for quick lookup or topic-by-topic study. This guide works best if you're already familiar with Khmer sounds and basic everyday words (such as heritage speakers or active learners).
+Welcome to **Khmer Grammar Wiki**! This guide focuses on conversational Khmer specifically for English-speaking learners (see [Spoken Khmer & Register](/khmer-grammar-wiki/getting-started/spoken-khmer-register/) for details). Each page covers one grammar point for quick lookup or topic-by-topic study. This guide works best if you're already familiar with Khmer sounds and basic everyday words (such as heritage speakers or active learners).
 
 ## What You'll Find on Every Grammar Page
 
@@ -19,22 +19,22 @@ Welcome to **Khmer Grammar Wiki**! This guide focuses on conversational Khmer sp
 
 ## Accessibility for Heritage Speakers
 
-You do **not** need to read Khmer script to use this site—every Khmer word and example includes romanization so you can read along and search by what you hear.
+You do **not** need to read Khmer script to use this site. Every Khmer word and example includes romanization so you can read along and search by what you hear.
 
 ## CEFR Difficulty Levels (A1–B2)
 
 Each grammar page has a [CEFR](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages) tag which roughly indicates where it fits in building conversational fluency:
 
-- **[A1 — Foundational](/khmer-grammar-wiki/grammar-index/a1/):** Core sentence structure, questions, negation, pronouns, and everyday expressions.
-- **[A2 — Beginner](/khmer-grammar-wiki/grammar-index/a2/):** Aspect markers, comparisons, classifiers, probability, and simple routines.
-- **[B1 — Intermediate](/khmer-grammar-wiki/grammar-index/b1/):** Multi-clause sequencing, framing ideas, feelings, causatives, and conversational tone.
-- **[B2 — Upper-Intermediate](/khmer-grammar-wiki/grammar-index/b2/):** Concession, resultative verbs, subtle framing, and expressive tone particles.
+- **[Level A1: Foundational](/khmer-grammar-wiki/learning-progression/a1/):** Core sentence structure, questions, negation, pronouns, and everyday expressions.
+- **[Level A2: Beginner](/khmer-grammar-wiki/learning-progression/a2/):** Aspect markers, comparisons, classifiers, probability, and simple routines.
+- **[Level B1: Intermediate](/khmer-grammar-wiki/learning-progression/b1/):** Multi-clause sequencing, framing ideas, feelings, causatives, and conversational tone.
+- **[Level B2: Upper-Intermediate](/khmer-grammar-wiki/learning-progression/b2/):** Concession, resultative verbs, subtle framing, and expressive tone particles.
 
 Levels currently stop at **B2**, with higher levels still a work-in-progress.
 
 ## Scope & Limitations
 
-- **Grammar only, not vocabulary:** Focuses on **sentence structure, particles, and grammar patterns**—not a vocabulary list or dictionary.
+- **Grammar only, not vocabulary:** Focuses on **sentence structure, particles, and grammar patterns**, not a vocabulary list or dictionary.
 - **Approximate, non-technical romanization:** Written to approximate spoken Khmer for English readers rather than using IPA or academic transliteration. See the [Romanization Guide](/khmer-grammar-wiki/getting-started/romanization-guide/) for plain-English sound comparisons and examples.
 - **Pair with a tutor and real-world exposure:** Use this guide alongside a tutor, native-speaker conversations, and regular listening to build vocabulary, pronunciation, and natural fluency.
 

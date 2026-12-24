@@ -39,7 +39,7 @@ In casual speech, `ប្រហែល` (*pro-hael*) compresses to **`p'hael`**.
 | គាត់អាយុប្រហែលសាមសិបឆ្នាំ។ | *kuot a-yu pro-hael saam-sep chnam.* | *kuot a-yu p'hael saam-sep chnam.* | He/she is about 30 years old. |
 | ប្រហែលថ្ងៃនេះភ្លៀង។ | *pro-hael thngai nih phleang.* | *p'hael ngai nih phleang.* | Maybe it will rain today. |
 | គាត់ប្រហែលអត់មកទេ។ | *kuot pro-hael ot maok te.* | *kuot p'hael ot maok te.* | He/she probably isn't coming. |
-| ស្អែកបងទៅអត់? — ប្រហែលទៅ។ | *s'aek bong teuv ot? — pro-hael teuv.* | *s'aek bong teuv ot? — p'hael teuv.* | Are you going tomorrow? — Probably yes. |
+| ស្អែកបងទៅអត់?<br>ប្រហែលទៅ។ | *s'aek bong teuv ot?*<br>*pro-hael teuv.* | *s'aek bong teuv ot?*<br>*p'hael teuv.* | Are you going tomorrow?<br>Probably yes. |
 
 ## Notes & Common Mistakes
 

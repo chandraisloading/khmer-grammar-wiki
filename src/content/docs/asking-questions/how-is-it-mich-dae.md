@@ -29,13 +29,13 @@ related:
 | ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *teuv lang srok khmae mich dae?* | *te-lang srok khmae mich dae?* | How was your trip to Cambodia? |
 | ម្ហូបនេះម៉េចដែរ? | *ma-hop nih mich dae?* | — | How is this food? |
 
-:::tip[Casual Phrase: ម៉េចហើយ? (mich haeuy?) — "How's it going?"]
+:::tip[Casual Phrase: ម៉េចហើយ? (mich haeuy?), "How's it going?"]
 With **close friends, peers, or family**, you'll very commonly hear **`ម៉េចហើយ?` (*mich haeuy?*)** on its own as a casual *"How's it going?"* or *"How are things?"*.
 
-Keep `ម៉េចហើយ?` (*mich haeuy?*) for close relationships—with elders or strangers, a more polite greeting like `សុខសប្បាយអត់?` (*sok-sab-baay ot?*) is better.
+Keep `ម៉េចហើយ?` (*mich haeuy?*) for close relationships. With elders or strangers, a more polite greeting like `សុខសប្បាយអត់?` (*sok-sab-baay ot?*) is better.
 :::
 
 ## Notes & Common Mistakes
 
 - **`ម៉េចដែរ?` (*mich dae?*) vs. `[Verb] + ម៉េច?` (*mich?*):** Adding `ដែរ` (*dae*) shifts the question from *"how do you do it?"* (method) to *"how is/was it?"* (experience or opinion).
-- **No tense marker needed:** `ម៉េចដែរ?` (*mich dae?*) works naturally for both present (*"How is your new job?"*) and past (*"How was your trip?"*)—context makes the time clear.
+- **No tense marker needed:** `ម៉េចដែរ?` (*mich dae?*) works naturally for both present (*"How is your new job?"*) and past (*"How was your trip?"*). Context makes the time clear.

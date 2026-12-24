@@ -18,7 +18,7 @@ related:
 
 To say **"Even if [condition], [action] still happens"**, Khmer places **`ក៏ដោយ` (*kaw daeoy*)** right after the condition, followed by **`ក៏` (*kaw*)** before the action that happens anyway.
 
-You don't need a separate word for *"even if"* at the start of the sentence—`ក៏ដោយ` (*kaw daeoy*) after the condition already carries that meaning.
+You don't need a separate word for *"even if"* at the start of the sentence. `ក៏ដោយ` (*kaw daeoy*) after the condition already carries that meaning.
 
 In casual speech, `នៅតែ` (*neuv tae*, "still") lightens to **`neuv ta`**.
 
@@ -38,5 +38,5 @@ In casual speech, `នៅតែ` (*neuv tae*, "still") lightens to **`neuv ta`**
 ## Notes & Common Mistakes
 
 - **Adding `នៅតែ` (*neuv tae*, "still"):** Including [`នៅតែ` (*neuv tae*)](/khmer-grammar-wiki/actions-and-tenses/still-neuv-ta/) in the second clause highlights *"still"* (`ក៏យើងនៅតែទៅក្រៅ` *kaw yeung neuv tae teuv kraov*, *"we're **still** going out"*), though it can be omitted when the verb itself already shows determination (`ក៏ខ្ញុំធ្វើការងារចប់` *kaw knhom thveu kaa-ngea jop*).
-- **`ក៏ដោយ ... ក៏` (*kaw daeoy ... kaw*) vs. `ក៏` (*kaw*):** Both express concession—adding `ដោយ` (*daeoy*) gives a stronger, clearer **"even if..."** emphasis compared to the lighter [`A, ក៏ B` (*A, kaw B*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/no-matter-kaw/) pattern.
+- **`ក៏ដោយ ... ក៏` (*kaw daeoy ... kaw*) vs. `ក៏` (*kaw*):** Both express concession. Adding `ដោយ` (*daeoy*) gives a stronger, clearer **"even if..."** emphasis compared to the lighter [`A, ក៏ B` (*A, kaw B*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/no-matter-kaw/) pattern.
 - **Regular *"if"* vs. *"even if"*:** For standard *"if"* conditions (*"I'll go pick you up if it doesn't rain"*), use [`បើ` (*ba*) / `បើសិនជា` (*ba-sen jea*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/if-ba-sen-jea/).

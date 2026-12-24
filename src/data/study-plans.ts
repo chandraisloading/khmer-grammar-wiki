@@ -3,6 +3,35 @@ import { getCategoryMeta, isGrammarNoteId } from '../utils/categories';
 
 export type StudyLevel = 'A1' | 'A2' | 'B1' | 'B2';
 
+export const STUDY_LEVEL_ORDER: StudyLevel[] = ['A1', 'A2', 'B1', 'B2'];
+
+export const STUDY_LEVEL_TITLES: Record<StudyLevel, string> = {
+  A1: 'Level A1: Foundational',
+  A2: 'Level A2: Beginner',
+  B1: 'Level B1: Intermediate',
+  B2: 'Level B2: Upper-Intermediate',
+};
+
+export interface LessonNavLink {
+  title: string;
+  href: string;
+  level: StudyLevel;
+  kind: 'lesson' | 'overview';
+}
+
+export interface LevelSectionLink {
+  level: StudyLevel;
+  levelTitle: string;
+  stageTitle: string | null;
+  href: string;
+}
+
+export interface LessonNavigation {
+  section: LevelSectionLink;
+  prev: LessonNavLink | null;
+  next: LessonNavLink | null;
+}
+
 export interface StudyStageConfig {
   id: string;
   title: string;
@@ -323,7 +352,33 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const toDocUrl = (id: string) => `${base}/${id.replace(/^\/|\/$/g, '')}/`;
+const toLevelOverviewUrl = (level: StudyLevel) =>
+  `${base}/learning-progression/${level.toLowerCase()}/`;
 const sortKey = (title: string) => title.replace(/^['"`“”‘’]+/, '').toLowerCase();
+
+export function toHeadingSlug(heading: string): string {
+  return heading
+    .trim()
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s-]/gu, '')
+    .replace(/\s+/g, '-');
+}
+
+function isStudyLevel(level: string | undefined): level is StudyLevel {
+  return Boolean(level && STUDY_LEVEL_ORDER.includes(level as StudyLevel));
+}
+
+function extractH2HeadingSlugs(body: string | undefined): Set<string> | null {
+  if (!body) return null;
+  const slugs = new Set<string>();
+  for (const match of body.matchAll(/^##\s+(.+)$/gm)) {
+    const rawHeading = match[1]?.trim();
+    if (rawHeading) {
+      slugs.add(toHeadingSlug(rawHeading));
+    }
+  }
+  return slugs;
+}
 
 function toStudyPlanItem(entry: CollectionEntry<'docs'>): StudyPlanItem {
   const { categoryId, categoryLabel } = getCategoryMeta(entry.id);
@@ -365,7 +420,21 @@ export function resolveLevelStudyPlan(
   const shouldWarn = !warnedLevels.has(level);
   warnedLevels.add(level);
 
+  const levelPageSlug = `learning-progression/${level.toLowerCase()}`;
+  const levelPageHeadingSlugs = shouldWarn
+    ? extractH2HeadingSlugs(docById.get(levelPageSlug)?.body)
+    : null;
+
   const stages: ResolvedStudyStage[] = STUDY_PLANS[level].map((stageConfig) => {
+    if (shouldWarn && levelPageHeadingSlugs) {
+      const expectedSlug = toHeadingSlug(stageConfig.title);
+      if (!levelPageHeadingSlugs.has(expectedSlug)) {
+        console.warn(
+          `[study-plans] Section anchor "#${expectedSlug}" for ${level} stage "${stageConfig.title}" not found in "${levelPageSlug}".`,
+        );
+      }
+    }
+
     const items: StudyPlanItem[] = [];
     for (const rawSlug of stageConfig.slugs) {
       const slug = rawSlug.replace(/^\/|\/$/g, '');
@@ -420,4 +489,88 @@ export function resolveLevelStudyPlan(
       stages.reduce((sum, stage) => sum + stage.items.length, 0) +
       unassigned.length,
   };
+}
+
+export function getLessonNavigation(
+  entryId: string,
+  allDocs: CollectionEntry<'docs'>[],
+): LessonNavigation | null {
+  const normalizedId = entryId.replace(/^\/|\/$/g, '');
+  if (!isGrammarNoteId(normalizedId)) return null;
+
+  const currentEntry = allDocs.find(
+    (doc) => doc.id.replace(/^\/|\/$/g, '') === normalizedId,
+  );
+  const currentLevel = currentEntry?.data.level;
+  if (!isStudyLevel(currentLevel)) return null;
+
+  const ordered: Array<{
+    item: StudyPlanItem;
+    level: StudyLevel;
+    stageTitle: string | null;
+    stageAnchor: string | null;
+  }> = [];
+
+  for (const level of STUDY_LEVEL_ORDER) {
+    const plan = resolveLevelStudyPlan(level, allDocs);
+    for (const stage of plan.stages) {
+      const stageAnchor = toHeadingSlug(stage.title);
+      for (const item of stage.items) {
+        ordered.push({ item, level, stageTitle: stage.title, stageAnchor });
+      }
+    }
+    for (const item of plan.unassigned) {
+      ordered.push({ item, level, stageTitle: null, stageAnchor: null });
+    }
+  }
+
+  const currentIndex = ordered.findIndex(
+    (entry) => entry.item.id.replace(/^\/|\/$/g, '') === normalizedId,
+  );
+  if (currentIndex === -1) return null;
+
+  const current = ordered[currentIndex];
+  const levelOverviewHref = toLevelOverviewUrl(current.level);
+
+  const section: LevelSectionLink = {
+    level: current.level,
+    levelTitle: STUDY_LEVEL_TITLES[current.level],
+    stageTitle: current.stageTitle,
+    href: current.stageAnchor
+      ? `${levelOverviewHref}#${current.stageAnchor}`
+      : levelOverviewHref,
+  };
+
+  const prevEntry = currentIndex > 0 ? ordered[currentIndex - 1] : null;
+  const prev: LessonNavLink = prevEntry
+    ? {
+        title: prevEntry.item.title,
+        href: prevEntry.item.href,
+        level: prevEntry.level,
+        kind: 'lesson',
+      }
+    : {
+        title: STUDY_LEVEL_TITLES[current.level],
+        href: levelOverviewHref,
+        level: current.level,
+        kind: 'overview',
+      };
+
+  const nextEntry =
+    currentIndex < ordered.length - 1 ? ordered[currentIndex + 1] : null;
+  const next: LessonNavLink = nextEntry
+    ? {
+        title: nextEntry.item.title,
+        href: nextEntry.item.href,
+        level: nextEntry.level,
+        kind: 'lesson',
+      }
+    : {
+        title: STUDY_LEVEL_TITLES[current.level],
+        href: levelOverviewHref,
+        level: current.level,
+        kind: 'overview',
+      };
+
+  return { section, prev, next };
 }

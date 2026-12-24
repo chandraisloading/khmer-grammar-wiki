@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-**`កុំ` (*kom*)** is placed directly before a verb (or adjective) to mean **"don't"**. It is used for **negative commands, warnings, and caring advice**—such as *"Don't go!"*, *"Don't forget!"*, or *"Don't worry!"*.
+**`កុំ` (*kom*)** is placed directly before a verb (or adjective) to mean **"don't"**. It is used for **negative commands, warnings, and caring advice**, such as *"Don't go!"*, *"Don't forget!"*, or *"Don't worry!"*.
 
 Unlike regular negative statements (`អត់ ... ទេ` *ot ... te*), `កុំ` (*kom*) is specifically for directing or advising someone not to do something, and it does **not** take `ទេ` (*te*) at the end.
 

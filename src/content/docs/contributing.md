@@ -17,7 +17,7 @@ Spot a typo, a clearer way to explain a grammar point, a romanization improvemen
 ## Source Code & License
 
 - **GitHub Repository:** [github.com/chandraisloading/khmer-grammar-wiki](https://github.com/chandraisloading/khmer-grammar-wiki)
-- **Content License:** All grammar notes, examples, and audio are © 2026 [Half Sweet Studio](https://www.instagram.com/halfsweetstudio/) and contributors, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) — free to share and adapt with attribution for non-commercial use under the same license.
+- **Content License:** All grammar notes, examples, and audio are © 2026 [Half Sweet Studio](https://www.instagram.com/halfsweetstudio/) and contributors, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (free to share and adapt with attribution for non-commercial use under the same license).
 - **Code License:** Site source code is © 2026 [Half Sweet Studio](https://www.instagram.com/halfsweetstudio/) and licensed under the MIT License. See the repository's [LICENSE](https://github.com/chandraisloading/khmer-grammar-wiki/blob/main/LICENSE) for full details.
 
 By submitting a Pull Request or other contribution, you agree that your content contributions are licensed under **CC BY-NC-SA 4.0** and your code contributions under the **MIT License**.

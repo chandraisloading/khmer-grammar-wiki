@@ -6,9 +6,18 @@ const entry = Astro.locals.starlightRoute.entry;
 const title = entry.data.title;
 const level = entry.data.level;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const levelHref = level ? `${base}/grammar-index/${level.toLowerCase()}/` : '';
+const levelHref = level ? `${base}/learning-progression/${level.toLowerCase()}/` : '';
 
-const showCategory = isGrammarNoteId(entry.id);
+const levelOverviewMatch = entry.id.startsWith('learning-progression/')
+  ? title.match(/^Level\s+([A-C][12]):\s*(.+)$/)
+  : null;
+const overviewLevel = levelOverviewMatch?.[1] ?? '';
+const overviewName = levelOverviewMatch?.[2] ?? '';
+
+const showCategory =
+  isGrammarNoteId(entry.id) ||
+  entry.id.startsWith('learning-progression/') ||
+  entry.id.startsWith('getting-started/');
 const { categoryId, categoryLabel } = showCategory
   ? getCategoryMeta(entry.id)
   : { categoryId: '', categoryLabel: '' };
@@ -43,18 +52,41 @@ const categoryIconPaths = showCategory
   )
 }
 
-<h1 id="_top" class:list={[{ 'kgw-page-title--with-category': showCategory }]}>
-  {title}{
-    level && (
-      <a
-        class="kgw-page-title__level kgw-level-badge"
-        data-level={level}
-        data-pagefind-ignore
-        href={levelHref}
-        title={`CEFR Level ${level} — browse all ${level} grammar points`}
-      >
-        {level}
-      </a>
+<h1
+  id="_top"
+  class:list={[
+    {
+      'kgw-page-title--with-category': showCategory,
+      'kgw-page-title--level-overview': Boolean(overviewLevel),
+    },
+  ]}
+>
+  {
+    overviewLevel ? (
+      <>
+        <span
+          class="kgw-level-badge kgw-page-title__overview-badge"
+          data-level={overviewLevel}
+        >
+          {overviewLevel}
+        </span>
+        <span>{overviewName}</span>
+      </>
+    ) : (
+      <>
+        {title}
+        {level && (
+          <a
+            class="kgw-page-title__level kgw-level-badge"
+            data-level={level}
+            data-pagefind-ignore
+            href={levelHref}
+            title={`CEFR Level ${level}: browse all ${level} grammar points`}
+          >
+            {level}
+          </a>
+        )}
+      </>
     )
   }
 </h1>
@@ -68,6 +100,24 @@ const categoryIconPaths = showCategory
       font-weight: 600;
       color: var(--sl-color-white);
     }
+  }
+
+  .kgw-page-title--level-overview {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .kgw-page-title__overview-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.14em 0.55em;
+    border-radius: 9999px;
+    font-size: 0.62em;
+    line-height: 1.25;
+    white-space: nowrap;
   }
 
   .kgw-page-category {

@@ -40,7 +40,7 @@ related:
 
 ## Notes & Common Mistakes
 
-- **Word order (`muoy [Time Unit] pinh`):** Put `ពេញ` (*pinh*) **after** the time unit (`មួយខែពេញ` *muoy khae pinh*, not *pinh muoy khae*)—literally *"one month full"*.
-- **No word for *"for"*:** Just like other time durations in Khmer, do not put `សម្រាប់` (*som-rap*) before `មួយឆ្នាំពេញ` (*muoy chnam pinh*) — see ['For': សម្រាប់ (som-rap)](/khmer-grammar-wiki/people-pronouns-and-ownership/for-som-rap/).
+- **Word order (`muoy [Time Unit] pinh`):** Put `ពេញ` (*pinh*) **after** the time unit (`មួយខែពេញ` *muoy khae pinh*, not *pinh muoy khae*), literally *"one month full"*.
+- **No word for *"for"*:** Just like other time durations in Khmer, do not put `សម្រាប់` (*som-rap*) before `មួយឆ្នាំពេញ` (*muoy chnam pinh*). See ['For': សម្រាប់ (som-rap)](/khmer-grammar-wiki/people-pronouns-and-ownership/for-som-rap/).
 - **`ពេញ` (*pinh*) vs. `រហូត` (*ro-hoat*):** Use **`ពេញ` (*pinh*)** with a specific time period (*"the whole day / month / year"*). Use [`រហូត` (*ro-hoat*)](/khmer-grammar-wiki/time-and-duration/whole-time-ro-hoat/) to mean **"always / all the time / continuously"** without tying it to a single time block.
 - **Combining both for emphasis:** Speakers sometimes use `មួយថ្ងៃពេញ` (*muoy thngai pinh*, spoken *m'ngai pinh*) together with `រហូត` (*ro-hoat*, spoken *lo'hoat*) to emphasize that something didn't stop once during that entire time.

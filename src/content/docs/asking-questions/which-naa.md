@@ -18,7 +18,7 @@ related:
 
 To ask **"Which?"**, Khmer places **`ណា` (*naa*)** directly **after** a noun (`ពណ៌ណា?` *poa naa?*, *"which color?"*) or after **`មួយ` (*muoy*, "one")** to ask **"Which one?"** (`មួយណា?` *muoy naa?*).
 
-In fact, **`ណា` (*naa*)** is the building block behind several other core Khmer question words—they all literally mean **"which [X]?"**:
+In fact, **`ណា` (*naa*)** is the building block behind several other core Khmer question words. They all literally mean **"which [X]?"**:
 
 | Khmer | Romanization | Literal Meaning | Everyday English |
 | :--- | :--- | :--- | :--- |
@@ -61,8 +61,8 @@ Just like other Khmer question words, `[Noun] + ណា` (*naa*) or `មួយណ
 
 ## Notes & Common Mistakes
 
-- **`ណា` (*naa*) vs. formal `ឯណា` (*ae naa*):** **`ណា` (*naa*)** itself is the standard word for **"which"** in both formal and everyday Khmer—never use `ឯណា` (*ae naa*) after a noun or `មួយ` (*muoy*). **`ឯណា` (*ae naa*)** specifically means **"where"** (as in formal/careful `នៅឯណា?` *neuv ae naa?*, *"Where is it?"*).
+- **`ណា` (*naa*) vs. formal `ឯណា` (*ae naa*):** **`ណា` (*naa*)** itself is the standard word for **"which"** in both formal and everyday Khmer. Never use `ឯណា` (*ae naa*) after a noun or `មួយ` (*muoy*). **`ឯណា` (*ae naa*)** specifically means **"where"** (as in formal/careful `នៅឯណា?` *neuv ae naa?*, *"Where is it?"*).
 - **Always put `ណា` (*naa*) *after* the noun:** Unlike English (*"**which** color?"*), Khmer puts `ណា` (*naa*) after the noun (`ពណ៌ណា?` *poa naa?*, lit. *"color which?"*).
 - **`ណា` (*naa*, "which") vs. `អី` (*ey*, "what"):** Use `ណា` (*naa*) when choosing from specific options (`ចង់ញ៉ាំហាងណា?` *jong nham haang naa?*, *"Which restaurant do you want to eat at?"*), and [`អី` (*ey*)](/khmer-grammar-wiki/asking-questions/what-ey-vs-mich/) for open-ended *"what?"* (`ចង់ញ៉ាំអី?` *jong nham ey?*, *"What do you want to eat?"*).
-- **Keep `មួយ` (*muoy*) clear in `មួយណា` (*muoy naa*):** Unlike time units and classifiers where `មួយ` (*muoy*) compresses into `m'-` in casual speech (like `មួយថ្ងៃ` *m'ngai* or `មួយភ្លែត` *m'phlet*—see [Casual Pronunciation Patterns](/khmer-grammar-wiki/getting-started/casual-pronunciation-patterns/)), `មួយណា` (*muoy naa*) is always pronounced clearly as two separate words, never blended into `*m'naa`.
-- **Casual `អាណា` (*aa naa*) for "which one":** Among close friends, you may hear `អាណា?` (*aa naa?*) instead of `មួយណា?` (*muoy naa?*) when pointing at objects or choices. Stick with `មួយណា?` (*muoy naa?*) as your default—it is natural and polite in every setting.
+- **Keep `មួយ` (*muoy*) clear in `មួយណា` (*muoy naa*):** Unlike time units and classifiers where `មួយ` (*muoy*) compresses into `m'-` in casual speech (like `មួយថ្ងៃ` *m'ngai* or `មួយភ្លែត` *m'phlet*; see [Casual Pronunciation Patterns](/khmer-grammar-wiki/getting-started/casual-pronunciation-patterns/)), `មួយណា` (*muoy naa*) is always pronounced clearly as two separate words, never blended into `*m'naa`.
+- **Casual `អាណា` (*aa naa*) for "which one":** Among close friends, you may hear `អាណា?` (*aa naa?*) instead of `មួយណា?` (*muoy naa?*) when pointing at objects or choices. Stick with `មួយណា?` (*muoy naa?*) as your default. It is natural and polite in every setting.

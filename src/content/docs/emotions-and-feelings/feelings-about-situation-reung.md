@@ -40,8 +40,8 @@ Notice that many Khmer emotion words end in `ចិត្ត` (*jet*, "heart / m
 
 ## Notes & Common Mistakes
 
-- **`រឿង` (*reung*) for events & situations:** Use `រឿង` (*reung*) when the thing you have feelings about is a **situation, topic, or event** (*what happened last night*, *the trip*, *the flight delay*). You don't need extra words like *"what happened"*—`រឿងយប់មិញ` (*reung yup minh*, lit. *"the matter of last night"*) already carries that meaning.
-- **No *"I feel"* verb needed:** Just like other Khmer emotions, you don't need a separate verb for *"feel"* or *"am"*—`ខ្ញុំ` (*knhom*) goes straight into the emotion word (`ខ្ញុំសប្បាយចិត្ត` *knhom sab-baay-jet*).
+- **`រឿង` (*reung*) for events & situations:** Use `រឿង` (*reung*) when the thing you have feelings about is a **situation, topic, or event** (*what happened last night*, *the trip*, *the flight delay*). You don't need extra words like *"what happened"*: `រឿងយប់មិញ` (*reung yup minh*, lit. *"the matter of last night"*) already carries that meaning.
+- **No *"I feel"* verb needed:** Just like other Khmer emotions, you don't need a separate verb for *"feel"* or *"am"*. `ខ្ញុំ` (*knhom*) goes straight into the emotion word (`ខ្ញុំសប្បាយចិត្ត` *knhom sab-baay-jet*).
 - **Compare with other emotion patterns:**
   - Feelings directed **at a person or thing** (`ខឹងគាត់` *kheung kuot*, "angry with him") → see [Emotions Toward Someone or Something](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/).
   - Feeling an emotion **for someone else** (`សប្បាយចិត្តជំនួស` *sab-baay-jet jom-nuah*, "happy for you") → see [Feeling Something for Someone Else](/khmer-grammar-wiki/emotions-and-feelings/feelings-for-someone-jom-nuah/).

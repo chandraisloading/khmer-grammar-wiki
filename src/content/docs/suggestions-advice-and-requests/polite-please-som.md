@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-**`សុំ` (*som*)** literally means **"to ask for / request."** Placed at the start of a sentence (or right after the subject), it turns a command or statement into a **polite request**—similar to English **"please..."**, **"may I..."**, or **"could I have..."**.
+**`សុំ` (*som*)** literally means **"to ask for / request."** Placed at the start of a sentence (or right after the subject), it turns a command or statement into a **polite request**, similar to English **"please..."**, **"may I..."**, or **"could I have..."**.
 
 | Khmer | Romanization | Register | Common Uses |
 | :--- | :--- | :--- | :--- |
@@ -43,5 +43,5 @@ related:
 ## Notes & Common Mistakes
 
 - **Layering softeners sounds extra polite:** Pairing `សុំ` (*som*) at the start with [`បន្តិច` (*bon-tik*, *"a bit"*)](/khmer-grammar-wiki/counting-and-amounts/a-little-bon-tik-vs-tik-tik/), [`ផង` (*phong*)](/khmer-grammar-wiki/suggestions-advice-and-requests/while-at-it-phong/), or [`បានអត់?` (*baan ot?*)](/khmer-grammar-wiki/ability-and-possibility/can-you-baan-ot/) at the end makes requests feel warm and natural (`សុំជួយខ្ញុំបន្តិចបានអត់?` *som juoy knhom bon-tik baan ot?*).
-- **Ordering at restaurants/cafés:** You don't need a verb for *"order"*—just use **`សុំ + [Item]`** (*som + [item]*, e.g., `សុំទឹកមួយ` *som teuk muoy*, *"One water, please"*).
+- **Ordering at restaurants/cafés:** You don't need a verb for *"order"*. Just use **`សុំ + [Item]`** (*som + [item]*, e.g., `សុំទឹកមួយ` *som teuk muoy*, *"One water, please"*).
 - **Pair with [`ចាស / បាទ` (*jaa / baat*)](/khmer-grammar-wiki/sentence-basics/polite-yes-jaa-baat/):** Adding `ចាស` (*jaa*, female) or `បាទ` (*baat*, male) at the end makes a `សុំ` (*som*) request even more respectful.

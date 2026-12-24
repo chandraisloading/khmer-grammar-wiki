@@ -44,5 +44,5 @@ In casual speech, `ត្រូវតែ` (*trov-tae*) lightens to **`trov-ta`**
 
 ## Notes & Common Mistakes
 
-- **Never put a bare noun after `ត្រូវ(តែ)` (*trov(-tae)*):** Both `ត្រូវតែ` (*trov-tae*) and `ត្រូវ` (*trov*) require a **verb**. You cannot say `*ខ្ញុំត្រូវតែលុយ*` or `*ខ្ញុំត្រូវលុយ*` for *"I need money"*—either switch to [`ត្រូវការ` (*trov-kaa*)](/khmer-grammar-wiki/ability-and-possibility/need-trov-kaa/) (`ខ្ញុំត្រូវការលុយ` *knhom trov-kaa luoy*, *"I need money"*) or add a verb (`ខ្ញុំត្រូវតែរកលុយ` *knhom trov-tae rok luoy*, *"I must earn money"*).
+- **Never put a bare noun after `ត្រូវ(តែ)` (*trov(-tae)*):** Both `ត្រូវតែ` (*trov-tae*) and `ត្រូវ` (*trov*) require a **verb**. You cannot say `*ខ្ញុំត្រូវតែលុយ*` or `*ខ្ញុំត្រូវលុយ*` for *"I need money"*. Either switch to [`ត្រូវការ` (*trov-kaa*)](/khmer-grammar-wiki/ability-and-possibility/need-trov-kaa/) (`ខ្ញុំត្រូវការលុយ` *knhom trov-kaa luoy*, *"I need money"*) or add a verb (`ខ្ញុំត្រូវតែរកលុយ` *knhom trov-tae rok luoy*, *"I must earn money"*).
 - **Saying *"don't have to"* (`អត់បាច់ ... ទេ` *ot bach ... te*):** To negate obligation in Khmer, speakers normally use **[`អត់បាច់ ... ទេ` (*ot bach ... te*)](/khmer-grammar-wiki/ability-and-possibility/dont-need-to-ot-bach-min-bach/)** rather than `អត់ត្រូវតែ`: e.g., `បងអត់បាច់ទៅទេ` (*bong ot bach teuv te*, *"You don't have to go"*).

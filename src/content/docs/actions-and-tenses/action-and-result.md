@@ -20,7 +20,7 @@ In Khmer, many everyday verbs are split into two parts: the **action** you perfo
 - **Positive (`[Action] + [Result]`):** You did the action **and achieved the result** (e.g., listened → heard, looked → saw, took the test → passed).
 - **Negative (`[Action] + អត់ (ot) + [Result]`):** You **did** (or tried) the action, **but the result was not achieved** (e.g., tried to sleep → couldn't fall asleep; ate → couldn't finish the food).
 
-Putting **`អត់` (*ot*)** in the **middle**—between the action and the result—is the key to this pattern: it negates the *outcome*, not the attempt.
+Putting **`អត់` (*ot*)** in the **middle** (between the action and the result) is the key to this pattern: it negates the *outcome*, not the attempt.
 
 ## Common Action + Result Pairs
 
@@ -55,7 +55,7 @@ Putting **`អត់` (*ot*)** in the **middle**—between the action and the re
 | ខ្ញុំគិតអត់ឃើញទេ។ | *knhom kit ot kheunh te.* | *nhom kit ot kheunh te.* | I can't figure it out. / I can't decide. |
 | ខ្ញុំញ៉ាំអត់អស់ទេ។ | *knhom nham ot auh te.* | *nhom nham ot auh te.* | I can't finish the food. |
 | ឥឡូវខ្ញុំដើររួចហើយ! | *ey-leuv knhom daeu ruoch haeuy!* | *ey-leuv nhom daeu ruoch haeuy!* | I can walk now! *(e.g., after numbness, injury, or pain on a hike)* |
-| ជើងខ្ញុំឈឺ ដើរអត់រួចទេ។ | *jeung knhom cheu, daeu ot ruoch te.* | *jeung nhom cheu, daeu ot ruoch te.* | My leg hurts—I can't walk. |
+| ជើងខ្ញុំឈឺ ដើរអត់រួចទេ។ | *jeung knhom cheu, daeu ot ruoch te.* | *jeung nhom cheu, daeu ot ruoch te.* | My leg hurts. I can't walk. |
 | គាត់ប្រឡងជាប់ហើយ។ | *kuot pro-long juop haeuy.* | *kuot p'long juop haeuy.* | He/she passed the exam. |
 | ខ្ញុំប្រឡងអត់ជាប់ទេ។ | *knhom pro-long ot juop te.* | *nhom p'long ot juop te.* | I didn't pass the exam. |
 | ស្ដាប់ឮអត់? | *sdaap leu ot?* | — | Can you hear? |
@@ -65,7 +65,7 @@ Putting **`អត់` (*ot*)** in the **middle**—between the action and the re
 - **Where `អត់` (*ot*) goes changes the meaning:**
   - `ខ្ញុំគេងអត់លក់` (*knhom keng ot luok*) = *"I tried to sleep, but couldn't fall asleep."* (`អត់` negates the **result** `លក់`.)
   - `ខ្ញុំអត់គេងទេ` (*knhom ot keng te*) = *"I'm not sleeping / I didn't go to sleep."* (`អត់` negates the **action** `គេង`.)
-- **Watch out for `ជាប់` (*juop*) vs. `ចប់` (*jop*):** In `ប្រឡងជាប់` (*pro-long juop*, *"to pass an exam"*), **`ជាប់` (*juop*)** means *"to pass / stick / get in"*—don't confuse it with **`ចប់` (*jop*)**, which means *"finished / ended"* (`ប្រឡងចប់` *pro-long jop* = *"finished taking the exam"*, regardless of whether you passed!).
-- **`រួច` (*ruoch*) as physical/mental capability:** Beyond meaning *"finished"* in [`រួចហើយ` (*ruoch haeuy*)](/khmer-grammar-wiki/actions-and-tenses/finished-already-ruoch-haeuy/), `រួច` (*ruoch*) as a result verb means **"able to manage / handle doing it"**—like `ដើររួច` (*daeu ruoch*, *"able to walk again"* after pain or numbness) or `ធ្វើអត់រួច` (*thveu ot ruoch*, *"can't manage to do it"*).
+- **Watch out for `ជាប់` (*juop*) vs. `ចប់` (*jop*):** In `ប្រឡងជាប់` (*pro-long juop*, *"to pass an exam"*), **`ជាប់` (*juop*)** means *"to pass / stick / get in"*. Don't confuse it with **`ចប់` (*jop*)**, which means *"finished / ended"* (`ប្រឡងចប់` *pro-long jop* = *"finished taking the exam"*, regardless of whether you passed!).
+- **`រួច` (*ruoch*) as physical/mental capability:** Beyond meaning *"finished"* in [`រួចហើយ` (*ruoch haeuy*)](/khmer-grammar-wiki/actions-and-tenses/finished-already-ruoch-haeuy/), `រួច` (*ruoch*) as a result verb means **"able to manage / handle doing it"**, like `ដើររួច` (*daeu ruoch*, *"able to walk again"* after pain or numbness) or `ធ្វើអត់រួច` (*thveu ot ruoch*, *"can't manage to do it"*).
 - **Extra emphasis with `សោះ` (*sawh*):** Swap `ទេ` (*te*) for [`សោះ` (*sawh*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/not-at-all-sawh/) to emphasize total failure of the result: `ខ្ញុំគេងអត់លក់សោះ!` (*knhom keng ot luok sawh!*, *"I couldn't fall asleep at all!"*).
-- **Result *"not yet"* achieved (`អត់ទាន់` *ot tuoan*):** Swap `អត់` (*ot*) in the middle for [`អត់ទាន់` (*ot tuoan*, *"not yet"*)](/khmer-grammar-wiki/actions-and-tenses/not-yet-ot-tuoan/) to show the result hasn't happened *yet*—e.g., `ខ្ញុំគិតអត់ទាន់ឃើញទេ` (*knhom kit ot tuoan kheunh te*, *"I haven't figured it out / decided yet"*).
+- **Result *"not yet"* achieved (`អត់ទាន់` *ot tuoan*):** Swap `អត់` (*ot*) in the middle for [`អត់ទាន់` (*ot tuoan*, *"not yet"*)](/khmer-grammar-wiki/actions-and-tenses/not-yet-ot-tuoan/) to show the result hasn't happened *yet*, e.g., `ខ្ញុំគិតអត់ទាន់ឃើញទេ` (*knhom kit ot tuoan kheunh te*, *"I haven't figured it out / decided yet"*).

@@ -30,7 +30,7 @@ Here, `ទៅ` (*teuv*, "to go / onward") signals ongoing progression forward in
 | :--- | :--- | :--- | :--- |
 | អាកាសធាតុក្តៅទៅ ក្តៅទៅ។ | *aa-kaah-theat kdav teuv, kdav teuv.* | — | The weather is getting hotter and hotter. |
 | អីវ៉ាន់ថ្លៃទៅ ថ្លៃទៅ។ | *ey-van thlai teuv, thlai teuv.* | — | Things are getting more and more expensive. |
-| ភាសាខ្មែរគាត់ល្អទៅ ល្អទៅ។ | *phea-saa khmae kuot la-or teuv, la-or teuv.* | — | His/her Khmer is getting better and better. |
+| ភាសាខ្មែរគាត់ល្អទៅ ល្អទៅ។ | *phea-saa khmae kuot la-aw teuv, la-aw teuv.* | — | His/her Khmer is getting better and better. |
 | កូនខ្ញុំធំទៅ ធំទៅ។ | *koun knhom thom teuv, thom teuv.* | *koun nhom thom teuv, thom teuv.* | My child is getting bigger and bigger. |
 | ការងារខ្ញុំរវល់ទៅ រវល់ទៅ។ | *kaa-ngea knhom ro-vuol teuv, ro-vuol teuv.* | *kaa-ngea nhom l'vuul teuv, l'vuul teuv.* | My work is getting busier and busier. |
 | ភ្លៀងខ្លាំងទៅ ខ្លាំងទៅ។ | *phleang khlang teuv, khlang teuv.* | — | The rain is getting heavier and heavier. |

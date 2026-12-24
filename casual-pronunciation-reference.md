@@ -21,7 +21,7 @@ Unstressed opening (or middle) syllables drop their vowel and nasal ending, comp
 | `កន្លែង` | *kon-laeng* | `k'laeng` | place |
 | `ដោយសារ` | *daoy-saa* | `d'saa` | because of |
 | `ម្សិលមិញ` | *mi-sil-minh* | `m'sil-minh` | yesterday |
-| `ត្រជាក់` | *tro-jeak* | `d'jiek` | cold / cool |
+| `ត្រជាក់` | *tro-jeak* | `t'jeak` | cold / cool |
 | `ករណី` | *ka-ra-ney* | `ka-n'ney` | in case (middle syllable compression) |
 | `ទូរស័ព្ទ` | *tuu-ro-sop* | `tuu-r'sop` | phone (middle syllable compression) |
 

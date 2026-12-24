@@ -20,7 +20,7 @@ In everyday casual speech, `ឥឡូវ` (*ey-leuv*) is commonly pronounced **`
 
 ## Structure
 
-> **At the beginning (most common — broad "now / these days" frame):** `ឥឡូវ (*ey-leuv*) + [Subject] + [Verb / State]`
+> **At the beginning (most common: broad "now / these days" frame):** `ឥឡូវ (*ey-leuv*) + [Subject] + [Verb / State]`
 >
 > **At the end (often for immediate "right now" actions):** `[Subject] + [Verb] (+ [Object]) + ឥឡូវ (*ey-leuv*)`
 
@@ -30,14 +30,14 @@ In everyday casual speech, `ឥឡូវ` (*ey-leuv*) is commonly pronounced **`
 | :--- | :--- | :--- | :--- |
 | ឥឡូវបងធ្វើអីខ្លះ? | *ey-leuv bong thveu ey khlah?* | *a-leuv bong thveu ey khlah?* | What are you doing / up to these days? |
 | ឥឡូវខ្ញុំនៅភ្នំពេញ។ | *ey-leuv knhom neuv phnom pinh.* | *a-leuv nhom neuv phnom pinh.* | Now I live in Phnom Penh. |
-| ឥឡូវខ្ញុំរវល់ណាស់។ | *ey-leuv knhom ro-vuol nah.* | *a-leuv nhom l'vuul nah.* | I'm really busy these days / right now. |
+| ឥឡូវខ្ញុំរវល់ណាស់! | *ey-leuv knhom ro-vuol nah!* | *a-leuv nhom l'vuul nah!* | I'm really busy these days / right now! |
 | ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong pon-maan haeuy?* | *a-leuv maong p'maan haeuy?* | What time is it now? |
 | ពីមុនខ្ញុំអត់ចេះនិយាយខ្មែរទេ តែឥឡូវចេះហើយ។ | *pii mun knhom ot jeh ni-yeay khmae te, tae ey-leuv jeh haeuy.* | *pii mun nhom ot jeh ni-yeay khmae te, ta a-leuv jeh haeuy.* | Before I didn't know how to speak Khmer, but now I do. |
 
 ## Notes & Common Mistakes
 
 - **`ឥឡូវ` (*ey-leuv*) vs. [`កំពុង` (*kom-pong*)](/khmer-grammar-wiki/actions-and-tenses/progressive-kom-pong/):**
-  - **`ឥឡូវ` (*ey-leuv*)** sets a **broad "now" timeframe** (*"now / nowadays / these days"*). It does not require an action to be happening at this exact second—for example, `ឥឡូវបងធ្វើអីខ្លះ?` (*ey-leuv bong thveu ey khlah?*) asks *"What are you up to these days?"* as a general check-in.
+  - **`ឥឡូវ` (*ey-leuv*)** sets a **broad "now" timeframe** (*"now / nowadays / these days"*). It does not require an action to be happening at this exact second. For example, `ឥឡូវបងធ្វើអីខ្លះ?` (*ey-leuv bong thveu ey khlah?*) asks *"What are you up to these days?"* as a general check-in.
   - **[`កំពុង` (*kom-pong*)](/khmer-grammar-wiki/actions-and-tenses/progressive-kom-pong/)** specifically emphasizes an action **currently in progress** right at this moment (like English *"-ing"*).
 - **Beginning vs. end of a sentence:** Putting `ឥឡូវ` (*ey-leuv*) at the **start** is the natural default for framing a current situation, routine, or contrast with the past. Putting it at the **end** usually highlights doing something **right now / immediately** (`យើងទៅឥឡូវទៅ!` *yeung teuv ey-leuv teuv!*, *"Let's go now!"*).
-- **Adding `នេះ` (*nih*) — `ឥឡូវនេះ` (*ey-leuv nih*):** Adding `នេះ` (*nih*, *"this"*) narrows the focus slightly to *"right now / at this moment"*, though bare `ឥឡូវ` (*ey-leuv*) is far more common in everyday conversation.
+- **Adding `នេះ` (*nih*) for `ឥឡូវនេះ` (*ey-leuv nih*):** Adding `នេះ` (*nih*, *"this"*) narrows the focus slightly to *"right now / at this moment"*, though bare `ឥឡូវ` (*ey-leuv*) is far more common in everyday conversation.

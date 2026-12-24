@@ -50,6 +50,6 @@ To say someone has **never** done something before, negate it with **`អត់�
 - **Pairing with `ពីមុន` (*pii mun*) and `ដង` (*dong*):** Combine `ធ្លាប់` (*thloap*) with [`ពីមុន` (*pii mun*)](/khmer-grammar-wiki/time-and-duration/before-in-the-past-pii-mun/) to talk about past habits or *"before"*, or with [`ដង` (*dong*)](/khmer-grammar-wiki/time-and-duration/number-of-times-dong/) to say how many times (`ធ្លាប់ទៅពីរដង` *thloap teuv pii dong*, *"have been twice"*).
 - **Softening questions with `ដែរ` (*dae*):** In casual speech, speakers often say **`ធ្លាប់ ... ដែរអត់?` (*thloap ... dae ot?*)** to make *"Have you ever...?"* sound warmer and more conversational.
 
-:::tip[Everyday Alternative: អត់ដែល (ot dael) — "Never"]
-You will also frequently hear **`អត់ដែល` (*ot dael*)** (formal: `មិនដែល` *min dael*) used in the exact same slot as **`អត់ធ្លាប់` (*ot thloap*)** to mean **"never"**—for example: `ខ្ញុំអត់ដែលទៅជប៉ុនទេ។` (*knhom ot dael teuv ja-pon te.*, *"I've never been to Japan."*).
+:::tip[Everyday Alternative: អត់ដែល (ot dael) for "Never"]
+You will also frequently hear **`អត់ដែល` (*ot dael*)** (formal: `មិនដែល` *min dael*) used in the exact same slot as **`អត់ធ្លាប់` (*ot thloap*)** to mean **"never"**. For example: `ខ្ញុំអត់ដែលទៅជប៉ុនទេ។` (*knhom ot dael teuv ja-pon te.*, *"I've never been to Japan."*).
 :::

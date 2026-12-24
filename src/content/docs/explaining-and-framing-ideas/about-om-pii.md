@@ -16,7 +16,7 @@ related:
 
 ## Meaning & Usage
 
-While Khmer dictionaries often translate **`អំពី` (*om-pii*)** as **"about,"** it is not nearly as broad as the English word *"about."* It is much easier to think of its real usage as **"regarding"** or **"concerning"**—used to describe **what a specific topic, subject, or piece of media (book, movie, video, article, lesson) is about**, or when learning, reading, or teaching about a subject.
+While Khmer dictionaries often translate **`អំពី` (*om-pii*)** as **"about,"** it is not nearly as broad as the English word *"about."* It is much easier to think of its real usage as **"regarding"** or **"concerning"**, used to describe **what a specific topic, subject, or piece of media (book, movie, video, article, lesson) is about**, or when learning, reading, or teaching about a subject.
 
 In everyday spoken Khmer, **`អំពី` (*om-pii*)** is very often shortened to just **`ពី` (*pii*)** (`និយាយអំពី` *ni-yeay om-pii* → `និយាយពី` *ni-yeay pii*).
 

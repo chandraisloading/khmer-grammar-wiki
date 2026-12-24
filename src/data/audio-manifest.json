@@ -1,0 +1,680 @@
+{
+  "emotions-and-feelings/feelings-that-happening-baan": {
+    "35421bd7203a": {
+      "text": "ខ្ញុំសប្បាយចិត្តបានរៀនខ្មែរ។",
+      "careful": "careful/35421bd7203a-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "a5cc469aebc1": {
+      "text": "សប្បាយចិត្តបានអ៊ំមកលេង!",
+      "careful": "careful/a5cc469aebc1-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "8589b87cbd40": {
+      "text": "ខ្ញុំសប្បាយចិត្តដែលបានជួបអ្នកទាំងអស់គ្នា។",
+      "careful": "careful/8589b87cbd40-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "109e69244039": {
+      "text": "ម៉ាក់សប្បាយចិត្តដែលបានកូនមកផ្ទះ។",
+      "careful": "careful/109e69244039-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "75e21e2b312d": {
+      "text": "ខ្ញុំសប្បាយចិត្តបានអាកាសធាតុល្អថ្ងៃនេះ។",
+      "careful": "careful/75e21e2b312d-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "getting-started/casual-pronunciation-patterns": {
+    "eeb4f092b399": {
+      "text": "ប្រហែល",
+      "careful": "careful/eeb4f092b399-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "1c98132f3746": {
+      "text": "ដំបូង",
+      "careful": "careful/1c98132f3746-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "ed90f767ab6c": {
+      "text": "កំពុង",
+      "careful": "careful/ed90f767ab6c-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "c44af378c589": {
+      "text": "កន្លែង",
+      "careful": "careful/c44af378c589-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "bbf3ba83aa21": {
+      "text": "ខ្ញុំ",
+      "careful": "careful/bbf3ba83aa21-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "b59598b35000": {
+      "text": "អញ្ចឹង",
+      "careful": "careful/b59598b35000-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "9bc43d18d59b": {
+      "text": "បន្តិច",
+      "careful": "careful/9bc43d18d59b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "db84027ab0f9": {
+      "text": "រហូត",
+      "careful": "careful/db84027ab0f9-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "4267dec262bc": {
+      "text": "រវល់",
+      "careful": "careful/4267dec262bc-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "c2f55b45c0b6": {
+      "text": "របស់",
+      "careful": "careful/c2f55b45c0b6-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "8cfa5e93caea": {
+      "text": "មួយភ្លែត",
+      "careful": "careful/8cfa5e93caea-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "79b5322e1ea9": {
+      "text": "មួយថ្ងៃ",
+      "careful": "careful/79b5322e1ea9-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "d40df1e209d2": {
+      "text": "មួយឆ្នាំ",
+      "careful": "careful/d40df1e209d2-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "b4e8998e4f3a": {
+      "text": "មកដល់",
+      "careful": "careful/b4e8998e4f3a-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "10330f5e1673": {
+      "text": "ទៅដល់",
+      "careful": "careful/10330f5e1673-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "cdcdd6a86980": {
+      "text": "ទៅលេង",
+      "careful": "careful/cdcdd6a86980-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "24c6da2db3fe": {
+      "text": "មិនបាច់",
+      "careful": "careful/24c6da2db3fe-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "6b603bb8c371": {
+      "text": "ដែល",
+      "careful": "careful/6b603bb8c371-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "1113422ccaa3": {
+      "text": "ក្បាល",
+      "careful": "careful/1113422ccaa3-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "414479fa83f2": {
+      "text": "នៅតែ",
+      "careful": "careful/414479fa83f2-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "e03491cd4a18": {
+      "text": "គ្រាន់តែ",
+      "careful": "careful/e03491cd4a18-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "getting-started/spoken-khmer-register": {
+    "a09f1e7955a6": {
+      "text": "តើអ្នកសុខសប្បាយជាទេ?",
+      "careful": "careful/a09f1e7955a6-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "64cb14a74afd": {
+      "text": "សុខសប្បាយអត់?",
+      "careful": "careful/64cb14a74afd-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "57c34acaea15": {
+      "text": "អ្នក",
+      "careful": "careful/57c34acaea15-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "36ac070eba84": {
+      "text": "បង",
+      "careful": "careful/36ac070eba84-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "44b9a1c2539d": {
+      "text": "អូន",
+      "careful": "careful/44b9a1c2539d-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "9536f689fbb3": {
+      "text": "ពូ",
+      "careful": "careful/9536f689fbb3-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "06e0df86ce5c": {
+      "text": "មីង",
+      "careful": "careful/06e0df86ce5c-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "86e0aeea0f46": {
+      "text": "ទូរស័ព្ទរបស់ខ្ញុំ",
+      "careful": "careful/86e0aeea0f46-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "fe570f71a62e": {
+      "text": "ទូរស័ព្ទខ្ញុំ",
+      "careful": "careful/fe570f71a62e-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "people-pronouns-and-ownership/alone-vs-myself-m-neak-aeng-vs-khluon-aeng": {
+    "8fc4e47f9238": {
+      "text": "ខ្ញុំធ្វើម្ហូបម្នាក់ឯង។",
+      "careful": "careful/8fc4e47f9238-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "4d55517da5b1": {
+      "text": "ខ្ញុំធ្វើម្ហូបខ្លួនឯង។",
+      "careful": "careful/4d55517da5b1-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "d197635d9655": {
+      "text": "គាត់រៀនម្នាក់ឯង។",
+      "careful": "careful/d197635d9655-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "0448efda3d7f": {
+      "text": "គាត់រៀនខ្លួនឯង។",
+      "careful": "careful/0448efda3d7f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "e3990334d990": {
+      "text": "ខ្ញុំធ្វើការម្នាក់ឯង។",
+      "careful": "careful/e3990334d990-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "a098feff777e": {
+      "text": "ខ្ញុំធ្វើការខ្លួនឯង។",
+      "careful": "careful/a098feff777e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "4bcc531b3ef0": {
+      "text": "ខ្ញុំទៅផ្សារម្នាក់ឯង។",
+      "careful": "careful/4bcc531b3ef0-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "2d7f4689197e": {
+      "text": "ខ្ញុំទៅផ្សារខ្លួនឯង។",
+      "careful": "careful/2d7f4689197e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "c0169074f425": {
+      "text": "កូនញ៉ាំបាយម្នាក់ឯង។",
+      "careful": "careful/c0169074f425-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "7b15d8888cca": {
+      "text": "កូនញ៉ាំបាយខ្លួនឯង។",
+      "careful": "careful/7b15d8888cca-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "people-pronouns-and-ownership/personal-pronouns-knhom-kuot": {
+    "bbf3ba83aa21": {
+      "text": "ខ្ញុំ",
+      "careful": "careful/bbf3ba83aa21-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "91c44d92c478": {
+      "text": "ពួកយើង",
+      "careful": "careful/91c44d92c478-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "dba17a956664": {
+      "text": "យើង",
+      "careful": "careful/dba17a956664-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "fad57418f75f": {
+      "text": "គាត់",
+      "careful": "careful/fad57418f75f-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "2ff7d1e1f5f1": {
+      "text": "ពួកគាត់",
+      "careful": "careful/2ff7d1e1f5f1-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "e0741ca42ebc": {
+      "text": "ពួកគេ",
+      "careful": "careful/e0741ca42ebc-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "8c6b202f6334": {
+      "text": "គេ",
+      "careful": "careful/8c6b202f6334-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "91b14f325748": {
+      "text": "វា",
+      "careful": "careful/91b14f325748-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "85df1180c81b": {
+      "text": "នាង",
+      "careful": "careful/85df1180c81b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "a00e6adfb82b": {
+      "text": "ខ្ញុំអត់ដឹងទេ។",
+      "careful": "careful/a00e6adfb82b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "ed4e63d1cd90": {
+      "text": "យើងទៅផ្សារជាមួយគ្នា។",
+      "careful": "careful/ed4e63d1cd90-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "b1d44b3d3baa": {
+      "text": "ពួកយើងជាមិត្តភក្ដិ។",
+      "careful": "careful/b1d44b3d3baa-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "4e393853fcdf": {
+      "text": "គាត់ជាមិត្តភក្ដិខ្ញុំ។",
+      "careful": "careful/4e393853fcdf-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "9d2803552e4c": {
+      "text": "គាត់ទៅផ្ទះហើយ។",
+      "careful": "careful/9d2803552e4c-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "041941814d7f": {
+      "text": "ពួកគាត់នៅផ្ទះ។",
+      "careful": "careful/041941814d7f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "8188a3838fb2": {
+      "text": "ពួកគេទៅញ៉ាំបាយហើយ។",
+      "careful": "careful/8188a3838fb2-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "097636d3267a": {
+      "text": "គេនិយាយថាឆ្ងាញ់ណាស់!",
+      "careful": "careful/097636d3267a-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "b0eec6e8201d": {
+      "text": "វាឆ្ងាញ់ណាស់!",
+      "careful": "careful/b0eec6e8201d-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "people-pronouns-and-ownership/possession-ro-boh": {
+    "7b2e6c3375c9": {
+      "text": "អានេះទូរស័ព្ទខ្ញុំ។",
+      "careful": "careful/7b2e6c3375c9-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "73e1f0c800e6": {
+      "text": "ផ្ទះគាត់នៅជិតផ្សារ។",
+      "careful": "careful/73e1f0c800e6-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "cb192e1d9f21": {
+      "text": "កាបូបបងនៅលើតុ។",
+      "careful": "careful/cb192e1d9f21-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "2b1359d354bd": {
+      "text": "ម៉ាក់ខ្ញុំនៅផ្ទះ។",
+      "careful": "careful/2b1359d354bd-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "2add241c6199": {
+      "text": "របស់ខ្ញុំ!",
+      "careful": "careful/2add241c6199-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "db731b47db81": {
+      "text": "អាហ្នឹងរបស់គាត់។",
+      "careful": "careful/db731b47db81-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "e362c2896858": {
+      "text": "កាបូបនេះរបស់អ្នកណា?",
+      "careful": "careful/e362c2896858-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "64d7e6785574": {
+      "text": "អានេះទូរស័ព្ទរបស់ខ្ញុំ។",
+      "careful": "careful/64d7e6785574-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "people-pronouns-and-ownership/titles-bong-oun": {
+    "36ac070eba84": {
+      "text": "បង",
+      "careful": "careful/36ac070eba84-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "9536f689fbb3": {
+      "text": "ពូ",
+      "careful": "careful/9536f689fbb3-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "06e0df86ce5c": {
+      "text": "មីង",
+      "careful": "careful/06e0df86ce5c-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "3531fa285acc": {
+      "text": "អ៊ំ",
+      "careful": "careful/3531fa285acc-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "d0d0470d026c": {
+      "text": "តា",
+      "careful": "careful/d0d0470d026c-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "f8db18defc69": {
+      "text": "យាយ",
+      "careful": "careful/f8db18defc69-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "44b9a1c2539d": {
+      "text": "អូន",
+      "careful": "careful/44b9a1c2539d-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "ee97fd5cf604": {
+      "text": "ប្អូន",
+      "careful": "careful/ee97fd5cf604-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e81b569bbfbe": {
+      "text": "ប៉ា",
+      "careful": "careful/e81b569bbfbe-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "f98573b19470": {
+      "text": "ម៉ាក់",
+      "careful": "careful/f98573b19470-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "b7e4b8d1af89": {
+      "text": "អ៊ី",
+      "careful": "careful/b7e4b8d1af89-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "eb9452ef8eba": {
+      "text": "កុង",
+      "careful": "careful/eb9452ef8eba-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "708f86954ffe": {
+      "text": "ម៉ា",
+      "careful": "careful/708f86954ffe-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e6761194eaab": {
+      "text": "បងញ៉ាំបាយហើយឬនៅ?",
+      "careful": "careful/e6761194eaab-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "51d9d4f7b42d": {
+      "text": "អូនទៅណា?",
+      "careful": "careful/51d9d4f7b42d-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "e7b52f4cc1f7": {
+      "text": "ពូ អានេះថ្លៃប៉ុន្មាន?",
+      "careful": "careful/e7b52f4cc1f7-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e17b831fcf7e": {
+      "text": "អ៊ី សុំកាហ្វេមួយកែវ។",
+      "careful": "careful/e17b831fcf7e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "ee54ee3f1306": {
+      "text": "មីងសុខសប្បាយអត់?",
+      "careful": "careful/ee54ee3f1306-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "people-pronouns-and-ownership/with-someone-jea-muoy": {
+    "dadb27c6b1e9": {
+      "text": "ខ្ញុំនិយាយជាមួយគ្រូបង្រៀនកូនស្រីខ្ញុំ។",
+      "careful": "careful/dadb27c6b1e9-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "1cb7bd977ece": {
+      "text": "ខ្ញុំនិយាយខ្មែរជាមួយអ្នកលក់នៅផ្សារ។",
+      "careful": "careful/1cb7bd977ece-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "5a5fbc3c539e": {
+      "text": "ខ្ញុំលេងជាមួយកូនខ្ញុំ។",
+      "careful": "careful/5a5fbc3c539e-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "4f436039e638": {
+      "text": "សៅរ៍អាទិត្យមុនខ្ញុំដើរលេងជាមួយមិត្តភក្តិខ្ញុំ។",
+      "careful": "careful/4f436039e638-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "sentence-basics/negation-te": {
+    "a00e6adfb82b": {
+      "text": "ខ្ញុំអត់ដឹងទេ។",
+      "careful": "careful/a00e6adfb82b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "2b6958ea3813": {
+      "text": "ខ្ញុំអត់ញ៉ាំហឹរទេ។",
+      "careful": "careful/2b6958ea3813-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "1c97dda7f8a7": {
+      "text": "គាត់អត់ទៅទេ។",
+      "careful": "careful/1c97dda7f8a7-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e634b8d79ff4": {
+      "text": "អាវនេះមិនថ្លៃទេ។",
+      "careful": "careful/e634b8d79ff4-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "a3eef9d1b7cc": {
+      "text": "អត់ទេ អរគុណ។",
+      "careful": "careful/a3eef9d1b7cc-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "sentence-basics/polite-yes-jaa-baat": {
+    "4f3a8d652e28": {
+      "text": "ចាស",
+      "careful": "careful/4f3a8d652e28-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "c95a4b65de04": {
+      "text": "បាទ",
+      "careful": "careful/c95a4b65de04-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e99b9bb221ee": {
+      "text": "ចាស អរគុណច្រើន។",
+      "careful": "careful/e99b9bb221ee-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "711a913b2091": {
+      "text": "បាទ អរគុណច្រើន។",
+      "careful": "careful/711a913b2091-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "sentence-basics/to-be-keu-jea": {
+    "56a36b889a15": {
+      "text": "គាត់ជាគ្រូបង្រៀន។",
+      "careful": "careful/56a36b889a15-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "c5f67b58bb56": {
+      "text": "គាត់ជាមិត្តភក្តិខ្ញុំ។",
+      "careful": "careful/c5f67b58bb56-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "ddd850cfc7f8": {
+      "text": "នេះជាម្ហូបខ្មែរ។",
+      "careful": "careful/ddd850cfc7f8-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "5bedcddcd9d6": {
+      "text": "នេះគឺជាផ្ទះខ្ញុំ។",
+      "careful": "careful/5bedcddcd9d6-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "5cc53760f484": {
+      "text": "ភ្នំពេញគឺជារាជធានីនៃប្រទេសកម្ពុជា។",
+      "careful": "careful/5cc53760f484-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "sentence-basics/word-order": {
+    "c4c38b47f890": {
+      "text": "ខ្ញុំញ៉ាំបាយ។",
+      "careful": "careful/c4c38b47f890-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "049271747ea7": {
+      "text": "គាត់ផឹកកាហ្វេត្រជាក់។",
+      "careful": "careful/049271747ea7-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  }
+}

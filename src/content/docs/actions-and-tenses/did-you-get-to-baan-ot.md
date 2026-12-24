@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-Placing **`បាន` (*baan*, literally *"get / obtain"*)** before an action and closing with **`អត់?` (*ot?*)** asks whether someone **got the chance to do something**—often translating simply to **"Did you [do X]?"** or **"Did you get to [do X]?"**
+Placing **`បាន` (*baan*, literally *"get / obtain"*)** before an action and closing with **`អត់?` (*ot?*)** asks whether someone **got the chance to do something**, often translating simply to **"Did you [do X]?"** or **"Did you get to [do X]?"**
 
 It carries the natural nuance of *"Did you end up / manage to / get the chance to...?"* in the past.
 

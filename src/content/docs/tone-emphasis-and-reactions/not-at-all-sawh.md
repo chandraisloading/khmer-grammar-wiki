@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-`សោះ` (*sawh*) is a conversational particle placed at the **end of a negative sentence** (paired with `អត់` *ot* or `មិន` *min*) to express complete negation—like English **"not ... at all"** or **"nothing at all"**.
+`សោះ` (*sawh*) is a conversational particle placed at the **end of a negative sentence** (paired with `អត់` *ot* or `មិន` *min*) to express complete negation, like English **"not ... at all"** or **"nothing at all"**.
 
 - **With `អី` (*ey*, "anything"):** `អត់ ... អីសោះ` (*ot ... ey sawh*) means **"not ... anything at all / nothing at all"** (`ខ្ញុំអត់យល់អីសោះ!` *knhom ot yul ey sawh!*, *"I don't understand anything at all!"*).
 - **With any verb or adjective:** `អត់ [Verb/Adj] សោះ` (*ot ... sawh*) means **"not [verb/adjective] at all"** (`អត់ឆ្ងាញ់សោះ` *ot chnganh sawh*, *"Not delicious at all"*).
@@ -47,5 +47,5 @@ related:
 ## Notes & Common Mistakes
 
 - **Replaces `ទេ` (*te*) at the end of a negation:** In standard negative sentences you close with [`ទេ` (*te*)](/khmer-grammar-wiki/sentence-basics/negation-te/), but **`សោះ` (*sawh*)** takes that final slot to make the negation emphatic (*"at all"*). You don't need to add `ទេ` (*te*) after `សោះ` (*sawh*).
-- **Always used in negative sentences:** Make sure `អត់` (*ot*) or `មិន` (*min*) appears before the verb or adjective—`សោះ` (*sawh*) reinforces the negation rather than negating on its own.
-- **Stacking with `ហ្មង` (*mong*) for extra punch:** In everyday speech, you can add [`ហ្មង` (*mong*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/emphasis-mong/) right after `សោះ` (*sawh*) to say *"not ... at all, seriously!"*—e.g., `ខ្ញុំអត់យល់អីសោះហ្មង!` (*knhom ot yul ey sawh mong!*, *"I literally don't understand a single thing!"*).
+- **Always used in negative sentences:** Make sure `អត់` (*ot*) or `មិន` (*min*) appears before the verb or adjective. `សោះ` (*sawh*) reinforces the negation rather than negating on its own.
+- **Stacking with `ហ្មង` (*mong*) for extra punch:** In everyday speech, you can add [`ហ្មង` (*mong*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/emphasis-mong/) right after `សោះ` (*sawh*) to say *"not ... at all, seriously!"*, e.g., `ខ្ញុំអត់យល់អីសោះហ្មង!` (*knhom ot yul ey sawh mong!*, *"I literally don't understand a single thing!"*).

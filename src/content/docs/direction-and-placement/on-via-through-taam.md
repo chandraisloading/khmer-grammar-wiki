@@ -34,4 +34,4 @@ The core meaning of **`តាម` (*taam*)** is **"to follow / go along."** Used
 
 - **Don't use `នៅលើ` (*neuv leu*, "on top of") for apps or TV:** Where English says *"on TV"*, *"on Preply"*, or *"on Instagram"*, use **`តាម` (*taam*)** (*"via / through"*), not physical *"on top of."*
 - **Why *"follow"* means *"via / through"*:** Khmer pictures watching something on TV or sending a video on Instagram as the action traveling **along / through** that channel (`តាម` *taam*).
-- **Related phrase — `តាមក្រោយ` (*taam kraoy*):** Pairing `តាម` (*taam*, "follow") with [`ក្រោយ` (*kraoy*, "behind / after")](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/) gives **['Follow Afterward / Join Later': តាមក្រោយ (taam kraoy)](/khmer-grammar-wiki/direction-and-placement/follow-afterward-taam-kraoy/)**.
+- **Related phrase (`តាមក្រោយ` *taam kraoy*):** Pairing `តាម` (*taam*, "follow") with [`ក្រោយ` (*kraoy*, "behind / after")](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/) gives **['Follow Afterward / Join Later': តាមក្រោយ (taam kraoy)](/khmer-grammar-wiki/direction-and-placement/follow-afterward-taam-kraoy/)**.

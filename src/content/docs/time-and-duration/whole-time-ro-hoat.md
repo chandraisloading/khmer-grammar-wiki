@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-`រហូត` (*ro-hoat*) means **"always"**, **"all the time"**, or **"continuously"**—used when something happens repeatedly or keeps going without stopping.
+`រហូត` (*ro-hoat*) means **"always"**, **"all the time"**, or **"continuously"**. Use it when something happens repeatedly or keeps going without stopping.
 
 In casual speech, the initial *r-* in `រហូត` (*ro-hoat*) shifts to *l-*, pronounced **`lo'hoat`**.
 

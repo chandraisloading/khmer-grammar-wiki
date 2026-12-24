@@ -1,0 +1,270 @@
+---
+import { Icon } from '@astrojs/starlight/components';
+import type { LessonNavigation } from '../data/study-plans';
+
+interface Props {
+  navigation: LessonNavigation;
+}
+
+const { navigation } = Astro.props;
+const { section, prev, next } = navigation;
+---
+
+<nav
+  class="kgw-lesson-nav print:hidden"
+  aria-label="Lesson navigation"
+  data-pagefind-ignore
+>
+  <div class="kgw-lesson-nav__section-row">
+    <a class="kgw-lesson-nav__section-link" href={section.href}>
+      <svg
+        class="kgw-lesson-nav__section-icon"
+        xmlns="http://www.w3.org/2000/svg"
+        width="14"
+        height="14"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M9 14 4 9l5-5" />
+        <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" />
+      </svg>
+      <span class="kgw-lesson-nav__section-text">
+        <span>Review</span>
+        <span
+          class="kgw-lesson-nav__level kgw-level-badge"
+          data-level={section.level}
+        >
+          {section.level}
+        </span>
+        <span>learning journey</span>
+      </span>
+    </a>
+  </div>
+
+  {
+    (prev || next) && (
+      <div class="kgw-lesson-nav__grid">
+        {prev && (
+          <a
+            href={prev.href}
+            class="kgw-lesson-nav__card kgw-lesson-nav__card--prev"
+            rel="prev"
+          >
+            <span class="kgw-lesson-nav__dir">
+              <Icon name="left-arrow" size="1em" />
+              {prev.kind === 'lesson' ? (
+                <>
+                  <span>Previous</span>
+                  <span
+                    class="kgw-lesson-nav__level kgw-level-badge"
+                    data-level={prev.level}
+                  >
+                    {prev.level}
+                  </span>
+                  <span>lesson</span>
+                </>
+              ) : (
+                <>
+                  <span
+                    class="kgw-lesson-nav__level kgw-level-badge"
+                    data-level={prev.level}
+                  >
+                    {prev.level}
+                  </span>
+                  <span>overview</span>
+                </>
+              )}
+            </span>
+            <span class="kgw-lesson-nav__title">{prev.title}</span>
+          </a>
+        )}
+        {next && (
+          <a
+            href={next.href}
+            class:list={[
+              'kgw-lesson-nav__card',
+              'kgw-lesson-nav__card--next',
+              { 'kgw-lesson-nav__card--solo-next': !prev },
+            ]}
+            rel="next"
+          >
+            <span class="kgw-lesson-nav__dir">
+              {next.kind === 'lesson' ? (
+                <>
+                  <span>Next</span>
+                  <span
+                    class="kgw-lesson-nav__level kgw-level-badge"
+                    data-level={next.level}
+                  >
+                    {next.level}
+                  </span>
+                  <span>lesson</span>
+                </>
+              ) : (
+                <>
+                  <span
+                    class="kgw-lesson-nav__level kgw-level-badge"
+                    data-level={next.level}
+                  >
+                    {next.level}
+                  </span>
+                  <span>overview</span>
+                </>
+              )}
+              <Icon name="right-arrow" size="1em" />
+            </span>
+            <span class="kgw-lesson-nav__title">{next.title}</span>
+          </a>
+        )}
+      </div>
+    )
+  }
+</nav>
+
+<style>
+  .kgw-lesson-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 3rem;
+  }
+
+  .kgw-lesson-nav__section-row {
+    display: flex;
+    align-items: center;
+  }
+
+  .kgw-lesson-nav__section-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: var(--sl-text-xs);
+    font-weight: 500;
+    color: var(--sl-color-gray-2);
+    text-decoration: none;
+    transition: color 150ms ease;
+  }
+
+  .kgw-lesson-nav__section-link:hover,
+  .kgw-lesson-nav__section-link:focus-visible {
+    color: var(--sl-color-text-accent);
+  }
+
+  .kgw-lesson-nav__section-link:focus-visible {
+    outline: 2px solid var(--sl-color-text-accent);
+    outline-offset: 2px;
+    border-radius: 0.25rem;
+  }
+
+  .kgw-lesson-nav__section-icon {
+    flex-shrink: 0;
+    color: var(--sl-color-gray-3);
+    transition: color 150ms ease;
+  }
+
+  .kgw-lesson-nav__section-link:hover .kgw-lesson-nav__section-icon {
+    color: var(--sl-color-text-accent);
+  }
+
+  .kgw-lesson-nav__section-text {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .kgw-lesson-nav__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .kgw-lesson-nav__card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    border-radius: 0.55rem;
+    background-color: var(--sl-color-bg-nav, transparent);
+    color: var(--sl-color-text);
+    text-decoration: none;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+
+  .kgw-lesson-nav__card:hover {
+    border-color: var(--sl-color-text-accent);
+    background-color: var(--sl-color-accent-low);
+  }
+
+  .kgw-lesson-nav__card:focus-visible {
+    outline: 2px solid var(--sl-color-text-accent);
+    outline-offset: 2px;
+  }
+
+  .kgw-lesson-nav__card--prev {
+    align-items: flex-start;
+    text-align: start;
+  }
+
+  .kgw-lesson-nav__card--next {
+    align-items: flex-end;
+    text-align: end;
+  }
+
+  .kgw-lesson-nav__card--solo-next {
+    grid-column: 2;
+  }
+
+  .kgw-lesson-nav__dir {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: var(--sl-text-xs);
+    font-weight: 500;
+    color: var(--sl-color-gray-3);
+  }
+
+  .kgw-lesson-nav__level {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.02rem 0.38rem;
+    border-radius: 9999px;
+    font-size: 0.65rem;
+    line-height: 1.35;
+  }
+
+  .kgw-lesson-nav__title {
+    font-size: var(--sl-text-sm);
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--sl-color-text);
+    overflow-wrap: break-word;
+    transition: color 150ms ease;
+  }
+
+  .kgw-lesson-nav__card:hover .kgw-lesson-nav__title {
+    color: var(--sl-color-text-accent);
+  }
+
+  @media (max-width: 40rem) {
+    .kgw-lesson-nav__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .kgw-lesson-nav__card--solo-next {
+      grid-column: auto;
+    }
+
+    .kgw-lesson-nav__card--next {
+      align-items: flex-start;
+      text-align: start;
+    }
+  }
+</style>

@@ -3,21 +3,29 @@ import starlight from '@astrojs/starlight';
 import starlightThemeNova from 'starlight-theme-nova';
 import { rehypeAudioLinks } from './src/plugins/rehype-audio-links.mjs';
 import { rehypeCasualPronunciation } from './src/plugins/rehype-casual-pronunciation.mjs';
+import { rehypeExampleAudio } from './src/plugins/rehype-example-audio.mjs';
 import { rehypeResponsiveTables } from './src/plugins/rehype-responsive-tables.mjs';
 
 const base = '/khmer-grammar-wiki';
+const audioBaseUrl = process.env.AUDIO_BASE_URL || `${base}/audio`;
 
 export default defineConfig({
   site: 'https://chandraisloading.github.io',
   base,
   redirects: {
-    '/getting-started/grammar-index': `${base}/grammar-index/a1/`,
-    '/grammar-index': `${base}/grammar-index/a1/`,
+    '/getting-started/grammar-index': `${base}/learning-progression/a1/`,
+    '/grammar-index': `${base}/learning-progression/a1/`,
+    '/grammar-index/a1': `${base}/learning-progression/a1/`,
+    '/grammar-index/a2': `${base}/learning-progression/a2/`,
+    '/grammar-index/b1': `${base}/learning-progression/b1/`,
+    '/grammar-index/b2': `${base}/learning-progression/b2/`,
+    '/learning-progression': `${base}/learning-progression/a1/`,
   },
   markdown: {
     rehypePlugins: [
       [rehypeAudioLinks, { base }],
       [rehypeCasualPronunciation, { base }],
+      [rehypeExampleAudio, { audioBaseUrl }],
       rehypeResponsiveTables,
     ],
   },
@@ -49,6 +57,10 @@ export default defineConfig({
           tag: 'script',
           attrs: { src: `${base}/scripts/pronunciation-toggle.js`, defer: true },
         },
+        {
+          tag: 'script',
+          attrs: { src: `${base}/scripts/table-scroll.js`, defer: true },
+        },
       ],
       social: [
         {
@@ -76,13 +88,13 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Grammar Index',
+          label: 'Learning Journey',
           collapsed: false,
           items: [
-            { label: 'A1 — Foundational', slug: 'grammar-index/a1' },
-            { label: 'A2 — Beginner', slug: 'grammar-index/a2' },
-            { label: 'B1 — Intermediate', slug: 'grammar-index/b1' },
-            { label: 'B2 — Upper-Intermediate', slug: 'grammar-index/b2' },
+            { label: 'Level A1: Foundational', slug: 'learning-progression/a1' },
+            { label: 'Level A2: Beginner', slug: 'learning-progression/a2' },
+            { label: 'Level B1: Intermediate', slug: 'learning-progression/b1' },
+            { label: 'Level B2: Upper-Intermediate', slug: 'learning-progression/b2' },
           ],
         },
         {

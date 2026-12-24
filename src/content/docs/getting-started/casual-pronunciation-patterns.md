@@ -3,21 +3,22 @@ title: Casual Pronunciation Patterns
 description: "Why Careful and Casual Khmer differ, plus the 7 recurring patterns behind casual speech."
 pagefind: false
 tableOfContents: true
+audioAllTables: true
 sidebar:
   order: 4
 ---
 
-Every grammar page in this wiki shows **Careful** romanization by default—so you can always see the full underlying word—and offers a **Careful | Casual** toggle above example tables whenever everyday speech shortens or blends words.
+Every grammar page in this wiki shows **Careful** romanization by default so you can always see the full underlying word, and offers a **Careful | Casual** toggle above example tables whenever everyday speech shortens or blends words.
 
 ## Why Careful and Casual Khmer Sound Different
 
-If you've ever noticed how different textbook Khmer sounds from everyday conversation, that's completely normal—it's simply how the language works. A few natural habits of Khmer explain most of the difference:
+If you've ever noticed how different textbook Khmer sounds from everyday conversation, that's completely normal. It's simply how the language works. A few natural habits of Khmer explain most of the difference:
 
 - **Stress lands on the end of words:** Most two-syllable Khmer words put the weight on the **last** syllable (a rhythm linguists call [sesquisyllabic](https://en.wikipedia.org/wiki/Sesquisyllable)), so the lighter first syllable naturally gets squeezed in fast speech (`dom-boung` → `d'boung`).
 - **Sounds blend and drop in fast speech:** Just like English turns *"going to"* into *"gonna"*, spoken Khmer drops light sounds ([elision](https://en.wikipedia.org/wiki/Elision), like `knhom` → `nhom`) and tucks short words right onto the next word (`muoy` → `m'-`).
 - **Written Khmer stayed older than spoken Khmer:** Khmer spelling preserves older historical forms and formal vocabulary, while everyday conversation has streamlined over time (a written-vs.-spoken split known as [diglossia](https://en.wikipedia.org/wiki/Diglossia)).
 
-Both **new learners** (bridging textbook words to fast speech) and **heritage speakers** (connecting the spoken Khmer they grew up hearing to written forms) run into this gap at first. The good news is that it isn't random—once you get a feel for the **seven recurring patterns** below, both sides start clicking together naturally.
+Both **new learners** (bridging textbook words to fast speech) and **heritage speakers** (connecting the spoken Khmer they grew up hearing to written forms) run into this gap at first. The good news is that it isn't random. Once you get a feel for the **seven recurring patterns** below, both sides start clicking together naturally.
 
 ---
 

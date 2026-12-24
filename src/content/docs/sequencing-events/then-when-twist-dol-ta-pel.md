@@ -14,9 +14,9 @@ related:
 
 ## Meaning & Usage
 
-In everyday spoken Khmer, **`ដល់តែពេល` (*dol-tae pel*)**—combining `ដល់` (*dol*, "reach"), `តែ` (*tae / ta*, emphasis), and `ពេល` (*pel*, "time / when")—means **"and then when it actually came time to..."** or **"once [something] actually happened..."**.
+In everyday spoken Khmer, **`ដល់តែពេល` (*dol-tae pel*)** combines `ដល់` (*dol*, "reach"), `តែ` (*tae / ta*, emphasis), and `ពេល` (*pel*, "time / when"). It means **"and then when it actually came time to..."** or **"once [something] actually happened..."**.
 
-It is a favorite storytelling phrase for introducing a **turning point, contrast, or unexpected twist**—signaling that what actually happened was surprising or different from what you expected.
+It is a favorite storytelling phrase for introducing a **turning point, contrast, or unexpected twist**, signaling that what actually happened was surprising or different from what you expected.
 
 In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to **`dol-ta pel`** and often swallows `ដល់` completely down to **`ta pel`**.
 
@@ -30,7 +30,7 @@ In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to **`dol-
 | :--- | :--- | :--- | :--- |
 | ស្មានថាស្រួល ដល់តែពេលសាកមើល ពិបាកណាស់! | *smaan thaa sruol, dol-tae pel saak meul, pi-baak nah!* | *smaan thaa sruol, dol-ta pel saak meul, p'baak nah!* | I thought it would be easy, then when I actually tried it, it was super hard! |
 | គាត់ថាអត់ឃ្លាន ដល់តែពេលម្ហូបមក គាត់ញ៉ាំច្រើនជាងគេ! | *kuot thaa ot khlean, dol-tae pel ma-hop maok, kuot nham jreun jeang ke!* | *kuot thaa ot khlean, dol-ta pel ma-hop maok, kuot nham jreun jeang ke!* | He said he wasn't hungry, then when the food arrived, he ate the most! |
-| មុនខ្ញុំភ័យណាស់ តែពេលនិយាយជាមួយគាត់ គាត់ចិត្តល្អណាស់។ | *mun knhom phey nah, tae pel ni-yeay jea-muoy kuot, kuot jet la-or nah.* | *mun nhom phey nah, ta pel ni-yeay jea-muoy kuot, kuot jet la-or nah.* | Before I was really nervous, but when I talked to him/her, they were super kind. |
+| មុនខ្ញុំភ័យណាស់ តែពេលនិយាយជាមួយគាត់ គាត់ចិត្តល្អណាស់! | *mun knhom phey nah, tae pel ni-yeay jea-muoy kuot, kuot jet la-aw nah!* | *mun nhom phey nah, ta pel ni-yeay jea-muoy kuot, kuot jet la-aw nah!* | Before I was really nervous, but when I talked to him/her, they were super kind! |
 | ដល់តែពេលចង់ទៅ ភ្លៀងធ្លាក់ហ្មង! | *dol-tae pel jong teuv, phleang thleak mong!* | *dol-ta pel jong teuv, phleang thleak mong!* | Right when we wanted to go, it started pouring! |
 
 ## Notes & Common Mistakes

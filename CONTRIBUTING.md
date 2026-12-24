@@ -38,6 +38,7 @@ To keep romanizations consistent and predictable across pages (while retaining a
 | Diphthong `ួ` | **`uo`** | `muoy` (`មួយ`), `luoy` (`លុយ`), `puok` (`ពួក`), `juop` (`ជួប`), `khluon` (`ខ្លួន`), `ruoch` (`រួច`) |
 | Series-1 `ី` (`/əj/`) vs. `ៃ` (`/aj/`) | **`-ey`** vs. **`-ai`** | `thmey` (`ថ្មី`), `bey` (`បី`), `srey` (`ស្រី`), `ey` (`អី`), `suo-sdey` (`សួស្ដី`), `ka-ra-ney` (`ករណី`); `thngai` (`ថ្ងៃ`), `thlai` (`ថ្លៃ`), `dai` (`ដៃ`) |
 | Long vowels (`ា`/`ី`/`ូ`) | **`aa`** / **`ii`** / **`uu`** | `pii` (`ពី`/`ពីរ`), `kaa-fe` (`កាហ្វេ`), `som-raak` (`សម្រាក`), `kruu` (`គ្រូ`), `baay` (`បាយ`) |
+| Open `/ɑː/` (`អ`/`អរ`/`ក៏`/Series-1 inherent) | **`aw`** (not `-or`) | `kaw` (`ក៏`), `aw-kun` (`អរគុណ`), `la-aw` (`ល្អ`), `uu-aw` (`អ៊ូអរ`), `skaw` (`ស្ករ`), `saw` (`ស`), `sawh` (`សោះ`) |
 | Final `ះ`/`ស់` & `-p`/`-b` | **`-h`** and **`-p`** | `phteah` (`ផ្ទះ`), `ro-boh` (`របស់`), `auh` (`អស់`), `nah` (`ណាស់`); `som-rap` (`សម្រាប់`), `jop` (`ចប់`), `juop` (`ជួប`), `thloap` (`ធ្លាប់`), `teup` (`ទើប`), `ma-hop` (`ម្ហូប`) |
 | Syllables & reductions | **`-`** between syllables; **`'`** for dropped vowels | `ni-yeay`, `ro-boh`, `pon-tae`, `kom-pong`, `bon-top`, `kon-laeng`, `pi-baak`; inherent presyllables: `m'neak`, `m'dong`, `s'aek`, `m'nuh`; casual reductions: `d'boung`, `p'hael`, `n'tik` |
 

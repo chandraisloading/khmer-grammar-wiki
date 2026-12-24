@@ -50,7 +50,7 @@ In casual speech, unstressed `ឱ្យ` (*aoy*) often reduces to a quick **`a`*
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ពេលខ្ញុំនៅក្មេង គ្រូបង្រៀនខ្មែរធ្វើឱ្យខ្ញុំយំ។ | *pel knhom neuv kmeng, kruu bong-rean khmae thveu aoy knhom youm.* | *pel nhom neuv kmeng, kruu b'rean khmae ter a nhom youm.* | When I was young, my Khmer teacher made me cry. |
-| ព័ត៌មាននេះធ្វើឱ្យខ្ញុំសប្បាយចិត្តណាស់។ | *poa-d'mean nih thveu aoy knhom sab-baay-jet nah.* | *poa-d'mean nih thveu aoy nhom sab-baay-jet nah.* | This news made me very happy. |
+| ព័ត៌មាននេះធ្វើឱ្យខ្ញុំសប្បាយចិត្តណាស់! | *poa-d'mean nih thveu aoy knhom sab-baay-jet nah!* | *poa-d'mean nih thveu aoy nhom sab-baay-jet nah!* | This news made me very happy! |
 
 ### 3. Tell Someone to Do Something (`ប្រាប់ ... ឱ្យ` *prap ... aoy*)
 
@@ -74,6 +74,6 @@ In casual speech, unstressed `ឱ្យ` (*aoy*) often reduces to a quick **`a`*
 
 ## Notes & Common Mistakes
 
-- **Dropping `[Someone]` when context is clear:** Once the listener already knows who is being asked or told, you can omit `[Someone]` after `ឱ្យ` (*aoy*)—for example, `ប៉ាប្រាប់ឱ្យទិញកាហ្វេ` (*paa prap aoy tinh kaa-fe*, *"Dad told [me] to buy coffee"*).
+- **Dropping `[Someone]` when context is clear:** Once the listener already knows who is being asked or told, you can omit `[Someone]` after `ឱ្យ` (*aoy*). For example, `ប៉ាប្រាប់ឱ្យទិញកាហ្វេ` (*paa prap aoy tinh kaa-fe*, *"Dad told [me] to buy coffee"*).
 - **Word order with `ប្រាប់` (*prap*) and `សុំ` (*som*):** Placing `[Someone]` **between** the verb and `ឱ្យ` (*aoy*) (`ប្រាប់ខ្ញុំឱ្យ...` *prap knhom aoy...*, `សុំអ៊ំឱ្យ...` *som om aoy...*) is usually the more natural, preferred order, though `ប្រាប់ឱ្យ + [Someone]` and `សុំឱ្យ + [Someone]` are also used.
 - **Other use of `ឱ្យ` (*aoy*):** For giving recommendations and advice (*"drink plenty of water!"*, *"get lots of rest!"*), see [Recommendations & Advice: ឱ្យ (aoy)](/khmer-grammar-wiki/suggestions-advice-and-requests/recommendations-aoy/).

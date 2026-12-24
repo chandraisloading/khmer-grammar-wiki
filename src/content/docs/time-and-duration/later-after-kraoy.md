@@ -51,4 +51,4 @@ English actually uses the same logic when we say *"the days **following**"*.
 ## Notes & Common Mistakes
 
 - **Direct mirror of [`មុន` (*mun*, "ago")](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/):** Just swap `មុន` (*mun*) and `ក្រោយ` (*kraoy*) in the exact same slot after the time phrase (`ពីរម៉ោងមុន` *pii maong mun*, "2 hours ago" ↔ `ពីរម៉ោងក្រោយ` *pii maong kraoy*, "2 hours later").
-- **Spatial meaning (`ខាងក្រោយ` *khang kraoy*):** When talking about physical space (*"behind the house"*), Khmer usually uses `ខាងក្រោយ` (*khang kraoy*) or `នៅក្រោយ` (*neuv kraoy*)—see [Object Placement & Locations: នៅ (neuv)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuv/).
+- **Spatial meaning (`ខាងក្រោយ` *khang kraoy*):** When talking about physical space (*"behind the house"*), Khmer usually uses `ខាងក្រោយ` (*khang kraoy*) or `នៅក្រោយ` (*neuv kraoy*). See [Object Placement & Locations: នៅ (neuv)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuv/).

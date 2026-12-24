@@ -33,7 +33,7 @@ Placed **after** a time word or duration, **`មុន` (*mun*, "before")** expr
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ថ្ងៃមុន ខ្ញុំជួបគាត់នៅផ្សារ។ | *thngai mun, knhom juop kuot neuv phsaa.* | *thngai mun, nhom juop kuot neuv phsaa.* | The other day, I ran into him/her at the market. |
-| ប៉ុន្មានថ្ងៃមុន មេឃភ្លៀងខ្លាំងណាស់។ | *pon-maan thngai mun, mek phleang khlang nah.* | *p'maan thngai mun, mek phleang khlang nah.* | A few days ago, it rained really hard. |
+| ប៉ុន្មានថ្ងៃមុន មេឃភ្លៀងខ្លាំងណាស់! | *pon-maan thngai mun, mek phleang khlang nah!* | *p'maan thngai mun, mek phleang khlang nah!* | A few days ago, it rained really hard! |
 | គាត់ចេញទៅពីរម៉ោងមុន។ | *kuot jenh teuv pii maong mun.* | — | He/she left two hours ago. |
 
 ## Further Back in the Past: `កាលពី ... មុន` (*kal pii ... mun*)
@@ -49,6 +49,6 @@ When talking about something **farther back in the past** (such as years ago), w
 
 ## Notes & Common Mistakes
 
-- **`ថ្ងៃមុន` (*thngai mun*) vs. `ម្សិលមិញ` (*mi-sil-minh*):** Use `ម្សិលមិញ` (*mi-sil-minh*, spoken *m'sil-minh*) specifically for *"yesterday"*, and **`ថ្ងៃមុន` (*thngai mun*)** for *"the other day"*—a specific past day you don't need to name.
+- **`ថ្ងៃមុន` (*thngai mun*) vs. `ម្សិលមិញ` (*mi-sil-minh*):** Use `ម្សិលមិញ` (*mi-sil-minh*, spoken *m'sil-minh*) specifically for *"yesterday"*, and **`ថ្ងៃមុន` (*thngai mun*)** for *"the other day"* (a specific past day you don't need to name).
 - **`ប៉ុន្មាន` (*pon-maan*) can mean *"a few"*:** Although [`ប៉ុន្មាន` (*pon-maan*)](/khmer-grammar-wiki/asking-questions/how-many-pon-maan/) is a question word meaning *"how many?"*, in statements like **`ប៉ុន្មានថ្ងៃមុន` (*pon-maan thngai mun*)** it naturally means *"a few days ago"* (and `ប៉ុន្មានឆ្នាំមុន` *pon-maan chnam mun* = *"a few years ago"*).
 - **Also used for *"last [week / month / year]"*:** With a single time unit, `[Unit] + មុន` (*mun*) means *"last..."* (`អាទិត្យមុន` *aa-tet mun*, *"last week"*; `ខែមុន` *khae mun*, *"last month"*; `ឆ្នាំមុន` *chnam mun*, *"last year"*).

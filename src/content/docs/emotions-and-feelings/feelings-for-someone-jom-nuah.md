@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-`ជំនួស` (*jom-nuah*) literally means **"instead of"** or **"in [someone's] place"**. When placed after an emotion word, it expresses **feeling that emotion for someone else**—as if you are feeling it in their shoes (*"I'm happy for you"*, *"I'm excited for you"*).
+`ជំនួស` (*jom-nuah*) literally means **"instead of"** or **"in [someone's] place"**. When placed after an emotion word, it expresses **feeling that emotion for someone else**, as if you are feeling it in their shoes (*"I'm happy for you"*, *"I'm excited for you"*).
 
 In one-on-one conversation, it is very natural to **drop both the subject (*"I"*) and the person (*"you"*)** and just say `[Emotion] + ជំនួស` (*jom-nuah*).
 

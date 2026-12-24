@@ -37,7 +37,7 @@ You can express purpose in two main ways:
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *knhom rean phea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | *nhom rean phea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | I'm learning Khmer in order to speak with my family. |
 | គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy dam-bei tinh phteah.* | — | He/she is saving money to buy a house. |
-| ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *knhom thveu nih dam-bei sok-pheap la-or.* | *nhom thveu nih dam-bei sok-pheap la-or.* | I'm doing this in order to have good health. |
+| ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *knhom thveu nih dam-bei sok-pheap la-aw.* | *nhom thveu nih dam-bei sok-pheap la-aw.* | I'm doing this in order to have good health. |
 | ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal thngai.* | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal ngai.* | In order to know Khmer, you have to practice speaking every day. |
 
 ### 2. So That (`ឱ្យ` *aoy*)
@@ -52,6 +52,6 @@ In everyday speech, just **`ឱ្យ` (*aoy*)** is used for *"so that"* (adding
 
 ## Notes & Common Mistakes
 
-- **Often dropped after `ទៅ` (*teuv*, "go") and `មក` (*maok*, "come"):** In everyday speech, you usually don't need `ដើម្បី` (*dam-bei*) after motion verbs—just put the verbs back-to-back (e.g., `ខ្ញុំទៅផ្សារទិញបន្លែ` *knhom teuv phsaa tinh bon-lae*, *"I'm going to the market to buy vegetables"*). Including `ដើម្បី` (*dam-bei*) is still grammatical, just more formal or deliberate.
+- **Often dropped after `ទៅ` (*teuv*, "go") and `មក` (*maok*, "come"):** In everyday speech, you usually don't need `ដើម្បី` (*dam-bei*) after motion verbs. Just put the verbs back-to-back (e.g., `ខ្ញុំទៅផ្សារទិញបន្លែ` *knhom teuv phsaa tinh bon-lae*, *"I'm going to the market to buy vegetables"*). Including `ដើម្បី` (*dam-bei*) is still grammatical, just more formal or deliberate.
 - **Shortening `ដើម្បីឱ្យ` (*dam-bei aoy*) to just `ឱ្យ` (*aoy*):** In casual conversation, native speakers frequently drop `ដើម្បី` (*dam-bei*) and use [`ឱ្យ` (*aoy*)](/khmer-grammar-wiki/suggestions-advice-and-requests/having-someone-do-aoy/) by itself (e.g., `និយាយយឺតៗឱ្យខ្ញុំយល់` *ni-yeay yeut-yeut aoy knhom yol*, *"Speak slowly so I can understand"*).
 - **Purpose (`ដើម្បី` *dam-bei*) vs. Reason (`ដោយសារ` *daoy-saa*):** `ដើម្បី` (*dam-bei*) points **forward** to a goal (*"in order to..."*), whereas [`ដោយសារ` (*daoy-saa*) / `ពីព្រោះ` (*pii proah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/) points **backward** to a cause (*"because..."*).

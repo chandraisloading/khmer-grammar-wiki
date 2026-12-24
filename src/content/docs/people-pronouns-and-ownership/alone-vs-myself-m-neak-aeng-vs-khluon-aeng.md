@@ -13,16 +13,16 @@ related:
 
 ## Meaning & Usage
 
-In English, *"by myself"* is ambiguous—it can mean either **"alone (no one else around)"** or **"independently (without help / personally)."** Khmer splits these two ideas cleanly:
+In English, *"by myself"* is ambiguous. It can mean either **"alone (no one else around)"** or **"independently (without help / personally)."** Khmer splits these two ideas cleanly:
 
 | Khmer | Romanization | Literal Breakdown | Core Meaning |
 | :--- | :--- | :--- | :--- |
-| `ម្នាក់ឯង` | *m'neak aeng* | `ម្នាក់` (*one person*) + `ឯង` (*alone*) | **alone / solo** — no one else is with you (focus on **company / headcount**) |
-| `ខ្លួនឯង` | *khluon aeng* | `ខ្លួន` (*body / self*) + `ឯង` (*self / own*) | **independently / on one's own / oneself** — without help, personally, or reflexively (focus on **independence / agency**) |
+| `ម្នាក់ឯង` | *m'neak aeng* | `ម្នាក់` (*one person*) + `ឯង` (*alone*) | **alone / solo:** no one else is with you (focus on **company / headcount**) |
+| `ខ្លួនឯង` | *khluon aeng* | `ខ្លួន` (*body / self*) + `ឯង` (*self / own*) | **independently / on one's own / oneself:** without help, personally, or reflexively (focus on **independence / agency**) |
 
 A quick way to feel the difference:
-- Use **`ម្នាក់ឯង` (*m'neak aeng*)** for **alone / solo**—nobody else is there with you (*staying home alone, eating alone, going solo*).
-- Use **`ខ្លួនឯង` (*khluon aeng*)** for **independently / on one's own**—doing it without help or doing it personally (even if other people are around). Because it literally means *"self / own,"* it is also used for **reflexives** (*take care of yourself*) and **possession** (*my own house*).
+- Use **`ម្នាក់ឯង` (*m'neak aeng*)** for **alone / solo**, when nobody else is there with you (*staying home alone, eating alone, going solo*).
+- Use **`ខ្លួនឯង` (*khluon aeng*)** for **independently / on one's own**, meaning without help or personally (even if other people are around). Because it literally means *"self / own,"* it is also used for **reflexives** (*take care of yourself*) and **possession** (*my own house*).
 
 ## Structure
 
@@ -52,6 +52,6 @@ A quick way to feel the difference:
 ## Notes & Common Mistakes
 
 - **Only `ខ្លួនឯង` (*khluon aeng*) works for reflexive verbs and *"my own"*:** Never use `ម្នាក់ឯង` (*m'neak aeng*) for reflexive phrases like *"take care of yourself"* (`មើលថែខ្លួនឯង` *meul tae khluon aeng*), *"love yourself"* (`ស្រឡាញ់ខ្លួនឯង` *sro-lanh khluon aeng*), or possession like *"my own car"* (`ឡានខ្លួនឯង` *laan khluon aeng*).
-- **One person vs. any number of people:** Because `ម្នាក់` (*m'neak*) is a contraction of `មួយនាក់` (*muoy neak*, *"one person"*), `ម្នាក់ឯង` (*m'neak aeng*) only works for **a single person**. `ខ្លួនឯង` (*khluon aeng*) works for **any subject**—singular or plural (`យើងធ្វើខ្លួនឯង` *yeung thveu khluon aeng*, *"We did it ourselves"*).
+- **One person vs. any number of people:** Because `ម្នាក់` (*m'neak*) is a contraction of `មួយនាក់` (*muoy neak*, *"one person"*), `ម្នាក់ឯង` (*m'neak aeng*) only works for **a single person**. `ខ្លួនឯង` (*khluon aeng*) works for **any subject**, singular or plural (`យើងធ្វើខ្លួនឯង` *yeung thveu khluon aeng*, *"We did it ourselves"*).
 - **Optional `ដោយ` (*daoy*, "by") before `ខ្លួនឯង` (*khluon aeng*):** Saying **`ដោយខ្លួនឯង`** (*daoy khluon aeng*) emphasizes *"independently / all on one's own"* and sounds slightly fuller, while **`ខ្លួនឯង`** (*khluon aeng*) on its own is the natural everyday default.
-- **Opposite of `ម្នាក់ឯង` (*m'neak aeng*):** To say you have company (not alone), Khmer uses [`មានគ្នា` (*mean knea*)](/khmer-grammar-wiki/people-pronouns-and-ownership/each-other-together-knea/)—e.g. `មានគ្នាញ៉ាំបាយ` (*mean knea nham baay*, *"having someone to eat with"*).
+- **Opposite of `ម្នាក់ឯង` (*m'neak aeng*):** To say you have company (not alone), Khmer uses [`មានគ្នា` (*mean knea*)](/khmer-grammar-wiki/people-pronouns-and-ownership/each-other-together-knea/), e.g. `មានគ្នាញ៉ាំបាយ` (*mean knea nham baay*, *"having someone to eat with"*).

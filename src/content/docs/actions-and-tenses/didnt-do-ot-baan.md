@@ -17,7 +17,7 @@ related:
 
 Placing **`អត់បាន` (*ot baan*)** **before** an action means **"didn't [do something]"** in the past.
 
-**Word order is critical:** `អត់បាន` (*ot baan*) must come **before** the action to mean *"didn't"*. If you place `អត់បាន` (*ot baan*) **after** the action (`[Action] + អត់បាន`), the meaning changes to **"couldn't / can't"**—implying there was an obstacle or inability, not just that you didn't do it.
+**Word order is critical:** `អត់បាន` (*ot baan*) must come **before** the action to mean *"didn't"*. If you place `អត់បាន` (*ot baan*) **after** the action (`[Action] + អត់បាន`), the meaning changes to **"couldn't / can't"**, implying there was an obstacle or inability, not just that you didn't do it.
 
 ## Structure
 
@@ -42,6 +42,6 @@ Placing **`អត់បាន` (*ot baan*)** **before** an action means **"didn'
 
 ## Notes & Common Mistakes
 
-- **Always put `អត់បាន` (*ot baan*) before the verb for *"didn't"*:** Swapping the order to `[Action] + អត់បាន` (*[Action] + ot baan*) shifts the sentence from a plain past negative (*"didn't"*) to inability (*"couldn't / can't"*) — see ['Can't' / 'Couldn't': [Action] + អត់បាន (ot baan)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/).
+- **Always put `អត់បាន` (*ot baan*) before the verb for *"didn't"*:** Swapping the order to `[Action] + អត់បាន` (*[Action] + ot baan*) shifts the sentence from a plain past negative (*"didn't"*) to inability (*"couldn't / can't"*). See ['Can't' / 'Couldn't': [Action] + អត់បាន (ot baan)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/).
 - **Matching question form:** This is the direct negative counterpart to [`បាន + [Action] + អត់?` (*baan + [Action] + ot?*)](/khmer-grammar-wiki/actions-and-tenses/did-you-get-to-baan-ot/) (*"Did you get to...?"*).
 - ***"Didn't"* vs. *"Not yet"*:** Use `អត់បាន` (*ot baan*) when the moment has passed (*"didn't"*). If you still plan to do it (*"haven't yet"*), use [`អត់ទាន់` (*ot tuoan*)](/khmer-grammar-wiki/actions-and-tenses/not-yet-ot-tuoan/).

@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-Placed directly **before an adjective** (or state verb), **`កាន់តែ` (*kan tae*)** means **"even more [adjective]"** or **"increasingly [adjective]"**—showing that a quality is increasing beyond what it was before.
+Placed directly **before an adjective** (or state verb), **`កាន់តែ` (*kan tae*)** means **"even more [adjective]"** or **"increasingly [adjective]"**, showing that a quality is increasing beyond what it was before.
 
 When repeated across two clauses (**`កាន់តែ ... កាន់តែ ...`** *kan tae ... kan tae ...*), it also expresses **"the more ..., the more ..."** (e.g., *"the more you study, the more you understand"*).
 

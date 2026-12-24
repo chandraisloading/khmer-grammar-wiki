@@ -18,7 +18,7 @@ related:
 
 `អញ្ចឹងបាន` (*an-jung baan* / *anh-jung baan*) means **"that's why..."**. It connects a cause to its result while **emphasizing the reason** something happened.
 
-When someone explains something to you and it suddenly clicks, you can also say **`អញ្ចឹងបានអញ្ចឹង!` (*an-jung baan an-jung!*)** — **"Ah, so that's why!"**
+When someone explains something to you and it suddenly clicks, you can also say **`អញ្ចឹងបានអញ្ចឹង!` (*an-jung baan an-jung!*)**, meaning **"Ah, so that's why!"**
 
 In casual speech, `អញ្ចឹងបាន` (*an-jung baan*) drops its opening vowel and shortens to **`n'jung baan`** or **`jung baan`**.
 

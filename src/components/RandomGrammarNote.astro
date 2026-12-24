@@ -14,7 +14,7 @@ interface SpotlightNote {
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const toDocUrl = (id: string) => `${base}/${id.replace(/^\/|\/$/g, '')}/`;
 const toLevelUrl = (lvl: string) =>
-  lvl ? `${base}/grammar-index/${lvl.toLowerCase()}/` : '';
+  lvl ? `${base}/learning-progression/${lvl.toLowerCase()}/` : '';
 
 const allDocs = await getCollection('docs');
 const notes: SpotlightNote[] = allDocs
@@ -191,7 +191,7 @@ const initialNote =
         levelEl.hidden = !note.level;
         if (note.level) {
           levelEl.dataset.level = note.level;
-          levelEl.href = `${base}/grammar-index/${note.level.toLowerCase()}/`;
+          levelEl.href = `${base}/learning-progression/${note.level.toLowerCase()}/`;
           levelEl.title = `CEFR Level ${note.level} — browse all ${note.level} grammar points`;
         } else {
           delete levelEl.dataset.level;

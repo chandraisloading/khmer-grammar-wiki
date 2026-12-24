@@ -15,11 +15,11 @@ related:
 
 ## Meaning & Usage
 
-To express **"if"** in Khmer, there are three levels of formality—though in real life you'll mostly use **`បើ` (*ba*)** in daily conversation and **`បើសិនជា` (*ba-sen jea*)** in professional or polite settings:
+To express **"if"** in Khmer, there are three levels of formality, though in real life you'll mostly use **`បើ` (*ba*)** in daily conversation and **`បើសិនជា` (*ba-sen jea*)** in professional or polite settings:
 
 | Form | Romanization | Register | Usage |
 | :--- | :--- | :--- | :--- |
-| `បើ` | *ba* | **Daily Conversation** | Spoken quickly and unstressed—the default in everyday speech |
+| `បើ` | *ba* | **Daily Conversation** | Spoken quickly and unstressed; the default in everyday speech |
 | `បើសិនជា` | *ba-sen jea* | **Polite / Professional** | The standard complete form used in workplace or careful speech |
 | `ប្រសិនជា` | *pro-sen jea* | **Very Formal / Written** | The most formal version (common in news, speeches, and formal writing; rarely needed in casual speech) |
 
@@ -55,5 +55,5 @@ In casual speech, `បើសិនជា` (*ba-sen jea*) is almost always shorte
 ## Notes & Common Mistakes
 
 - **Reach for `បើ` (*ba*) in speech:** `បើសិនជា` (*ba-sen jea*) is completely natural for emphasis or more formal/careful speech, but **`បើ` (*ba*)** is what you'll hear 90% of the time in daily conversation.
-- **No *"then"* needed:** A natural pause between the *if*-clause and the result is all you need—no extra word for *"then"* is required.
+- **No *"then"* needed:** A natural pause between the *if*-clause and the result is all you need. No extra word for *"then"* is required.
 - **"Even if / no matter...":** To express *"no matter what / even if..."*, see [No Matter ('No Matter A, B'): ក៏ (kaw)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/no-matter-kaw/).

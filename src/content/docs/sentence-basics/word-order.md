@@ -22,7 +22,7 @@ Like English, Khmer uses **Subject–Verb–Object (SVO)** word order for standa
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំញ៉ាំបាយ។ | *knhom nham baay.* | *nhom nham baay.* | I eat rice. |
-| គាត់ផឹកកាហ្វេត្រជាក់។ | *kuot pheuk kaa-fe tro-jeak.* | *kuot pheuk kaa-fe d'jiek.* | He/she drinks iced coffee (lit. coffee cold). |
+| គាត់ផឹកកាហ្វេត្រជាក់។ | *kuot pheuk kaa-fe tro-jeak.* | *kuot pheuk kaa-fe t'jeak.* | He/she drinks iced coffee (lit. coffee cold). |
 
 ## Notes & Common Mistakes
 

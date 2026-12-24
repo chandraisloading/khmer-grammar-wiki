@@ -21,7 +21,7 @@ related:
 | :--- | :--- | :--- |
 | `[Verb] + គ្នា` | *[Verb] + knea* | to **[verb] together / with each other** |
 | `ទាំងអស់គ្នា` | *teang auh knea* | **everyone / all of us / all together** |
-| `ដូចគ្នា` / `ស្រដៀងគ្នា` / `ខុសគ្នា` | *doech knea* / *s'deang knea* / *khoh knea* | **the same / similar / different** — see [Same, Similar, & Different](/khmer-grammar-wiki/comparisons-and-degree/same-similar-different-knea/) |
+| `ដូចគ្នា` / `ស្រដៀងគ្នា` / `ខុសគ្នា` | *doech knea* / *s'deang knea* / *khoh knea* | **the same / similar / different** (see [Same, Similar, & Different](/khmer-grammar-wiki/comparisons-and-degree/same-similar-different-knea/)) |
 | `មានគ្នា + [Verb]` | *mean knea + [Verb]* | to have company / do something **with others** (not alone) |
 
 ## Structure

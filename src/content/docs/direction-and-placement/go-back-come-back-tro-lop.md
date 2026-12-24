@@ -13,7 +13,7 @@ related:
 
 ## Meaning & Usage
 
-**`ត្រឡប់` (*tro-lop*)** means **"to return / turn back."** In Khmer, it is paired with a directional verb—[`ទៅ` (*teuv*, "go") or `មក` (*maok*, "come")](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/)—to show whether the return movement is **away from** or **toward** the speaker:
+**`ត្រឡប់` (*tro-lop*)** means **"to return / turn back."** In Khmer, it is paired with a directional verb, [`ទៅ` (*teuv*, "go") or `មក` (*maok*, "come")](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/), to show whether the return movement is **away from** or **toward** the speaker:
 
 | Khmer | Romanization | Direction | Meaning |
 | :--- | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ In casual speech, `ត្រឡប់` (*tro-lop*) often compresses to **`t'lop`
 
 ## Notes & Common Mistakes
 
-- **Always pair `ត្រឡប់` (*tro-lop*) with `ទៅ` (*teuv*) or `មក` (*maok*):** Don't use `ត្រឡប់` (*tro-lop*) by itself to say *"return to [place]."* Choose **`ត្រឡប់ទៅ`** (*tro-lop teuv*) when moving away from where you are, and **`ត្រឡប់មក`** (*tro-lop maok*) when moving toward where you are—see [Direction Toward vs. Away: មក (maok) & ទៅ (teuv)](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/).
+- **Always pair `ត្រឡប់` (*tro-lop*) with `ទៅ` (*teuv*) or `មក` (*maok*):** Don't use `ត្រឡប់` (*tro-lop*) by itself to say *"return to [place]."* Choose **`ត្រឡប់ទៅ`** (*tro-lop teuv*) when moving away from where you are, and **`ត្រឡប់មក`** (*tro-lop maok*) when moving toward where you are. See [Direction Toward vs. Away: មក (maok) & ទៅ (teuv)](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/).
 - **When to include `វិញ` (*vinh*, "back"):** With a destination, `វិញ` (*vinh*) is optional (`ត្រឡប់ទៅផ្ទះ` *tro-lop teuv phteah* or `ត្រឡប់ទៅផ្ទះវិញ` *tro-lop teuv phteah vinh*). Without a destination (*"go back"* / *"come back"*), `វិញ` (*vinh*) is almost always included: **`ត្រឡប់ទៅវិញ`** (*tro-lop teuv vinh*) / **`ត្រឡប់មកវិញ`** (*tro-lop maok vinh*).
-- **Casual everyday shortcut:** In quick daily speech, people frequently drop `ត្រឡប់` (*tro-lop*) and keep just **`ទៅ ... វិញ`** (*teuv ... vinh*) or **`មក ... វិញ`** (*maok ... vinh*)—for example, `ទៅផ្ទះវិញ` (*teuv phteah vinh*, *"go back home"*) or `មកវិញ` (*maok vinh*, *"come back"*).
+- **Casual everyday shortcut:** In quick daily speech, people frequently drop `ត្រឡប់` (*tro-lop*) and keep just **`ទៅ ... វិញ`** (*teuv ... vinh*) or **`មក ... វិញ`** (*maok ... vinh*). For example, `ទៅផ្ទះវិញ` (*teuv phteah vinh*, *"go back home"*) or `មកវិញ` (*maok vinh*, *"come back"*).
 - **For people returning, not returning borrowed items:** `ត្រឡប់ទៅ / ត្រឡប់មក` (*tro-lop teuv / tro-lop maok*) describes someone returning to a place. To say *"return [an item]"* to someone, Khmer uses `សង` (*song*, *"pay/give back"*) or `យកទៅឲ្យវិញ` (*youk teuv aoy vinh*, *"take back to give"*).

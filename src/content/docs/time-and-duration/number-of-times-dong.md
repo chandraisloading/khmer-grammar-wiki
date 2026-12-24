@@ -25,7 +25,7 @@ To express **how many times** an action happens, Khmer uses **`ដង` (*dong*, 
 | `ម្ដងទៀត` | *m'dong teat* | **one more time / again** |
 | `យូរៗម្ដង` | *yuu yuu m'dong* | **once in a while / occasionally** |
 
-In casual speech, `មួយដង` (*muoy dong*, "one time") compresses to **`m'dong`**—so standard that it has its own contracted Khmer spelling (`ម្ដង`).
+In casual speech, `មួយដង` (*muoy dong*, "one time") compresses to **`m'dong`**, which is so standard that it has its own contracted Khmer spelling (`ម្ដង`).
 
 ## Structure
 

@@ -16,7 +16,7 @@ related:
 
 To ask **"Who?"**, Khmer uses **`អ្នកណា?` (*neak naa?*)**, combining `អ្នក` (*neak*, "person") and `ណា` (*naa*, "which").
 
-Just like other Khmer question words, `អ្នកណា` (*neak naa*) stays in the exact same position in the sentence where the person's name would go in the answer—at the beginning when asking about the **subject**, or after the verb/preposition when asking about the **object**.
+Just like other Khmer question words, `អ្នកណា` (*neak naa*) stays in the exact same position in the sentence where the person's name would go in the answer: at the beginning when asking about the **subject**, or after the verb/preposition when asking about the **object**.
 
 ## Structure
 
@@ -41,5 +41,5 @@ Just like other Khmer question words, `អ្នកណា` (*neak naa*) stays in
 ## Notes & Common Mistakes
 
 - **Stays in place:** Unlike English, which moves *"Who"* to the front (*"**Who** are you going with?"*), Khmer leaves `អ្នកណា` (*neak naa*) right where the answer belongs (*"You are going with **who**?"* → `អ្នកទៅជាមួយអ្នកណា?` *neak teuv jea-muoy neak naa?*).
-- **Casual `អ្នកណាគេ?` (*neak naa ke?*) & `ណាគេ?` (*naa ke?*):** Adding `គេ` (*ke*) is super common in everyday conversation, and native speakers frequently drop `អ្នក` (*neak*) altogether to just say **`ណាគេ?` (*naa ke?*)**—for example, *"Who is that?"* (`នោះណាគេ?` *nuh naa ke?*) or *"Who called?"* (`ណាគេខលមក?` *naa ke call maok?*).
+- **Casual `អ្នកណាគេ?` (*neak naa ke?*) & `ណាគេ?` (*naa ke?*):** Adding `គេ` (*ke*) is super common in everyday conversation, and native speakers frequently drop `អ្នក` (*neak*) altogether to just say **`ណាគេ?` (*naa ke?*)**, for example *"Who is that?"* (`នោះណាគេ?` *nuh naa ke?*) or *"Who called?"* (`ណាគេខលមក?` *naa ke call maok?*).
 - **"Anyone / nobody" in negative sentences:** Paired with [`អត់ ... ទេ` (*ot ... te*)](/khmer-grammar-wiki/sentence-basics/negation-te/), `អ្នកណា` (*neak naa*) shifts to **"anyone"** (e.g., `គាត់អត់និយាយជាមួយអ្នកណាទេ` *kuot ot ni-yeay jea-muoy neak naa te*, *"He didn't talk to anyone."*).

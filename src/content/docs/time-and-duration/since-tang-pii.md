@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-**`តាំងពី` (*tang pii*)** means **"since"**—marking the **starting point in time** of an ongoing state, habit, or situation. It works before both:
+**`តាំងពី` (*tang pii*)** means **"since"** and marks the **starting point in time** of an ongoing state, habit, or situation. It works before both:
 
 - **Specific times, dates, or years** (`តាំងពីឆ្នាំ២០១០` *tang pii chnam pii poun dop*, *"since 2010"*; `តាំងពីព្រឹក` *tang pii preuk*, *"since this morning"*).
 - **Past stages or events** (`តាំងពីខ្ញុំនៅក្មេង` *tang pii knhom neuv kmeng*, *"since I was a kid"*).
@@ -40,4 +40,4 @@ related:
 
 - **Pair with `នៅ` (*neuv*) for past life stages:** Just like [`ពេល / កាល ... នៅ` (*pel / kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/), include `នៅ` (*neuv*) when referring to a past stage of life: `តាំងពីខ្ញុំនៅក្មេង` (*tang pii knhom neuv kmeng*, *"since I was a kid"*), `តាំងពីនៅរៀន` (*tang pii neuv rean*, *"since school days"*).
 - **Optional `មក` (*maok*, "up to now"):** Adding `មក` (*maok*) after the time phrase (`តាំងពីព្រឹកមក` *tang pii preuk maok*) highlights continuity from that point all the way up to the present.
-- **Time *"since"* only—not *"since = because"*:** `តាំងពី` (*tang pii*) only expresses **time**. When English *"since"* means *"because"*, use [`ពីព្រោះ` (*pii proah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/) instead.
+- **Time *"since"* only (not *"since = because"*):** `តាំងពី` (*tang pii*) only expresses **time**. When English *"since"* means *"because"*, use [`ពីព្រោះ` (*pii proah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/) instead.

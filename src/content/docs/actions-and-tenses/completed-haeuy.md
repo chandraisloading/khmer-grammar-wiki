@@ -33,4 +33,4 @@ In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`h
 
 ## Notes & Common Mistakes
 
-- To emphasize that an action is **completely finished already**, pair `ហើយ` (*haeuy*) with `រួច` (*ruoch*)—see [Finished Already: រួចហើយ (ruoch haeuy)](/khmer-grammar-wiki/actions-and-tenses/finished-already-ruoch-haeuy/).
+- To emphasize that an action is **completely finished already**, pair `ហើយ` (*haeuy*) with `រួច` (*ruoch*). See [Finished Already: រួចហើយ (ruoch haeuy)](/khmer-grammar-wiki/actions-and-tenses/finished-already-ruoch-haeuy/).

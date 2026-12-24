@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-`ចេះ` (*jeh*) means **"to know how to [do something]"**—expressing a **learned skill or knowledge** (such as speaking a language, cooking, driving, swimming, or reading).
+`ចេះ` (*jeh*) means **"to know how to [do something]"**, expressing a **learned skill or knowledge** (such as speaking a language, cooking, driving, swimming, or reading).
 
 Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/) is about general ability, availability, or permission, **`ចេះ` (*jeh*)** is specifically about **having the skill** to perform an action. Because of this, `ចេះ` (*jeh*) is preferred when asking whether someone has the skill or knowledge for a task.
 

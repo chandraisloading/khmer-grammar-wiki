@@ -5,11 +5,16 @@
   function resetButton(btn) {
     if (!btn) return;
     btn.setAttribute('aria-pressed', 'false');
-    const icon = btn.querySelector('.audio-play-btn__icon');
-    if (icon) icon.textContent = '▶';
+    if (!btn.hasAttribute('data-icon-style')) {
+      const icon = btn.querySelector('.audio-play-btn__icon');
+      if (icon) icon.textContent = '▶';
+    }
   }
 
-  function stopCurrent() {
+  function stopCurrent(container) {
+    if (container && activeButton && !container.contains(activeButton)) {
+      return;
+    }
     if (currentAudio) {
       currentAudio.pause();
       currentAudio.currentTime = 0;
@@ -19,9 +24,21 @@
     activeButton = null;
   }
 
+  window.kgwStopAudio = stopCurrent;
+
   document.addEventListener('click', (event) => {
     const button = event.target.closest('.audio-play-btn');
-    if (!button) return;
+    if (!button || button.disabled) return;
+
+    const selection = window.getSelection?.();
+    if (
+      selection &&
+      selection.toString().trim().length > 0 &&
+      selection.anchorNode &&
+      button.contains(selection.anchorNode)
+    ) {
+      return;
+    }
 
     const src = button.getAttribute('data-audio-src');
     if (!src) return;
@@ -38,8 +55,10 @@
     activeButton = button;
 
     button.setAttribute('aria-pressed', 'true');
-    const icon = button.querySelector('.audio-play-btn__icon');
-    if (icon) icon.textContent = '■';
+    if (!button.hasAttribute('data-icon-style')) {
+      const icon = button.querySelector('.audio-play-btn__icon');
+      if (icon) icon.textContent = '■';
+    }
 
     audio.addEventListener('ended', () => {
       if (activeButton === button) stopCurrent();

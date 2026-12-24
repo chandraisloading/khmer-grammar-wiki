@@ -18,10 +18,10 @@ related:
 **`តាមក្រោយ` (*taam kraoy*)** means **"to follow afterward"** or **"to join later."**
 
 It combines two everyday words:
-- **[`តាម` (*taam*)](/khmer-grammar-wiki/direction-and-placement/on-via-through-taam/)** — core meaning **"to follow / go along"**
-- **[`ក្រោយ` (*kraoy*)](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/)** — **"behind / after / later"**
+- **[`តាម` (*taam*)](/khmer-grammar-wiki/direction-and-placement/on-via-through-taam/):** core meaning **"to follow / go along"**
+- **[`ក្រោយ` (*kraoy*)](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/):** **"behind / after / later"**
 
-Literally *"follow behind / follow after"*, it is most often paired with a movement verb like `ទៅ` (*teuv*, "go") or `មក` (*maok*, "come")—especially right after telling someone they can go ahead first (`ទៅមុន` *teuv mun*).
+Literally *"follow behind / follow after"*, it is most often paired with a movement verb like `ទៅ` (*teuv*, "go") or `មក` (*maok*, "come"), especially right after telling someone they can go ahead first (`ទៅមុន` *teuv mun*).
 
 ## Structure
 
@@ -41,4 +41,4 @@ Literally *"follow behind / follow after"*, it is most often paired with a movem
 
 - **How it connects to [`តាម` (*taam*, "on / via / through")](/khmer-grammar-wiki/direction-and-placement/on-via-through-taam/):** Both come from **`តាម` (*taam*) = "to follow / go along."** In `តាមក្រោយ` (*taam kraoy*), it keeps that literal *"follow"* meaning paired with `ក្រោយ` (*kraoy*, "behind / after").
 - **Natural pairing with [`មុន` (*mun*)](/khmer-grammar-wiki/sequencing-events/first-sin-vs-mun/):** `ទៅមុន` (*teuv mun*, "go ahead first") and **`ទៅតាមក្រោយ`** (*teuv taam kraoy*, "follow afterward") are direct opposites and frequently appear together in the same sentence.
-- **Choosing `ទៅ` (*teuv*) vs. `មក` (*maok*):** Use **`ទៅតាមក្រោយ`** (*teuv taam kraoy*) when moving away toward where someone else is going, and **`មកតាមក្រោយ`** (*maok taam kraoy*) when someone is coming to join *you*—see [Direction: មក (maok) vs. ទៅ (teuv)](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/).
+- **Choosing `ទៅ` (*teuv*) vs. `មក` (*maok*):** Use **`ទៅតាមក្រោយ`** (*teuv taam kraoy*) when moving away toward where someone else is going, and **`មកតាមក្រោយ`** (*maok taam kraoy*) when someone is coming to join *you*. See [Direction: មក (maok) vs. ទៅ (teuv)](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/).

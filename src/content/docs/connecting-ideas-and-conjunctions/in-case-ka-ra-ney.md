@@ -29,7 +29,7 @@ In casual speech, `ករណី` (*ka-ra-ney*) compresses its middle syllable to
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | យកឆ័ត្រទៅករណីភ្លៀង។ | *youk chat teuv ka-ra-ney phleang.* | *youk chat teuv ka-n'ney phleang.* | Take an umbrella in case it rains. |
-| យកអាវរងាទៅករណីយប់នេះត្រជាក់។ | *youk aav ro-ngea teuv ka-ra-ney yup nih tro-jeak.* | *youk aav l'ngea teuv ka-n'ney yup nih d'jiek.* | Bring a jacket in case it gets cold tonight. |
+| យកអាវរងាទៅករណីយប់នេះត្រជាក់។ | *youk aav ro-ngea teuv ka-ra-ney yup nih tro-jeak.* | *youk aav l'ngea teuv ka-n'ney yup nih t'jeak.* | Bring a jacket in case it gets cold tonight. |
 | យកលុយខ្លះទៅករណីគេអត់យកកាត។ | *youk luoy khlah teuv ka-ra-ney ke ot youk kaat.* | *youk luoy khlah teuv ka-n'ney ke ot youk kaat.* | Bring some cash in case they don't take card. |
 
 ### 2. More Conversational Alternative: Using `ខ្លាច` (*khlaach*, "Afraid")

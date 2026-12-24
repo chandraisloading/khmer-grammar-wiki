@@ -16,9 +16,9 @@ related:
 
 ## Meaning & Usage
 
-Placing **`អត់បាន` (*ot baan*)** **after** an action phrase means **"can't"** or **"couldn't"**—expressing that an **obstacle, limitation, or circumstance** prevents (or prevented) someone from doing something.
+Placing **`អត់បាន` (*ot baan*)** **after** an action phrase means **"can't"** or **"couldn't"**, expressing that an **obstacle, limitation, or circumstance** prevents (or prevented) someone from doing something.
 
-Because Khmer verbs don't change for tense, `[Action] + អត់បាន` works for both **present (*"can't"*)** and **past (*"couldn't"*)**—context or a time word like `យប់មិញ` (*yup minh*, *"last night"*) makes the timeframe clear.
+Because Khmer verbs don't change for tense, `[Action] + អត់បាន` works for both **present (*"can't"*)** and **past (*"couldn't"*)**. Context or a time word like `យប់មិញ` (*yup minh*, *"last night"*) makes the timeframe clear.
 
 ## Structure
 
@@ -44,5 +44,5 @@ Because Khmer verbs don't change for tense, `[Action] + អត់បាន` work
 ## Notes & Common Mistakes
 
 - **`[Action] + អត់បាន` (*ot baan*) vs. the resultative pattern (`[Action] + អត់ + [Result]`):** There is an important nuance between the two: the [Action + Result (Resultative) pattern](/khmer-grammar-wiki/actions-and-tenses/action-and-result/) implies you **tried** the action, **but did not achieve the result** (e.g., `ខ្ញុំគេងអត់លក់ទេ` *knhom keng ot luok te*, *"I tried to sleep, couldn't fall asleep"*). Using **`[Action] + អត់បាន` (*ot baan*)** implies you were **fully prevented** from doing the action at all (e.g., `ខ្ញុំគេងអត់បានទេ` *knhom keng ot baan te*, *"I can't sleep"* because something is stopping you).
-- **Compare with *"didn't do"* (`អត់បាន + [Action]`):** Moving `អត់បាន` (*ot baan*) to **before** the action changes the meaning from inability (*"couldn't"*) to a plain past negative (*"didn't"*) — see ['Didn't Do': អត់បាន (ot baan) + [Action]](/khmer-grammar-wiki/actions-and-tenses/didnt-do-ot-baan/).
-- **Positive counterpart (`[Action] + បាន` *baan*):** Dropping `អត់` (*ot*) and `ទេ` (*te*) gives **"can [do something]"**—for example, `ថ្ងៃនេះខ្ញុំទៅបាន` (*thngai nih knhom teuv baan*, *"I can go today"*).
+- **Compare with *"didn't do"* (`អត់បាន + [Action]`):** Moving `អត់បាន` (*ot baan*) to **before** the action changes the meaning from inability (*"couldn't"*) to a plain past negative (*"didn't"*). See ['Didn't Do': អត់បាន (ot baan) + [Action]](/khmer-grammar-wiki/actions-and-tenses/didnt-do-ot-baan/).
+- **Positive counterpart (`[Action] + បាន` *baan*):** Dropping `អត់` (*ot*) and `ទេ` (*te*) gives **"can [do something]"**, for example, `ថ្ងៃនេះខ្ញុំទៅបាន` (*thngai nih knhom teuv baan*, *"I can go today"*).

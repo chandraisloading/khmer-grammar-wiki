@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-`ឱ្យតែ` (*aoy-tae*, spoken **`aoy-ta`**) means **"as long as"** (or **"provided that"**). Its sentence order works just like English—you can put `ឱ្យតែ` (*aoy-tae*) either at the **beginning** or in the **middle** of a sentence.
+`ឱ្យតែ` (*aoy-tae*, spoken **`aoy-ta`**) means **"as long as"** (or **"provided that"**). Its sentence order works just like English: you can put `ឱ្យតែ` (*aoy-tae*) either at the **beginning** or in the **middle** of a sentence.
 
 In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `ឱ្យតែ` (*aoy-tae*) is pronounced **`aoy-ta`**.
 
@@ -43,5 +43,5 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `ឱ្�
 ## Notes & Common Mistakes
 
 - **Matches English word order:** Just like [`បើ` (*ba*, "if")](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/if-ba-sen-jea/), you can lead with `ឱ្យតែ` (*aoy-tae*) or tack it on at the end as an afterthought.
-- **Bonus pattern — *"Just [verb] whatever you want"*:** Notice how the last two examples use **`[Verb] + អី + [Verb] + ទៅ`** (`ធ្វើអីធ្វើទៅ` *thveu ey thveu teuv*, `ទិញអីទិញទៅ` *tinh ey tinh teuv*) with the encouragement particle [`ទៅ` (*teuv*)](/khmer-grammar-wiki/suggestions-advice-and-requests/encouragement-teuv/)—a super natural way to say *"Just do/buy whatever you want"*.
+- **Bonus pattern (*"Just [verb] whatever you want"*):** Notice how the last two examples use **`[Verb] + អី + [Verb] + ទៅ`** (`ធ្វើអីធ្វើទៅ` *thveu ey thveu teuv*, `ទិញអីទិញទៅ` *tinh ey tinh teuv*) with the encouragement particle [`ទៅ` (*teuv*)](/khmer-grammar-wiki/suggestions-advice-and-requests/encouragement-teuv/), a super natural way to say *"Just do/buy whatever you want"*.
 - **Optional `ក៏` (*kaw*) in the result:** You'll also hear `ក៏` (*kaw*) added before the result clause for extra smoothness (`ឱ្យតែបងសប្បាយចិត្ត ខ្ញុំក៏សប្បាយចិត្តដែរ` *aoy-tae bong sab-baay-jet, knhom kaw sab-baay-jet dae*, *"As long as you're happy, I'm happy too"*).

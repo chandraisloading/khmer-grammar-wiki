@@ -18,7 +18,7 @@ related:
 
 It works both to **add** something else (*"Besides English, I also study Khmer"*) and to **set something aside / exclude it** (*"Outside of work, what do you like to do?"*, *"Other than him, nobody knows"*).
 
-A very common everyday phrase is **`ក្រៅពីហ្នឹង` (*kraov pii nung*)** — **"besides that / other than that."**
+A very common everyday phrase is **`ក្រៅពីហ្នឹង` (*kraov pii nung*)**, meaning **"besides that / other than that."**
 
 ## Structure
 
@@ -38,7 +38,7 @@ A very common everyday phrase is **`ក្រៅពីហ្នឹង` (*kraov p
 
 ## Notes & Common Mistakes
 
-- **Don't mix up `ក្រៅ` (*kraov*, "outside") and `ក្រោយ` (*kraoy*, "after / behind"):** They sound similar—`ក្រៅពី` (*kraov pii*, ending in *-ov*) means *"besides / outside of"*, while [`ក្រោយ` (*kraoy*, ending in *-oy*)](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/) means *"after / later."*
+- **Don't mix up `ក្រៅ` (*kraov*, "outside") and `ក្រោយ` (*kraoy*, "after / behind"):** They sound similar. `ក្រៅពី` (*kraov pii*, ending in *-ov*) means *"besides / outside of"*, while [`ក្រោយ` (*kraoy*, ending in *-oy*)](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/) means *"after / later."*
 - **Works directly before nouns or verbs:** Place a noun (`ក្រៅពីភ្នំពេញ` *kraov pii phnom pinh*, *"outside of Phnom Penh"*) or an action (`ក្រៅពីធ្វើការ` *kraov pii thveu kaa*, *"outside of working"*) straight after `ក្រៅពី` (*kraov pii*) with no extra word needed.
 - **Natural pairings (`ដែរ` *dae*, `ទៀត` *teat*, `ខ្លះ` *khlah*):**
   - Pair with `ដែរ` (*dae*, *"too / also"*) when adding another item (`...ខ្ញុំរៀនភាសាខ្មែរដែរ` *...knhom rean phea-saa khmae dae*).

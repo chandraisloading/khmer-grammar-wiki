@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-`មែន` (*men* — literally *"true / real"*) is placed at the end of a statement to ask a **confirmation question**, similar to English **"... , right?"** or **"... , isn't it?"**.
+`មែន` (*men*, literally *"true / real"*) is placed at the end of a statement to ask a **confirmation question**, similar to English **"... , right?"** or **"... , isn't it?"**.
 
 Unlike a neutral yes/no question, ending with `មែន?` (*men?*) implies that the speaker already believes or expects the statement to be true and is asking the listener to affirm it.
 

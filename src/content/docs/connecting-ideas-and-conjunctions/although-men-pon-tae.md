@@ -35,7 +35,7 @@ To say **"Although [A], [B]"** for **real facts or things that already happened*
 ## Notes & Common Mistakes
 
 - **How `មែន ប៉ុន្តែ` (*men, pon-tae*) differs from [`ក៏ដោយ ... ក៏` (*kaw daeoy ... kaw*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/even-if-still-kaw-daeoy/):**
-  - **Use `[A] + មែន ប៉ុន្តែ + [B]` (*"Although..."*)** for **things that are already true or already happened**—you're conceding a real fact (*"It's true that it was late / expensive / scary, **but**..."*).
+  - **Use `[A] + មែន ប៉ុន្តែ + [B]` (*"Although..."*)** for **things that are already true or already happened**. You're conceding a real fact (*"It's true that it was late / expensive / scary, **but**..."*).
   - **Use `[A] + ក៏ដោយ ក៏ + [B]` (*"Even if..."*)** for **hypothetical, future, or "no matter what" conditions** (*"Even if it rains, we're still going out"*).
-- **Same `មែន` (*men*) as confirmation questions:** This is the exact same `មែន` (*men*, "true") used in [Confirmation Questions: មែន (men)](/khmer-grammar-wiki/asking-questions/confirmation-men/)—here it concedes *"It's true that..."* instead of asking *"..., right?"*.
+- **Same `មែន` (*men*) as confirmation questions:** This is the exact same `មែន` (*men*, "true") used in [Confirmation Questions: មែន (men)](/khmer-grammar-wiki/asking-questions/confirmation-men/). Here it concedes *"It's true that..."* instead of asking *"..., right?"*.
 - **Dropping the subject in clause A:** Just like `យប់មែន` (*yup men*, *"Although it was late"*) and `ភ័យមែន` (*phey men*, *"Although I was nervous"*), it's very natural in spoken Khmer to start directly with the adjective or state in clause A when the subject is obvious from clause B.

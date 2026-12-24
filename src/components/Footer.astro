@@ -1,5 +1,9 @@
 ---
+import { getCollection } from 'astro:content';
 import { Icon } from '@astrojs/starlight/components';
+import LessonNav from './LessonNav.astro';
+import { getLessonNavigation } from '../data/study-plans';
+import { isGrammarNoteId } from '../utils/categories';
 import { getRelatedNotes } from '../utils/related-notes';
 
 const route = Astro.locals.starlightRoute;
@@ -7,10 +11,17 @@ const entry = route?.entry;
 const editUrl = route?.editUrl;
 const relatedNotes = await getRelatedNotes(entry);
 
+const lessonNav =
+  entry && isGrammarNoteId(entry.id)
+    ? getLessonNavigation(entry.id, await getCollection('docs'))
+    : null;
+
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const contributingUrl = `${base}/contributing/`;
 const acknowledgmentsUrl = `${base}/acknowledgments/`;
 ---
+
+{lessonNav && <LessonNav navigation={lessonNav} />}
 
 <footer class="kgw-footer" data-pagefind-ignore>
   <div class="kgw-footer__contribute print:hidden">
@@ -205,6 +216,10 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
     font-size: var(--sl-text-xs);
     line-height: 1.6;
     color: var(--sl-color-gray-3);
+  }
+
+  :global(.kgw-lesson-nav) + .kgw-footer {
+    margin-top: 1.5rem;
   }
 
   .kgw-footer__contribute {

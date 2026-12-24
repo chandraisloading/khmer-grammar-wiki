@@ -13,7 +13,7 @@ related:
 
 ## Meaning & Usage
 
-**`មួយភ្លែត` (*muoy phlet*)** means **"a moment," "a second,"** or **"a quick bit of time."** It is one of the most common everyday time expressions in spoken Khmer—placed right **after a verb** to show an action will only take a short moment (like *"wait a sec"*, *"talk for a moment"*, or *"rest for a bit"*).
+**`មួយភ្លែត` (*muoy phlet*)** means **"a moment," "a second,"** or **"a quick bit of time."** It is one of the most common everyday time expressions in spoken Khmer. Place it right **after a verb** to show an action will only take a short moment (like *"wait a sec"*, *"talk for a moment"*, or *"rest for a bit"*).
 
 In casual speech, `មួយ` (*muoy*, "one") compresses to **`m'-`**, so `មួយភ្លែត` (*muoy phlet*) is almost always pronounced **`m'phlet`**.
 

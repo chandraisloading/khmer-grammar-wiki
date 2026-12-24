@@ -23,8 +23,8 @@ Both `សិន` (*sin*) and `មុន` (*mun*) translate to English **"first"*
 | `មុន` | *mun* | Do this action **first ahead of other people** doing the same thing (going ahead of others) |
 
 For example:
-- **`ខ្ញុំញ៉ាំសិន`** (*knhom nham sin*) — *"I'll eat first"* (before doing other things).
-- **`ខ្ញុំញ៉ាំមុន`** (*knhom nham mun*) — *"I'll eat first"* (before everyone else eats).
+- **`ខ្ញុំញ៉ាំសិន`** (*knhom nham sin*): *"I'll eat first"* (before doing other things).
+- **`ខ្ញុំញ៉ាំមុន`** (*knhom nham mun*): *"I'll eat first"* (before everyone else eats).
 
 ## Structure
 
@@ -45,5 +45,5 @@ For example:
 ## Notes & Common Mistakes
 
 - **Pairing `សិន` (*sin*) with sequences:** Because `សិន` (*sin*) orders actions, it naturally pairs with `ហើយបាន` (*haeuy baan*) and `ហើយចាំ` (*haeuy jam*) to spell out what happens next (`[Action A] + សិន (sin) + ហើយបាន/ហើយចាំ + [Action B]`).
-- **Polite "for now" nuance of `សិន` (*sin*):** `សិន` (*sin*) also softens requests or statements like *"for now"* (e.g., `ចាំបន្តិចសិន` — *jam bon-tik sin*, "wait a moment first").
-- **Other uses of `មុន` (*mun*):** Before a noun or time expression, `មុន` (*mun*) also means *"before"* (e.g., `មុនញ៉ាំបាយ` — *mun nham baay*, "before eating") or *"last / previous"* (e.g., `អាទិត្យមុន` — *aa-tet mun*, "last week").
+- **Polite "for now" nuance of `សិន` (*sin*):** `សិន` (*sin*) also softens requests or statements like *"for now"* (e.g., `ចាំបន្តិចសិន` *jam bon-tik sin*, "wait a moment first").
+- **Other uses of `មុន` (*mun*):** Before a noun or time expression, `មុន` (*mun*) also means *"before"* (e.g., `មុនញ៉ាំបាយ` *mun nham baay*, "before eating") or *"last / previous"* (e.g., `អាទិត្យមុន` *aa-tet mun*, "last week").

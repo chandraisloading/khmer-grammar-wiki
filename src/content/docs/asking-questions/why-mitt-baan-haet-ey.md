@@ -36,7 +36,7 @@ In casual speech, `ម៉េចបាន` (*mich baan*) shifts to **`mitt baan`*
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ម៉េច (បាន) អញ្ចឹង? | *mich (baan) an-jung?* | *mitt (baan) n'jung?* | Why? / Why is that? *(casual)* |
+| ម៉េចអញ្ចឹង? | *mich an-jung?* | *mitt n'jung?* | Why? / Why is that? *(casual)* |
 | ហេតុអី? | *haet ey?* | — | Why? *(more formal)* |
 
 ### 2. Everyday / Casual "Why?" (`ម៉េចបាន` *mich baan*)
@@ -62,6 +62,6 @@ In casual speech, `ម៉េចបាន` (*mich baan*) shifts to **`mitt baan`*
 ## Notes & Common Mistakes
 
 - **Goes at the *beginning* of the sentence:** Unlike `អី` (*ey*, "what") or `នៅណា` (*neuv naa*, "where"), which go at the end, **`ម៉េចបាន` (*mich baan*)** and **`ហេតុអី` (*haet ey*)** come right at the **start** of the question, followed by normal statement word order.
-- **Standalone `ម៉េច (បាន) អញ្ចឹង?` (*mich (baan) an-jung?*):** When asking *"Why?"* by itself in casual speech, add `អញ្ចឹង` (*an-jung*, "like that") rather than stopping at just `ម៉េចបាន?`.
+- **Standalone `ម៉េច (បាន) អញ្ចឹង?` (*mich (baan) an-jung?*):** When asking *"Why?"* by itself in casual speech, add `អញ្ចឹង` (*an-jung*, "like that") rather than stopping at just `ម៉េចបាន?`. Here `បាន` (*baan*) is optional: both `ម៉េចអញ្ចឹង?` and `ម៉េចបានអញ្ចឹង?` are natural.
 - **Answering "Why?" questions:** Answer with [`ដោយសារ` (*daoy-saa*) or `ពីព្រោះ` (*pii proah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/) (*"because..."*).
 - **Asking *"why / on which points?"*:** To ask specifically *what* about something makes it good, bad, or hard, see [Asking 'What About / On Which Points?': ត្រង់ណា (trong naa)](/khmer-grammar-wiki/explaining-and-framing-ideas/asking-about-points-trong-naa/).

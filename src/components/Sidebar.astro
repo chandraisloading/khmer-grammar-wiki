@@ -3,55 +3,6 @@ import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
 import { SIDEBAR_LABEL_ICON_PATHS } from '../utils/category-icons';
 ---
 
-<div class="kgw-sidebar-filter print:hidden" data-kgw-sidebar-filter>
-  <div class="kgw-sidebar-filter__box">
-    <svg
-      class="kgw-sidebar-filter__icon"
-      xmlns="http://www.w3.org/2000/svg"
-      width="14"
-      height="14"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      aria-hidden="true"
-    >
-      <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
-    </svg>
-    <input
-      type="search"
-      class="kgw-sidebar-filter__input"
-      placeholder="Filter topics..."
-      aria-label="Filter sidebar topics"
-      autocomplete="off"
-      spellcheck="false"
-      data-sidebar-filter-input
-    />
-    <button
-      type="button"
-      class="kgw-sidebar-filter__clear"
-      aria-label="Clear filter"
-      hidden
-      data-sidebar-filter-clear
-    >
-      &times;
-    </button>
-  </div>
-
-  <div class="kgw-sidebar-filter__empty" hidden data-sidebar-filter-empty>
-    <p class="kgw-sidebar-filter__empty-text">No matching sidebar titles.</p>
-    <button
-      type="button"
-      class="kgw-sidebar-filter__fallback"
-      data-sidebar-filter-fallback
-    >
-      Search full text
-    </button>
-  </div>
-</div>
-
 <div data-kgw-sidebar-list>
   <DefaultSidebar><slot /></DefaultSidebar>
 </div>
@@ -85,6 +36,25 @@ import { SIDEBAR_LABEL_ICON_PATHS } from '../utils/category-icons';
         const text = groupLabel.textContent?.trim() || '';
         const paths = iconPaths[text];
         if (paths) groupLabel.prepend(createIcon(paths));
+
+        if (text === 'Learning Journey') {
+          const levelLinks = li.querySelectorAll('ul a');
+          for (const link of levelLinks) {
+            if (link.querySelector('.kgw-sidebar-level-badge')) continue;
+            const rawText = link.textContent?.trim() || '';
+            const match = rawText.match(/^Level\s+([A-C][12]):\s*(.+)$/);
+            if (!match) continue;
+            const [, lvl, name] = match;
+            link.classList.add('kgw-sidebar-level-link');
+            const badge = document.createElement('span');
+            badge.className = 'kgw-level-badge kgw-sidebar-level-badge';
+            badge.dataset.level = lvl;
+            badge.textContent = lvl;
+            const label = document.createElement('span');
+            label.textContent = name;
+            link.replaceChildren(badge, label);
+          }
+        }
         continue;
       }
       const directLink = li.querySelector(':scope > a');
@@ -136,327 +106,21 @@ import { SIDEBAR_LABEL_ICON_PATHS } from '../utils/category-icons';
     const scroller = document.getElementById('starlight__sidebar');
     if (!scroller || scroller.clientHeight === 0) return;
 
-    const filterRoot = document.querySelector('[data-kgw-sidebar-filter]');
-    const stickyOffset = filterRoot ? filterRoot.offsetHeight : 0;
     const scrollerRect = scroller.getBoundingClientRect();
     const linkRect = activeLink.getBoundingClientRect();
     const isOffScreen =
-      linkRect.top < scrollerRect.top + stickyOffset ||
-      linkRect.bottom > scrollerRect.bottom;
+      linkRect.top < scrollerRect.top || linkRect.bottom > scrollerRect.bottom;
 
     if (wasCollapsed || isOffScreen) {
-      const visibleHeight = scroller.clientHeight - stickyOffset;
       const relativeTop = linkRect.top - scrollerRect.top + scroller.scrollTop;
       const targetScrollTop =
-        relativeTop - stickyOffset - visibleHeight / 2 + linkRect.height / 2;
+        relativeTop - scroller.clientHeight / 2 + linkRect.height / 2;
       scroller.scrollTop = Math.max(0, targetScrollTop);
     }
   })();
 </script>
 
-<script>
-  const setupSidebarFilter = () => {
-    const filterRoot = document.querySelector<HTMLElement>(
-      '[data-kgw-sidebar-filter]',
-    );
-    const listRoot = document.querySelector<HTMLElement>(
-      '[data-kgw-sidebar-list]',
-    );
-    if (!filterRoot || !listRoot) return;
-
-    const input = filterRoot.querySelector<HTMLInputElement>(
-      '[data-sidebar-filter-input]',
-    );
-    const clearBtn = filterRoot.querySelector<HTMLButtonElement>(
-      '[data-sidebar-filter-clear]',
-    );
-    const emptyEl = filterRoot.querySelector<HTMLElement>(
-      '[data-sidebar-filter-empty]',
-    );
-    const fallbackBtn = filterRoot.querySelector<HTMLButtonElement>(
-      '[data-sidebar-filter-fallback]',
-    );
-    if (!input || !clearBtn || !emptyEl || !fallbackBtn) return;
-
-    const topLevelList = listRoot.querySelector<HTMLUListElement>('ul.top-level');
-    if (!topLevelList) return;
-
-    const allDetails = Array.from(
-      topLevelList.querySelectorAll<HTMLDetailsElement>('details'),
-    );
-    const savedOpenState = new WeakMap<HTMLDetailsElement, boolean>();
-    let isFiltering = false;
-
-    const snapshotOpenState = () => {
-      for (const details of allDetails) {
-        savedOpenState.set(details, details.open);
-      }
-    };
-
-    const restoreAll = () => {
-      const items = topLevelList.querySelectorAll<HTMLLIElement>('li');
-      for (const li of items) {
-        li.hidden = false;
-      }
-      for (const details of allDetails) {
-        const prev = savedOpenState.get(details);
-        if (prev !== undefined) details.open = prev;
-      }
-      emptyEl.hidden = true;
-      isFiltering = false;
-    };
-
-    const filterGroup = (
-      li: HTMLLIElement,
-      query: string,
-      forceShow: boolean,
-    ): boolean => {
-      const details = li.querySelector<HTMLDetailsElement>(':scope > details');
-      if (!details) {
-        const link = li.querySelector<HTMLAnchorElement>(':scope > a');
-        const text = (link?.textContent ?? '').toLowerCase();
-        const matches = forceShow || text.includes(query);
-        li.hidden = !matches;
-        return matches;
-      }
-
-      const summary = details.querySelector<HTMLElement>(':scope > summary');
-      const summaryText = (summary?.textContent ?? '').toLowerCase();
-      const groupMatches = forceShow || summaryText.includes(query);
-
-      const childList = details.querySelector<HTMLUListElement>(':scope > ul');
-      const childItems = childList
-        ? Array.from(childList.children).filter(
-            (el): el is HTMLLIElement => el.tagName === 'LI',
-          )
-        : [];
-
-      let anyChildMatches = false;
-      for (const childLi of childItems) {
-        if (filterGroup(childLi, query, groupMatches)) {
-          anyChildMatches = true;
-        }
-      }
-
-      const visible = groupMatches || anyChildMatches;
-      li.hidden = !visible;
-      if (visible) {
-        details.open = true;
-      }
-      return visible;
-    };
-
-    const applyFilter = () => {
-      const raw = input.value;
-      const query = raw.trim().toLowerCase();
-      clearBtn.hidden = raw.length === 0;
-
-      if (!query) {
-        if (isFiltering) restoreAll();
-        return;
-      }
-
-      if (!isFiltering) {
-        snapshotOpenState();
-        isFiltering = true;
-      }
-
-      const topItems = Array.from(topLevelList.children).filter(
-        (el): el is HTMLLIElement => el.tagName === 'LI',
-      );
-
-      let matchCount = 0;
-      for (const li of topItems) {
-        if (filterGroup(li, query, false)) {
-          matchCount++;
-        }
-      }
-
-      emptyEl.hidden = matchCount > 0;
-      fallbackBtn.textContent = `Search full text for "${raw.trim()}"`;
-    };
-
-    input.addEventListener('input', applyFilter);
-
-    input.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && input.value) {
-        event.preventDefault();
-        input.value = '';
-        applyFilter();
-      }
-    });
-
-    clearBtn.addEventListener('click', () => {
-      input.value = '';
-      applyFilter();
-      input.focus();
-    });
-
-    fallbackBtn.addEventListener('click', (event) => {
-      event.stopPropagation();
-      const query = input.value.trim();
-      const siteSearch = document.querySelector('site-search');
-      const openBtn = siteSearch?.querySelector<HTMLButtonElement>(
-        'button[data-open-modal]',
-      );
-      if (!openBtn) return;
-
-      openBtn.click();
-
-      if (!query) return;
-      const applyQuery = (attemptsLeft: number) => {
-        const searchInput = siteSearch?.querySelector<HTMLInputElement>(
-          '.pagefind-ui__search-input, input[type="search"], input[type="text"]',
-        );
-        if (searchInput) {
-          searchInput.value = query;
-          searchInput.dispatchEvent(new Event('input', { bubbles: true }));
-          searchInput.focus();
-          return;
-        }
-        if (attemptsLeft > 0) {
-          window.setTimeout(() => applyQuery(attemptsLeft - 1), 60);
-        }
-      };
-      applyQuery(30);
-    });
-  };
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', setupSidebarFilter, {
-      once: true,
-    });
-  } else {
-    setupSidebarFilter();
-  }
-</script>
-
-<style>
-  .kgw-sidebar-filter {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    margin: 0 0 0.5rem;
-    padding: 1rem 0 0.65rem;
-    background-color: var(--sl-color-black);
-  }
-
-  .kgw-sidebar-filter__box {
-    position: relative;
-    display: flex;
-    align-items: center;
-  }
-
-  .kgw-sidebar-filter__icon {
-    position: absolute;
-    left: 0.65rem;
-    color: var(--sl-color-gray-3);
-    pointer-events: none;
-  }
-
-  .kgw-sidebar-filter__input {
-    width: 100%;
-    height: 2.1rem;
-    padding: 0.25rem 1.85rem 0.25rem 2rem;
-    border: 1px solid var(--sl-color-gray-5);
-    border-radius: 0.45rem;
-    background-color: var(--sl-color-black);
-    color: var(--sl-color-text);
-    font-size: 0.85rem;
-    font-family: var(--sl-font);
-    line-height: 1.2;
-    transition: border-color 150ms ease, box-shadow 150ms ease;
-  }
-
-  .kgw-sidebar-filter__input::placeholder {
-    color: var(--sl-color-gray-3);
-  }
-
-  .kgw-sidebar-filter__input:focus {
-    outline: none;
-    border-color: var(--sl-color-text-accent);
-    box-shadow: 0 0 0 2px var(--sl-color-accent-low);
-  }
-
-  /* Hide native WebKit search clear button so our custom button is consistent */
-  .kgw-sidebar-filter__input::-webkit-search-cancel-button {
-    -webkit-appearance: none;
-    appearance: none;
-  }
-
-  .kgw-sidebar-filter__clear {
-    position: absolute;
-    right: 0.35rem;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 1.4rem;
-    height: 1.4rem;
-    padding: 0;
-    border: 0;
-    border-radius: 0.25rem;
-    background: transparent;
-    color: var(--sl-color-gray-2);
-    font-size: 1.05rem;
-    line-height: 1;
-    cursor: pointer;
-  }
-
-  .kgw-sidebar-filter__clear:hover {
-    color: var(--sl-color-text);
-    background-color: var(--sl-color-gray-6);
-  }
-
-  .kgw-sidebar-filter__clear[hidden] {
-    display: none;
-  }
-
-  .kgw-sidebar-filter__empty {
-    margin-top: 0.65rem;
-    padding: 0.65rem 0.75rem;
-    border: 1px dashed var(--sl-color-hairline-light, var(--sl-color-gray-5));
-    border-radius: 0.45rem;
-    font-size: 0.82rem;
-    color: var(--sl-color-gray-2);
-  }
-
-  .kgw-sidebar-filter__empty[hidden] {
-    display: none;
-  }
-
-  .kgw-sidebar-filter__empty-text {
-    margin: 0 0 0.45rem;
-  }
-
-  .kgw-sidebar-filter__fallback {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.25rem 0.6rem;
-    border: 1px solid var(--sl-color-text-accent);
-    border-radius: 0.35rem;
-    background-color: var(--sl-color-accent-low);
-    color: var(--sl-color-text-accent);
-    font-size: 0.8rem;
-    font-weight: 500;
-    cursor: pointer;
-    max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-
-  .kgw-sidebar-filter__fallback:hover {
-    filter: brightness(1.08);
-  }
-</style>
-
 <style is:global>
-  #starlight__sidebar > .sidebar-content {
-    padding-top: 0;
-    height: auto;
-    min-height: 100%;
-  }
-
   #starlight__sidebar ul.top-level > li > details > summary > .group-label {
     display: inline-flex;
     align-items: center;
@@ -480,5 +144,128 @@ import { SIDEBAR_LABEL_ICON_PATHS } from '../utils/category-icons';
   #starlight__sidebar a.kgw-sidebar-direct-link:hover .kgw-sidebar-cat-icon,
   #starlight__sidebar a.kgw-sidebar-direct-link[aria-current='page'] .kgw-sidebar-cat-icon {
     color: var(--sl-color-text-accent);
+  }
+
+  /* Pinned card wrapper for Getting Started and Learning Journey */
+  #starlight__sidebar ul.top-level > li:nth-child(-n + 2) {
+    margin-inline: -0.35rem;
+    border: 1px solid var(--sl-color-hairline-light);
+  }
+
+  #starlight__sidebar ul.top-level > li:nth-child(1) {
+    padding: 0.45rem 0.35rem 0.4rem;
+    border-bottom-color: var(--sl-color-hairline-shade, var(--sl-color-hairline-light));
+    border-radius: 0.625rem 0.625rem 0 0;
+  }
+
+  #starlight__sidebar ul.top-level > li:nth-child(2) {
+    margin-top: 0;
+    padding: 0.4rem 0.35rem 0.45rem;
+    border-top: none;
+    border-radius: 0 0 0.625rem 0.625rem;
+  }
+
+  /* Accent-tinted icons for pinned guide & journey sections */
+  #starlight__sidebar ul.top-level > li:nth-child(-n + 2) .kgw-sidebar-cat-icon {
+    color: var(--sl-color-text-accent);
+  }
+
+  /* Divider and eyebrow heading separating pinned sections from grammar topics */
+  #starlight__sidebar ul.top-level > li:nth-child(3) {
+    margin-top: 1rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--sl-color-hairline-light);
+  }
+
+  #starlight__sidebar ul.top-level > li:nth-child(3)::before {
+    content: 'Grammar Topics';
+    display: block;
+    padding-inline: var(--sl-sidebar-item-padding-inline, 0.5rem);
+    margin-bottom: 0.45rem;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--sl-color-gray-3);
+  }
+
+  /* Slightly smaller category names for grammar topics while keeping pinned sections prominent */
+  #starlight__sidebar ul.top-level > li:nth-child(n + 3) > details > summary .large {
+    font-size: var(--sl-text-base);
+  }
+
+  @media (min-width: 50rem) {
+    #starlight__sidebar ul.top-level > li:nth-child(n + 3) > details > summary .large {
+      font-size: var(--sl-text-sm);
+    }
+  }
+
+  /* Inline CEFR level tags in the Learning Journey sidebar group */
+  #starlight__sidebar a.kgw-sidebar-level-link {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  #starlight__sidebar .kgw-sidebar-level-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 1.75rem;
+    padding: 0.05rem 0.4rem;
+    border-radius: 9999px;
+    font-size: 0.72rem;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  /* Per-level active pill colors: dark-toned pill in dark mode, light-toned pill in light mode */
+  #starlight__sidebar a.kgw-sidebar-level-link[aria-current='page'] .kgw-sidebar-level-badge[data-level='A1'] {
+    background-color: #064e3b;
+    border-color: rgb(110 231 183 / 0.45);
+    color: #a7f3d0;
+  }
+
+  #starlight__sidebar a.kgw-sidebar-level-link[aria-current='page'] .kgw-sidebar-level-badge[data-level='A2'] {
+    background-color: #0c4a6e;
+    border-color: rgb(125 211 252 / 0.45);
+    color: #bae6fd;
+  }
+
+  #starlight__sidebar a.kgw-sidebar-level-link[aria-current='page'] .kgw-sidebar-level-badge[data-level='B1'] {
+    background-color: #78350f;
+    border-color: rgb(252 211 77 / 0.45);
+    color: #fde68a;
+  }
+
+  #starlight__sidebar a.kgw-sidebar-level-link[aria-current='page'] .kgw-sidebar-level-badge[data-level='B2'] {
+    background-color: #4c1d95;
+    border-color: rgb(221 214 254 / 0.45);
+    color: #ede9fe;
+  }
+
+  :root[data-theme='light'] #starlight__sidebar a.kgw-sidebar-level-link[aria-current='page'] .kgw-sidebar-level-badge[data-level='A1'] {
+    background-color: #ecfdf5;
+    border-color: #a7f3d0;
+    color: #065f46;
+  }
+
+  :root[data-theme='light'] #starlight__sidebar a.kgw-sidebar-level-link[aria-current='page'] .kgw-sidebar-level-badge[data-level='A2'] {
+    background-color: #f0f9ff;
+    border-color: #bae6fd;
+    color: #075985;
+  }
+
+  :root[data-theme='light'] #starlight__sidebar a.kgw-sidebar-level-link[aria-current='page'] .kgw-sidebar-level-badge[data-level='B1'] {
+    background-color: #fffbeb;
+    border-color: #fde68a;
+    color: #92400e;
+  }
+
+  :root[data-theme='light'] #starlight__sidebar a.kgw-sidebar-level-link[aria-current='page'] .kgw-sidebar-level-badge[data-level='B2'] {
+    background-color: #f5f3ff;
+    border-color: #ddd6fe;
+    color: #5b21b6;
   }
 </style>

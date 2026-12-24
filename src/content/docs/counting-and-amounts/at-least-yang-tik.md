@@ -34,5 +34,5 @@ related:
 ## Notes & Common Mistakes
 
 - **Place it after the noun:** Because Khmer puts numbers after the noun they count, `យ៉ាងតិច` (*yang tik*) + `[Number]` goes **after** the noun: `វត្តយ៉ាងតិចមួយ` (*wat yang-tik muoy*, lit. *"wat at least one"*).
-- **The opposite — *"at most"*:** Replace `តិច` (*tik*, "little / few") with `ច្រើន` (*jreun*, "many / much") to say **`យ៉ាងច្រើន` (*yang jreun*)** = *"at most"* (e.g., `យ៉ាងច្រើនបីថ្ងៃ` *yang jreun bey thngai*, "at most three days").
+- **The opposite (*"at most"*):** Replace `តិច` (*tik*, "little / few") with `ច្រើន` (*jreun*, "many / much") to say **`យ៉ាងច្រើន` (*yang jreun*)** = *"at most"* (e.g., `យ៉ាងច្រើនបីថ្ងៃ` *yang jreun bey thngai*, "at most three days").
 - **Adding emphasis:** In everyday conversation, you may also hear `យ៉ាងតិចណាស់` (*yang tik nah*) or `យ៉ាងតិចក៏...` (*yang tik kaw...*) for *"at the very least..."*.

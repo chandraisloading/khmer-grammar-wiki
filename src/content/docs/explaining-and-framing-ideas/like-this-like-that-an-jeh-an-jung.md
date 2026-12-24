@@ -17,8 +17,8 @@ related:
 
 Khmer uses a clean pair of words to describe **how** something is done or **the way** something is:
 
-- **`អញ្ចេះ` (*an-jeh*):** **"like this"** — referring to the **current** situation, or something you are showing or about to explain right now.
-- **`អញ្ចឹង` (*an-jung*):** **"like that"** — referring to **another** situation, or something that was already mentioned.
+- **`អញ្ចេះ` (*an-jeh*):** **"like this"**, referring to the **current** situation, or something you are showing or about to explain right now.
+- **`អញ្ចឹង` (*an-jung*):** **"like that"**, referring to **another** situation, or something that was already mentioned.
 
 In casual speech, both words drop their opening *a-*, sounding like **`n'jeh`** / **`jeh`** and **`n'jung`** / **`jung`**.
 
@@ -35,7 +35,7 @@ In casual speech, both words drop their opening *a-*, sounding like **`n'jeh`** 
 | ធ្វើអញ្ចេះ។ | *thveu an-jeh.* | *thveu n'jeh.* | Do it like this. *(showing how / current situation)* |
 | រាំអញ្ចេះ! | *rom an-jeh!* | *rom n'jeh!* | Dance like this! |
 | និយាយអញ្ចេះក៏បានដែរ។ | *ni-yeay an-jeh kaw baan dae.* | *ni-yeay n'jeh kaw baan dae.* | Saying it like this is fine too. |
-| ខ្ញុំអត់បានគិតអញ្ចឹងទេ។ | *knhom ot baan kit an-jung (te).* | *nhom ot baan kit n'jung (te).* | I didn't think that way. |
+| ខ្ញុំអត់បានគិតអញ្ចឹងទេ។ | *knhom ot baan kit an-jung te.* | *nhom ot baan kit n'jung te.* | I didn't think that way. |
 | កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* | Don't do that! / Don't act like that! |
 | វាអត់មែនអញ្ចឹងទេ។ | *vea ot men an-jung te.* | *vea ot men n'jung te.* | It's not like that. |
 

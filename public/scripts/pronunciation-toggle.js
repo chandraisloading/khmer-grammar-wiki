@@ -1,6 +1,8 @@
 (() => {
   const VALID_MODES = new Set(['careful', 'casual']);
 
+  const CASUAL_AUDIO_TITLE = 'Audio is currently available in Careful mode only';
+
   function applyMode(block, mode) {
     block.setAttribute('data-pron-mode', mode);
     const buttons = block.querySelectorAll('.kgw-pron-btn');
@@ -8,6 +10,24 @@
       const isSelected = btn.getAttribute('data-pron-value') === mode;
       btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
     });
+
+    const carefulAudioButtons = block.querySelectorAll('.audio-play-btn[data-careful-only="true"]');
+    if (mode === 'casual') {
+      if (typeof window.kgwStopAudio === 'function') {
+        window.kgwStopAudio(block);
+      }
+      carefulAudioButtons.forEach((btn) => {
+        btn.disabled = true;
+        btn.setAttribute('title', CASUAL_AUDIO_TITLE);
+        btn.setAttribute('aria-label', CASUAL_AUDIO_TITLE);
+      });
+    } else {
+      carefulAudioButtons.forEach((btn) => {
+        btn.disabled = false;
+        btn.removeAttribute('title');
+        btn.setAttribute('aria-label', 'Play careful pronunciation');
+      });
+    }
   }
 
   function setExpanded(help, expanded) {

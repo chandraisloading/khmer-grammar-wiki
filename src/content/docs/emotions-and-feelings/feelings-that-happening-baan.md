@@ -33,11 +33,11 @@ In the complete structure **`ដែលបាន` (*dael baan*)**, each word keep
 | សប្បាយចិត្តបានអ៊ំមកលេង! | *sab-baay-jet baan om maok lang!* | *sab-baay-jet baan om ma-lang!* | Happy that older uncle came to visit! |
 | ខ្ញុំសប្បាយចិត្តដែលបានជួបអ្នកទាំងអស់គ្នា។ | *knhom sab-baay-jet dael baan juop neak teang auh knea.* | *nhom sab-baay-jet dae baan juop neak teang auh knea.* | I'm happy that I got to meet/see everyone. |
 | ម៉ាក់សប្បាយចិត្តដែលបានកូនមកផ្ទះ។ | *mak sab-baay-jet dael baan koun maok phteah.* | *mak sab-baay-jet dae baan koun maok phteah.* | Mom is happy that her child came home. |
-| ខ្ញុំសប្បាយចិត្តបានអាកាសធាតុល្អថ្ងៃនេះ។ | *knhom sab-baay-jet baan aa-kaah-theat la-or thngai nih.* | *nhom sab-baay-jet baan aa-kaah-theat la-or ngai nih.* | I'm glad that the weather is nice today. |
+| ខ្ញុំសប្បាយចិត្តបានអាកាសធាតុល្អថ្ងៃនេះ។ | *knhom sab-baay-jet baan aa-kaah-theat la-aw thngai nih.* | *nhom sab-baay-jet baan aa-kaah-theat la-aw ngai nih.* | I'm glad that the weather is nice today. |
 
 ## Notes & Common Mistakes
 
-- **Full form `ដែលបាន` (*dael baan*) vs. everyday `បាន` (*baan*):** Including `ដែល` (*dael*) gives the sentence a more polished, slightly formal tone—great for interviews or formal settings. In daily conversation, people commonly drop `ដែល` (*dael*).
+- **Full form `ដែលបាន` (*dael baan*) vs. everyday `បាន` (*baan*):** Including `ដែល` (*dael*) gives the sentence a more polished, slightly formal tone, making it great for interviews or formal settings. In daily conversation, people commonly drop `ដែល` (*dael*).
 - **How `បាន` (*baan*) compares to other emotion connectors:**
   - **`[Emotion] + (ដែល)បាន` (*(dael) baan*) + `[Clause]`** → feeling an emotion **that** something is happening or happened (`សប្បាយចិត្តបានអ៊ំមកលេង` *sab-baay-jet baan om maok lang*).
   - **[`[Emotion] + រឿង` (*reung*) + `[Situation / Topic]`](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/)** → feeling an emotion **about** a situation or event (`ពិបាកចិត្តរឿងយប់មិញ` *pi-baak-jet reung yup minh*).

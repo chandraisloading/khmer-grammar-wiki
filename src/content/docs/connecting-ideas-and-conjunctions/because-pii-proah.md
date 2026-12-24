@@ -40,6 +40,6 @@ In casual speech, `ដោយសារ` (*daoy-saa*) compresses to **`d'saa`**, a
 
 ## Notes & Common Mistakes
 
-- **Everyday preference:** Reach for `ដោយសារ` (*daoy-saa* / *d'saa*) first in casual speech—it is the most natural-sounding option in modern spoken Khmer, and works smoothly before both full clauses (*"because..."*) and nouns (*"because of..."*).
+- **Everyday preference:** Reach for `ដោយសារ` (*daoy-saa* / *d'saa*) first in casual speech. It is the most natural-sounding option in modern spoken Khmer, and works smoothly before both full clauses (*"because..."*) and nouns (*"because of..."*).
 - **Adding emphasis with `តែ` (*tae*):** You will very frequently hear `ដោយសារតែ` (*daoy-saa tae* / *d'saa tae*), which adds slight emphasis (*"just because / because of..."*).
 - **`ព្រោះ` (*proah*) vs. `ពីព្រោះ` (*pii proah*):** Both mean the same thing; `ព្រោះ` (*proah*) is more conversational, while `ពីព្រោះ` (*pii proah*) sounds slightly more complete or formal.

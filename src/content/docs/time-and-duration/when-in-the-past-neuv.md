@@ -33,9 +33,9 @@ When talking about a **past stage of life, role, or ongoing state** (*"when I wa
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ពេលខ្ញុំនៅក្មេង / កាលខ្ញុំនៅក្មេង | *pel / kal knhom neuv kmeng* | *pel / kal nhom neuv kmeng* | When I was young |
-| ពេលខ្ញុំនៅរៀន / កាលខ្ញុំនៅរៀន | *pel / kal knhom neuv rean* | *pel / kal nhom neuv rean* | When I was a student *(lit. "when I was still studying")* |
-| ពេលគាត់នៅបង្រៀន / កាលគាត់នៅបង្រៀន | *pel / kal kuot neuv bong-rean* | *pel / kal kuot neuv b'rean* | When he was a teacher *(lit. "when he was still teaching")* |
+| កាលខ្ញុំនៅក្មេង | *kal knhom neuv kmeng* | *kal nhom neuv kmeng* | When I was young |
+| កាលខ្ញុំនៅរៀន | *kal knhom neuv rean* | *kal nhom neuv rean* | When I was a student *(lit. "when I was still studying")* |
+| កាលគាត់នៅបង្រៀន | *kal kuot neuv bong-rean* | *kal kuot neuv b'rean* | When he was a teacher *(lit. "when he was still teaching")* |
 | ពេលគាត់នៅឈឺ ខ្ញុំធ្វើបបរឱ្យគាត់។ | *pel kuot neuv cheu, knhom thveu bo-bo aoy kuot.* | *pel kuot neuv cheu, nhom thveu bo-bo aoy kuot.* | When he was sick, I made porridge for him. |
 | ពេលគាត់នៅធ្វើមេខ្ញុំ យើងអត់ជិតស្និទ្ធដូចឥឡូវ។ | *pel kuot neuv thveu may knhom, yeung ot jet-s'net doech ey-leuv.* | *pel kuot neuv thveu may nhom, yeung ot jet-s'net doech ey-leuv.* | When she was my manager, we weren't as close as we are now. *(lit. "when she worked as my boss...")* |
 
@@ -43,12 +43,12 @@ When talking about a **past stage of life, role, or ongoing state** (*"when I wa
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ពេលគាត់ពិបាកចិត្ត... / កាលគាត់ពិបាកចិត្ត... | *pel / kal kuot pi-baak jet...* | *pel / kal kuot p'baak jet...* | When she was sad... |
+| កាលគាត់ពិបាកចិត្ត... | *kal kuot pi-baak jet...* | *kal kuot p'baak jet...* | When she was sad... |
 | ពេលគាត់ខឹង គាត់អត់និយាយជាមួយអ្នកណាទេ។ | *pel kuot kheung, kuot ot ni-yeay jea-muoy neak naa te.* | — | When he was angry, he didn't talk to anyone. |
 
 ## Notes & Common Mistakes
 
-- **Skip `នៅ` (*neuv*) for emotions:** Don't say `ពេលខ្ញុំនៅពិបាកចិត្ត` for *"When I was sad..."*—just drop `នៅ` (*neuv*) and say **`ពេលខ្ញុំពិបាកចិត្ត`** (*pel knhom pi-baak jet*) or **`កាលខ្ញុំពិបាកចិត្ត`** (*kal knhom pi-baak jet*).
+- **Skip `នៅ` (*neuv*) for emotions:** Don't say `ពេលខ្ញុំនៅពិបាកចិត្ត` for *"When I was sad..."*. Just drop `នៅ` (*neuv*) and say **`ពេលខ្ញុំពិបាកចិត្ត`** (*pel knhom pi-baak jet*) or **`កាលខ្ញុំពិបាកចិត្ត`** (*kal knhom pi-baak jet*).
 - **English role nouns → Khmer verbs (use `ធ្វើ` *thveu* for titles):** Where English says *"when I was a **student**"* or *"when he was a **teacher**"*, natural Khmer turns the role into a verb: `នៅរៀន` (*neuv rean*, "still studying") and `នៅបង្រៀន` (*neuv bong-rean*, "still teaching"). When a role is a title without its own verb (like *"manager / boss"*), add **`ធ្វើ` (*thveu*, "to do / work as")** before it: `ពេលគាត់នៅធ្វើមេខ្ញុំ` (*pel kuot neuv thveu may knhom*, *"when she worked as my manager"*).
 - **`ពេល` (*pel*) vs. `កាល` (*kal*):** `ពេល` (*pel*, "when / time") works for past, present, or future, while `កាល` (*kal*) specifically points to the **past** (*"back when..."*).
 - **Combining with `ជាមួយ` (*jea-muoy*):** Notice how the last example pairs this pattern with [`ជាមួយ` (*jea-muoy*)](/khmer-grammar-wiki/people-pronouns-and-ownership/with-someone-jea-muoy/) and [`អត់ ... ទេ` (*ot ... te*)](/khmer-grammar-wiki/sentence-basics/negation-te/) for *"didn't talk to anyone"*.

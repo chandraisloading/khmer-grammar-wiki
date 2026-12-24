@@ -12,9 +12,54 @@ function wrapTables(node) {
         type: 'element',
         tagName: 'div',
         properties: {
-          className: ['kgw-table-wrap'],
+          className: ['kgw-table-scroll'],
         },
-        children: [child],
+        children: [
+          {
+            type: 'element',
+            tagName: 'div',
+            properties: {
+              className: ['kgw-table-viewport'],
+            },
+            children: [
+              {
+                type: 'element',
+                tagName: 'div',
+                properties: {
+                  className: ['kgw-table-wrap'],
+                },
+                children: [child],
+              },
+            ],
+          },
+          {
+            type: 'element',
+            tagName: 'div',
+            properties: {
+              className: ['kgw-table-scrollbar'],
+              'aria-hidden': 'true',
+            },
+            children: [
+              {
+                type: 'element',
+                tagName: 'div',
+                properties: {
+                  className: ['kgw-table-scrollbar__track'],
+                },
+                children: [
+                  {
+                    type: 'element',
+                    tagName: 'div',
+                    properties: {
+                      className: ['kgw-table-scrollbar__thumb'],
+                    },
+                    children: [],
+                  },
+                ],
+              },
+            ],
+          },
+        ],
       };
     } else if (child) {
       wrapTables(child);

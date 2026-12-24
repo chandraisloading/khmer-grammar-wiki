@@ -1,4 +1,6 @@
 export const CATEGORY_LABELS: Record<string, string> = {
+  'getting-started': 'Getting Started',
+  'learning-progression': 'Learning Journey',
   'sentence-basics': 'Sentence Basics',
   'people-pronouns-and-ownership': 'People, Pronouns & Ownership',
   'asking-questions': 'Asking Questions',
@@ -23,9 +25,9 @@ export function isGrammarNoteId(id: string): boolean {
     normalized !== 'index' &&
     normalized !== 'contributing' &&
     normalized !== 'acknowledgments' &&
-    normalized !== 'grammar-index' &&
+    normalized !== 'learning-progression' &&
     !normalized.startsWith('getting-started/') &&
-    !normalized.startsWith('grammar-index/')
+    !normalized.startsWith('learning-progression/')
   );
 }
 

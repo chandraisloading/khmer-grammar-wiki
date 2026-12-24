@@ -18,7 +18,7 @@ related:
 
 Placed before a **verb / action** (typically closed with `ទេ` *te*), **`អត់បាច់` (*ot bach*)** and **`មិនបាច់` (*min bach*)** mean **"don't need to," "don't have to,"** or **"no need to."**
 
-It is the standard way to negate obligation in Khmer—serving as the everyday negative counterpart to [`ត្រូវ(តែ)` (*trov(-tae)*, *"must / have to"*)](/khmer-grammar-wiki/ability-and-possibility/must-have-to-trov-tae/). Said on its own (`អត់បាច់ទេ` *ot bach te* / `មិនបាច់ទេ` *min bach te*), it is also a polite, reassuring way to say **"No need"** or **"Don't bother."**
+It is the standard way to negate obligation in Khmer, serving as the everyday negative counterpart to [`ត្រូវ(តែ)` (*trov(-tae)*, *"must / have to"*)](/khmer-grammar-wiki/ability-and-possibility/must-have-to-trov-tae/). Said on its own (`អត់បាច់ទេ` *ot bach te* / `មិនបាច់ទេ` *min bach te*), it is also a polite, reassuring way to say **"No need"** or **"Don't bother."**
 
 | Phrase | Romanization | Tone / Register |
 | :--- | :--- | :--- |
@@ -47,7 +47,7 @@ In casual speech, `មិនបាច់` (*min bach*) very often compresses to 
 
 ## Notes & Common Mistakes
 
-- **Never use `បាច់` (*bach*) alone in positive sentences:** `បាច់` (*bach*) is only used in negative phrases with `អត់` (*ot*) or `មិន` (*min*). To say you *have to* do something, use [`ត្រូវ(តែ)` (*trov(-tae)*)](/khmer-grammar-wiki/ability-and-possibility/must-have-to-trov-tae/)—and to say *"don't have to"*, always use `អត់បាច់ / មិនបាច់` (*ot bach / min bach*) rather than `អត់ត្រូវតែ`.
+- **Never use `បាច់` (*bach*) alone in positive sentences:** `បាច់` (*bach*) is only used in negative phrases with `អត់` (*ot*) or `មិន` (*min*). To say you *have to* do something, use [`ត្រូវ(តែ)` (*trov(-tae)*)](/khmer-grammar-wiki/ability-and-possibility/must-have-to-trov-tae/). To say *"don't have to"*, always use `អត់បាច់ / មិនបាច់` (*ot bach / min bach*) rather than `អត់ត្រូវតែ`.
 - **Actions (`អត់បាច់` *ot bach*) vs. Things (`អត់ត្រូវការ` *ot trov-kaa*):** Use **`អត់បាច់ / មិនបាច់`** (*ot bach / min bach*) before a **verb** (*"don't need to go"*). To say you don't need a **noun / thing**, use [`អត់ត្រូវការ ... ទេ` (*ot trov-kaa ... te*)](/khmer-grammar-wiki/ability-and-possibility/need-trov-kaa/) instead (e.g., `ខ្ញុំអត់ត្រូវការទឹកទេ` *knhom ot trov-kaa teuk te*, *"I don't need water"*).
 - **`អត់បាច់ / មិនបាច់` (*ot bach / min bach*) vs. `កុំ` (*kom*):** [`កុំ` (*kom*)](/khmer-grammar-wiki/suggestions-advice-and-requests/dont-kom/) tells or advises someone **not** to do something (`កុំទៅ!` *kom teuv!*, *"Don't go!"*), while `អត់បាច់ / មិនបាច់` (*ot bach / min bach*) removes obligation (`អត់បាច់ទៅទេ` *ot bach teuv te*, *"You don't have to go"*).
 - **Softening with `អី` (*ey*):** In warm, reassuring speech, speakers often add `អី` (*ey*) before `ទេ` (*te*) to soften the tone further (e.g., `អត់បាច់បារម្ភអីទេ` *ot bach baa-rom ey te*, *"No need to worry at all"*).

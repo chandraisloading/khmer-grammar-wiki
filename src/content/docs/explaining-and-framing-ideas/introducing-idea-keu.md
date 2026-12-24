@@ -16,7 +16,7 @@ related:
 
 Unlike `ជា` (*jea*), standalone **`គឺ` (*keu*)** is **not** simply a shortened version of [`គឺជា` (*keu jea*)](/khmer-grammar-wiki/sentence-basics/to-be-keu-jea/).
 
-Instead, **`គឺ` (*keu*)** is used to **introduce an idea, topic, explanation, or answer**—carrying a **"reveal"** feeling right after a longer descriptive setup phrase (like *"What I want to say **is**..."* or *"The hard part **is**..."* in English).
+Instead, **`គឺ` (*keu*)** is used to **introduce an idea, topic, explanation, or answer**, carrying a **"reveal"** feeling right after a longer descriptive setup phrase (like *"What I want to say **is**..."* or *"The hard part **is**..."* in English).
 
 ## Structure
 

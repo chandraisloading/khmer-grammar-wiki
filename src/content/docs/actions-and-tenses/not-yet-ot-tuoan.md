@@ -16,7 +16,7 @@ related:
 
 ## Meaning & Usage
 
-`អត់ទាន់` (*ot tuoan*)—or the more formal/written `មិនទាន់` (*min tuoan*)—is placed right **before a verb** (typically closed with `ទេ` *te*) to express that **an action has not happened yet**.
+`អត់ទាន់` (*ot tuoan*), or the more formal/written `មិនទាន់` (*min tuoan*), is placed right **before a verb** (typically closed with `ទេ` *te*) to express that **an action has not happened yet**.
 
 It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khmer-grammar-wiki/actions-and-tenses/completed-haeuy/): it shows that the action hasn't taken place *so far*, while usually leaving open that it will happen later. Said on its own (`អត់ទាន់ទេ` *ot tuoan te*), it is the natural everyday way to answer **"Not yet."**
 
@@ -26,7 +26,7 @@ It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khm
 >
 > **Still not yet:** `[Subject] + នៅអត់ទាន់ (*neuv ot tuoan*) + [Verb] (+ [Object]) + ទេ (*te*)`
 >
-> **Short reply:** `អត់ទាន់ទេ (*ot tuoan te*)` — *"Not yet."*
+> **Short reply:** `អត់ទាន់ទេ (*ot tuoan te*)`: *"Not yet."*
 
 ## Examples
 
@@ -45,4 +45,4 @@ It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khm
 - **Natural reply to `...ហើយឬនៅ?` (*...haeuy reu neuv?*):** When someone asks if you've done something yet (`ញ៉ាំបាយហើយឬនៅ?` *nham baay haeuy reu neuv?*, *"Have you eaten yet?"*), answer `ហើយ` (*haeuy*, *"Already"*) or **`អត់ទាន់ទេ` (*ot tuoan te*, *"Not yet"*)**.
 - **`អត់ទាន់` (*ot tuoan*) vs. `មិនទាន់` (*min tuoan*):** Both mean *"not yet"*; `អត់ទាន់` (*ot tuoan*) is everyday spoken Khmer, while `មិនទាន់` (*min tuoan*) is more formal or written.
 - **Adding `នៅ` (*neuv*) for *"still not yet"*:** Putting `នៅ` (*neuv*, *"still"*) right before `អត់ទាន់` (*ot tuoan*) emphasizes that something *still* hasn't happened (`នៅអត់ទាន់មកដល់ទេ` *neuv ot tuoan maok dol te*, *"still hasn't arrived yet"*).
-- **Inside Action + Result structures:** You can also place `អត់ទាន់` (*ot tuoan*) in the middle of an [Action + Result](/khmer-grammar-wiki/actions-and-tenses/action-and-result/) pair to show the result hasn't been achieved *yet*—for example, `គិតអត់ទាន់ឃើញ` (*kit ot tuoan kheunh*, *"haven't figured it out / decided yet"*) or `ញ៉ាំអត់ទាន់អស់` (*nham ot tuoan auh*, *"haven't finished eating it yet"*).
+- **Inside Action + Result structures:** You can also place `អត់ទាន់` (*ot tuoan*) in the middle of an [Action + Result](/khmer-grammar-wiki/actions-and-tenses/action-and-result/) pair to show the result hasn't been achieved *yet*. For example, `គិតអត់ទាន់ឃើញ` (*kit ot tuoan kheunh*, *"haven't figured it out / decided yet"*) or `ញ៉ាំអត់ទាន់អស់` (*nham ot tuoan auh*, *"haven't finished eating it yet"*).

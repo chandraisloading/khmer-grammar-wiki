@@ -16,7 +16,7 @@ related:
 
 ## Meaning & Usage
 
-To express **"before"** when connecting two events, Khmer uses **`មុន` (*mun*)** or **`មុនពេល` (*mun pel*, literally "before the time")**. It works just like English *"before"*—you can put it at the **beginning** or in the **middle** of a sentence.
+To express **"before"** when connecting two events, Khmer uses **`មុន` (*mun*)** or **`មុនពេល` (*mun pel*, literally "before the time")**. It works just like English *"before"*. You can put it at the **beginning** or in the **middle** of a sentence.
 
 ## Structure
 
@@ -49,8 +49,8 @@ To express **"before"** when connecting two events, Khmer uses **`មុន` (*m
   - **"Before / In the past" (standalone time word):** use [`ពីមុន` (*pii mun*)](/khmer-grammar-wiki/time-and-duration/before-in-the-past-pii-mun/) (*"Before, I didn't know how to speak Khmer"*).
   - **"First (ahead of others)":** see ['First': សិន (sin) vs. មុន (mun)](/khmer-grammar-wiki/sequencing-events/first-sin-vs-mun/).
   - **"Last [week / weekend / year]":** placed *after* a time word, `មុន` (*mun*) means *"last / previous"* (`អាទិត្យមុន` *aa-tet mun*, *"last week"*; `សៅរ៍អាទិត្យមុន` *sauv-aa-tet mun*, *"last weekend"*).
-  - **"More than before":** `ជាងមុន` (*jeang mun*) — see [Comparisons: ជាង (jeang)](/khmer-grammar-wiki/comparisons-and-degree/comparisons-jeang/).
+  - **"More than before":** `ជាងមុន` (*jeang mun*). See [Comparisons: ជាង (jeang)](/khmer-grammar-wiki/comparisons-and-degree/comparisons-jeang/).
 
-:::tip[Common Phrase: មុនហ្នឹង (mun nung) — "Just Now / Just Before"]
-**`មុនហ្នឹង` (*mun nung*)** is a very common everyday way to say **"just now"** or **"just before"**—for example: `ខ្ញុំញ៉ាំបាយមុនហ្នឹង។` (*knhom nham baay mun nung.*, *"I just ate."*).
+:::tip[Common Phrase: មុនហ្នឹង (mun nung), "Just Now / Just Before"]
+**`មុនហ្នឹង` (*mun nung*)** is a common everyday way to say **"just now"** or **"just before"**. For example: `ខ្ញុំញ៉ាំបាយមុនហ្នឹង។` (*knhom nham baay mun nung.*, *"I just ate."*).
 :::

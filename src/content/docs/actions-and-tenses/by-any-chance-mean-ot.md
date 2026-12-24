@@ -16,7 +16,7 @@ related:
 
 Placing **`មាន` (*mean*, literally *"have"*)** before a verb and closing with **`អត់?` (*ot?*)** creates a casual, soft **"Did you happen to...?"** or **"By any chance did you...?"** question.
 
-It is especially common when checking whether someone happened to see, take, or do something—sounding much gentler and less accusatory than asking directly without `មាន` (*mean*).
+It is especially common when checking whether someone happened to see, take, or do something, sounding much gentler and less accusatory than asking directly without `មាន` (*mean*).
 
 ## Structure
 

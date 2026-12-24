@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-This trio expresses **degree, size, or uncountable amount**—answering *"how [adjective]?"* or *"how much?"* without using an exact number:
+This trio expresses **degree, size, or uncountable amount**, answering *"how [adjective]?"* or *"how much?"* without using an exact number:
 
 | Word | Romanization | Meaning |
 | :--- | :--- | :--- |
@@ -58,4 +58,4 @@ In casual speech, `ប៉ុណ្ណា` (*pon-naa*), `ប៉ុណ្ណេះ
 ## Notes & Common Mistakes
 
 - **`ប៉ុណ្ណា` (*pon-naa*) vs. `ប៉ុន្មាន` (*pon-maan*):** Use [`ប៉ុន្មាន` (*pon-maan*)](/khmer-grammar-wiki/asking-questions/how-many-pon-maan/) when expecting a **number** (prices, age, days, time, countable items). Use **`ប៉ុណ្ណា` (*pon-naa*)** for **adjectives** (*"how busy?"*, *"how small?"*) and **uncountable amounts** (*"how much sugar?"*).
-- **Easy way to remember the trio:** The endings match Khmer's core question and pointing words—`ណា` (*naa*, "which") → `ប៉ុណ្ណា` (*pon-naa*), `នេះ` (*nih*, "this") → `ប៉ុណ្ណេះ` (*pon-nih*), and `ហ្នឹង` (*nung*, "that") → `ប៉ុណ្ណឹង` (*pon-nung*).
+- **Easy way to remember the trio:** The endings match Khmer's core question and pointing words: `ណា` (*naa*, "which") → `ប៉ុណ្ណា` (*pon-naa*), `នេះ` (*nih*, "this") → `ប៉ុណ្ណេះ` (*pon-nih*), and `ហ្នឹង` (*nung*, "that") → `ប៉ុណ្ណឹង` (*pon-nung*).

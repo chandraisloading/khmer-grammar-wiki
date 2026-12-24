@@ -17,8 +17,8 @@ related:
 
 `ហ្មង` (*mong*) is an ultra-common spoken particle placed at the **end** of a phrase. It has two main everyday uses:
 
-1. **Strong emphasizer (with adjectives):** Adds punchy, enthusiastic emphasis—like English **"so..."**, **"super..."**, or **"seriously...!"** (`ឆ្ងាញ់ហ្មង!` *chnganh mong!*, *"So delicious!"*).
-2. **Directness / "straightaway" (with actions):** Emphasizes doing something **directly, immediately, or with no detours**—like English **"just straight..."** or **"right away"** (`ខ្ញុំទៅផ្ទះហ្មង` *knhom teuv phteah mong*, *"I just went straight home"*).
+1. **Strong emphasizer (with adjectives):** Adds punchy, enthusiastic emphasis, like English **"so..."**, **"super..."**, or **"seriously...!"** (`ឆ្ងាញ់ហ្មង!` *chnganh mong!*, *"So delicious!"*).
+2. **Directness / "straightaway" (with actions):** Emphasizes doing something **directly, immediately, or with no detours**, like English **"just straight..."** or **"right away"** (`ខ្ញុំទៅផ្ទះហ្មង` *knhom teuv phteah mong*, *"I just went straight home"*).
 
 `ហ្មង` (*mong*) is the casual contraction of formal `តែម្ដង` (*tae m'dong*), compressed into a single syllable.
 

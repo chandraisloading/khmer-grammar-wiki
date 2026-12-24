@@ -16,6 +16,7 @@ export const collections = {
         level: z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']).optional(),
         tags: z.array(z.string()).default([]),
         related: z.array(reference('docs')).max(4).default([]),
+        audioAllTables: z.boolean().optional(),
       }),
     }),
   }),

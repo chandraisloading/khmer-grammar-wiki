@@ -16,7 +16,7 @@ related:
 
 ## Meaning & Usage
 
-**`អស់` (*auh*)** literally means **"used up / depleted / all gone"**. Placed right **after a verb** (or verb + object), it acts as a resultative particle that emphasizes doing something **all the way / completely / entirely—leaving nothing left**:
+**`អស់` (*auh*)** literally means **"used up / depleted / all gone"**. Placed right **after a verb** (or verb + object), it acts as a resultative particle that emphasizes doing something **all the way / completely / entirely**, leaving nothing left:
 
 - **Positive (`[Verb] + អស់` *auh* / `អស់ហើយ` *auh haeuy*):** You did the action to **everything** until nothing remained (`ញ៉ាំអស់` *nham auh* = *"eat everything, leaving no food left"*; `លក់អស់ហើយ` *luok auh haeuy* = *"sold out completely"*).
 - **Negative (`[Verb] + អត់អស់ + ទេ` *ot auh te*):** You did the action, **but couldn't finish all of it** (`ញ៉ាំអត់អស់ទេ` *nham ot auh te* = *"couldn't / can't finish the food"*).
@@ -48,7 +48,7 @@ related:
   - `ខ្ញុំញ៉ាំអត់អស់ទេ` (*knhom nham ot auh te*) = *"I ate, but **couldn't finish it all**."*
   - `ខ្ញុំអត់ញ៉ាំទេ` (*knhom ot nham te*) = *"I **didn't eat** / I'm not eating."*
 - **`អស់ហើយ` (*auh haeuy*) vs. [`រួចហើយ` (*ruoch haeuy*)](/khmer-grammar-wiki/actions-and-tenses/finished-already-ruoch-haeuy/):** Both translate as *"finished"*, but they mean different things:
-  - `ខ្ញុំញ៉ាំបាយរួចហើយ` (*knhom nham baay ruoch haeuy*) = *"I'm **done eating**"* (the meal is over—there might still be food left).
+  - `ខ្ញុំញ៉ាំបាយរួចហើយ` (*knhom nham baay ruoch haeuy*) = *"I'm **done eating**"* (the meal is over, though there might still be food left).
   - `ខ្ញុំញ៉ាំអស់ហើយ` (*knhom nham auh haeuy*) = *"I **ate every last bit**"* (nothing is left).
-- **Standalone "all gone / out of [X]":** Without a verb before it, `អស់` (*auh*) means **"all gone"** or **"out of [something]"**—e.g., `អស់ហើយ!` (*auh haeuy!*, *"It's all gone!"*), `អស់លុយហើយ` (*auh luoy haeuy*, *"out of money"*), `អស់ថ្មហើយ` (*auh tmaw haeuy*, *"out of battery"*), or `អស់កម្លាំង` (*auh kom-lang*, *"exhausted / out of energy"*).
+- **Standalone "all gone / out of [X]":** Without a verb before it, `អស់` (*auh*) means **"all gone"** or **"out of [something]"**, e.g., `អស់ហើយ!` (*auh haeuy!*, *"It's all gone!"*), `អស់លុយហើយ` (*auh luoy haeuy*, *"out of money"*), `អស់ថ្មហើយ` (*auh tmaw haeuy*, *"out of battery"*), or `អស់កម្លាំង` (*auh kom-lang*, *"exhausted / out of energy"*).
 - **Same `អស់` in `ទាំងអស់` (*teang auh*, "all"):** This is the same `អស់` (*auh*) that combines with [`ទាំង` (*teang*)](/khmer-grammar-wiki/counting-and-amounts/including-teang/) and [`គ្នា` (*knea*)](/khmer-grammar-wiki/people-pronouns-and-ownership/each-other-together-knea/) to form `ទាំងអស់` (*teang auh*, *"all / everything"*) and `ទាំងអស់គ្នា` (*teang auh knea*, *"everyone"*).

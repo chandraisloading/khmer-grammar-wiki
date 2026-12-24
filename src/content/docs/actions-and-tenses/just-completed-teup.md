@@ -16,7 +16,7 @@ related:
 
 ## Meaning & Usage
 
-**`ទើប` (*teup*)**—very often expanded to **`ទើបតែ` (*teup tae*)**—is placed right **before a verb** to express that an action has **just** happened or was **just completed** moments ago (equivalent to English **"just [verb]ed"** or **"have just [verb]ed"**).
+**`ទើប` (*teup*)** (very often expanded to **`ទើបតែ` (*teup tae*)**) is placed right **before a verb** to express that an action has **just** happened or was **just completed** moments ago (equivalent to English **"just [verb]ed"** or **"have just [verb]ed"**).
 
 In casual speech, `ទើប` (*teup*) is almost always pronounced **`tum`** (final *-p* softening to *-m*), and `ទើបតែ` (*teup tae*) flows as **`tum ta`** (or simply **`tum`**).
 
@@ -47,4 +47,4 @@ In casual speech, `ទើប` (*teup*) is almost always pronounced **`tum`** (fi
   - [`កំពុង` (*kom-pong*)](/khmer-grammar-wiki/actions-and-tenses/progressive-kom-pong/) → **currently** happening
   - **`ទើប` (*teup* / *tum*)** → **just** happened (moments ago)
   - [`ហើយ` (*haeuy*)](/khmer-grammar-wiki/actions-and-tenses/completed-haeuy/) / [`រួចហើយ` (*ruoch haeuy*)](/khmer-grammar-wiki/actions-and-tenses/finished-already-ruoch-haeuy/) → **already** done / completely finished
-- **Pairing with durations (`បាន + [Duration]`):** `ទើប(តែ)` (*teup (tae)*) pairs naturally with [`បាន + [Duration]` (*baan ...*)](/khmer-grammar-wiki/time-and-duration/duration-for-how-long-baan-haeuy/) to say something has *only just* been going on for a short time—often closed with `ទេ` (*te*) to highlight how short it is (`ទើបតែរៀនបានពីរខែទេ` *teup tae rean baan pii khae te*, *"only been studying for two months"*).
+- **Pairing with durations (`បាន + [Duration]`):** `ទើប(តែ)` (*teup (tae)*) pairs naturally with [`បាន + [Duration]` (*baan ...*)](/khmer-grammar-wiki/time-and-duration/duration-for-how-long-baan-haeuy/) to say something has *only just* been going on for a short time, often closed with `ទេ` (*te*) to highlight how short it is (`ទើបតែរៀនបានពីរខែទេ` *teup tae rean baan pii khae te*, *"only been studying for two months"*).

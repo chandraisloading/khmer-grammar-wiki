@@ -16,7 +16,7 @@ related:
 
 ## Meaning & Usage
 
-**`ក្រោយមក` (*kraoy maok*)** means **"later on..."** or **"afterward..."**—used in **storytelling** to move forward to events that happened after an earlier event already in context.
+**`ក្រោយមក` (*kraoy maok*)** means **"later on..."** or **"afterward..."**. It is used in **storytelling** to move forward to events that happened after an earlier event already in context.
 
 It combines [`ក្រោយ` (*kraoy*, "after / behind")](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/) + `មក` (*maok*, "come", literally *"coming after"*), and pairs especially naturally with [`ដំបូងៗ` (*dom-boung dom-boung*, *"at first / originally"*)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/) to show how a story or situation unfolded over time.
 

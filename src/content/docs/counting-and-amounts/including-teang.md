@@ -15,7 +15,7 @@ related:
 
 ## Meaning & Usage
 
-When counting people, days, or objects, Khmer uses **`ទាំង` (*teang*)** right before the item you want to include—meaning **"including..."**—followed by the phrase that gives the total count:
+When counting people, days, or objects, Khmer uses **`ទាំង` (*teang*)** right before the item you want to include (meaning **"including..."**), followed by the phrase that gives the total count:
 
 | Phrase | Romanization | Meaning |
 | :--- | :--- | :--- |
@@ -41,5 +41,5 @@ When counting people, days, or objects, Khmer uses **`ទាំង` (*teang*)** 
 ## Notes & Common Mistakes
 
 - **Same `ទាំង` as in "all" / "everyone":** This is the same `ទាំង` (*teang*) found in `ទាំងអស់` (*teang auh*, *"including all / all"*) and [`ទាំងអស់គ្នា` (*teang auh knea*, *"everyone"*)](/khmer-grammar-wiki/people-pronouns-and-ownership/each-other-together-knea/).
-- **Don't forget classifiers when counting:** When your counting phrase totals people or specific objects, pair the number with the appropriate classifier (like `នាក់` *neak* for people)—see [Common Classifiers](/khmer-grammar-wiki/counting-and-amounts/common-classifiers/).
+- **Don't forget classifiers when counting:** When your counting phrase totals people or specific objects, pair the number with the appropriate classifier (like `នាក់` *neak* for people). See [Common Classifiers](/khmer-grammar-wiki/counting-and-amounts/common-classifiers/).
 - **Adding `ផង` (*phong*) for emphasis:** In casual speech, you'll also hear `ទាំង [X] ផង` (*teang [X] phong*, *"including [X] as well"*), e.g., `ទាំងខ្ញុំផង មានប្រាំនាក់` (*teang knhom phong, mean pram neak*).

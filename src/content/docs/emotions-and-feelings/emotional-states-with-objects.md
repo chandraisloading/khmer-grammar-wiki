@@ -16,14 +16,14 @@ related:
 
 ## Meaning & Usage
 
-In English, emotional states require *"to be"* plus a preposition (*"angry **with**"*, *"annoyed **with**"*, *"scared **of**"*). In everyday Khmer, most emotion words work directly like transitive verbs—you place the person or thing **right after the emotion word** with no *"to be"* and no preposition:
+In English, emotional states require *"to be"* plus a preposition (*"angry **with**"*, *"annoyed **with**"*, *"scared **of**"*). In everyday Khmer, most emotion words work directly like transitive verbs: you place the person or thing **right after the emotion word** with no *"to be"* and no preposition:
 
 | Emotion | Romanization | Meaning |
 | :--- | :--- | :--- |
 | `ខឹង` | *kheung* | angry / mad (with) |
 | `ធុញ` | *thoinh* | annoyed / fed up (with) |
 | `ខ្លាច` | *khlaach* | scared / afraid (of) |
-| `ខកចិត្តនឹង` | *khok-jet neung* | disappointed (in) — **exception: requires `នឹង` (*neung*)** |
+| `ខកចិត្តនឹង` | *khok-jet neung* | disappointed (in); **exception: requires `នឹង` (*neung*)** |
 
 In casual speech, `ងងឹត` (*ngo-ngeut*) often shifts to **`l'ngeut`**.
 

@@ -18,13 +18,13 @@ related:
 
 **`ពីមុន` (*pii mun*, literally "from before")** means **"before," "previously," "formerly,"** or **"in the past."**
 
-Use it as a standalone time expression to talk about a **past state, habit, or situation**—especially when contrasting how things *used to be* with how they are now (*"Before, I didn't know how to speak Khmer [but now I do]"*).
+Use it as a standalone time expression to talk about a **past state, habit, or situation**, especially when contrasting how things *used to be* with how they are now (*"Before, I didn't know how to speak Khmer [but now I do]"*).
 
 ## Structure
 
-> **At the beginning (most common — time frame, contrasts, negatives):** `ពីមុន (*pii mun*) + [Subject] + [Verb / State]`
+> **At the beginning (most common: time frame, contrasts, negatives):** `ពីមុន (*pii mun*) + [Subject] + [Verb / State]`
 >
-> **At the end (possible — positive statements & questions):** `[Subject] + [Verb / State] + ពីមុន (*pii mun*)`
+> **At the end (possible: positive statements & questions):** `[Subject] + [Verb / State] + ពីមុន (*pii mun*)`
 
 ## Examples
 
@@ -49,12 +49,12 @@ Use it as a standalone time expression to talk about a **past state, habit, or s
 ## Notes & Common Mistakes
 
 - **Beginning vs. end of a sentence:**
-  - Placing **`ពីមុន` (*pii mun*) at the start** is the most natural default—especially for **negative sentences** (`អត់ ... ទេ` *ot ... te*) and **"before vs. now"** contrasts.
+  - Placing **`ពីមុន` (*pii mun*) at the start** is the most natural default, especially for **negative sentences** (`អត់ ... ទេ` *ot ... te*) and **"before vs. now"** contrasts.
   - Placing **`ពីមុន` (*pii mun*) at the end** is grammatically natural in **positive statements** (especially with `ធ្លាប់` *thloap*, *"used to / have ever"*) and **yes/no questions** (right before the question particle [`អត់` (*ot*)](/khmer-grammar-wiki/asking-questions/question-ot/)).
-  - **Avoid putting `ពីមុន` (*pii mun*) at the end of negative sentences**—keep it at the front instead (`ពីមុន ខ្ញុំអត់ចេះ...ទេ` *pii mun, knhom ot jeh... te*).
+  - **Avoid putting `ពីមុន` (*pii mun*) at the end of negative sentences.** Keep it at the front instead (`ពីមុន ខ្ញុំអត់ចេះ...ទេ` *pii mun, knhom ot jeh... te*).
 - **`ពីមុន` (*pii mun*) vs. `មុនពេល` (*mun pel*) / `មុន` (*mun*):** Use **`ពីមុន` (*pii mun*)** on its own to mean *"before / previously / in the past"*. To connect two events (*"before eating"*, *"before 5 o'clock"*), use [`មុនពេល` (*mun pel*) or `មុន` (*mun*)](/khmer-grammar-wiki/sequencing-events/before-mun-pel/) instead.
 - **Often paired with [`ធ្លាប់` (*thloap*, "used to / have ever")](/khmer-grammar-wiki/actions-and-tenses/have-ever-used-to-thloap/):** `ពីមុន` (*pii mun*) very commonly teams up with `ធ្លាប់` (*thloap*) to talk about past habits or life experiences.
 
-:::tip[Adding កាល (kal): កាលពីមុន (kal pii mun) — "Back in the Past"]
-You will often hear **`កាលពីមុន` (*kal pii mun*)** at the start of a sentence. Adding `កាល` (*kal*, "back when") gives a slightly stronger *"back then / back in the past"* feel—similar to [`ពេល / កាល ... នៅ` (*pel / kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/). To say *how long ago* (e.g., *"10 years ago"*), insert the duration inside it: [`កាលពី ... មុន` (*kal pii ... mun*)](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/).
+:::tip[Adding កាល (kal): កាលពីមុន (kal pii mun), "Back in the Past"]
+You will often hear **`កាលពីមុន` (*kal pii mun*)** at the start of a sentence. Adding `កាល` (*kal*, "back when") gives a slightly stronger *"back then / back in the past"* feel, similar to [`ពេល / កាល ... នៅ` (*pel / kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/). To say *how long ago* (e.g., *"10 years ago"*), insert the duration inside it: [`កាលពី ... មុន` (*kal pii ... mun*)](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/).
 :::

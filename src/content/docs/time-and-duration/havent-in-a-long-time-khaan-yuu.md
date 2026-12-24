@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-`ខាន` (*khaan* — literally *"to miss / skip / go without doing"*) paired with `យូរ` (*yuu* — *"a long time"*) expresses that someone **hasn't done an action for a long time**.
+`ខាន` (*khaan*, literally *"to miss / skip / go without doing"*) paired with `យូរ` (*yuu*, *"a long time"*) expresses that someone **hasn't done an action for a long time**.
 
 ## Structure
 
@@ -31,6 +31,6 @@ related:
 
 ## Notes & Common Mistakes
 
-- **Adding `ហើយ` (*haeuy*):** In everyday speech, adding `ហើយ` (*haeuy*) at the end (`ខានជួបគ្នាយូរហើយ` — *khaan juop knea yuu haeuy*) is very common and emphasizes *"it's already been a long time"*.
+- **Adding `ហើយ` (*haeuy*):** In everyday speech, adding `ហើយ` (*haeuy*) at the end (`ខានជួបគ្នាយូរហើយ`, *khaan juop knea yuu haeuy*) is very common and emphasizes *"it's already been a long time"*.
 - **Replacing `យូរ` (*yuu*) with a specific duration:** You can swap `យូរ` (*yuu*) for a concrete time period, e.g., `ខានជួបគ្នាពីរឆ្នាំហើយ` (*khaan juop knea pii chnam haeuy*, "haven't seen each other for two years").
 - **No negation word needed:** `ខាន` (*khaan*) already carries the negative meaning (*"haven't / missed doing"*), so you do **not** add `អត់` (*ot*) or `មិន` (*min*) before it.

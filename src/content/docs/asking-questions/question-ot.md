@@ -18,8 +18,8 @@ In modern spoken Khmer, turning a statement into a **yes/no question** depends o
 
 | Particle | Romanization | When to Use It |
 | :--- | :--- | :--- |
-| `អត់?` | *ot?* | **Verbs & adjectives** — asking whether someone does an action or whether something has a quality (*"Are you eating?"*, *"Is it delicious?"*) |
-| `មែន?` | *men?* | **Nouns / identity ("Is X [a Y]?")** — asking whether something or someone **is** something (*"Is she a teacher?"*, *"Is this your phone?"*). Use `មែន?` (*men?*), **not** `អត់?` (*ot?*). |
+| `អត់?` | *ot?* | **Verbs & adjectives:** asking whether someone does an action or whether something has a quality (*"Are you eating?"*, *"Is it delicious?"*) |
+| `មែន?` | *men?* | **Nouns / identity ("Is X [a Y]?"):** asking whether something or someone **is** something (*"Is she a teacher?"*, *"Is this your phone?"*). Use `មែន?` (*men?*), **not** `អត់?` (*ot?*). |
 
 ## Structure
 
@@ -29,7 +29,7 @@ In modern spoken Khmer, turning a statement into a **yes/no question** depends o
 
 ## Examples
 
-### 1. Using `អត់?` (*ot?*) — verbs & adjectives
+### 1. Using `អត់?` (*ot?*) for Verbs & Adjectives
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
@@ -37,16 +37,16 @@ In modern spoken Khmer, turning a statement into a **yes/no question** depends o
 | កាហ្វេនេះឆ្ងាញ់អត់? | *kaa-fe nih chnganh ot?* | — | Is this coffee delicious? |
 | ថ្ងៃនេះបងទំនេរអត់? | *thngai nih bong tom-ne ot?* | *ngai nih bong tom-ne ot?* | Are you free today? |
 
-### 2. Using `មែន?` (*men?*) — asking if something IS something
+### 2. Using `មែន?` (*men?*) to Ask If Something IS Something
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| គាត់ (ជា) គ្រូបង្រៀនមែន? | *kuot (jea) kruu bong-rean men?* | *kuot (jea) kruu b'rean men?* | Is she/he a teacher? |
-| នេះ (ជា) ទូរស័ព្ទបងមែន? | *nih (jea) tuu-ro-sop bong men?* | *nih (jea) tuu-r'sop bong men?* | Is this your phone? |
+| គាត់គ្រូបង្រៀនមែន? | *kuot kruu bong-rean men?* | *kuot kruu b'rean men?* | Is she/he a teacher? |
+| នេះទូរស័ព្ទបងមែន? | *nih tuu-ro-sop bong men?* | *nih tuu-r'sop bong men?* | Is this your phone? |
 
 ## Notes & Common Mistakes
 
-- **Don't use `អត់?` (*ot?*) for "Is X a [Noun]?":** Ending an identity question like *"Is she a teacher?"* with `អត់?` (*ot?*) sounds unnatural—use **`មែន?` (*men?*)** instead (with optional `ជា` *jea*).
-- **`អត់` (*ot*) vs. `ទេ` (*te*):** `ទេ` (*te*) also works as a yes/no question particle (and is frequently taught in textbooks), but **`អត់` (*ot*) is much more standard in modern Khmer** for asking yes/no questions. In everyday speech today, `ទេ` (*te*) is mainly used as a closing particle at the end of negative (*"not"*) sentences—for example, `ខ្ញុំអត់ដឹងទេ` (*knhom ot deung te*, "I don't know").
-- **Position of `អត់` (*ot*) changes the meaning:** Placed *before* a verb, `អត់` (*ot*) means *"not"* (`ខ្ញុំអត់ទៅទេ` — *knhom ot teuv te*, "I'm not going"). Placed at the *end* of a statement, `អត់` (*ot*) turns it into a yes/no question (`អ្នកទៅអត់?` — *neak teuv ot?*, "Are you going?").
-- **Other use of `មែន?` (*men?*):** `មែន?` (*men?*) can also be added to any statement to ask a confirmation question (*"..., right?"*)—see [Confirmation Questions: មែន (men)](/khmer-grammar-wiki/asking-questions/confirmation-men/).
+- **Don't use `អត់?` (*ot?*) for "Is X a [Noun]?":** Ending an identity question like *"Is she a teacher?"* with `អត់?` (*ot?*) sounds unnatural. Use **`មែន?` (*men?*)** instead (with optional `ជា` *jea*).
+- **`អត់` (*ot*) vs. `ទេ` (*te*):** `ទេ` (*te*) also works as a yes/no question particle (and is frequently taught in textbooks), but **`អត់` (*ot*) is much more standard in modern Khmer** for asking yes/no questions. In everyday speech today, `ទេ` (*te*) is mainly used as a closing particle at the end of negative (*"not"*) sentences, for example `ខ្ញុំអត់ដឹងទេ` (*knhom ot deung te*, "I don't know").
+- **Position of `អត់` (*ot*) changes the meaning:** Placed *before* a verb, `អត់` (*ot*) means *"not"* (`ខ្ញុំអត់ទៅទេ` *knhom ot teuv te*, "I'm not going"). Placed at the *end* of a statement, `អត់` (*ot*) turns it into a yes/no question (`អ្នកទៅអត់?` *neak teuv ot?*, "Are you going?").
+- **Other use of `មែន?` (*men?*):** `មែន?` (*men?*) can also be added to any statement to ask a confirmation question (*"..., right?"*). See [Confirmation Questions: មែន (men)](/khmer-grammar-wiki/asking-questions/confirmation-men/).

@@ -16,12 +16,115 @@
 }
 
 /* Responsive horizontally scrollable Markdown tables */
+.sl-markdown-content .kgw-table-scroll:not(:where(.not-content *)) {
+  width: 100%;
+  max-width: 100%;
+}
+
+.sl-markdown-content .kgw-table-viewport:not(:where(.not-content *)) {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 0;
+}
+
+.sl-markdown-content .kgw-table-viewport::before,
+.sl-markdown-content .kgw-table-viewport::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2rem;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 150ms ease;
+  z-index: 2;
+}
+
+.sl-markdown-content .kgw-table-viewport::before {
+  left: 0;
+  background: linear-gradient(to right, var(--sl-color-bg), transparent);
+}
+
+.sl-markdown-content .kgw-table-viewport::after {
+  right: 0;
+  background: linear-gradient(to left, var(--sl-color-bg), transparent);
+}
+
+.sl-markdown-content .kgw-table-scroll[data-can-scroll-left='true'] .kgw-table-viewport::before {
+  opacity: 1;
+}
+
+.sl-markdown-content .kgw-table-scroll[data-can-scroll-right='true'] .kgw-table-viewport::after {
+  opacity: 1;
+}
+
 .sl-markdown-content .kgw-table-wrap:not(:where(.not-content *)) {
   width: 100%;
   max-width: 100%;
+  margin-top: 0;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
+}
+
+.sl-markdown-content .kgw-table-wrap:focus-visible:not(:where(.not-content *)) {
+  outline: 2px solid var(--sl-color-text-accent);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+/* Hide native scrollbar once custom always-visible scrollbar is active */
+.sl-markdown-content .kgw-table-scroll[data-scroll-ready='true'][data-scrollable='true'] .kgw-table-wrap:not(:where(.not-content *)) {
+  scrollbar-width: none;
+}
+
+.sl-markdown-content .kgw-table-scroll[data-scroll-ready='true'][data-scrollable='true'] .kgw-table-wrap::-webkit-scrollbar {
+  display: none;
+}
+
+/* Always-visible custom horizontal scrollbar (only shown when table overflows) */
+.sl-markdown-content .kgw-table-scrollbar:not(:where(.not-content *)) {
+  display: none;
+  margin-top: 0.25rem;
+  padding: 0.35rem 0;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.sl-markdown-content .kgw-table-scroll[data-scrollable='true'] .kgw-table-scrollbar:not(:where(.not-content *)) {
+  display: block;
+}
+
+.sl-markdown-content .kgw-table-scrollbar__track:not(:where(.not-content *)) {
+  position: relative;
+  width: 100%;
+  height: 0.4375rem;
+  border-radius: 9999px;
+  background-color: var(--sl-color-gray-5);
+  overflow: hidden;
+}
+
+:root[data-theme='light'] .sl-markdown-content .kgw-table-scrollbar__track:not(:where(.not-content *)) {
+  background-color: var(--sl-color-gray-6);
+}
+
+.sl-markdown-content .kgw-table-scrollbar__thumb:not(:where(.not-content *)) {
+  height: 100%;
+  border-radius: 9999px;
+  background-color: var(--sl-color-gray-3);
+  will-change: transform;
+  transition: background-color 150ms ease;
+}
+
+:root[data-theme='light'] .sl-markdown-content .kgw-table-scrollbar__thumb:not(:where(.not-content *)) {
+  background-color: var(--sl-color-gray-4);
+}
+
+.sl-markdown-content .kgw-table-scrollbar:hover .kgw-table-scrollbar__thumb:not(:where(.not-content *)),
+.sl-markdown-content .kgw-table-scroll[data-dragging='true'] .kgw-table-scrollbar__thumb:not(:where(.not-content *)) {
+  background-color: var(--sl-color-text-accent);
 }
 
 .sl-markdown-content .kgw-table-wrap > table:not(:where(.not-content *)) {
@@ -84,6 +187,146 @@
 
 .audio-play-btn__icon {
   font-size: 0.75em;
+}
+
+.audio-play-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.audio-play-btn:disabled:hover {
+  border-color: var(--sl-color-hairline-light, var(--sl-color-gray-5));
+  background: var(--sl-color-bg-nav, transparent);
+}
+
+/* Borderless inline speaker icon after Khmer example text */
+.audio-play-btn--inline {
+  border: none;
+  border-radius: 0.25rem;
+  background: transparent;
+  color: var(--sl-color-gray-3);
+  padding: 0.1rem 0.15rem;
+  margin-inline-start: 0.25rem;
+  vertical-align: -0.15em;
+  line-height: 1;
+  transition: color 150ms ease, opacity 150ms ease;
+}
+
+.audio-play-btn--inline:hover {
+  border-color: transparent;
+  background: transparent;
+  color: var(--sl-color-text-accent);
+}
+
+.audio-play-btn--inline:focus-visible {
+  outline: 2px solid var(--sl-color-text-accent);
+  outline-offset: 2px;
+}
+
+.audio-play-btn--inline[aria-pressed='true'] {
+  border-color: transparent;
+  background: transparent;
+  color: var(--sl-color-text-accent);
+}
+
+.audio-play-btn--inline[aria-pressed='true'] .audio-speaker__wave {
+  animation: kgw-speaker-pulse 0.9s ease-in-out infinite;
+}
+
+.audio-play-btn--inline:disabled,
+.audio-play-btn--inline:disabled:hover {
+  border-color: transparent;
+  background: transparent;
+  color: var(--sl-color-gray-3);
+  opacity: 0.3;
+}
+
+.audio-play-btn--inline .audio-play-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  font-size: 1em;
+}
+
+/* Clickable underlined Khmer phrase with inline speaker icon */
+.audio-play-btn--phrase {
+  display: inline;
+  padding: 0.05em 0.12em;
+  margin: 0;
+  border-radius: 0.25rem;
+  color: inherit;
+  font-family: 'Noto Sans Khmer', sans-serif;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  text-align: left;
+  white-space: normal;
+  vertical-align: baseline;
+  user-select: text;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.audio-play-btn--phrase .audio-play-btn__text {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: var(--sl-color-gray-4);
+  text-underline-offset: 0.35em;
+  text-decoration-skip-ink: auto;
+  transition: text-decoration-color 150ms ease;
+}
+
+.audio-play-btn--phrase .audio-play-btn__icon {
+  margin-inline-start: 0.25em;
+  color: var(--sl-color-gray-3);
+  vertical-align: -0.15em;
+  white-space: nowrap;
+  transition: color 150ms ease, opacity 150ms ease;
+}
+
+.audio-play-btn--phrase:hover,
+.audio-play-btn--phrase[aria-pressed='true'] {
+  background: var(--sl-color-accent-low);
+  color: inherit;
+}
+
+.audio-play-btn--phrase:hover .audio-play-btn__text,
+.audio-play-btn--phrase[aria-pressed='true'] .audio-play-btn__text {
+  text-decoration-style: solid;
+  text-decoration-color: var(--sl-color-text-accent);
+}
+
+.audio-play-btn--phrase:hover .audio-play-btn__icon,
+.audio-play-btn--phrase[aria-pressed='true'] .audio-play-btn__icon {
+  color: var(--sl-color-text-accent);
+}
+
+.audio-play-btn--phrase:disabled,
+.audio-play-btn--phrase:disabled:hover {
+  opacity: 1;
+  background: transparent;
+  color: inherit;
+  cursor: default;
+}
+
+.audio-play-btn--phrase:disabled .audio-play-btn__text,
+.audio-play-btn--phrase:disabled:hover .audio-play-btn__text {
+  text-decoration-line: none;
+  text-decoration-color: var(--sl-color-gray-4);
+}
+
+.audio-play-btn--phrase:disabled .audio-play-btn__icon,
+.audio-play-btn--phrase:disabled:hover .audio-play-btn__icon {
+  color: var(--sl-color-gray-3);
+  opacity: 0.3;
+}
+
+@keyframes kgw-speaker-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
 }
 
 /* Prominent, responsive header search bar */
@@ -304,6 +547,18 @@
   font-size: 0.8em;
   line-height: 1.35;
   white-space: nowrap;
+}
+
+.kgw-level-next-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  text-decoration: none;
+}
+
+.kgw-level-next-link > span:last-child {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 /* Interactive Careful / Casual toggle on example tables */

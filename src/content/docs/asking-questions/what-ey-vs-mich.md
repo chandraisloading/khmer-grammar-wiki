@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-`អី` (*ey*) — the everyday spoken form of formal **`អ្វី` (*a-vey*)** — is the basic Khmer word for **"what"** when asking about a **thing, object, name, or specific activity**.
+`អី` (*ey*), the everyday spoken form of formal **`អ្វី` (*a-vey*)**, is the basic Khmer word for **"what"** when asking about a **thing, object, name, or specific activity**.
 
 In casual speech, formal `អ្វី` (*a-vey*) shortens to **`អី` (*ey*)** (often softened with `គេ` *ke* as **`អីគេ` *ey ke***).
 
@@ -42,5 +42,5 @@ Unlike English, Khmer keeps **`អី` (*ey*)** in the **same spot where the ans
 - **Formal `អ្វី` (*a-vey*) vs. spoken `អី` (*ey*):** `អ្វី` (*a-vey*) appears in news, books, and formal speeches, while `អី` (*ey*) (or `អីគេ` *ey ke*) is standard in everyday conversation.
 
 :::note[Next: Asking 'What' for Opinions, Speech, or Elaboration]
-`អី` (*ey*) covers concrete things and activities—but when English *"What...?"* asks for an **opinion**, **what someone said**, **what to do**, or **elaboration/characteristics**, Khmer switches to **`ម៉េច` (*mich*)** instead. Continue to [Asking 'What' for Opinions, Speech, or Elaboration: ម៉េច (mich)](/khmer-grammar-wiki/asking-questions/what-using-mich/).
+`អី` (*ey*) covers concrete things and activities, but when English *"What...?"* asks for an **opinion**, **what someone said**, **what to do**, or **elaboration/characteristics**, Khmer switches to **`ម៉េច` (*mich*)** instead. Continue to [Asking 'What' for Opinions, Speech, or Elaboration: ម៉េច (mich)](/khmer-grammar-wiki/asking-questions/what-using-mich/).
 :::

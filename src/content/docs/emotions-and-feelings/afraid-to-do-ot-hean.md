@@ -50,4 +50,4 @@ related:
 ## Notes & Common Mistakes
 
 - **`អត់ហ៊ាន` (*ot-hean*) vs. `ខ្លាច` (*khlaach*):** Use **`អត់ហ៊ាន` (*ot-hean*)** before a **verb** (*"afraid to drive"*, *"afraid to try"*). Use [`ខ្លាច` (*khlaach*)](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/) before a **noun/thing** (*"scared of the dark"*, `ខ្លាចងងឹត` *khlaach ngo-ngeut*).
-- **Using `ហ៊ាន` (*hean*) alone:** Because `ហ៊ាន` (*hean*) already means *"dare / be brave enough"*, you don't need a double negative (*"not afraid"*)—just drop `អត់` (*ot*) and use **`ហ៊ាន` (*hean*)** directly before the verb.
+- **Using `ហ៊ាន` (*hean*) alone:** Because `ហ៊ាន` (*hean*) already means *"dare / be brave enough"*, you don't need a double negative (*"not afraid"*). Just drop `អត់` (*ot*) and use **`ហ៊ាន` (*hean*)** directly before the verb.

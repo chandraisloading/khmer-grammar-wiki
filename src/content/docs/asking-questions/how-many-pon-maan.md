@@ -14,7 +14,7 @@ related:
 
 ## Meaning & Usage
 
-`ប៉ុន្មាន` (*pon-maan*) means **"how many"** or **"how much"** and is used to ask about any number or quantity—including **money/prices, age, days, time, and countable items**.
+`ប៉ុន្មាន` (*pon-maan*) means **"how many"** or **"how much"** and is used to ask about any number or quantity, including **money/prices, age, days, time, and countable items**.
 
 In casual speech, `ប៉ុន្មាន` (*pon-maan*) often compresses to **`p'maan`**.
 
@@ -36,5 +36,5 @@ Just like a regular number, `ប៉ុន្មាន` (*pon-maan*) sits in the 
 
 ## Notes & Common Mistakes
 
-- **Same position as a number:** Simply replace the number in a statement with `ប៉ុន្មាន` (*pon-maan*) to form the question—e.g., `បីថ្ងៃ` (*bey thngai*, "three days") → `ប៉ុន្មានថ្ងៃ?` (*pon-maan thngai?*, "how many days?"); `បីនាក់` (*bey neak*, "three people") → `ប៉ុន្មាននាក់?` (*pon-maan neak?*, "how many people?").
+- **Same position as a number:** Simply replace the number in a statement with `ប៉ុន្មាន` (*pon-maan*) to form the question, e.g., `បីថ្ងៃ` (*bey thngai*, "three days") → `ប៉ុន្មានថ្ងៃ?` (*pon-maan thngai?*, "how many days?"); `បីនាក់` (*bey neak*, "three people") → `ប៉ុន្មាននាក់?` (*pon-maan neak?*, "how many people?").
 - **Telling time:** Where English asks *"What time is it?"*, Khmer uses `ប៉ុន្មាន` (*pon-maan*), not `អី` (*ey*): `ម៉ោងប៉ុន្មាន?` (*maong pon-maan?*).

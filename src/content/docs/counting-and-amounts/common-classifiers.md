@@ -31,24 +31,24 @@ In casual speech, the final *-l* in `ក្បាល` (*kbaal*) often drops to *
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| មានប៉ុន្មាននាក់? | *mean bpon-maan neak?* | *mean b'maan neak?* | How many people? |
+| មានប៉ុន្មាននាក់? | *mean pon-maan neak?* | *mean p'maan neak?* | How many people? |
 | សិស្សបីនាក់ | *seh bey neak* | — | three students |
-| ឆ្កែពីរក្បាល | *chkae bpii kbaal* | *chkae bpii kbaa* | two dogs |
+| ឆ្កែពីរក្បាល | *chkae pii kbaal* | *chkae pii kbaa* | two dogs |
 | ប៊ិចមួយដើម | *bich muoy daeum* | *bich m'daeum* | one pen |
 | ដើមឈើមួយដើម | *daeum cheu muoy daeum* | *daeum cheu m'daeum* | one tree |
-| ថ្នាំមួយគ្រាប់ | *t'nam muoy kroap* | *t'nam m'kroap* | one medicine tablet |
-| ទូរស័ព្ទមួយគ្រឿង | *dtuu-ro-sop muoy kroeung* | *dtuu-r'sop m'kroeung* | one phone |
+| ថ្នាំមួយគ្រាប់ | *th'nam muoy kroap* | *th'nam m'kroap* | one medicine tablet |
+| ទូរស័ព្ទមួយគ្រឿង | *tuu-ro-sop muoy kroeung* | *tuu-r'sop m'kroeung* | one phone |
 
 ## Tricky Case: When the Noun Matches Its Classifier
 
-Some Khmer nouns are the **exact same word** as their own classifier—for example, `គ្រាប់` (*kroap*) means *"seed"* and is also the classifier for small round objects. Because repeating `គ្រាប់` (*kroap*) twice (`គ្រាប់ពីរគ្រាប់` — *kroap bpii kroap*) sounds redundant, Khmer handles *"I have 2 seeds"* in two different ways depending on context:
+Some Khmer nouns are the **exact same word** as their own classifier—for example, `គ្រាប់` (*kroap*) means *"seed"* and is also the classifier for small round objects. Because repeating `គ្រាប់` (*kroap*) twice (`គ្រាប់ពីរគ្រាប់` — *kroap pii kroap*) sounds redundant, Khmer handles *"I have 2 seeds"* in two different ways depending on context:
 
 | Situation | Khmer | Romanization | Casual | What Gets Omitted |
 | :--- | :--- | :--- | :--- | :--- |
-| **No prior context** (introducing the seeds) | ខ្ញុំមានគ្រាប់ពីរ។ | *knhom mean kroap bpii.* | *nhom mean kroap bpii.* | Classifier is omitted (`[Noun] + [Number]`) |
-| **With prior context** (already talking about the seeds) | ខ្ញុំមានពីរគ្រាប់។ | *knhom mean bpii kroap.* | *nhom mean bpii kroap.* | Object/noun is omitted (`[Number] + [Classifier]`) |
+| **No prior context** (introducing the seeds) | ខ្ញុំមានគ្រាប់ពីរ។ | *knhom mean kroap pii.* | *nhom mean kroap pii.* | Classifier is omitted (`[Noun] + [Number]`) |
+| **With prior context** (already talking about the seeds) | ខ្ញុំមានពីរគ្រាប់។ | *knhom mean pii kroap.* | *nhom mean pii kroap.* | Object/noun is omitted (`[Number] + [Classifier]`) |
 
-**Why this doesn't work for other nouns:** If a noun's name does **not** match its classifier (like `ប៊ិច` *bich*, "pen", which uses `ដើម` *daeum*), you cannot say `ខ្ញុំមានពីរដើម` (*knhom mean bpii daeum*) out of nowhere—without prior context, the listener only hears *"I have two long things"* and won't know whether you mean pens, trees, or sticks.
+**Why this doesn't work for other nouns:** If a noun's name does **not** match its classifier (like `ប៊ិច` *bich*, "pen", which uses `ដើម` *daeum*), you cannot say `ខ្ញុំមានពីរដើម` (*knhom mean pii daeum*) out of nowhere—without prior context, the listener only hears *"I have two long things"* and won't know whether you mean pens, trees, or sticks.
 
 ## Notes & Common Mistakes
 

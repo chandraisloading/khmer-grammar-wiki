@@ -8,10 +8,10 @@ tags: ["verbs", "aspect", "future"]
 sidebar:
   order: 7
 related:
-  - actions-and-tenses/just-completed-dteup
+  - actions-and-tenses/just-completed-teup
   - tone-emphasis-and-reactions/almost-close-call-bih
-  - explaining-and-framing-ideas/about-om-bpii
-  - ability-and-possibility/about-probably-bro-hael
+  - explaining-and-framing-ideas/about-om-pii
+  - ability-and-possibility/about-probably-pro-hael
 ---
 
 ## Meaning & Usage
@@ -27,13 +27,13 @@ related:
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំជិតដល់ហើយ។ | *knhom jet dol haeuy.* | *nhom jet dol haeuy.* | I'm about to arrive. / I'm almost there. |
-| មេឃជិតភ្លៀងហើយ។ | *mek jet pleang haeuy.* | — | It's about to rain. |
-| ខ្ញុំជិតធ្វើការចប់ហើយ។ | *knhom jet tveu kaa jop haeuy.* | *nhom jet tveu kaa jop haeuy.* | I'm almost finished working. |
-| រឿងជិតចាប់ផ្តើមហើយ។ | *reung jet jap-pdaeum haeuy.* | — | The movie is about to start. |
+| មេឃជិតភ្លៀងហើយ។ | *mek jet phleang haeuy.* | — | It's about to rain. |
+| ខ្ញុំជិតធ្វើការចប់ហើយ។ | *knhom jet thveu kaa jop haeuy.* | *nhom jet thveu kaa jop haeuy.* | I'm almost finished working. |
+| រឿងជិតចាប់ផ្តើមហើយ។ | *reung jet jap-phdaeum haeuy.* | — | The movie is about to start. |
 
 ## Notes & Common Mistakes
 
 - **Usually paired with `ហើយ` (*haeuy*):** Adding `ហើយ` (*haeuy*) at the end (`ជិត ... ហើយ` — *jet ... haeuy*) is very natural in everyday speech and reinforces that the moment is right around the corner (*"almost ... now"*).
-- **Two meanings of `ជិត` (*jet*):** Before a **verb**, `ជិត` (*jet*) means *"about to / almost"* (`ជិតដល់` — *jet dol*, "about to arrive"). Before a **place or noun**, it means *"near / close to"* (`ជិតផ្ទះ` — *jet pteah*, "close to home").
-- **Aspect progression:** Think of the three core aspect markers as a timeline: `ជិត` (*jet*, **about to**) → `កំពុង` (*kom-bpong*, **currently doing**) → `ហើយ` (*haeuy*, **already done**).
+- **Two meanings of `ជិត` (*jet*):** Before a **verb**, `ជិត` (*jet*) means *"about to / almost"* (`ជិតដល់` — *jet dol*, "about to arrive"). Before a **place or noun**, it means *"near / close to"* (`ជិតផ្ទះ` — *jet phteah*, "close to home").
+- **Aspect progression:** Think of the three core aspect markers as a timeline: `ជិត` (*jet*, **about to**) → `កំពុង` (*kom-pong*, **currently doing**) → `ហើយ` (*haeuy*, **already done**).
 - **Compare with [`ប៊ិះ` (*bih*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/almost-close-call-bih/):** Use `ជិត` (*jet*) for *"almost / about to"* (approaching a point), and **`ប៊ិះ` (*bih*)** for a **close call** (*"I almost fell"*, *"That was close!"*).

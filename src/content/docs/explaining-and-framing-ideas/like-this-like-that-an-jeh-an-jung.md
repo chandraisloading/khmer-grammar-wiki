@@ -32,12 +32,12 @@ In casual speech, both words drop their opening *a-*, sounding like **`n'jeh`** 
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ធ្វើអញ្ចេះ។ | *tveu an-jeh.* | *tveu n'jeh.* | Do it like this. *(showing how / current situation)* |
+| ធ្វើអញ្ចេះ។ | *thveu an-jeh.* | *thveu n'jeh.* | Do it like this. *(showing how / current situation)* |
 | រាំអញ្ចេះ! | *rom an-jeh!* | *rom n'jeh!* | Dance like this! |
 | និយាយអញ្ចេះក៏បានដែរ។ | *ni-yeay an-jeh kaw baan dae.* | *ni-yeay n'jeh kaw baan dae.* | Saying it like this is fine too. |
-| ខ្ញុំអត់បានគិតអញ្ចឹងទេ។ | *knhom ot baan kit an-jung (dte).* | *nhom ot baan kit n'jung (dte).* | I didn't think that way. |
-| កុំធ្វើអញ្ចឹង! | *kom tveu an-jung!* | *kom tveu n'jung!* | Don't do that! / Don't act like that! |
-| វាអត់មែនអញ្ចឹងទេ។ | *vea ot men an-jung dte.* | *vea ot men n'jung dte.* | It's not like that. |
+| ខ្ញុំអត់បានគិតអញ្ចឹងទេ។ | *knhom ot baan kit an-jung (te).* | *nhom ot baan kit n'jung (te).* | I didn't think that way. |
+| កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* | Don't do that! / Don't act like that! |
+| វាអត់មែនអញ្ចឹងទេ។ | *vea ot men an-jung te.* | *vea ot men n'jung te.* | It's not like that. |
 
 ## Notes & Common Mistakes
 

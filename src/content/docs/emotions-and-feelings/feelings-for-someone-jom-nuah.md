@@ -30,12 +30,12 @@ In one-on-one conversation, it is very natural to **drop both the subject (*"I"*
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំសប្បាយចិត្តជំនួស! | *knhom sab-baay-jet jom-nuah!* | *nhom sab-baay-jet jom-nuah!* | I'm happy for you! |
 | សប្បាយចិត្តជំនួស! | *sab-baay-jet jom-nuah!* | — | Happy for you! *(dropping "I" and "you" one-on-one)* |
-| រំភើបជំនួស! | *rum-peup jom-nuah!* | — | I'm excited for you! |
+| រំភើបជំនួស! | *rum-pheup jom-nuah!* | — | I'm excited for you! |
 | ខ្ញុំសប្បាយចិត្តជំនួសគាត់។ | *knhom sab-baay-jet jom-nuah kuot.* | *nhom sab-baay-jet jom-nuah kuot.* | I'm happy for him/her. |
 
 ## Notes & Common Mistakes
 
 - **Don't use `សម្រាប់` (*som-rap*) for feelings:** Although `សម្រាប់` (*som-rap*) translates to English *"for"* (e.g., a gift *for* someone, or something meant *for* someone), Khmer does **not** use `សម្រាប់` (*som-rap*) to say you feel happy or excited *for* someone. Always use **`ជំនួស` (*jom-nuah*)** for empathy/shared feelings.
 - **Why `ជំនួស` (*jom-nuah*) works here:** Because `ជំនួស` (*jom-nuah*) also means *"instead / in place of"*, saying `សប្បាយចិត្តជំនួស` (*sab-baay-jet jom-nuah*) carries the warm nuance of *"I'm so happy as if I were in your place."*
-- **Dropping pronouns in one-on-one conversation:** When speaking directly to someone, dropping both `ខ្ញុំ` (*knhom*, "I") and the word for *"you"* (`សប្បាយចិត្តជំនួស!` *sab-baay-jet jom-nuah!*, `រំភើបជំនួស!` *rum-peup jom-nuah!*) sounds completely natural and enthusiastic.
+- **Dropping pronouns in one-on-one conversation:** When speaking directly to someone, dropping both `ខ្ញុំ` (*knhom*, "I") and the word for *"you"* (`សប្បាយចិត្តជំនួស!` *sab-baay-jet jom-nuah!*, `រំភើបជំនួស!` *rum-pheup jom-nuah!*) sounds completely natural and enthusiastic.
 - **Compare with feelings *toward* someone:** To express feelings directed **at** someone or something (*"angry with"*, *"annoyed with"*, *"scared of"*), see [Emotions Toward Someone or Something](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/).

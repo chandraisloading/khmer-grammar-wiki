@@ -10,7 +10,7 @@ sidebar:
 related:
   - ability-and-possibility/couldnt-cant-ot-baan
   - actions-and-tenses/did-you-get-to-baan-ot
-  - actions-and-tenses/not-yet-ot-dtuoan
+  - actions-and-tenses/not-yet-ot-tuoan
 ---
 
 ## Meaning & Usage
@@ -21,27 +21,27 @@ Placing **`អត់បាន` (*ot baan*)** **before** an action means **"didn'
 
 ## Structure
 
-> **"Didn't [do something]":** `([Time]) + [Subject] + អត់បាន (*ot baan*) + [Action] + (ទេ *dte*)`
+> **"Didn't [do something]":** `([Time]) + [Subject] + អត់បាន (*ot baan*) + [Action] + (ទេ *te*)`
 
 ## Examples
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ម្សិលមិញខ្ញុំអត់បានទៅកន្លែងហាត់ប្រាណទេ។ | *mi-sil-minh knhom ot baan dteuv kon-laeng haat braan dte.* | *m'sil-minh nhom ot baan dteuv k'laeng haat braan dte.* | I didn't go to the gym yesterday. |
-| ព្រឹកមិញគាត់អត់បានញ៉ាំបាយព្រឹកទេ។ | *breuk minh kuot ot baan nham baay breuk dte.* | — | She didn't eat breakfast this morning. |
-| យប់មិញគាត់អត់បានខលមកទេ។ | *yup minh kuot ot baan call maok dte.* | — | He didn't call me last night. |
-| យើងអត់បានមើលរឿងទេ។ | *yeung ot baan meul reung dte.* | — | We didn't watch the movie. |
-| ខ្ញុំអត់បានធ្វើការងារចប់ទាន់ពេលទេ។ | *knhom ot baan tveu kaa-ngea jop dtuoan bpel dte.* | *nhom ot baan tveu kaa-ngea jop dtuoan bpel dte.* | I didn't finish my work on time. |
+| ម្សិលមិញខ្ញុំអត់បានទៅកន្លែងហាត់ប្រាណទេ។ | *mi-sil-minh knhom ot baan teuv kon-laeng haat praan te.* | *m'sil-minh nhom ot baan teuv k'laeng haat praan te.* | I didn't go to the gym yesterday. |
+| ព្រឹកមិញគាត់អត់បានញ៉ាំបាយព្រឹកទេ។ | *preuk minh kuot ot baan nham baay preuk te.* | — | She didn't eat breakfast this morning. |
+| យប់មិញគាត់អត់បានខលមកទេ។ | *yup minh kuot ot baan call maok te.* | — | He didn't call me last night. |
+| យើងអត់បានមើលរឿងទេ។ | *yeung ot baan meul reung te.* | — | We didn't watch the movie. |
+| ខ្ញុំអត់បានធ្វើការងារចប់ទាន់ពេលទេ។ | *knhom ot baan thveu kaa-ngea jop tuoan pel te.* | *nhom ot baan thveu kaa-ngea jop tuoan pel te.* | I didn't finish my work on time. |
 
 ## Critical Word Order: `អត់បាន + [Action]` vs. `[Action] + អត់បាន`
 
 | Position | Khmer | Romanization | Casual | Meaning |
 | :--- | :--- | :--- | :--- | :--- |
-| **`អត់បាន` BEFORE action** | ខ្ញុំ**អត់បាន**ទៅទេ។ | *knhom **ot baan** dteuv dte.* | *nhom **ot baan** dteuv dte.* | I **didn't** go. *(simply didn't happen)* |
-| **`អត់បាន` AFTER action** | ខ្ញុំទៅ**អត់បាន**ទេ។ | *knhom dteuv **ot baan** dte.* | *nhom dteuv **ot baan** dte.* | I **couldn't / can't** go. *(there was an obstacle preventing it)* |
+| **`អត់បាន` BEFORE action** | ខ្ញុំ**អត់បាន**ទៅទេ។ | *knhom **ot baan** teuv te.* | *nhom **ot baan** teuv te.* | I **didn't** go. *(simply didn't happen)* |
+| **`អត់បាន` AFTER action** | ខ្ញុំទៅ**អត់បាន**ទេ។ | *knhom teuv **ot baan** te.* | *nhom teuv **ot baan** te.* | I **couldn't / can't** go. *(there was an obstacle preventing it)* |
 
 ## Notes & Common Mistakes
 
 - **Always put `អត់បាន` (*ot baan*) before the verb for *"didn't"*:** Swapping the order to `[Action] + អត់បាន` (*[Action] + ot baan*) shifts the sentence from a plain past negative (*"didn't"*) to inability (*"couldn't / can't"*) — see ['Can't' / 'Couldn't': [Action] + អត់បាន (ot baan)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/).
 - **Matching question form:** This is the direct negative counterpart to [`បាន + [Action] + អត់?` (*baan + [Action] + ot?*)](/khmer-grammar-wiki/actions-and-tenses/did-you-get-to-baan-ot/) (*"Did you get to...?"*).
-- ***"Didn't"* vs. *"Not yet"*:** Use `អត់បាន` (*ot baan*) when the moment has passed (*"didn't"*). If you still plan to do it (*"haven't yet"*), use [`អត់ទាន់` (*ot dtuoan*)](/khmer-grammar-wiki/actions-and-tenses/not-yet-ot-dtuoan/).
+- ***"Didn't"* vs. *"Not yet"*:** Use `អត់បាន` (*ot baan*) when the moment has passed (*"didn't"*). If you still plan to do it (*"haven't yet"*), use [`អត់ទាន់` (*ot tuoan*)](/khmer-grammar-wiki/actions-and-tenses/not-yet-ot-tuoan/).

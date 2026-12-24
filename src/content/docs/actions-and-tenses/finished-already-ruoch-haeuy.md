@@ -9,8 +9,8 @@ sidebar:
   order: 4
 related:
   - actions-and-tenses/completed-haeuy
-  - actions-and-tenses/just-completed-dteup
-  - actions-and-tenses/not-yet-ot-dtuoan
+  - actions-and-tenses/just-completed-teup
+  - actions-and-tenses/not-yet-ot-tuoan
   - actions-and-tenses/action-and-result
 ---
 
@@ -28,13 +28,13 @@ In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to **`ruoch
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំធ្វើការងារផ្ទះរួចហើយ។ | *knhom tveu kaa-ngea pteah ruoch haeuy.* | *nhom tveu kaa-ngea pteah ruoch haeuy.* | I've already finished my homework. |
+| ខ្ញុំធ្វើការងារផ្ទះរួចហើយ។ | *knhom thveu kaa-ngea phteah ruoch haeuy.* | *nhom thveu kaa-ngea phteah ruoch haeuy.* | I've already finished my homework. |
 | ខ្ញុំញ៉ាំបាយរួចហើយ។ | *knhom nham baay ruoch haeuy.* | *nhom nham baay ruoch haeuy.* | I've already finished eating. |
-| គាត់ងូតទឹករួចហើយ។ | *kuot ngoot dteuk ruoch haeuy.* | — | He/she has already finished showering. |
-| ខ្ញុំផ្ញើអ៊ីមែលរួចហើយ។ | *knhom pnhaeu email ruoch haeuy.* | *nhom pnhaeu email ruoch haeuy.* | I've already sent the email. |
+| គាត់ងូតទឹករួចហើយ។ | *kuot ngoot teuk ruoch haeuy.* | — | He/she has already finished showering. |
+| ខ្ញុំផ្ញើអ៊ីមែលរួចហើយ។ | *knhom phnhaeu email ruoch haeuy.* | *nhom phnhaeu email ruoch haeuy.* | I've already sent the email. |
 
 ## Notes & Common Mistakes
 
 - **`រួចហើយ` (*ruoch haeuy*) vs. plain `ហើយ` (*haeuy*):** Both indicate completion, but adding `រួច` (*ruoch*) emphasizes that a task or process is **all done / completely wrapped up**.
 - **Standalone reply:** Said on its own, `រួចហើយ!` (*ruoch haeuy!*) is a natural way to say *"All done!"* or *"I'm finished!"*.
-- **Saying "Not finished yet":** Pair `អត់ទាន់` (*ot dtuoan*, "not yet") with `រួច` (*ruoch*) and `ទេ` (*dte*): `អត់ទាន់រួចទេ` (*ot dtuoan ruoch dte*, "Not done yet").
+- **Saying "Not finished yet":** Pair `អត់ទាន់` (*ot tuoan*, "not yet") with `រួច` (*ruoch*) and `ទេ` (*te*): `អត់ទាន់រួចទេ` (*ot tuoan ruoch te*, "Not done yet").

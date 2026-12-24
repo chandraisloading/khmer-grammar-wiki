@@ -2,7 +2,7 @@
 title: "'[Time] Later / Next': ក្រោយ (kraoy)"
 description: "How to say '[time] later' and 'next week, month, or year' using ក្រោយ (kraoy)."
 khmer: "ក្រោយ"
-romanization: ["kraoy", "dop ni-tii kraoy", "pi tngai kraoy", "atet kraoy", "chnam kraoy"]
+romanization: ["kraoy", "dop ni-tii kraoy", "pi thngai kraoy", "atet kraoy", "chnam kraoy"]
 level: A2
 tags: ["verbs", "aspect", "time", "sequence"]
 sidebar:
@@ -10,7 +10,7 @@ sidebar:
 related:
   - time-and-duration/ago-the-other-day-mun
   - sequencing-events/later-on-kraoy-maok
-  - sequencing-events/next-after-bon-dtop-maok-vs-bon-dtop-bpii
+  - sequencing-events/next-after-bon-top-maok-vs-bon-top-pii
 ---
 
 ## Meaning & Usage
@@ -19,8 +19,8 @@ Placed **after** a time amount or unit, **`ក្រោយ` (*kraoy*, "after / l
 
 | Khmer | Romanization | Meaning | Mirror with `មុន` (*mun*) |
 | :--- | :--- | :--- | :--- |
-| `ដប់នាទីក្រោយ` | *dop nea-dtii kraoy* | **10 minutes later** | `ដប់នាទីមុន` (*dop nea-dtii mun*, "10 minutes ago") |
-| `ពីរថ្ងៃក្រោយ` | *bpii tngai kraoy* | **2 days later** | `ពីរថ្ងៃមុន` (*bpii tngai mun*, "2 days ago") |
+| `ដប់នាទីក្រោយ` | *dop nea-tii kraoy* | **10 minutes later** | `ដប់នាទីមុន` (*dop nea-tii mun*, "10 minutes ago") |
+| `ពីរថ្ងៃក្រោយ` | *pii thngai kraoy* | **2 days later** | `ពីរថ្ងៃមុន` (*pii thngai mun*, "2 days ago") |
 | `អាទិត្យក្រោយ` | *aa-tet kraoy* | **next week** | `អាទិត្យមុន` (*aa-tet mun*, "last week") |
 | `ឆ្នាំក្រោយ` | *chnam kraoy* | **next year** | `ឆ្នាំមុន` (*chnam mun*, "last year") |
 
@@ -42,13 +42,13 @@ English actually uses the same logic when we say *"the days **following**"*.
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ដប់នាទីក្រោយ គាត់មកដល់។ | *dop nea-dtii kraoy, kuot maok dol.* | *dop nea-dtii kraoy, kuot ma'dol.* | Ten minutes later, he/she arrived. |
-| ពីរថ្ងៃក្រោយ មេឃឈប់ភ្លៀង។ | *bpii tngai kraoy, mek chop pleang.* | — | Two days later, it stopped raining. |
-| ប៉ុន្មានខែក្រោយ គេរៀបការ។ | *bpon-maan khae kraoy, ke reap-kaa.* | *b'maan khae kraoy, ke reap-kaa.* | A few months later, they got married. |
-| អាទិត្យក្រោយ ខ្ញុំទៅសៀមរាប។ | *aa-tet kraoy, knhom dteuv seam reap.* | *aa-tet kraoy, nhom dteuv seam reap.* | Next week, I'm going to Siem Reap. |
+| ដប់នាទីក្រោយ គាត់មកដល់។ | *dop nea-tii kraoy, kuot maok dol.* | *dop nea-tii kraoy, kuot ma'dol.* | Ten minutes later, he/she arrived. |
+| ពីរថ្ងៃក្រោយ មេឃឈប់ភ្លៀង។ | *pii thngai kraoy, mek chop phleang.* | — | Two days later, it stopped raining. |
+| ប៉ុន្មានខែក្រោយ គេរៀបការ។ | *pon-maan khae kraoy, ke reap-kaa.* | *p'maan khae kraoy, ke reap-kaa.* | A few months later, they got married. |
+| អាទិត្យក្រោយ ខ្ញុំទៅសៀមរាប។ | *aa-tet kraoy, knhom teuv seam reap.* | *aa-tet kraoy, nhom teuv seam reap.* | Next week, I'm going to Siem Reap. |
 | ឆ្នាំក្រោយ បងរៀនចប់ហើយ។ | *chnam kraoy, bong rean jop haeuy.* | — | Next year, you'll graduate. |
 
 ## Notes & Common Mistakes
 
-- **Direct mirror of [`មុន` (*mun*, "ago")](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/):** Just swap `មុន` (*mun*) and `ក្រោយ` (*kraoy*) in the exact same slot after the time phrase (`ពីរម៉ោងមុន` *bpii maong mun*, "2 hours ago" ↔ `ពីរម៉ោងក្រោយ` *bpii maong kraoy*, "2 hours later").
+- **Direct mirror of [`មុន` (*mun*, "ago")](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/):** Just swap `មុន` (*mun*) and `ក្រោយ` (*kraoy*) in the exact same slot after the time phrase (`ពីរម៉ោងមុន` *pii maong mun*, "2 hours ago" ↔ `ពីរម៉ោងក្រោយ` *pii maong kraoy*, "2 hours later").
 - **Spatial meaning (`ខាងក្រោយ` *khang kraoy*):** When talking about physical space (*"behind the house"*), Khmer usually uses `ខាងក្រោយ` (*khang kraoy*) or `នៅក្រោយ` (*neuv kraoy*)—see [Object Placement & Locations: នៅ (neuv)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuv/).

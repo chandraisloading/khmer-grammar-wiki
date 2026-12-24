@@ -8,8 +8,8 @@ tags: ["questions", "reasons", "basics"]
 sidebar:
   order: 8
 related:
-  - connecting-ideas-and-conjunctions/because-bpii-broah
-  - explaining-and-framing-ideas/because-of-blame-maok-bpii
+  - connecting-ideas-and-conjunctions/because-pii-proah
+  - explaining-and-framing-ideas/because-of-blame-maok-pii
   - explaining-and-framing-ideas/thats-why-an-jung-baan
 ---
 
@@ -44,7 +44,7 @@ In casual speech, `ម៉េចបាន` (*mich baan*) shifts to **`mitt baan`*
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ម៉េចបានបងចង់រៀនខ្មែរ? | *mich baan bong jong rean khmae?* | *mitt baan bong jong rean khmae?* | Why do you want to learn Khmer? |
-| ម៉េចបានថ្ងៃនេះបងមកយឺត? | *mich baan tngai nih bong maok yeut?* | *mitt baan ngai nih bong maok yeut?* | Why are you late today? |
+| ម៉េចបានថ្ងៃនេះបងមកយឺត? | *mich baan thngai nih bong maok yeut?* | *mitt baan ngai nih bong maok yeut?* | Why are you late today? |
 | ម៉េចបានម្សិលមិញបងអត់បានមក? | *mich baan mi-sil-minh bong ot baan maok?* | *mitt baan m'sil-minh bong ot baan maok?* | Why didn't you come yesterday? |
 | ម៉េចបានគាត់សើច? | *mich baan kuot saeuch?* | *mitt baan kuot saeuch?* | Why is she laughing? |
 | ម៉េចបានបងអន់ចិត្ត? | *mich baan bong on-jet?* | *mitt baan bong on-jet?* | Why were you upset? |
@@ -54,14 +54,14 @@ In casual speech, `ម៉េចបាន` (*mich baan*) shifts to **`mitt baan`*
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ហេតុអីបងចង់រៀនភាសាខ្មែរ? | *haet ey bong jong rean pea-saa khmae?* | — | Why do you want to learn the Khmer language? |
+| ហេតុអីបងចង់រៀនភាសាខ្មែរ? | *haet ey bong jong rean phea-saa khmae?* | — | Why do you want to learn the Khmer language? |
 | ហេតុអីបងជ្រើសរើសការងារនេះ? | *haet ey bong jreuh-reuh kaa-ngea nih?* | — | Why did you choose this job? |
-| ហេតុអីការប្រជុំថ្ងៃនេះត្រូវលើកពេល? | *haet ey kaa bro-jum tngai nih trov leuk bpel?* | *haet ey kaa bro-jum ngai nih trov leuk bpel?* | Why was today's meeting postponed? |
-| ហេតុអីឯកសារនេះអត់ទាន់រួច? | *haet ey aek-saa nih ot dtuoan ruoch?* | — | Why isn't this document finished yet? |
+| ហេតុអីការប្រជុំថ្ងៃនេះត្រូវលើកពេល? | *haet ey kaa pro-jum thngai nih trov leuk pel?* | *haet ey kaa pro-jum ngai nih trov leuk pel?* | Why was today's meeting postponed? |
+| ហេតុអីឯកសារនេះអត់ទាន់រួច? | *haet ey aek-saa nih ot tuoan ruoch?* | — | Why isn't this document finished yet? |
 
 ## Notes & Common Mistakes
 
 - **Goes at the *beginning* of the sentence:** Unlike `អី` (*ey*, "what") or `នៅណា` (*neuv naa*, "where"), which go at the end, **`ម៉េចបាន` (*mich baan*)** and **`ហេតុអី` (*haet ey*)** come right at the **start** of the question, followed by normal statement word order.
 - **Standalone `ម៉េច (បាន) អញ្ចឹង?` (*mich (baan) an-jung?*):** When asking *"Why?"* by itself in casual speech, add `អញ្ចឹង` (*an-jung*, "like that") rather than stopping at just `ម៉េចបាន?`.
-- **Answering "Why?" questions:** Answer with [`ដោយសារ` (*daoy-saa*) or `ពីព្រោះ` (*bpii broah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-bpii-broah/) (*"because..."*).
+- **Answering "Why?" questions:** Answer with [`ដោយសារ` (*daoy-saa*) or `ពីព្រោះ` (*pii proah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/) (*"because..."*).
 - **Asking *"why / on which points?"*:** To ask specifically *what* about something makes it good, bad, or hard, see [Asking 'What About / On Which Points?': ត្រង់ណា (trong naa)](/khmer-grammar-wiki/explaining-and-framing-ideas/asking-about-points-trong-naa/).

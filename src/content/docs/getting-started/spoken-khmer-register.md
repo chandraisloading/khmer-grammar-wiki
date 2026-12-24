@@ -24,13 +24,13 @@ If you have studied Khmer from a textbook or app before, you may notice that exa
 
 | Situation | Textbook / Formal Khmer | Everyday Spoken Khmer |
 | :--- | :--- | :--- |
-| [**Asking "How are you?"**](/khmer-grammar-wiki/asking-questions/question-ot/) | `តើអ្នកសុខសប្បាយជាទេ?`<br>*dtaeu neak sok sab-baay jea dte?* | `សុខសប្បាយអត់?`<br>*sok sab-baay ot?* |
-| [**Saying "you"**](/khmer-grammar-wiki/people-pronouns-and-ownership/titles-bong-oun/) | `អ្នក`<br>*neak* | `បង` (*bong*), `អូន` (*oun*), `ពូ` (*bpuu*), `មីង` (*ming*), etc. |
-| [**Possession ("my phone")**](/khmer-grammar-wiki/people-pronouns-and-ownership/possession-ro-boh/) | `ទូរស័ព្ទរបស់ខ្ញុំ`<br>*dtuu-ro-sop ro-boh knhom* | `ទូរស័ព្ទខ្ញុំ`<br>*dtuu-ro-sop knhom* |
+| [**Asking "How are you?"**](/khmer-grammar-wiki/asking-questions/question-ot/) | `តើអ្នកសុខសប្បាយជាទេ?`<br>*taeu neak sok sab-baay jea te?* | `សុខសប្បាយអត់?`<br>*sok sab-baay ot?* |
+| [**Saying "you"**](/khmer-grammar-wiki/people-pronouns-and-ownership/titles-bong-oun/) | `អ្នក`<br>*neak* | `បង` (*bong*), `អូន` (*oun*), `ពូ` (*puu*), `មីង` (*ming*), etc. |
+| [**Possession ("my phone")**](/khmer-grammar-wiki/people-pronouns-and-ownership/possession-ro-boh/) | `ទូរស័ព្ទរបស់ខ្ញុំ`<br>*tuu-ro-sop ro-boh knhom* | `ទូរស័ព្ទខ្ញុំ`<br>*tuu-ro-sop knhom* |
 
 ## Pronunciation Differences
 
-In addition to these differences in register, everyday spoken Khmer also shortens and blends syllables at natural speaking speed (for example, `ខ្ញុំ` *knhom* → *nhom*, or `ប្រហែល` *bro-hael* → *b'hael*).
+In addition to these differences in register, everyday spoken Khmer also shortens and blends syllables at natural speaking speed (for example, `ខ្ញុំ` *knhom* → *nhom*, or `ប្រហែល` *pro-hael* → *p'hael*).
 
 To see how this wiki handles careful vs. fast pronunciation, check out [Casual Pronunciation Patterns](/khmer-grammar-wiki/getting-started/casual-pronunciation-patterns/) and the [Romanization Guide](/khmer-grammar-wiki/getting-started/romanization-guide/).
 

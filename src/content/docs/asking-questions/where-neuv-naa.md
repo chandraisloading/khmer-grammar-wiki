@@ -28,17 +28,17 @@ Just like other Khmer question words, `នៅណា?` (*neuv naa?*) stays **at t
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | បងនៅណា? | *bong neuv naa?* | — | Where are you? |
-| បន្ទប់ទឹកនៅណា? | *bon-dtop dteuk neuv naa?* | *b'dtop dteuk neuv naa?* | Where is the bathroom? |
-| ផ្ទះបងនៅណា? | *pteah bong neuv naa?* | — | Where is your house? |
-| ទូរស័ព្ទខ្ញុំនៅណា? | *dtuu-ro-sop knhom neuv naa?* | *dtuu-r'sop nhom neuv naa?* | Where is my phone? |
-| បងធ្វើការនៅណា? | *bong tveu kaa neuv naa?* | — | Where do you work? |
+| បន្ទប់ទឹកនៅណា? | *bon-top teuk neuv naa?* | *b'top teuk neuv naa?* | Where is the bathroom? |
+| ផ្ទះបងនៅណា? | *phteah bong neuv naa?* | — | Where is your house? |
+| ទូរស័ព្ទខ្ញុំនៅណា? | *tuu-ro-sop knhom neuv naa?* | *tuu-r'sop nhom neuv naa?* | Where is my phone? |
+| បងធ្វើការនៅណា? | *bong thveu kaa neuv naa?* | — | Where do you work? |
 | ញ៉ាំបាយនៅណា? | *nham baay neuv naa?* | — | Where are you eating? |
 
 ## Notes & Common Mistakes
 
-- **No *"is / are"* verb needed:** `នៅ` (*neuv*) already acts as *"to be located at"*, so `ផ្ទះអ្នកនៅណា?` (*pteah neak neuv naa?*) is a complete question on its own.
+- **No *"is / are"* verb needed:** `នៅ` (*neuv*) already acts as *"to be located at"*, so `ផ្ទះអ្នកនៅណា?` (*phteah neak neuv naa?*) is a complete question on its own.
 - **No word-order flip:** Unlike English (*"**Where** is my phone?"*), Khmer keeps normal statement order and puts `នៅណា?` (*neuv naa?*) at the end (*"My phone is **where**?"*).
 - **With movement verbs, drop `នៅ` (*neuv*):** When asking *"Where are you going?"* or *"Where are you from?"*, replace `នៅ` (*neuv*) with the movement verb instead:
-  - **`ទៅណា?`** (*dteuv naa?*) = *"Where are you going?"*
-  - **`មកពីណា?`** (*maok bpii naa?*) = *"Where are you from?"*
+  - **`ទៅណា?`** (*teuv naa?*) = *"Where are you going?"*
+  - **`មកពីណា?`** (*maok pii naa?*) = *"Where are you from?"*
 - **Answering `នៅណា?` (*neuv naa?*):** Simply replace `ណា` (*naa*) with the location—see [Object Placement & Locations: នៅ (neuv)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuv/).

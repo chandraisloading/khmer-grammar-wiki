@@ -30,8 +30,8 @@ Saying **`A សិន ហើយចាំ B`** (*A sin haeuy jam B*) implies that
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ញ៉ាំបាយសិនហើយចាំទៅ។ | *nham baay sin haeuy jam dteuv.* | Eat first, and then go (it's better to eat before going). |
-| សម្រាកសិនហើយចាំធ្វើការបន្ត។ | *som-raak sin haeuy jam tveu kaa bon-dto.* | Rest first, and then continue working. |
+| ញ៉ាំបាយសិនហើយចាំទៅ។ | *nham baay sin haeuy jam teuv.* | Eat first, and then go (it's better to eat before going). |
+| សម្រាកសិនហើយចាំធ្វើការបន្ត។ | *som-raak sin haeuy jam thveu kaa bon-to.* | Rest first, and then continue working. |
 | គិតឲ្យស្រួលបួលសិនហើយចាំសម្រេចចិត្ត។ | *kit aoy sruol buol sin haeuy jam som-rech jet.* | Think it through carefully first, and then decide. |
 
 ## Notes & Common Mistakes

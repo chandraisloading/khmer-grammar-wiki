@@ -1,0 +1,42 @@
+---
+title: "'More and More' (Gradual Change): [Adj] ទៅ [Adj] ទៅ ([adj] teuv, [adj] teuv)"
+description: "How to describe gradual 'more and more' change by repeating an adjective with ទៅ (teuv)."
+khmer: "[Adj] ទៅ [Adj] ទៅ"
+romanization: ["teuv ... teuv", "teuw ... teuw", "kdav teuw kdav teuw", "thlai teuw thlai teuw", "kan tae"]
+level: B1
+tags: ["adjectives", "degree", "comparison", "verbs"]
+sidebar:
+  order: 8
+related:
+  - comparisons-and-degree/even-more-kan-tae
+  - comparisons-and-degree/comparisons-jeang
+---
+
+## Meaning & Usage
+
+To express that something is gradually becoming **"more and more [adjective]"** (like *hotter and hotter*, *more and more expensive*, or *better and better*), Khmer repeats **`[Adjective] + ទៅ` (*[Adj] teuv*)** twice:
+
+> **`[Adjective] + ទៅ, [Adjective] + ទៅ`** (*[Adj] teuv, [Adj] teuv*)
+
+Here, `ទៅ` (*teuv*, "to go / onward") signals ongoing progression forward in time.
+
+## Structure
+
+> **[Subject] + [Adjective] + ទៅ (*teuv*), [Adjective] + ទៅ (*teuv*)**
+
+## Examples
+
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| អាកាសធាតុក្តៅទៅ ក្តៅទៅ។ | *aa-kaah-theat kdav teuv, kdav teuv.* | — | The weather is getting hotter and hotter. |
+| អីវ៉ាន់ថ្លៃទៅ ថ្លៃទៅ។ | *ey-van thlai teuv, thlai teuv.* | — | Things are getting more and more expensive. |
+| ភាសាខ្មែរគាត់ល្អទៅ ល្អទៅ។ | *phea-saa khmae kuot la-or teuv, la-or teuv.* | — | His/her Khmer is getting better and better. |
+| កូនខ្ញុំធំទៅ ធំទៅ។ | *koun knhom thom teuv, thom teuv.* | *koun nhom thom teuv, thom teuv.* | My child is getting bigger and bigger. |
+| ការងារខ្ញុំរវល់ទៅ រវល់ទៅ។ | *kaa-ngea knhom ro-vuol teuv, ro-vuol teuv.* | *kaa-ngea nhom l'vuul teuv, l'vuul teuv.* | My work is getting busier and busier. |
+| ភ្លៀងខ្លាំងទៅ ខ្លាំងទៅ។ | *phleang khlang teuv, khlang teuv.* | — | The rain is getting heavier and heavier. |
+
+## Notes & Common Mistakes
+
+- **No separate word for *"getting / becoming"* needed:** Just repeating `[Adjective] + ទៅ` (*[Adj] teuv*) already carries the meaning of *"getting more and more [adjective]"*.
+- **Related pattern with [`កាន់តែ` (*kan tae*)](/khmer-grammar-wiki/comparisons-and-degree/even-more-kan-tae/):** You'll also frequently hear **`កាន់តែ + [Adjective] + ទៅៗ`** (*kan tae [Adj] teuv-teuv*, e.g., `កាន់តែក្តៅទៅៗ` *kan tae kdav teuv-teuv*), which has the same *"more and more / increasingly"* meaning with slightly stronger emphasis.
+- **Gradual change vs. single comparison:** Use **`[Adj] ទៅ [Adj] ទៅ`** for ongoing gradual change (*"hotter and hotter"*). To compare two specific points like *"hotter than before"*, use [`ជាងមុន` (*jeang mun*)](/khmer-grammar-wiki/comparisons-and-degree/comparisons-jeang/).

@@ -8,8 +8,8 @@ tags: ["conversation", "requests", "verbs", "adjectives"]
 sidebar:
   order: 6
 related:
-  - suggestions-advice-and-requests/encouragement-dteuv
-  - suggestions-advice-and-requests/while-at-it-pong
+  - suggestions-advice-and-requests/encouragement-teuv
+  - suggestions-advice-and-requests/while-at-it-phong
   - suggestions-advice-and-requests/having-someone-do-aoy
   - suggestions-advice-and-requests/letting-allowing-aoy
 ---
@@ -26,15 +26,15 @@ While `ឱ្យ` (*aoy*) literally means **"to give"** or **"so that"**, placin
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| ផឹកទឹកឱ្យច្រើន! | *peuk dteuk aoy jreun!* | Drink a lot of water! |
+| ផឹកទឹកឱ្យច្រើន! | *pheuk teuk aoy jreun!* | Drink a lot of water! |
 | សម្រាកឱ្យច្រើន! | *som-raak aoy jreun!* | Get a lot of rest! |
 | ញ៉ាំបាយឱ្យឆ្អែត! | *nham baay aoy ch'aet!* | Eat until you're full! |
-| បើកឡានឱ្យប្រយ័ត្ន! | *baek laan aoy bro-yat!* | Drive carefully! |
+| បើកឡានឱ្យប្រយ័ត្ន! | *baek laan aoy pro-yat!* | Drive carefully! |
 | គេងឱ្យលឿន! | *keng aoy leun!* | Go to sleep early! |
-| រៀនឱ្យពូកែ! | *rean aoy bpuu-kae!* | Study hard / well! |
+| រៀនឱ្យពូកែ! | *rean aoy puu-kae!* | Study hard / well! |
 
 ## Notes & Common Mistakes
 
-- **Why `ឱ្យ` (*aoy*) matters:** Without `ឱ្យ` (*aoy*), `ផឹកទឹកច្រើន` (*peuk dteuk jreun*) sounds like a neutral statement of fact (*"drinks a lot of water"*). Inserting **`ឱ្យ` (*aoy*)** (`ផឹកទឹកឱ្យច្រើន!` *peuk dteuk aoy jreun!*) is what turns it into a **suggestion or recommendation** directed at the listener.
-- **Softening even further with `ផង` (*pong*):** Pair this pattern with [`ផង` (*pong*)](/khmer-grammar-wiki/suggestions-advice-and-requests/while-at-it-pong/) at the end for an extra friendly, caring tone (`សម្រាកឱ្យច្រើនផង!` *som-raak aoy jreun pong!*, *"Make sure to get plenty of rest too!"*).
-- **Combined with frequency (`ដង` *dong*):** See [Number of Times: ដង (dong) & ម្ដង (m'dong)](/khmer-grammar-wiki/time-and-duration/number-of-times-dong/) for a real-life example combining both (`លេបមួយថ្ងៃពីរដង លេបបីថ្ងៃ ហើយផឹកទឹកឱ្យច្រើន!` *lep muoy tngai bpii dong, lep bey tngai, haeuy peuk dteuk aoy jreun!*).
+- **Why `ឱ្យ` (*aoy*) matters:** Without `ឱ្យ` (*aoy*), `ផឹកទឹកច្រើន` (*pheuk teuk jreun*) sounds like a neutral statement of fact (*"drinks a lot of water"*). Inserting **`ឱ្យ` (*aoy*)** (`ផឹកទឹកឱ្យច្រើន!` *pheuk teuk aoy jreun!*) is what turns it into a **suggestion or recommendation** directed at the listener.
+- **Softening even further with `ផង` (*phong*):** Pair this pattern with [`ផង` (*phong*)](/khmer-grammar-wiki/suggestions-advice-and-requests/while-at-it-phong/) at the end for an extra friendly, caring tone (`សម្រាកឱ្យច្រើនផង!` *som-raak aoy jreun phong!*, *"Make sure to get plenty of rest too!"*).
+- **Combined with frequency (`ដង` *dong*):** See [Number of Times: ដង (dong) & ម្ដង (m'dong)](/khmer-grammar-wiki/time-and-duration/number-of-times-dong/) for a real-life example combining both (`លេបមួយថ្ងៃពីរដង លេបបីថ្ងៃ ហើយផឹកទឹកឱ្យច្រើន!` *lep muoy thngai pii dong, lep bey thngai, haeuy pheuk teuk aoy jreun!*).

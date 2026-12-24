@@ -38,20 +38,20 @@ A quick way to feel the difference:
 
 | Khmer | Romanization | Casual | English | Nuance |
 | :--- | :--- | :--- | :--- | :--- |
-| ខ្ញុំធ្វើម្ហូបម្នាក់ឯង។ | *knhom tveu ma-hop m'neak aeng.* | *nhom tveu ma-hop m'neak aeng.* | I'm cooking **alone**. | Nobody else is in the kitchen with me. |
-| ខ្ញុំធ្វើម្ហូបខ្លួនឯង។ | *knhom tveu ma-hop khluon aeng.* | *nhom tveu ma-hop khluon aeng.* | I cooked it **myself**. | I made it myself (not bought or made by someone else). |
+| ខ្ញុំធ្វើម្ហូបម្នាក់ឯង។ | *knhom thveu ma-hop m'neak aeng.* | *nhom thveu ma-hop m'neak aeng.* | I'm cooking **alone**. | Nobody else is in the kitchen with me. |
+| ខ្ញុំធ្វើម្ហូបខ្លួនឯង។ | *knhom thveu ma-hop khluon aeng.* | *nhom thveu ma-hop khluon aeng.* | I cooked it **myself**. | I made it myself (not bought or made by someone else). |
 | គាត់រៀនម្នាក់ឯង។ | *kuot rean m'neak aeng.* | — | He/she is studying **alone**. | Studying solo, without classmates or a partner. |
 | គាត់រៀនខ្លួនឯង។ | *kuot rean khluon aeng.* | — | He/she **self-studied** / learned it **on their own**. | Learned independently, without a teacher. |
-| ខ្ញុំធ្វើការម្នាក់ឯង។ | *knhom tveu kaa m'neak aeng.* | *nhom tveu kaa m'neak aeng.* | I'm working **alone**. | Working solo with no coworkers around. |
-| ខ្ញុំធ្វើការខ្លួនឯង។ | *knhom tveu kaa khluon aeng.* | *nhom tveu kaa khluon aeng.* | I work **for myself** / do it **myself**. | Self-employed or handling the work independently. |
-| ខ្ញុំទៅផ្សារម្នាក់ឯង។ | *knhom dteuv psaa m'neak aeng.* | *nhom dteuv psaa m'neak aeng.* | I'm going to the market **alone**. | Going solo with nobody accompanying me. |
-| ខ្ញុំទៅផ្សារខ្លួនឯង។ | *knhom dteuv psaa khluon aeng.* | *nhom dteuv psaa khluon aeng.* | I'm going to the market **myself**. | Going personally instead of sending someone else. |
+| ខ្ញុំធ្វើការម្នាក់ឯង។ | *knhom thveu kaa m'neak aeng.* | *nhom thveu kaa m'neak aeng.* | I'm working **alone**. | Working solo with no coworkers around. |
+| ខ្ញុំធ្វើការខ្លួនឯង។ | *knhom thveu kaa khluon aeng.* | *nhom thveu kaa khluon aeng.* | I work **for myself** / do it **myself**. | Self-employed or handling the work independently. |
+| ខ្ញុំទៅផ្សារម្នាក់ឯង។ | *knhom teuv phsaa m'neak aeng.* | *nhom teuv phsaa m'neak aeng.* | I'm going to the market **alone**. | Going solo with nobody accompanying me. |
+| ខ្ញុំទៅផ្សារខ្លួនឯង។ | *knhom teuv phsaa khluon aeng.* | *nhom teuv phsaa khluon aeng.* | I'm going to the market **myself**. | Going personally instead of sending someone else. |
 | កូនញ៉ាំបាយម្នាក់ឯង។ | *koun nham baay m'neak aeng.* | — | The child is eating **alone**. | Eating with nobody sitting with them. |
 | កូនញ៉ាំបាយខ្លួនឯង។ | *koun nham baay khluon aeng.* | — | The child eats **by themselves**. | Feeding themselves without needing to be spoon-fed. |
 
 ## Notes & Common Mistakes
 
 - **Only `ខ្លួនឯង` (*khluon aeng*) works for reflexive verbs and *"my own"*:** Never use `ម្នាក់ឯង` (*m'neak aeng*) for reflexive phrases like *"take care of yourself"* (`មើលថែខ្លួនឯង` *meul tae khluon aeng*), *"love yourself"* (`ស្រឡាញ់ខ្លួនឯង` *sro-lanh khluon aeng*), or possession like *"my own car"* (`ឡានខ្លួនឯង` *laan khluon aeng*).
-- **One person vs. any number of people:** Because `ម្នាក់` (*m'neak*) is a contraction of `មួយនាក់` (*muoy neak*, *"one person"*), `ម្នាក់ឯង` (*m'neak aeng*) only works for **a single person**. `ខ្លួនឯង` (*khluon aeng*) works for **any subject**—singular or plural (`យើងធ្វើខ្លួនឯង` *yeung tveu khluon aeng*, *"We did it ourselves"*).
+- **One person vs. any number of people:** Because `ម្នាក់` (*m'neak*) is a contraction of `មួយនាក់` (*muoy neak*, *"one person"*), `ម្នាក់ឯង` (*m'neak aeng*) only works for **a single person**. `ខ្លួនឯង` (*khluon aeng*) works for **any subject**—singular or plural (`យើងធ្វើខ្លួនឯង` *yeung thveu khluon aeng*, *"We did it ourselves"*).
 - **Optional `ដោយ` (*daoy*, "by") before `ខ្លួនឯង` (*khluon aeng*):** Saying **`ដោយខ្លួនឯង`** (*daoy khluon aeng*) emphasizes *"independently / all on one's own"* and sounds slightly fuller, while **`ខ្លួនឯង`** (*khluon aeng*) on its own is the natural everyday default.
 - **Opposite of `ម្នាក់ឯង` (*m'neak aeng*):** To say you have company (not alone), Khmer uses [`មានគ្នា` (*mean knea*)](/khmer-grammar-wiki/people-pronouns-and-ownership/each-other-together-knea/)—e.g. `មានគ្នាញ៉ាំបាយ` (*mean knea nham baay*, *"having someone to eat with"*).

@@ -30,9 +30,9 @@ In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just **`m
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំនិយាយជាមួយគ្រូបង្រៀនកូនស្រីខ្ញុំ។ | *knhom ni-yeay jea-muoy kruu bong-rean koun srey knhom.* | *nhom ni-yeay jea-muoy kruu b'rean koun srey nhom.* | I talked to my daughter's teacher. |
-| ខ្ញុំនិយាយខ្មែរជាមួយអ្នកលក់នៅផ្សារ។ | *knhom ni-yeay khmae jea-muoy neak luok neuv psaa.* | *nhom ni-yeay khmae jea-muoy neak luok neuv psaa.* | I speak Khmer with the sellers at the market. |
+| ខ្ញុំនិយាយខ្មែរជាមួយអ្នកលក់នៅផ្សារ។ | *knhom ni-yeay khmae jea-muoy neak luok neuv phsaa.* | *nhom ni-yeay khmae jea-muoy neak luok neuv phsaa.* | I speak Khmer with the sellers at the market. |
 | ខ្ញុំលេងជាមួយកូនខ្ញុំ។ | *knhom lang jea-muoy koun knhom.* | *nhom lang jea-muoy koun nhom.* | I played with my children. |
-| សៅរ៍អាទិត្យមុនខ្ញុំដើរលេងជាមួយមិត្តភក្តិខ្ញុំ។ | *sauv-aa-tet mun knhom daeu lang jea-muoy mit-peak knhom.* | *sauv-aa-tet mun nhom daeu lang jea-muoy mit-peak nhom.* | I hung out with my friends last weekend. |
+| សៅរ៍អាទិត្យមុនខ្ញុំដើរលេងជាមួយមិត្តភក្តិខ្ញុំ។ | *sauv-aa-tet mun knhom daeu lang jea-muoy mit-pheak knhom.* | *sauv-aa-tet mun nhom daeu lang jea-muoy mit-pheak nhom.* | I hung out with my friends last weekend. |
 
 ## Notes & Common Mistakes
 

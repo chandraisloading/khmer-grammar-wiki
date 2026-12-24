@@ -32,8 +32,8 @@ Unlike English, Khmer keeps **`អី` (*ey*)** in the **same spot where the ans
 | :--- | :--- | :--- | :--- |
 | នេះអីគេ? | *nih ey ke?* | — | What is this? |
 | ញ៉ាំអី? | *nham ey?* | — | What are you eating? |
-| កំពុងធ្វើអី? | *kom-bpong tveu ey?* | *k'bpong tveu ey?* | What are you doing? |
-| បងចង់ទិញអី? | *bong jong dtinh ey?* | — | What do you want to buy? |
+| កំពុងធ្វើអី? | *kom-pong thveu ey?* | *k'pong thveu ey?* | What are you doing? |
+| បងចង់ទិញអី? | *bong jong tinh ey?* | — | What do you want to buy? |
 | បងឈ្មោះអី? | *bong chmuoh ey?* | — | What is your name? |
 
 ## Notes & Common Mistakes

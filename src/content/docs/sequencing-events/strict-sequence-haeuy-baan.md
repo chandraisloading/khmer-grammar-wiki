@@ -30,9 +30,9 @@ Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy ba
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *tveu kaa-ngea pteah sin haeuy baan meul dtuu-ro-dtuah.* | *tveu kaa-ngea pteah sin haeuy baan meul dtuu-r'dtuah.* | Finish your homework first, and only then watch TV. |
-| ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan peuk t'nam.* | *nhom nham baay sin haeuy baan peuk t'nam.* | I eat first, and only then take my medicine. |
-| គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea tveu.* | — | He/she finished studying first, and only then looked for a job. |
+| ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *thveu kaa-ngea phteah sin haeuy baan meul tuu-ro-tuah.* | *thveu kaa-ngea phteah sin haeuy baan meul tuu-r'tuah.* | Finish your homework first, and only then watch TV. |
+| ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan pheuk th'nam.* | *nhom nham baay sin haeuy baan pheuk th'nam.* | I eat first, and only then take my medicine. |
+| គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea thveu.* | — | He/she finished studying first, and only then looked for a job. |
 
 ## Notes & Common Mistakes
 

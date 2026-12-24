@@ -9,8 +9,8 @@ sidebar:
   order: 5
 related:
   - suggestions-advice-and-requests/dont-kom
-  - suggestions-advice-and-requests/encouragement-dteuv
-  - suggestions-advice-and-requests/while-at-it-pong
+  - suggestions-advice-and-requests/encouragement-teuv
+  - suggestions-advice-and-requests/while-at-it-phong
   - suggestions-advice-and-requests/recommendations-aoy
 ---
 
@@ -26,22 +26,22 @@ Speakers add it to **suggestions, reminders, invitations, and gentle requests** 
 >
 > **Softening a "don't" (`កុំ` *kom*):** `កុំ (*kom*) + [Verb] (+ [Object]) + ណា (*naa*)!`
 >
-> **Stacking with `ផង` (*pong*) for a gentle favor:** `[Request] + ផងណា (*pong naa*)`
+> **Stacking with `ផង` (*phong*) for a gentle favor:** `[Request] + ផងណា (*phong naa*)`
 
 ## Examples
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| កុំភ្លេចណា! | *kom plech naa!* | — | Don't forget, okay! |
-| បើកឡានប្រយ័ត្នណា! | *baek laan bro-yat naa!* | — | Drive carefully, okay! |
-| ផឹកទឹកឱ្យច្រើនណា។ | *peuk dteuk aoy jreun naa.* | — | Make sure to drink plenty of water, okay. |
+| កុំភ្លេចណា! | *kom phlech naa!* | — | Don't forget, okay! |
+| បើកឡានប្រយ័ត្នណា! | *baek laan pro-yat naa!* | — | Drive carefully, okay! |
+| ផឹកទឹកឱ្យច្រើនណា។ | *pheuk teuk aoy jreun naa.* | — | Make sure to drink plenty of water, okay. |
 | សម្រាកឱ្យច្រើនណា។ | *som-raak aoy jreun naa.* | — | Get plenty of rest, okay. |
 | ញ៉ាំបាយសិនណា។ | *nham baay sin naa.* | — | Eat first, okay. |
-| មកលេងផ្ទះខ្ញុំណា! | *maok lang pteah knhom naa!* | *ma-lang pteah nhom naa!* | Come visit my house, okay! |
-| ដល់ផ្ទះប្រាប់ខ្ញុំផងណា។ | *dol pteah brap knhom pong naa.* | *dol pteah brap nhom pong naa.* | Let me know when you get home, okay. |
+| មកលេងផ្ទះខ្ញុំណា! | *maok lang phteah knhom naa!* | *ma-lang phteah nhom naa!* | Come visit my house, okay! |
+| ដល់ផ្ទះប្រាប់ខ្ញុំផងណា។ | *dol phteah prap knhom phong naa.* | *dol phteah prap nhom phong naa.* | Let me know when you get home, okay. |
 
 ## Notes & Common Mistakes
 
-- **Particle `ណា` (*naa*, *"okay?"*) vs. question word `ណា` (*naa*, *"where / which"*):** Although written the same in casual text, they serve different roles. At the end of a suggestion or reminder (`កុំភ្លេចណា!` *kom plech naa!*), it is the softening particle *"okay?"*—not a question asking *"where?"* or *"which?"* (as in `ទៅណា?` *dteuv naa?*, *"Where are you going?"*).
+- **Particle `ណា` (*naa*, *"okay?"*) vs. question word `ណា` (*naa*, *"where / which"*):** Although written the same in casual text, they serve different roles. At the end of a suggestion or reminder (`កុំភ្លេចណា!` *kom phlech naa!*), it is the softening particle *"okay?"*—not a question asking *"where?"* or *"which?"* (as in `ទៅណា?` *teuv naa?*, *"Where are you going?"*).
 - **Formal spelling `ណា៎` vs. everyday `ណា`:** In dictionaries and careful writing, this particle is spelled **`ណា៎`** with the tonal mark `៎` (*kakabat*) to distinguish it from the question word `ណា` (*naa*). In everyday texting and casual writing, most people simply write **`ណា`**.
 - **Best with peers, friends, and younger people:** `ណា` (*naa*) feels warm, affectionate, and familiar. When speaking to elders or in formal situations, keep it respectful by pairing with polite closers like [`ចាស / បាទ` (*jaa / baat*)](/khmer-grammar-wiki/sentence-basics/polite-yes-jaa-baat/) or using [`សុំ` (*som*)](/khmer-grammar-wiki/suggestions-advice-and-requests/polite-please-som/).

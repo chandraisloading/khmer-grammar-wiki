@@ -29,13 +29,13 @@ Said on its own as an exclamation—**`ប៊ិះ!` (*bih!*)**—it means **"T
 | :--- | :--- | :--- | :--- |
 | ប៊ិះ! | *bih!* | — | That was close! |
 | ប៊ិះឃើញគេបាញ់គ្នា! | *bih kheunh ke banh knea!* | — | Almost saw them shoot each other! |
-| ខ្ញុំប៊ិះភ្លេច។ | *knhom bih plech.* | *nhom bih plech.* | I almost forgot. |
+| ខ្ញុំប៊ិះភ្លេច។ | *knhom bih phlech.* | *nhom bih phlech.* | I almost forgot. |
 | ខ្ញុំប៊ិះដួល។ | *knhom bih duol.* | *nhom bih duol.* | I almost fell. |
-| ខ្ញុំប៊ិះទៅយឺត។ | *knhom bih dteuv yeut.* | *nhom bih dteuv yeut.* | I was almost late. |
+| ខ្ញុំប៊ិះទៅយឺត។ | *knhom bih teuv yeut.* | *nhom bih teuv yeut.* | I was almost late. |
 
 ## Notes & Common Mistakes
 
 - **`ប៊ិះ` (*bih*) vs. [`ជិត` (*jet*)](/khmer-grammar-wiki/actions-and-tenses/about-to-jet/):** Both can translate to English *"almost"* or *"close"*, but they are not interchangeable:
   - Use **`ប៊ិះ` (*bih*)** for a **close call / narrow miss** (*"I almost fell"*, *"I almost forgot"*, *"That was close!"*).
-  - Use **`ជិត` (*jet*)** for **about to happen / approaching completion** (*"I'm almost there"* → `ខ្ញុំជិតដល់ហើយ` *knhom jet dol haeuy*) or **physical distance** (*"close to home"* → `ជិតផ្ទះ` *jet pteah*).
-- **Optional `តែ` (*dtae*) or `នឹង` (*neung*) for extra emphasis:** You may also hear **`ប៊ិះតែ` (*bih dtae*)** or **`ប៊ិះនឹង` (*bih neung*)** before a verb to emphasize how close the call was (*"came this close to..."*), though plain **`ប៊ិះ` (*bih*)** is the quickest everyday form.
+  - Use **`ជិត` (*jet*)** for **about to happen / approaching completion** (*"I'm almost there"* → `ខ្ញុំជិតដល់ហើយ` *knhom jet dol haeuy*) or **physical distance** (*"close to home"* → `ជិតផ្ទះ` *jet phteah*).
+- **Optional `តែ` (*tae*) or `នឹង` (*neung*) for extra emphasis:** You may also hear **`ប៊ិះតែ` (*bih tae*)** or **`ប៊ិះនឹង` (*bih neung*)** before a verb to emphasize how close the call was (*"came this close to..."*), though plain **`ប៊ិះ` (*bih*)** is the quickest everyday form.

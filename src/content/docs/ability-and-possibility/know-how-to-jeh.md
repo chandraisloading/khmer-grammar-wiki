@@ -23,7 +23,7 @@ Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-
 
 > **Positive ("know how to"):** `[Subject] + ចេះ (*jeh*) + [Action / Skill]`
 >
-> **Negative ("don't know how to"):** `[Subject] + អត់ចេះ (*ot jeh*) + [Action / Skill] + (ទេ *dte*)`
+> **Negative ("don't know how to"):** `[Subject] + អត់ចេះ (*ot jeh*) + [Action / Skill] + (ទេ *te*)`
 >
 > **Question ("do you know how to...?"):** `([Subject]) + ចេះ (*jeh*) + [Action / Skill] + អត់ (*ot*)?`
 
@@ -32,13 +32,13 @@ Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | គាត់ចេះនិយាយខ្មែរ។ | *kuot jeh ni-yeay khmae.* | — | He/she knows how to speak Khmer. / He/she speaks Khmer. |
-| បងចេះធ្វើម្ហូបខ្មែរអត់? | *bong jeh tveu ma-hop khmae ot?* | — | Do you know how to cook Khmer food? |
-| ខ្ញុំអត់ចេះហែលទឹកទេ។ | *knhom ot jeh hael dteuk dte.* | *nhom ot jeh hael dteuk dte.* | I don't know how to swim. |
+| បងចេះធ្វើម្ហូបខ្មែរអត់? | *bong jeh thveu ma-hop khmae ot?* | — | Do you know how to cook Khmer food? |
+| ខ្ញុំអត់ចេះហែលទឹកទេ។ | *knhom ot jeh hael teuk te.* | *nhom ot jeh hael teuk te.* | I don't know how to swim. |
 | គាត់ចេះបើកឡាន។ | *kuot jeh baeuk laan.* | — | He/she knows how to drive a car. |
-| ខ្ញុំអត់ទាន់ចេះអានខ្មែរទេ។ | *knhom ot dtuoan jeh aan khmae dte.* | *nhom ot dtuoan jeh aan khmae dte.* | I don't know how to read Khmer yet. |
+| ខ្ញុំអត់ទាន់ចេះអានខ្មែរទេ។ | *knhom ot tuoan jeh aan khmae te.* | *nhom ot tuoan jeh aan khmae te.* | I don't know how to read Khmer yet. |
 
 ## Notes & Common Mistakes
 
-- **`ចេះ` (*jeh*) vs. `បាន` (*baan*):** Use **`ចេះ` (*jeh*)** when talking about **skills** (*"Do you know how to cook?"* → `ចេះធ្វើម្ហូបអត់?` *jeh tveu ma-hop ot?*). Use [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/) when talking about **availability, general ability, or permission** (*"Can you cook tonight?"* → `យប់នេះធ្វើម្ហូបបានអត់?` *yup nih tveu ma-hop baan ot?*).
-- **How to answer `ចេះ ... អត់?` (*jeh ... ot?*):** Reply with **`ចេះ` (*jeh*)** (*"Yes, I do"*), **`ចេះតិចៗ` (*jeh dtik-dtik*)** (*"A little bit"*), or **`អត់ចេះទេ` (*ot jeh dte*)** (*"No, I don't"*).
+- **`ចេះ` (*jeh*) vs. `បាន` (*baan*):** Use **`ចេះ` (*jeh*)** when talking about **skills** (*"Do you know how to cook?"* → `ចេះធ្វើម្ហូបអត់?` *jeh thveu ma-hop ot?*). Use [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/) when talking about **availability, general ability, or permission** (*"Can you cook tonight?"* → `យប់នេះធ្វើម្ហូបបានអត់?` *yup nih thveu ma-hop baan ot?*).
+- **How to answer `ចេះ ... អត់?` (*jeh ... ot?*):** Reply with **`ចេះ` (*jeh*)** (*"Yes, I do"*), **`ចេះតិចៗ` (*jeh tik-tik*)** (*"A little bit"*), or **`អត់ចេះទេ` (*ot jeh te*)** (*"No, I don't"*).
 - **`ចេះ` (*jeh*) vs. `ដឹង` (*deng*):** Use `ចេះ` (*jeh*) for **knowing how to do a skill** (or knowing a language), and `ដឹង` (*deng*) for **knowing facts or information** (e.g., knowing the answer or where someone is).

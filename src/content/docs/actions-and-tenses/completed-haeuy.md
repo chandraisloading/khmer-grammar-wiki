@@ -9,8 +9,8 @@ sidebar:
   order: 2
 related:
   - actions-and-tenses/finished-already-ruoch-haeuy
-  - actions-and-tenses/not-yet-ot-dtuoan
-  - actions-and-tenses/progressive-kom-bpong
+  - actions-and-tenses/not-yet-ot-tuoan
+  - actions-and-tenses/progressive-kom-pong
   - connecting-ideas-and-conjunctions/and-then-haeuy
 ---
 
@@ -29,7 +29,7 @@ In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`h
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំញ៉ាំបាយហើយ។ | *knhom nham baay haeuy.* | *nhom nham baay haeuy.* | I have already eaten rice. |
-| គាត់ទៅផ្ទះហើយ។ | *kuot dteuv pteah haeuy.* | — | He/she already went home. |
+| គាត់ទៅផ្ទះហើយ។ | *kuot teuv phteah haeuy.* | — | He/she already went home. |
 
 ## Notes & Common Mistakes
 

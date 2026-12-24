@@ -8,10 +8,10 @@ tags: ["conjunctions", "sequence", "time", "storytelling"]
 sidebar:
   order: 8
 related:
-  - sequencing-events/next-after-bon-dtop-maok-vs-bon-dtop-bpii
+  - sequencing-events/next-after-bon-top-maok-vs-bon-top-pii
   - time-and-duration/later-after-kraoy
   - sequencing-events/originally-at-first-dom-boung
-  - sequencing-events/then-when-twist-dol-dta-bpel
+  - sequencing-events/then-when-twist-dol-ta-pel
 ---
 
 ## Meaning & Usage
@@ -26,22 +26,22 @@ In casual speech, `មក` (*maok*) often drops its final *-k* so `ក្រោ�
 
 > **Advancing a story ("Later on, ..."):** `ក្រោយមក (*kraoy maok*), [Next Event / Clause]`
 >
-> **Classic storytelling arc ("At first ..., later on ..."):** `ដំបូងៗ (*dom-boung dom-boung*) [Earlier Event], (តែ *dtae*) ក្រោយមក (*kraoy maok*) [Later Event]`
+> **Classic storytelling arc ("At first ..., later on ..."):** `ដំបូងៗ (*dom-boung dom-boung*) [Earlier Event], (តែ *tae*) ក្រោយមក (*kraoy maok*) [Later Event]`
 
 ## Examples
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។ | *dom-boung dom-boung knhom ot jol-jet kaa-fe dte, dtae kraoy maok jol-jet vinh.* | *d'boung d'boung nhom ot jol-jet kaa-fe dte, dta kraoy maok jol-jet vinh.* | At first I didn't like coffee, but later on I started liking it. |
-| ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong dteuv seam reap, dtae kraoy maok b'do jet.* | *d'boung d'boung yeung krong dteuv seam reap, dta kraoy maok b'do jet.* | Originally we planned to go to Siem Reap, but later on we changed our minds. |
-| ក្រោយមក គាត់បានផ្លាស់ទៅនៅភ្នំពេញ។ | *kraoy maok, kuot baan plah dteuv neuv pnom bpinh.* | — | Later on, he/she moved to Phnom Penh. |
-| ក្រោយមកទៀត ពួកយើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok dteat, bpuok yeung klaay jea mit-peak jet-s'net.* | — | Later on after that, we became close friends. |
-| យើងឈ្លោះគ្នាបន្តិច តែក្រោយមកត្រូវគ្នាវិញ។ | *yeung chluoh knea bon-dtik, dtae kraoy maok trov knea vinh.* | *yeung chluoh knea n'dtik, dta kraoy maok trov knea vinh.* | We argued a bit, but later on we made up. |
+| ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។ | *dom-boung dom-boung knhom ot jol-jet kaa-fe te, tae kraoy maok jol-jet vinh.* | *d'boung d'boung nhom ot jol-jet kaa-fe te, ta kraoy maok jol-jet vinh.* | At first I didn't like coffee, but later on I started liking it. |
+| ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae kraoy maok b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta kraoy maok b'do jet.* | Originally we planned to go to Siem Reap, but later on we changed our minds. |
+| ក្រោយមក គាត់បានផ្លាស់ទៅនៅភ្នំពេញ។ | *kraoy maok, kuot baan phlah teuv neuv phnom pinh.* | — | Later on, he/she moved to Phnom Penh. |
+| ក្រោយមកទៀត ពួកយើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok teat, puok yeung klaay jea mit-pheak jet-s'net.* | — | Later on after that, we became close friends. |
+| យើងឈ្លោះគ្នាបន្តិច តែក្រោយមកត្រូវគ្នាវិញ។ | *yeung chluoh knea bon-tik, tae kraoy maok trov knea vinh.* | *yeung chluoh knea n'tik, ta kraoy maok trov knea vinh.* | We argued a bit, but later on we made up. |
 
 ## Notes & Common Mistakes
 
 - **`ក្រោយមក` (*kraoy maok*) vs. [`[Time] + ក្រោយ` (*[Time] kraoy*)](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/):**
   - Use **`ក្រោយមក` (*kraoy maok*)** for an unspecified *"later on / afterward"* in a story.
-  - Use **`[Time Amount] + ក្រោយ`** (`ដប់នាទីក្រោយ` *dop nea-dtii kraoy*, *"10 minutes later"*; `ពីរថ្ងៃក្រោយ` *bpii tngai kraoy*, *"2 days later"*) when naming a specific time gap.
-- **Adding `ទៀត` (*dteat*, *"further / more"*) → `ក្រោយមកទៀត` (*kraoy maok dteat*):** Frequently used in storytelling to mean *"even later on / after that."*
+  - Use **`[Time Amount] + ក្រោយ`** (`ដប់នាទីក្រោយ` *dop nea-tii kraoy*, *"10 minutes later"*; `ពីរថ្ងៃក្រោយ` *pii thngai kraoy*, *"2 days later"*) when naming a specific time gap.
+- **Adding `ទៀត` (*teat*, *"further / more"*) → `ក្រោយមកទៀត` (*kraoy maok teat*):** Frequently used in storytelling to mean *"even later on / after that."*
 - **Why `មក` (*maok*, *"come"*)?** Past events move forward **toward the present** (toward the speaker), so *"coming after"* (`ក្រោយមក` *kraoy maok*) naturally expresses *"later on (from that earlier point)."*

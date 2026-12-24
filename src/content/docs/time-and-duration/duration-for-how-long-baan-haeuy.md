@@ -8,10 +8,10 @@ tags: ["verbs", "aspect", "time", "duration"]
 sidebar:
   order: 11
 related:
-  - time-and-duration/since-dtang-bpii
-  - time-and-duration/whole-time-period-bpinh
+  - time-and-duration/since-tang-pii
+  - time-and-duration/whole-time-period-pinh
   - time-and-duration/havent-in-a-long-time-khaan-yuu
-  - actions-and-tenses/just-completed-dteup
+  - actions-and-tenses/just-completed-teup
 ---
 
 ## Meaning & Usage
@@ -33,15 +33,15 @@ Placing **`បាន` (*baan*, literally "got / reached")** before a length of t
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំរៀនខ្មែរបានបីខែហើយ។ | *knhom rean khmae baan bey khae haeuy.* | *nhom rean khmae baan bey khae haeuy.* | I have studied Khmer for 3 months. |
 | ខ្ញុំគេងបានបីបួនម៉ោង។ | *knhom keng baan bey buon maong.* | *nhom keng baan bey buon maong.* | I slept for 3–4 hours. |
-| មុនគេង មើលទូរស័ព្ទបានសាមសិបនាទី។ | *mun keng meul dtuu-ro-sop baan sam-sep nea-dtii.* | *mun keng meul dtuu-r'sop baan sam-sep nea-dtii.* | Before I went to sleep, I was on my phone for 30 minutes. |
-| គាត់រស់នៅភ្នំពេញបានប្រាំឆ្នាំហើយ។ | *kuot roah neuv pnom bpinh baan bram chnam haeuy.* | — | He/she has lived in Phnom Penh for 5 years. |
+| មុនគេង មើលទូរស័ព្ទបានសាមសិបនាទី។ | *mun keng meul tuu-ro-sop baan sam-sep nea-tii.* | *mun keng meul tuu-r'sop baan sam-sep nea-tii.* | Before I went to sleep, I was on my phone for 30 minutes. |
+| គាត់រស់នៅភ្នំពេញបានប្រាំឆ្នាំហើយ។ | *kuot roah neuv phnom pinh baan pram chnam haeuy.* | — | He/she has lived in Phnom Penh for 5 years. |
 | ខ្ញុំចាំគាត់បានកន្លះម៉ោងហើយ។ | *knhom jam kuot baan kon-lah maong haeuy.* | *nhom jam kuot baan kon-lah maong haeuy.* | I've been waiting for him/her for half an hour. |
-| បងធ្វើការនៅទីនេះបានប៉ុន្មានឆ្នាំហើយ? | *bong tveu-kaa neuv dtii nih baan bpon-maan chnam haeuy?* | *bong tveu-kaa neuv dtii nih baan b'maan chnam haeuy?* | How many years have you worked here? |
+| បងធ្វើការនៅទីនេះបានប៉ុន្មានឆ្នាំហើយ? | *bong thveu-kaa neuv tii nih baan pon-maan chnam haeuy?* | *bong thveu-kaa neuv tii nih baan p'maan chnam haeuy?* | How many years have you worked here? |
 
 ## Notes & Common Mistakes
 
 - **Dropping `បាន` (*baan*) when past context is already clear:** For completed past actions, if a time word already sets the past context (like `យប់មិញ` *yup minh*, *"last night"*), speakers often drop `បាន` (*baan*) completely—e.g., `យប់មិញខ្ញុំគេងបីបួនម៉ោង។` (*yup minh knhom keng bey buon maong.*, *"Last night I slept for 3–4 hours."*).
 - **When to include `ហើយ` (*haeuy*):** Add [`ហើយ` (*haeuy*, "already")](/khmer-grammar-wiki/actions-and-tenses/completed-haeuy/) when the duration reaches **up to now** (*"have been studying for 3 months"*, *"have been waiting for half an hour"*). Drop `ហើយ` (*haeuy*) when simply stating how long a finished past action lasted (*"I slept for 3–4 hours"*).
-- **Approximate ranges (`បីបួន` *bey buon*):** Khmer often puts two consecutive numbers side by side without *"or"* to mean an approximate range—e.g., `បីបួនម៉ោង` (*bey buon maong*, *"3–4 hours"*), `ពីរបីថ្ងៃ` (*bpii bey tngai*, *"2–3 days"*).
-- **Asking *"how long?"*:** Swap the number for [`ប៉ុន្មាន` (*bpon-maan*)](/khmer-grammar-wiki/asking-questions/how-many-bpon-maan/) (`បានប៉ុន្មានខែហើយ?` *baan bpon-maan khae haeuy?*, *"how many months has it been?"*) or ask `បានយូរប៉ុណ្ណាហើយ?` (*baan yuu bpon-naa haeuy?*, *"how long has it been?"*).
-- **Compare with [`តាំងពី` (*dtang bpii*, "since")](/khmer-grammar-wiki/time-and-duration/since-dtang-bpii/):** Use **`បាន ... ហើយ` (*baan ... haeuy*)** for a **length of time** (*"for 3 months"*), and **`តាំងពី` (*dtang bpii*)** for a **starting point** (*"since 2010"*).
+- **Approximate ranges (`បីបួន` *bey buon*):** Khmer often puts two consecutive numbers side by side without *"or"* to mean an approximate range—e.g., `បីបួនម៉ោង` (*bey buon maong*, *"3–4 hours"*), `ពីរបីថ្ងៃ` (*pii bey thngai*, *"2–3 days"*).
+- **Asking *"how long?"*:** Swap the number for [`ប៉ុន្មាន` (*pon-maan*)](/khmer-grammar-wiki/asking-questions/how-many-pon-maan/) (`បានប៉ុន្មានខែហើយ?` *baan pon-maan khae haeuy?*, *"how many months has it been?"*) or ask `បានយូរប៉ុណ្ណាហើយ?` (*baan yuu pon-naa haeuy?*, *"how long has it been?"*).
+- **Compare with [`តាំងពី` (*tang pii*, "since")](/khmer-grammar-wiki/time-and-duration/since-tang-pii/):** Use **`បាន ... ហើយ` (*baan ... haeuy*)** for a **length of time** (*"for 3 months"*), and **`តាំងពី` (*tang pii*)** for a **starting point** (*"since 2010"*).

@@ -9,7 +9,7 @@ sidebar:
   order: 5
 related:
   - comparisons-and-degree/not-really-not-very-ot-seuv-min-seuv
-  - sentence-basics/negation-dte
+  - sentence-basics/negation-te
   - actions-and-tenses/all-entirely-auh
 ---
 
@@ -46,6 +46,6 @@ related:
 
 ## Notes & Common Mistakes
 
-- **Replaces `ទេ` (*dte*) at the end of a negation:** In standard negative sentences you close with [`ទេ` (*dte*)](/khmer-grammar-wiki/sentence-basics/negation-dte/), but **`សោះ` (*sawh*)** takes that final slot to make the negation emphatic (*"at all"*). You don't need to add `ទេ` (*dte*) after `សោះ` (*sawh*).
+- **Replaces `ទេ` (*te*) at the end of a negation:** In standard negative sentences you close with [`ទេ` (*te*)](/khmer-grammar-wiki/sentence-basics/negation-te/), but **`សោះ` (*sawh*)** takes that final slot to make the negation emphatic (*"at all"*). You don't need to add `ទេ` (*te*) after `សោះ` (*sawh*).
 - **Always used in negative sentences:** Make sure `អត់` (*ot*) or `មិន` (*min*) appears before the verb or adjective—`សោះ` (*sawh*) reinforces the negation rather than negating on its own.
 - **Stacking with `ហ្មង` (*mong*) for extra punch:** In everyday speech, you can add [`ហ្មង` (*mong*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/emphasis-mong/) right after `សោះ` (*sawh*) to say *"not ... at all, seriously!"*—e.g., `ខ្ញុំអត់យល់អីសោះហ្មង!` (*knhom ot yul ey sawh mong!*, *"I literally don't understand a single thing!"*).

@@ -13,7 +13,8 @@ interface SpotlightNote {
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const toDocUrl = (id: string) => `${base}/${id.replace(/^\/|\/$/g, '')}/`;
-const guideHref = `${base}/getting-started/how-to-use/#cefr-difficulty-levels-a1b2`;
+const toLevelUrl = (lvl: string) =>
+  lvl ? `${base}/grammar-index/${lvl.toLowerCase()}/` : '';
 
 const allDocs = await getCollection('docs');
 const notes: SpotlightNote[] = allDocs
@@ -75,7 +76,7 @@ const initialNote =
         </button>
       </div>
 
-      <div class="kgw-spotlight__body">
+      <div class="kgw-spotlight__body" data-base={base}>
         <div class="kgw-spotlight__pattern">
           <span class="khmer kgw-spotlight__khmer" lang="km" data-spotlight-khmer>
             {initialNote.khmer}
@@ -94,8 +95,8 @@ const initialNote =
             class="kgw-spotlight__level kgw-level-badge"
             data-spotlight-level
             data-level={initialNote.level || undefined}
-            href={guideHref}
-            title={initialNote.level ? `CEFR Level ${initialNote.level} — view level guide` : undefined}
+            href={toLevelUrl(initialNote.level)}
+            title={initialNote.level ? `CEFR Level ${initialNote.level} — browse all ${initialNote.level} grammar points` : undefined}
             hidden={!initialNote.level}
           >{initialNote.level}</a>
         </h3>
@@ -152,7 +153,9 @@ const initialNote =
     const romanEl = root.querySelector<HTMLElement>('[data-spotlight-roman]');
     const titleEl = root.querySelector<HTMLElement>('[data-spotlight-title]');
     const descEl = root.querySelector<HTMLElement>('[data-spotlight-desc]');
-    const levelEl = root.querySelector<HTMLElement>('[data-spotlight-level]');
+    const levelEl = root.querySelector<HTMLAnchorElement>('[data-spotlight-level]');
+    const bodyEl = root.querySelector<HTMLElement>('[data-base]');
+    const base = bodyEl?.dataset.base ?? '';
     const linkEl = root.querySelector<HTMLAnchorElement>('[data-spotlight-link]');
     const shuffleBtn = root.querySelector<HTMLButtonElement>(
       '[data-spotlight-shuffle]',
@@ -188,9 +191,11 @@ const initialNote =
         levelEl.hidden = !note.level;
         if (note.level) {
           levelEl.dataset.level = note.level;
-          levelEl.title = `CEFR Level ${note.level} — view level guide`;
+          levelEl.href = `${base}/grammar-index/${note.level.toLowerCase()}/`;
+          levelEl.title = `CEFR Level ${note.level} — browse all ${note.level} grammar points`;
         } else {
           delete levelEl.dataset.level;
+          levelEl.removeAttribute('href');
           levelEl.removeAttribute('title');
         }
       }

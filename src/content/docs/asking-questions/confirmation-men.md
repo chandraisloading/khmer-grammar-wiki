@@ -6,10 +6,10 @@ romanization: ["men", "men ot", "men te"]
 level: A2
 tags: ["particles", "questions"]
 sidebar:
-  order: 9
+  order: 10
 related:
   - asking-questions/question-ot
-  - tone-emphasis-and-reactions/confirmation-dta
+  - tone-emphasis-and-reactions/confirmation-ta
 ---
 
 ## Meaning & Usage
@@ -27,12 +27,12 @@ Unlike a neutral yes/no question, ending with `មែន?` (*men?*) implies that
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | បងជាជនជាតិខ្មែរមែន? | *bong jea jon-jeat khmae men?* | — | You're Cambodian, right? |
-| ថ្ងៃនេះបងអត់ទៅធ្វើការទេមែន? | *tngai nih bong ot dteuv tveu kaa dte men?* | *ngai nih bong ot dteuv tveu kaa dte men?* | You're not going to work today, right? |
+| ថ្ងៃនេះបងអត់ទៅធ្វើការទេមែន? | *thngai nih bong ot teuv thveu kaa te men?* | *ngai nih bong ot teuv thveu kaa te men?* | You're not going to work today, right? |
 | ហាងនេះឆ្ងាញ់ណាស់មែន? | *haang nih chnganh nah men?* | — | This restaurant is really delicious, right? |
-| គាត់មកពីភ្នំពេញមែនអត់? | *kuot maok bpii pnom bpinh men ot?* | *kuot mao-bpii pnom bpinh men ot?* | He/she is from Phnom Penh, right? |
+| គាត់មកពីភ្នំពេញមែនអត់? | *kuot maok pii phnom pinh men ot?* | *kuot mao-pii phnom pinh men ot?* | He/she is from Phnom Penh, right? |
 
 ## Notes & Common Mistakes
 
 - **`មែន?` (*men?*) vs. `អត់?` (*ot?*):** Use `អត់?` (*ot?*) for a neutral yes/no question where you don't assume the answer; use `មែន?` (*men?*) when you already think something is true and want confirmation (*"..., right?"*).
-- **How to answer:** Agree with `មែនហើយ` (*men haeuy*, "Yes, that's right") or `ហ្នឹងហើយ` (*nung haeuy*, "That's right"); disagree with `អត់ទេ` (*ot dte*, "No") or `មិនមែនទេ` (*min men dte*, "No, that's not it").
+- **How to answer:** Agree with `មែនហើយ` (*men haeuy*, "Yes, that's right") or `ហ្នឹងហើយ` (*nung haeuy*, "That's right"); disagree with `អត់ទេ` (*ot te*, "No") or `មិនមែនទេ` (*min men te*, "No, that's not it").
 - **Standalone reaction:** Said by itself, `មែន?` (*men?*) or `មែនអី?` (*men ey?*) means *"Really?!"* / *"For real?"*.

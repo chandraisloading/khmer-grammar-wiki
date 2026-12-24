@@ -37,13 +37,13 @@ related:
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | គាត់និយាយដូចខ្មែរ។ | *kuot ni-yeay doech khmae.* | — | He/she speaks like a Cambodian. |
-| ពីរនេះដូចគ្នា។ | *bpii nih doech knea.* | — | These two are the same / alike. |
+| ពីរនេះដូចគ្នា។ | *pii nih doech knea.* | — | These two are the same / alike. |
 | ខ្ញុំគិតដូចគ្នា។ | *knhom kit doech knea.* | *nhom kit doech knea.* | I agree. (literally: I think the same.) |
-| ធ្វើដូចអញ្ចេះ។ | *tveu doech an-jeh.* | *tveu doech n'jeh.* | Do it like this. |
-| ថ្ងៃនេះខ្ញុំផឹកកាហ្វេដូចរាល់ដង។ | *tngai nih knhom peuk kaa-fe doech roal-dong.* | *ngai nih nhom peuk kaa-fe doech roal-dong.* | Today I'm drinking coffee like usual. |
+| ធ្វើដូចអញ្ចេះ។ | *thveu doech an-jeh.* | *thveu doech n'jeh.* | Do it like this. |
+| ថ្ងៃនេះខ្ញុំផឹកកាហ្វេដូចរាល់ដង។ | *thngai nih knhom pheuk kaa-fe doech roal-dong.* | *ngai nih nhom pheuk kaa-fe doech roal-dong.* | Today I'm drinking coffee like usual. |
 
 ## Notes & Common Mistakes
 
 - **Saying *"Same here / Me too"*:** On its own, `ដូចគ្នា!` (*doech knea!*) is a super natural way to say *"Same!"* or *"Same here!"* in conversation.
-- **Showing how to do something:** `ធ្វើដូចអញ្ចេះ` (*tveu doech an-jeh*, "do it like this") is the natural answer to [`ធ្វើម៉េច?` (*tveu mich?*)](/khmer-grammar-wiki/asking-questions/how-to-do-mich/) when demonstrating something.
-- **Optional `ជា` (*jea*) for *"seems like"*:** Pairing `ដូច` (*doech*) with `ជា` (*jea*) as `ដូចជា` (*doech jea*) softens a statement to mean *"it seems like / looks like..."* (e.g., `ដូចជាភ្លៀង` *doech jea pleang*, "it looks like it's going to rain").
+- **Showing how to do something:** `ធ្វើដូចអញ្ចេះ` (*thveu doech an-jeh*, "do it like this") is the natural answer to [`ធ្វើម៉េច?` (*thveu mich?*)](/khmer-grammar-wiki/asking-questions/how-to-do-mich/) when demonstrating something.
+- **Optional `ជា` (*jea*) for *"seems like"*:** Pairing `ដូច` (*doech*) with `ជា` (*jea*) as `ដូចជា` (*doech jea*) softens a statement to mean *"it seems like / looks like..."* (e.g., `ដូចជាភ្លៀង` *doech jea phleang*, "it looks like it's going to rain").

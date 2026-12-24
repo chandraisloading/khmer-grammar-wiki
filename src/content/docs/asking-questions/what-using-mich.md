@@ -2,11 +2,11 @@
 title: "Asking 'What' for Opinions, Speech, or Elaboration: ម៉េច (mich)"
 description: "How to ask 'what?' about opinions, speech, or elaboration using ម៉េច (mich)."
 khmer: "ម៉េច"
-romanization: ["mich", "kit mich", "taa mich", "tweh mich", "tweh mich la-or", "mich dae"]
+romanization: ["mich", "kit mich", "thaa mich", "tweh mich", "tweh mich la-or", "mich dae"]
 level: B2
 tags: ["sentence-structure", "questions", "comparison"]
 sidebar:
-  order: 13
+  order: 14
 related:
   - asking-questions/what-ey-vs-mich
   - asking-questions/how-to-do-mich
@@ -29,11 +29,11 @@ Swapping `ម៉េច` (*mich*) and `អី` (*ey*) on the exact same verb chan
 | With `ម៉េច` (*mich*) | Meaning | With `អី` (*ey*) | Meaning |
 | :--- | :--- | :--- | :--- |
 | `គិតម៉េច?` (*kit mich?*) | *"What do you think?"* (asking for their opinion/view) | `គិតអី?` (*kit ey?*) | *"What are you thinking about?"* — or, with an annoyed tone, *"What were you thinking?!"* |
-| `ធ្វើម៉េច?` (*tveu mich?*) | *"What should I/we do?"* / *"How do you do it?"* (method or solution) | `ធ្វើអី?` (*tveu ey?*) | *"What are you doing?"* (asking what activity someone is doing) |
+| `ធ្វើម៉េច?` (*thveu mich?*) | *"What should I/we do?"* / *"How do you do it?"* (method or solution) | `ធ្វើអី?` (*thveu ey?*) | *"What are you doing?"* (asking what activity someone is doing) |
 
 ## Structure
 
-> **Opinions / Speech / Actions:** `[Subject] + [គិត kit / ថា taa / ធ្វើ tveu] + ម៉េច (mich)?`
+> **Opinions / Speech / Actions:** `[Subject] + [គិត kit / ថា thaa / ធ្វើ thveu] + ម៉េច (mich)?`
 >
 > **Characteristics / Elaboration ("What is X like?"):** `[Subject / Thing] + ម៉េចដែរ (mich dae)?`
 
@@ -42,9 +42,9 @@ Swapping `ម៉េច` (*mich*) and `អី` (*ey*) on the exact same verb chan
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
 | គិតម៉េច? | *kit mich?* | What do you think? *(opinion)* |
-| គាត់ថាម៉េច? | *kuot taa mich?* | What did he/she say? |
-| គាត់ប្រាប់បងថាម៉េច? | *kuot brap bong taa mich?* | What did he/she tell you? *(pattern: `ប្រាប់ [someone] ថាម៉េច?`)* |
-| ធ្វើម៉េច? / ធ្វើម៉េចល្អ? | *tveu mich? / tveu mich la-or?* | What should I do? / How should I do it? *(lit. "do how [is] good?")* |
+| គាត់ថាម៉េច? | *kuot thaa mich?* | What did he/she say? |
+| គាត់ប្រាប់បងថាម៉េច? | *kuot prap bong thaa mich?* | What did he/she tell you? *(pattern: `ប្រាប់ [someone] ថាម៉េច?`)* |
+| ធ្វើម៉េច? / ធ្វើម៉េចល្អ? | *thveu mich? / thveu mich la-or?* | What should I do? / How should I do it? *(lit. "do how [is] good?")* |
 | គាត់ម៉េចដែរ? | *kuot mich dae?* | What is he/she like? *(asking about characteristics)* |
 
 :::tip[Fun Note: Annoyed "What?!" — ម៉េច?! (mich?!)]
@@ -53,6 +53,6 @@ If someone keeps pestering or calling you and you're annoyed—like snapping bac
 
 ## Notes & Common Mistakes
 
-- **Asking what someone told someone:** Pair `ប្រាប់` (*brap*, "to tell") with `ថា` (*taa*, "that/say") and `ម៉េច` (*mich*): `[Speaker] + ប្រាប់ (brap) + [Listener] + ថាម៉េច (taa mich)?`.
-- **Adding `ល្អ` (*la-or*, "good"):** `ធ្វើម៉េចល្អ?` (*tveu mich la-or?*) literally asks *"do how [would be] good?"* and is the natural way to ask *"What should I/we do?"*.
+- **Asking what someone told someone:** Pair `ប្រាប់` (*prap*, "to tell") with `ថា` (*thaa*, "that/say") and `ម៉េច` (*mich*): `[Speaker] + ប្រាប់ (prap) + [Listener] + ថាម៉េច (thaa mich)?`.
+- **Adding `ល្អ` (*la-or*, "good"):** `ធ្វើម៉េចល្អ?` (*thveu mich la-or?*) literally asks *"do how [would be] good?"* and is the natural way to ask *"What should I/we do?"*.
 - **Asking what someone/something is like:** `គាត់ម៉េចដែរ?` (*kuot mich dae?*) asks about a person's personality or characteristics (just like `[Experience] + ម៉េចដែរ?` asks how an experience was).

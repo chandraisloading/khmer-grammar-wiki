@@ -23,7 +23,9 @@ export function isGrammarNoteId(id: string): boolean {
     normalized !== 'index' &&
     normalized !== 'contributing' &&
     normalized !== 'acknowledgments' &&
-    !normalized.startsWith('getting-started/')
+    normalized !== 'grammar-index' &&
+    !normalized.startsWith('getting-started/') &&
+    !normalized.startsWith('grammar-index/')
   );
 }
 

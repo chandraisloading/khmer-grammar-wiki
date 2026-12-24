@@ -80,15 +80,15 @@ Every grammar note in `src/content/docs/<category-slug>/` is validated at build 
 - **One grammatical structure per page:** Focus each page on a single distinct structure or meaning. When the same Khmer word has another grammatical use (e.g., `អាច` *aach* for *"can do"* vs. *"might / forecasting"*), split it into its own page and cross-link via `related`.
 - **Always pair Khmer script with romanization:** Every occurrence of Khmer script—in `title`, `description`, structure formulas, example tables, and inline notes—must include romanization.
 - **Avoid using `អ្នក` (*neak*) for "you" in examples:** In natural spoken Khmer, `អ្នក` (*neak*) is rarely used to address someone directly. When constructing example sentences, omit the subject when clear from context (e.g., `ញ៉ាំបាយហើយឬនៅ?` *nham baay haeuy reu neuv?*), or use natural relationship titles like `បង` (*bong*) or `អូន` (*oun*).
-- **Follow the standardized careful-first romanization rules:** Whenever generating new pages or example sentences, strictly follow the **Romanization Conventions** and **Careful vs. Casual Boundary** in [CONTRIBUTING.md](./CONTRIBUTING.md#romanization-conventions) (and the learner-facing [Pronunciation Guide](./src/content/docs/getting-started/romanization-guide.md)). Use careful/standard romanization in `title`, slugs, structure formulas, and the `Romanization` column (except for the narrow documented exception for sentence-final expressive particles like `តើ` *dta* and `ម្ល៉េះ` *meh*). Place the canonical careful spelling first in `romanization: [...]` and include common alternate/spoken spellings (e.g., `nhom`, `khnom`, `b'hael`, `n'dtik`, `lo'hoat`) as search aliases. If the target grammar term undergoes a clear phonetic shift in casual speech (matching [casual-pronunciation-reference.md](./casual-pronunciation-reference.md)), briefly note that shift in `## Meaning & Usage` and include a `Casual` column in `## Examples`.
+- **Follow the standardized careful-first romanization rules:** Whenever generating new pages or example sentences, strictly follow the **Romanization Conventions** and **Careful vs. Casual Boundary** in [CONTRIBUTING.md](./CONTRIBUTING.md#romanization-conventions) (and the learner-facing [Pronunciation Guide](./src/content/docs/getting-started/romanization-guide.md)). Use careful/standard romanization in `title`, slugs, structure formulas, and the `Romanization` column (except for the narrow documented exception for sentence-final expressive particles like `តើ` *ta* and `ម្ល៉េះ` *meh*). Place the canonical careful spelling first in `romanization: [...]` and include common alternate/spoken spellings (e.g., `nhom`, `khnom`, `p'hael`, `n'tik`, `lo'hoat`) as search aliases. If the target grammar term undergoes a clear phonetic shift in casual speech (matching [casual-pronunciation-reference.md](./casual-pronunciation-reference.md)), briefly note that shift in `## Meaning & Usage` and include a `Casual` column in `## Examples`.
 - **Keep `## Notes & Common Mistakes` concise and insightful:** Limit notes to a few genuinely useful points (typically 2–4 bullets)—such as common learner mistakes, subtle contrasts with easily confused patterns, or notable secondary uses. Avoid padding with points already obvious from `Structure` and `Examples`, or duplicating links that belong in frontmatter `related`.
 - **Select `related` notes intentionally (max 4 per grammar note):** Only add up to 4 entries in the frontmatter `related` array, and choose notes that are **similar to**, **contrasting with**, or **easy to confuse with** the current grammar point (e.g., overlapping meanings, opposite forms, or commonly mixed-up structures). Do not add a manual `## Related` section in the Markdown body—`Footer.astro` renders these automatically.
 
 ### Naming `title`, `description`, Slugs, and Categories
 
-- **`title` format:** `"<English Meaning>: <Khmer> (<romanization>)"`. Wrap direct English word/phrase glosses in single quotes (e.g., `"'Must / Have To': ត្រូវ(តែ) (trov(-dtae))"`); use plain title case for structural topics (e.g., `"Progressive Aspect: កំពុង (kom-bpong)"`). Add a short qualifier like `(Skill)` or `(Past)` only when needed to disambiguate.
-- **`description` format (≤ 100 characters):** Start with `"How to ..."`, include the Khmer term with romanization in parentheses (e.g., `using កំពុង (kom-bpong)`), avoid parenthetical side notes, and don't repeat `"in Khmer"`.
-- **File slug format:** `<english-topic>-<canonical-romanization>.md` (e.g., `progressive-kom-bpong.md`, `not-yet-ot-dtuoan.md`).
+- **`title` format:** `"<English Meaning>: <Khmer> (<romanization>)"`. Wrap direct English word/phrase glosses in single quotes (e.g., `"'Must / Have To': ត្រូវ(តែ) (trov(-tae))"`); use plain title case for structural topics (e.g., `"Progressive Aspect: កំពុង (kom-pong)"`). Add a short qualifier like `(Skill)` or `(Past)` only when needed to disambiguate.
+- **`description` format (≤ 100 characters):** Start with `"How to ..."`, include the Khmer term with romanization in parentheses (e.g., `using កំពុង (kom-pong)`), avoid parenthetical side notes, and don't repeat `"in Khmer"`.
+- **File slug format:** `<english-topic>-<canonical-romanization>.md` (e.g., `progressive-kom-pong.md`, `not-yet-ot-tuoan.md`).
 - **Choosing a category (`src/content/docs/<category-slug>/`):** Pick the single category that best matches how a learner thinks of its function:
 
 | Directory Slug | Display Label | What Belongs Here |
@@ -113,10 +113,10 @@ Every grammar note in `src/content/docs/<category-slug>/` is validated at build 
 
 ```markdown
 ---
-title: "Progressive Aspect: កំពុង (kom-bpong)"
-description: "How to say an action is happening right now using កំពុង (kom-bpong)."
+title: "Progressive Aspect: កំពុង (kom-pong)"
+description: "How to say an action is happening right now using កំពុង (kom-pong)."
 khmer: "កំពុង"
-romanization: ["kom-bpong", "kompong", "bpong", "pong"]
+romanization: ["kom-pong", "kompong", "k'pong", "pong"]
 level: A1
 tags: ["verbs", "aspect", "present"]
 sidebar:
@@ -127,23 +127,23 @@ related:
 
 ## Meaning & Usage
 
-`កំពុង` (*kom-bpong*) is placed before a verb to indicate an action currently in progress (similar to English *"is/am/are -ing"*). In casual speech, `កំពុង` (*kom-bpong*) often compresses to **`k'bpong`** (or **`bpong`**).
+`កំពុង` (*kom-pong*) is placed before a verb to indicate an action currently in progress (similar to English *"is/am/are -ing"*). In casual speech, `កំពុង` (*kom-pong*) often compresses to **`k'pong`** (or **`pong`**).
 
 ## Structure
 
-> **[Subject] + កំពុង (*kom-bpong*) + [Verb] (+ [Object])**
+> **[Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])**
 
 ## Examples
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំកំពុងញ៉ាំបាយ។ | *knhom kom-bpong nham baay.* | *nhom k'bpong nham baay.* | I am eating rice. |
-| គាត់កំពុងរៀនភាសាខ្មែរ។ | *kuot kom-bpong rean pea-saa khmae.* | *kuot k'bpong rean pea-saa khmae.* | He/she is studying Khmer. |
+| ខ្ញុំកំពុងញ៉ាំបាយ។ | *knhom kom-pong nham baay.* | *nhom k'pong nham baay.* | I am eating rice. |
+| គាត់កំពុងរៀនភាសាខ្មែរ។ | *kuot kom-pong rean phea-saa khmae.* | *kuot k'pong rean phea-saa khmae.* | He/she is studying Khmer. |
 
 ## Notes & Common Mistakes
 
-- Often paired with `តែ` (*dtae*) as `កំពុងតែ` (*kom-bpong dtae*) for emphasis.
-- Unlike English, Khmer does not require `កំពុង` (*kom-bpong*) when context already makes the ongoing nature clear.
+- Often paired with `តែ` (*tae*) as `កំពុងតែ` (*kom-pong tae*) for emphasis.
+- Unlike English, Khmer does not require `កំពុង` (*kom-pong*) when context already makes the ongoing nature clear.
 ```
 
 ### Optional Features Supported Automatically

@@ -10,7 +10,7 @@ sidebar:
 related:
   - explaining-and-framing-ideas/that-in-context-nung
   - sentence-basics/polite-yes-jaa-baat
-  - tone-emphasis-and-reactions/confirmation-dta
+  - tone-emphasis-and-reactions/confirmation-ta
 ---
 
 ## Meaning & Usage
@@ -29,8 +29,8 @@ In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into **`nung-e
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះក្តៅណាស់មែន? — ហ្នឹងហើយ! | *tngai nih kdav nah men? — nung haeuy!* | *tngai nih kdav nah men? — nung-ey!* | It's really hot today, right? — That's right! |
-| គាត់មកពីភ្នំពេញមែន? — ហ្នឹងហើយ ហ្នឹងហើយ! | *kuot maok bpii pnom bpinh men? — nung haeuy nung haeuy!* | *kuot mao-bpii pnom bpinh men? — nung-ey nung-ey!* | He/she is from Phnom Penh, right? — Yes, exactly! |
+| ថ្ងៃនេះក្តៅណាស់មែន? — ហ្នឹងហើយ! | *thngai nih kdav nah men? — nung haeuy!* | *thngai nih kdav nah men? — nung-ey!* | It's really hot today, right? — That's right! |
+| គាត់មកពីភ្នំពេញមែន? — ហ្នឹងហើយ ហ្នឹងហើយ! | *kuot maok pii phnom pinh men? — nung haeuy nung haeuy!* | *kuot mao-pii phnom pinh men? — nung-ey nung-ey!* | He/she is from Phnom Penh, right? — Yes, exactly! |
 | ហ្នឹងហើយ ខ្ញុំចូលចិត្តដែរ។ | *nung haeuy, knhom jol-jet dae.* | *nung-ey, nhom jol-jet dae.* | Right, I like it too. |
 
 :::tip[Bonus: Rapid Repetition for Emphatic Agreement]

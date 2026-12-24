@@ -11,7 +11,7 @@ related:
   - explaining-and-framing-ideas/thats-why-an-jung-baan
   - tone-emphasis-and-reactions/conversational-an-jung
   - explaining-and-framing-ideas/like-this-like-that-an-jeh-an-jung
-  - connecting-ideas-and-conjunctions/because-bpii-broah
+  - connecting-ideas-and-conjunctions/because-pii-proah
 ---
 
 ## Meaning & Usage
@@ -30,10 +30,10 @@ In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and s
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *pleang haeuy, an-jung knhom neuv pteah.* | *pleang haeuy, n'jung nhom neuv pteah.* | It's raining, so I'm staying home. |
-| គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot dtom-ne dte, an-jung yeung dteuv s'aek vinh.* | *kuot ot dtom-ne dte, n'jung yeung dteuv s'aek vinh.* | He/she isn't free, so let's go tomorrow instead. |
-| ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, an-jung yeung dteuv haang pseng.* | *haang nih bet haeuy, n'jung yeung dteuv haang pseng.* | This shop is closed, so let's go to another one. |
-| ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, an-jung knhom dteuv keng mun haeuy.* | *nhom hot nah, n'jung nhom dteuv keng mun haeuy.* | I'm really tired, so I'm going to sleep first. |
+| ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *phleang haeuy, an-jung knhom neuv phteah.* | *phleang haeuy, n'jung nhom neuv phteah.* | It's raining, so I'm staying home. |
+| គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot tom-ne te, an-jung yeung teuv s'aek vinh.* | *kuot ot tom-ne te, n'jung yeung teuv s'aek vinh.* | He/she isn't free, so let's go tomorrow instead. |
+| ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, an-jung yeung teuv haang phseng.* | *haang nih bet haeuy, n'jung yeung teuv haang phseng.* | This shop is closed, so let's go to another one. |
+| ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, an-jung knhom teuv keng mun haeuy.* | *nhom hot nah, n'jung nhom teuv keng mun haeuy.* | I'm really tired, so I'm going to sleep first. |
 
 ## Notes & Common Mistakes
 

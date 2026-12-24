@@ -34,21 +34,21 @@ In English, we often ask *"What do you like about X?"* or *"What's hard about X?
 | ចូលចិត្តស្រុកខ្មែរត្រង់ណា? | *jol-jet srok khmae trong naa?* | — | What do you like about Cambodia? *(lit. "You like Cambodia on which points?")* |
 | ចូលចិត្តស្រុកខ្មែរត្រង់ម្ហូបឆ្ងាញ់។ | *jol-jet srok khmae trong ma-hop chnganh.* | — | I like Cambodia because the food is delicious. |
 | អត់ចូលចិត្តកន្លែងនេះត្រង់ណា? | *ot jol-jet kon-laeng nih trong naa?* | *ot jol-jet k'laeng nih trong naa?* | What do you dislike about this place? |
-| អត់ចូលចិត្តត្រង់វាអ៊ូអរពេក។ | *ot jol-jet trong vea oo-or bpek.* | — | I dislike that it's too noisy. |
+| អត់ចូលចិត្តត្រង់វាអ៊ូអរពេក។ | *ot jol-jet trong vea oo-or pek.* | — | I dislike that it's too noisy. |
 
 ### 2. Reasons for finding something difficult
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| រៀនភាសាខ្មែរពិបាកត្រង់ណា? | *rean pea-saa khmae bpi-baak trong naa?* | *rean pea-saa khmae b'baak trong naa?* | What do you find difficult about learning Khmer? |
-| ពិបាកត្រង់អានអក្សរ។ | *bpi-baak trong aan ak-saa.* | *b'baak trong aan ak-saa.* | The difficult part is reading the script. |
+| រៀនភាសាខ្មែរពិបាកត្រង់ណា? | *rean phea-saa khmae pi-baak trong naa?* | *rean phea-saa khmae p'baak trong naa?* | What do you find difficult about learning Khmer? |
+| ពិបាកត្រង់អានអក្សរ។ | *pi-baak trong aan ak-saa.* | *p'baak trong aan ak-saa.* | The difficult part is reading the script. |
 
 ### 3. Reasons for wanting to do something
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| បងចង់ធ្វើការនៅទីនេះត្រង់ណា? | *bong jong tveu kaa neuv dtii nih trong naa?* | What makes you want to work here? |
-| ចង់ធ្វើការនៅទីនេះត្រង់ជិតផ្ទះ។ | *jong tveu kaa neuv dtii nih trong jet pteah.* | I want to work here because it's close to home. |
+| បងចង់ធ្វើការនៅទីនេះត្រង់ណា? | *bong jong thveu kaa neuv tii nih trong naa?* | What makes you want to work here? |
+| ចង់ធ្វើការនៅទីនេះត្រង់ជិតផ្ទះ។ | *jong thveu kaa neuv tii nih trong jet phteah.* | I want to work here because it's close to home. |
 
 ## Notes & Common Mistakes
 

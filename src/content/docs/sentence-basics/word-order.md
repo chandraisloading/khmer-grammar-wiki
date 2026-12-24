@@ -22,9 +22,9 @@ Like English, Khmer uses **Subject–Verb–Object (SVO)** word order for standa
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | ខ្ញុំញ៉ាំបាយ។ | *knhom nham baay.* | *nhom nham baay.* | I eat rice. |
-| គាត់ផឹកកាហ្វេត្រជាក់។ | *kuot peuk kaa-fe tro-jeak.* | *kuot peuk kaa-fe d'jiek.* | He/she drinks iced coffee (lit. coffee cold). |
+| គាត់ផឹកកាហ្វេត្រជាក់។ | *kuot pheuk kaa-fe tro-jeak.* | *kuot pheuk kaa-fe d'jiek.* | He/she drinks iced coffee (lit. coffee cold). |
 
 ## Notes & Common Mistakes
 
-- Khmer verbs do **not** conjugate for person, number, or tense. Time and aspect are shown through context or aspect markers like `កំពុង` (*kom-bpong*) and `ហើយ` (*haeuy*).
-- Adjectives follow nouns: `ផ្ទះធំ` (*pteah tom*) literally means "house big" ("a big house").
+- Khmer verbs do **not** conjugate for person, number, or tense. Time and aspect are shown through context or aspect markers like `កំពុង` (*kom-pong*) and `ហើយ` (*haeuy*).
+- Adjectives follow nouns: `ផ្ទះធំ` (*phteah thom*) literally means "house big" ("a big house").

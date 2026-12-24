@@ -27,14 +27,14 @@ Instead, **`គឺ` (*keu*)** is used to **introduce an idea, topic, explanation
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
 | អីដែលខ្ញុំចង់និយាយគឺ... | *ey dael knhom jong ni-yeay keu...* | *ey dae nhom jong ni-yeay keu...* | What I want to say is... |
-| អីដែលពិបាកគឺ... | *ey dael bpi-baak keu...* | *ey dae b'baak keu...* | The thing that is hard is... |
+| អីដែលពិបាកគឺ... | *ey dael pi-baak keu...* | *ey dae p'baak keu...* | The thing that is hard is... |
 | អីដែលខ្ញុំចូលចិត្តជាងគេគឺម្ហូបខ្មែរ។ | *ey dael knhom jol-jet jeang ke keu ma-hop khmae.* | *ey dae nhom jol-jet jeang ke keu ma-hop khmae.* | The thing I like the most is Khmer food. |
-| រឿងសំខាន់ជាងគេគឺសុខភាព។ | *reung som-khan jeang ke keu sok-peap.* | — | The most important thing is health. |
+| រឿងសំខាន់ជាងគេគឺសុខភាព។ | *reung som-khan jeang ke keu sok-pheap.* | — | The most important thing is health. |
 | មូលហេតុដែលខ្ញុំរៀនខ្មែរគឺខ្ញុំចង់និយាយជាមួយគ្រួសារ។ | *muol-haet dael knhom rean khmae keu knhom jong ni-yeay jea-muoy kruo-saa.* | *muol-haet dae nhom rean khmae keu nhom jong ni-yeay jea-muoy kruo-saa.* | The reason I'm learning Khmer is that I want to talk with my family. |
 
 ## Notes & Common Mistakes
 
 - **`គឺ` (*keu*) vs. `គឺជា` / `ជា` (*keu jea* / *jea*):**
   - Use **[`គឺជា` / `ជា` (*keu jea* / *jea*)](/khmer-grammar-wiki/sentence-basics/to-be-keu-jea/)** for direct **A = B** equivalence between nouns (`គាត់ជាគ្រូបង្រៀន` *kuot jea kruu bong-rean*, *"He is a teacher"*).
-  - Use standalone **`គឺ` (*keu*)** to **spotlight or reveal** an explanation, full clause, or answer after a descriptive setup (`អីដែលពិបាកគឺ...` *ey dael bpi-baak keu...*).
+  - Use standalone **`គឺ` (*keu*)** to **spotlight or reveal** an explanation, full clause, or answer after a descriptive setup (`អីដែលពិបាកគឺ...` *ey dael pi-baak keu...*).
 - **Works before full clauses too:** Unlike `គឺជា` (*keu jea*), which connects two nouns, **`គឺ` (*keu*)** can introduce an **entire clause or sentence** as the answer or explanation (e.g., `...គឺខ្ញុំចង់និយាយជាមួយគ្រួសារ` *...keu knhom jong ni-yeay jea-muoy kruo-saa*).

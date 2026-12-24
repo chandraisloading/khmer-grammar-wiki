@@ -1,0 +1,173 @@
+---
+import { getCollection } from 'astro:content';
+import {
+  resolveLevelStudyPlan,
+  type StudyLevel,
+  type StudyPlanItem,
+} from '../data/study-plans';
+
+interface Props {
+  level: StudyLevel;
+  stageId?: string;
+  unassigned?: boolean;
+}
+
+const { level, stageId, unassigned = false } = Astro.props;
+const allDocs = await getCollection('docs');
+const plan = resolveLevelStudyPlan(level, allDocs);
+
+let items: StudyPlanItem[] = [];
+let stageKey = stageId ?? 'unassigned';
+
+if (unassigned) {
+  items = plan.unassigned;
+  stageKey = 'unassigned';
+} else if (stageId) {
+  const stage = plan.stages.find((s) => s.id === stageId);
+  items = stage?.items ?? [];
+}
+---
+
+{
+  items.length > 0 && (
+    <div class="kgw-stage not-content" data-study-stage={stageKey}>
+      {unassigned && (
+        <p class="kgw-stage__unassigned-label">
+          Additional {level} notes not yet placed in a stage
+        </p>
+      )}
+      <ol class="kgw-stage__list">
+        {items.map((item, idx) => (
+          <li
+            class="kgw-stage__item"
+            data-study-item
+            data-search={item.searchBlob}
+          >
+            <span
+              class="kgw-stage__num kgw-level-badge"
+              data-level={level}
+              aria-hidden="true"
+            >
+              {idx + 1}
+            </span>
+            <div class="kgw-stage__body">
+              <a
+                class="kgw-stage__title"
+                href={item.href}
+                data-study-link
+              >
+                {item.title}
+              </a>
+              {item.description && (
+                <p class="kgw-stage__desc">{item.description}</p>
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  )
+}
+
+<style>
+  .kgw-stage {
+    margin: 0.6rem 0 1.5rem;
+  }
+
+  .kgw-stage__unassigned-label {
+    margin: 0 0 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--sl-color-gray-2);
+  }
+
+  .kgw-stage__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    border-radius: 0.55rem;
+    background-color: var(--sl-color-bg-nav, transparent);
+    overflow: hidden;
+  }
+
+  .kgw-stage__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    padding: 0.55rem 0.85rem;
+    cursor: pointer;
+    transition: background-color 140ms ease;
+  }
+
+  .kgw-stage__item + .kgw-stage__item {
+    border-top: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+  }
+
+  .kgw-stage__item[hidden] {
+    display: none;
+  }
+
+  .kgw-stage__item:hover {
+    background-color: var(--sl-color-accent-low);
+  }
+
+  .kgw-stage__num {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.3rem;
+    height: 1.3rem;
+    margin-top: 0.08rem;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    font-variant-numeric: tabular-nums;
+    transition: background-color 140ms ease, border-color 140ms ease,
+      color 140ms ease;
+  }
+
+  .kgw-stage__item:hover .kgw-stage__num {
+    background-color: var(--kgw-lvl-text);
+    border-color: var(--kgw-lvl-text);
+    color: var(--sl-color-bg, #fff);
+  }
+
+  .kgw-stage__body {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .kgw-stage__title {
+    display: block;
+    color: var(--sl-color-text);
+    font-size: 0.86rem;
+    font-weight: 600;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+    text-decoration: none;
+  }
+
+  .kgw-stage__item:hover .kgw-stage__title,
+  .kgw-stage__title:focus-visible {
+    color: var(--sl-color-text-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .kgw-stage__desc {
+    margin: 0.15rem 0 0;
+    font-size: 0.78rem;
+    line-height: 1.4;
+    color: var(--sl-color-gray-2);
+  }
+
+  @media (max-width: 40rem) {
+    .kgw-stage__item {
+      gap: 0.55rem;
+      padding: 0.5rem 0.7rem;
+    }
+  }
+</style>

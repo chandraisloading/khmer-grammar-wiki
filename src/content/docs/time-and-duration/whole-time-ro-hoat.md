@@ -8,7 +8,7 @@ tags: ["verbs", "aspect", "time", "frequency"]
 sidebar:
   order: 8
 related:
-  - time-and-duration/whole-time-period-bpinh
+  - time-and-duration/whole-time-period-pinh
   - time-and-duration/number-of-times-dong
 ---
 
@@ -26,11 +26,11 @@ In casual speech, the initial *r-* in `រហូត` (*ro-hoat*) shifts to *l-*,
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះភ្លៀងរហូត។ | *tngai nih pleang ro-hoat.* | *tngai nih pleang lo'hoat.* | It rained all the time / non-stop today. |
-| គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។ | *kuot ro-vuol bpon-naa, kaw call dteuv bpaa mak ro-hoat.* | *kuot l'vuul bpon-naa, kaw call dteuv bpaa mak lo'hoat.* | No matter how busy she is, she always calls her parents. |
+| ថ្ងៃនេះភ្លៀងរហូត។ | *thngai nih phleang ro-hoat.* | *thngai nih phleang lo'hoat.* | It rained all the time / non-stop today. |
+| គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។ | *kuot ro-vuol pon-naa, kaw call teuv paa mak ro-hoat.* | *kuot l'vuul pon-naa, kaw call teuv paa mak lo'hoat.* | No matter how busy she is, she always calls her parents. |
 | គាត់មកយឺតរហូត។ | *kuot maok yeut ro-hoat.* | *kuot maok yeut lo'hoat.* | He/she is always late. |
 
 ## Notes & Common Mistakes
 
-- **`រហូត` (*ro-hoat*) vs. `ពេញ` (*bpinh*):** Use **`រហូត` (*ro-hoat*)** for **"always / all the time / non-stop"**. When talking about an entire specific time block (*"the whole day / week / month / year"*), use [`មួយ [Time Unit] ពេញ` (*muoy [Time Unit] bpinh*)](/khmer-grammar-wiki/time-and-duration/whole-time-period-bpinh/).
-- **Combining both for emphasis:** Speakers sometimes pair a time block like `មួយថ្ងៃពេញ` (*muoy tngai bpinh*, spoken *m'ngai bpinh*) with `រហូត` (*ro-hoat*, spoken *lo'hoat*) to emphasize that something didn't stop once during that entire time.
+- **`រហូត` (*ro-hoat*) vs. `ពេញ` (*pinh*):** Use **`រហូត` (*ro-hoat*)** for **"always / all the time / non-stop"**. When talking about an entire specific time block (*"the whole day / week / month / year"*), use [`មួយ [Time Unit] ពេញ` (*muoy [Time Unit] pinh*)](/khmer-grammar-wiki/time-and-duration/whole-time-period-pinh/).
+- **Combining both for emphasis:** Speakers sometimes pair a time block like `មួយថ្ងៃពេញ` (*muoy thngai pinh*, spoken *m'ngai pinh*) with `រហូត` (*ro-hoat*, spoken *lo'hoat*) to emphasize that something didn't stop once during that entire time.

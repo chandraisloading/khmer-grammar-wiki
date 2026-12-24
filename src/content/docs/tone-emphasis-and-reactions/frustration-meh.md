@@ -8,7 +8,7 @@ tags: ["particles", "adjectives", "emphasis", "emotions"]
 sidebar:
   order: 9
 related:
-  - comparisons-and-degree/too-much-bpek
+  - comparisons-and-degree/too-much-pek
   - comparisons-and-degree/very-nah-men-ten
   - tone-emphasis-and-reactions/emphasis-mong
 ---
@@ -36,4 +36,4 @@ While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `�
 
 - **Used in the moment:** `ម្ល៉េះ` (*meh*) is an immediate reaction used **while the event is happening right now**, rather than when recalling or recounting something that happened in the past.
 - **Tone of frustration or disbelief:** Unlike neutral intensifiers like [`ណាស់` (*nah*)](/khmer-grammar-wiki/comparisons-and-degree/very-nah-men-ten/), `ម្ល៉េះ` (*meh*) carries a strong emotional reaction—often exasperation, disbelief, or teasing.
-- **Compare with `ពេក` (*bpek*):** [`ពេក` (*bpek*)](/khmer-grammar-wiki/comparisons-and-degree/too-much-bpek/) states that something is *"too [adjective]"* (`យូរពេក` *yuu bpek*, "too long"), while **`ម្ល៉េះ` (*meh*)** exclaims it out loud in frustration or disbelief (`យូរម្ល៉េះ!` *yuu meh!*).
+- **Compare with `ពេក` (*pek*):** [`ពេក` (*pek*)](/khmer-grammar-wiki/comparisons-and-degree/too-much-pek/) states that something is *"too [adjective]"* (`យូរពេក` *yuu pek*, "too long"), while **`ម្ល៉េះ` (*meh*)** exclaims it out loud in frustration or disbelief (`យូរម្ល៉េះ!` *yuu meh!*).

@@ -1,0 +1,47 @@
+---
+title: "'Only / Just [Small Amount]': តែ [Quantity] ទេ (tae ... te)"
+description: "How to emphasize a small number, amount, or duration using តែ ... ទេ (tae ... te)."
+khmer: "[Action] + តែ [Quantity] ទេ"
+romanization: ["tae ... te", "ta ... te", "baan tae ... te", "tae pii te", "tae bey maong te"]
+level: A2
+tags: ["sentence-structure", "quantity", "degree", "only", "just", "basics"]
+sidebar:
+  order: 5
+related:
+  - counting-and-amounts/only-tae-te
+  - tone-emphasis-and-reactions/just-merely-kroan-tae-te
+  - counting-and-amounts/at-least-yang-tik
+---
+
+## Meaning & Usage
+
+Wrapping a **number, amount, or duration** inside **`តែ ... ទេ` (*tae ... te*)** emphasizes that the quantity is **small** (*"only 2 napkins"*, *"only 3 hours"*, *"only 5 dollars"*).
+
+For **durations** or **achieved amounts** (like how long you slept or how long you stayed), Khmer naturally puts **`បាន` (*baan*, "got / managed")** right before `តែ` (*tae*) → **`[Action] + បានតែ + [Duration / Quantity] + ទេ`**.
+
+> Looking for **"only [thing / activity]"** (like *"I only eat vegetables"*)? See ['Only': តែ ... ទេ (tae ... te)](/khmer-grammar-wiki/counting-and-amounts/only-tae-te/).
+
+In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, placing the stress on the number or amount.
+
+## Structure
+
+> **Small number / amount:** `[Subject] + [Action] (+ [Noun]) + តែ (*tae*) + [Quantity] + ទេ (*te*)`
+>
+> **Small duration / achieved amount:** `[Subject] + [Action] + បាន (*baan*) + តែ (*tae*) + [Duration / Quantity] + ទេ (*te*)`
+
+## Examples
+
+| Khmer | Romanization | Casual | English |
+| :--- | :--- | :--- | :--- |
+| ខ្ញុំប្រើក្រដាសតែពីរទេ។ | *knhom praeu kro-daah tae pii te.* | *nhom praeu kro-daah ta pii te.* | I only used 2 napkins. |
+| ខ្ញុំគេងបានតែបីម៉ោងទេ។ | *knhom keng baan tae bey maong te.* | *nhom keng baan ta bey maong te.* | I slept for only 3 hours. |
+| ខ្ញុំមានលុយតែប្រាំដុល្លារទេ។ | *knhom mean luoy tae pram do-laa te.* | *nhom mean luoy ta pram do-laa te.* | I only have 5 dollars. |
+| ផ្សារនៅសល់ផ្លែប៉ោមតែមួយទេ! | *phsaa neuv-sol phlae paom tae muoy te!* | *phsaa neuv-sol phlae paom ta muoy te!* | The market only had one apple left! |
+| គាត់នៅភ្នំពេញបានតែពីរថ្ងៃទេ។ | *kuot neuv phnom pinh baan tae pii thngai te.* | *kuot neuv phnom pinh baan ta pii ngai te.* | He/she only stayed in Phnom Penh for 2 days. |
+| ខ្ញុំរៀនខ្មែរបានតែមួយខែទេ។ | *knhom rean khmae baan tae muoy khae te.* | *nhom rean khmae baan ta m'khae te.* | I've only studied Khmer for 1 month. |
+
+## Notes & Common Mistakes
+
+- **Put the noun *before* `តែ [Quantity] ទេ`:** Notice the word order in `ខ្ញុំប្រើក្រដាសតែពីរទេ` (*knhom praeu kro-daah tae pii te*, literally *"I used napkins only two"*). State the noun first, then wrap the number in `តែ ... ទេ` (*tae ... te*).
+- **Use `បានតែ` (*baan tae*) for durations:** When talking about how long you did something (*"slept only 3 hours"*, *"studied only 1 month"*), inserting `បាន` (*baan*) before `តែ` (*tae*) sounds much more natural than `តែ` (*tae*) alone.
+- **Spoken `តែ ... ទេ` (*tae ... te*) vs. formal `តែ ... ប៉ុណ្ណោះ` (*tae ... pon-noh*):** In writing or formal speech, you may see `ប៉ុណ្ណោះ` (*pon-noh*, *"merely / just"*) at the end instead of `ទេ` (*te*). In everyday conversation, **`តែ ... ទេ` (*tae ... te*)** is the natural default.

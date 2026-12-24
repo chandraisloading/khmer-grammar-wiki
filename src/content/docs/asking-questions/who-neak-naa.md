@@ -34,12 +34,12 @@ Just like other Khmer question words, `អ្នកណា` (*neak naa*) stays in
 | :--- | :--- | :--- | :--- |
 | គាត់ជាអ្នកណា? | *kuot jea neak naa?* | — | Who is he/she? |
 | អ្នកណាខលមក? | *neak naa call maok?* | — | Who called? |
-| អ្នកណាធ្វើម្ហូបនេះ? | *neak naa tveu ma-hop nih?* | — | Who made this food? |
-| បងទៅលេងជាមួយអ្នកណា? | *bong dteuv lang jea-muoy neak naa?* | *bong dte-lang jea-muoy neak naa?* | Who are you going to hang out with? |
+| អ្នកណាធ្វើម្ហូបនេះ? | *neak naa thveu ma-hop nih?* | — | Who made this food? |
+| បងទៅលេងជាមួយអ្នកណា? | *bong teuv lang jea-muoy neak naa?* | *bong te-lang jea-muoy neak naa?* | Who are you going to hang out with? |
 | កាបូបនេះរបស់អ្នកណា? | *kaa-boup nih ro-boh neak naa?* | *kaa-boup nih lo-boh neak naa?* | Whose bag is this? |
 
 ## Notes & Common Mistakes
 
-- **Stays in place:** Unlike English, which moves *"Who"* to the front (*"**Who** are you going with?"*), Khmer leaves `អ្នកណា` (*neak naa*) right where the answer belongs (*"You are going with **who**?"* → `អ្នកទៅជាមួយអ្នកណា?` *neak dteuv jea-muoy neak naa?*).
+- **Stays in place:** Unlike English, which moves *"Who"* to the front (*"**Who** are you going with?"*), Khmer leaves `អ្នកណា` (*neak naa*) right where the answer belongs (*"You are going with **who**?"* → `អ្នកទៅជាមួយអ្នកណា?` *neak teuv jea-muoy neak naa?*).
 - **Casual `អ្នកណាគេ?` (*neak naa ke?*) & `ណាគេ?` (*naa ke?*):** Adding `គេ` (*ke*) is super common in everyday conversation, and native speakers frequently drop `អ្នក` (*neak*) altogether to just say **`ណាគេ?` (*naa ke?*)**—for example, *"Who is that?"* (`នោះណាគេ?` *nuh naa ke?*) or *"Who called?"* (`ណាគេខលមក?` *naa ke call maok?*).
-- **"Anyone / nobody" in negative sentences:** Paired with [`អត់ ... ទេ` (*ot ... dte*)](/khmer-grammar-wiki/sentence-basics/negation-dte/), `អ្នកណា` (*neak naa*) shifts to **"anyone"** (e.g., `គាត់អត់និយាយជាមួយអ្នកណាទេ` *kuot ot ni-yeay jea-muoy neak naa dte*, *"He didn't talk to anyone."*).
+- **"Anyone / nobody" in negative sentences:** Paired with [`អត់ ... ទេ` (*ot ... te*)](/khmer-grammar-wiki/sentence-basics/negation-te/), `អ្នកណា` (*neak naa*) shifts to **"anyone"** (e.g., `គាត់អត់និយាយជាមួយអ្នកណាទេ` *kuot ot ni-yeay jea-muoy neak naa te*, *"He didn't talk to anyone."*).

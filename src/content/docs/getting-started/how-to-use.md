@@ -25,10 +25,10 @@ You do **not** need to read Khmer script to use this site—every Khmer word and
 
 Each grammar page has a [CEFR](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages) tag which roughly indicates where it fits in building conversational fluency:
 
-- **A1:** Foundational
-- **A2:** Beginner
-- **B1:** Intermediate
-- **B2:** Upper-intermediate
+- **[A1 — Foundational](/khmer-grammar-wiki/grammar-index/a1/):** Core sentence structure, questions, negation, pronouns, and everyday expressions.
+- **[A2 — Beginner](/khmer-grammar-wiki/grammar-index/a2/):** Aspect markers, comparisons, classifiers, probability, and simple routines.
+- **[B1 — Intermediate](/khmer-grammar-wiki/grammar-index/b1/):** Multi-clause sequencing, framing ideas, feelings, causatives, and conversational tone.
+- **[B2 — Upper-Intermediate](/khmer-grammar-wiki/grammar-index/b2/):** Concession, resultative verbs, subtle framing, and expressive tone particles.
 
 Levels currently stop at **B2**, with higher levels still a work-in-progress.
 

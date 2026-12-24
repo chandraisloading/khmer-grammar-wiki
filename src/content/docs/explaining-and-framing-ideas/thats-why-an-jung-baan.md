@@ -9,8 +9,8 @@ sidebar:
   order: 3
 related:
   - connecting-ideas-and-conjunctions/so-therefore-an-jung
-  - explaining-and-framing-ideas/because-of-blame-maok-bpii
-  - connecting-ideas-and-conjunctions/because-bpii-broah
+  - explaining-and-framing-ideas/because-of-blame-maok-pii
+  - connecting-ideas-and-conjunctions/because-pii-proah
   - tone-emphasis-and-reactions/conversational-an-jung
 ---
 
@@ -32,13 +32,13 @@ In casual speech, `អញ្ចឹងបាន` (*an-jung baan*) drops its openi
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ពេលព្រឹកខ្ញុំឈឺក្បាល អញ្ចឹងបានអត់បានទៅរៀន។ | *bpel breuk knhom cheu kbaal, an-jung baan ot baan dteuv rean.* | *bpel breuk nhom cheu kbaa, n'jung baan ot baan dteuv rean.* | I had a headache this morning, that's why I missed class. |
+| ពេលព្រឹកខ្ញុំឈឺក្បាល អញ្ចឹងបានអត់បានទៅរៀន។ | *pel preuk knhom cheu kbaal, an-jung baan ot baan teuv rean.* | *pel preuk nhom cheu kbaa, n'jung baan ot baan teuv rean.* | I had a headache this morning, that's why I missed class. |
 | អញ្ចឹងបានអញ្ចឹង! | *an-jung baan an-jung!* | *n'jung baan n'jung!* | Ah, so that's why! *(when you get the explanation for something)* |
-| ផ្លូវស្ទះខ្លាំងណាស់ អញ្ចឹងបានខ្ញុំមកយឺត។ | *pleuv steah khlang nah, an-jung baan knhom maok yeut.* | *pleuv steah khlang nah, n'jung baan nhom maok yeut.* | Traffic was super jammed, that's why I arrived late. |
-| គាត់គេងអត់លក់យប់មិញ អញ្ចឹងបានថ្ងៃនេះហត់។ | *kuot keng ot luok yup minh, an-jung baan tngai nih hot.* | *kuot keng ot luok yup minh, n'jung baan ngai nih hot.* | He/she couldn't sleep last night, that's why they're tired today. |
+| ផ្លូវស្ទះខ្លាំងណាស់ អញ្ចឹងបានខ្ញុំមកយឺត។ | *phleuv steah khlang nah, an-jung baan knhom maok yeut.* | *phleuv steah khlang nah, n'jung baan nhom maok yeut.* | Traffic was super jammed, that's why I arrived late. |
+| គាត់គេងអត់លក់យប់មិញ អញ្ចឹងបានថ្ងៃនេះហត់។ | *kuot keng ot luok yup minh, an-jung baan thngai nih hot.* | *kuot keng ot luok yup minh, n'jung baan ngai nih hot.* | He/she couldn't sleep last night, that's why they're tired today. |
 
 ## Notes & Common Mistakes
 
 - **`អញ្ចឹង` (*an-jung*) vs. `អញ្ចឹងបាន` (*an-jung baan*):** Plain [`អញ្ចឹង` (*an-jung*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/so-therefore-an-jung/) means a general *"so / therefore"* (often leading to a decision or next step). Adding `បាន` (*baan*) makes it specifically **"that's why..."**, spotlighting the reason behind what happened.
-- **Double `បាន` (*baan*) is completely normal:** In `អញ្ចឹងបានអត់បានទៅរៀន` (*an-jung baan ot baan dteuv rean*), the first `បាន` (*baan*) is part of *"that's why"* (`អញ្ចឹងបាន`), while the second `បាន` (*baan*) is the past/accomplishment marker in *"didn't get to go to class"* (`អត់បានទៅរៀន`).
-- **Compare with `មកពី ... បានជា ...` (*maok bpii ... baan jea ...*):** When you want to put pointed blame or defense on the cause right from the start of the sentence (*"It's because of traffic that I'm late!"*), see [Blaming / Stressing the Cause: មកពី (maok bpii)](/khmer-grammar-wiki/explaining-and-framing-ideas/because-of-blame-maok-bpii/).
+- **Double `បាន` (*baan*) is completely normal:** In `អញ្ចឹងបានអត់បានទៅរៀន` (*an-jung baan ot baan teuv rean*), the first `បាន` (*baan*) is part of *"that's why"* (`អញ្ចឹងបាន`), while the second `បាន` (*baan*) is the past/accomplishment marker in *"didn't get to go to class"* (`អត់បានទៅរៀន`).
+- **Compare with `មកពី ... បានជា ...` (*maok pii ... baan jea ...*):** When you want to put pointed blame or defense on the cause right from the start of the sentence (*"It's because of traffic that I'm late!"*), see [Blaming / Stressing the Cause: មកពី (maok pii)](/khmer-grammar-wiki/explaining-and-framing-ideas/because-of-blame-maok-pii/).

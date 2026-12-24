@@ -2,7 +2,7 @@
 title: "'The Thing That...': រឿង (reung), របស់ (ro-boh), & អី (ey)"
 description: "How to choose between រឿង (reung), របស់ (ro-boh), and អី (ey) to say 'the thing that...'."
 khmer: "រឿង / របស់ / អី / អានេះ / អាហ្នឹង"
-romanization: ["reung", "ro-boh", "rueng", "lobos", "r'bah", "robos", "ey", "a-nih", "a-neng", "ombpii"]
+romanization: ["reung", "ro-boh", "rueng", "lobos", "r'bah", "robos", "ey", "a-nih", "a-neng", "ompii"]
 level: B2
 tags: ["nouns", "pronouns", "clauses", "relative-clauses"]
 sidebar:
@@ -19,7 +19,7 @@ English uses the single word **"thing"** for almost anything—a topic, an objec
 
 | Kind of "Thing" | Word | Romanization | When to Use It |
 | :--- | :--- | :--- | :--- |
-| **Topic / Matter / Situation** | `រឿង` | *reung* | Something being **talked about, heard about, or thought about** *(preferred over textbook `អំពី` om-bpii)* |
+| **Topic / Matter / Situation** | `រឿង` | *reung* | Something being **talked about, heard about, or thought about** *(preferred over textbook `អំពី` om-pii)* |
 | **Physical Object / Item** | `របស់` | *ro-boh* | A **tangible, physical item** you can hold, buy, or lose |
 | **General / Abstract "What"** | `អី` | *ey* | An **abstract or unspecified thing** (an action, behavior, feeling, or general *"what..."*) |
 
@@ -63,10 +63,10 @@ Use `អី` (*ey*) for an **abstract or general "thing / what"** (such as a beh
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| អាហ្នឹងអីដែលធ្វើឲ្យខ្ញុំធុញជាងគេ។ | *a-nung ey dael tveu aoy knhom toinh jeang ke.* | *a-nung ey dae tveu aoy nhom toinh jeang ke.* | That's the thing that annoys me most. |
+| អាហ្នឹងអីដែលធ្វើឲ្យខ្ញុំធុញជាងគេ។ | *a-nung ey dael thveu aoy knhom thoinh jeang ke.* | *a-nung ey dae thveu aoy nhom thoinh jeang ke.* | That's the thing that annoys me most. |
 
 ## Notes & Common Mistakes
 
-- **`រឿង` (*reung*) is preferred over `អំពី` (*om-bpii*) in speech:** Textbooks often translate *"about"* as `អំពី` (*om-bpii*), which sounds formal or written. In everyday conversation—whether talking, hearing, thinking, or feeling about something—native speakers strongly prefer **`រឿង` (*reung*)** (see also [Feelings About a Situation or Event: រឿង (reung)](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/)).
+- **`រឿង` (*reung*) is preferred over `អំពី` (*om-pii*) in speech:** Textbooks often translate *"about"* as `អំពី` (*om-pii*), which sounds formal or written. In everyday conversation—whether talking, hearing, thinking, or feeling about something—native speakers strongly prefer **`រឿង` (*reung*)** (see also [Feelings About a Situation or Event: រឿង (reung)](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/)).
 - **`ដែល` (*dael*) is frequently dropped:** Just like with places and times, spoken Khmer very commonly omits `ដែល` (*dael*) after `រឿង`, `របស់`, and `អី`—as in `គាត់រកឃើញរបស់គាត់បាត់ម្សិលមិញ` (*kuot rok kheunh ro-boh kuot bat mi-sil-minh*) or `អានេះរឿងខ្ញុំនិយាយ` (*a-nih reung knhom ni-yeay*).
 - **Casual `អានេះ` (*a-nih*) / `អាហ្នឹង` (*a-nung*):** The prefix `អា` (*aa*) is completely natural and everyday for **objects, topics, and abstract things** (*"this one / that one"*). Avoid using `អា` for people you don't know well, as it sounds rough or disrespectful for people—use `ម្នាក់នេះ` / `ម្នាក់នោះ` (*m'neak nih / nuh*) or `គាត់` (*kuot*) instead.

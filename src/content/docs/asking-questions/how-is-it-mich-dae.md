@@ -25,8 +25,8 @@ related:
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ការងារថ្មីម៉េចដែរ? | *kaa-ngea tmai mich dae?* | — | How is your new job? |
-| ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *dteuv lang srok khmae mich dae?* | *dte-lang srok khmae mich dae?* | How was your trip to Cambodia? |
+| ការងារថ្មីម៉េចដែរ? | *kaa-ngea thmey mich dae?* | — | How is your new job? |
+| ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *teuv lang srok khmae mich dae?* | *te-lang srok khmae mich dae?* | How was your trip to Cambodia? |
 | ម្ហូបនេះម៉េចដែរ? | *ma-hop nih mich dae?* | — | How is this food? |
 
 :::tip[Casual Phrase: ម៉េចហើយ? (mich haeuy?) — "How's it going?"]

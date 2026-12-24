@@ -2,7 +2,7 @@
 title: "'Each Other / Together / Company': គ្នា (knea)"
 description: "How to use គ្នា (knea) to mean 'each other', 'together', or 'company'."
 khmer: "គ្នា"
-romanization: ["knea", "khnea", "mien knea", "jia-muoy knea", "dtaeng auh knea"]
+romanization: ["knea", "khnea", "mien knea", "jia-muoy knea", "taeng auh knea"]
 level: A2
 tags: ["sentence-structure", "pronouns", "reciprocity"]
 sidebar:
@@ -20,7 +20,7 @@ related:
 | Pattern | Romanization | Meaning |
 | :--- | :--- | :--- |
 | `[Verb] + គ្នា` | *[Verb] + knea* | to **[verb] together / with each other** |
-| `ទាំងអស់គ្នា` | *dteang auh knea* | **everyone / all of us / all together** |
+| `ទាំងអស់គ្នា` | *teang auh knea* | **everyone / all of us / all together** |
 | `ដូចគ្នា` / `ស្រដៀងគ្នា` / `ខុសគ្នា` | *doech knea* / *s'deang knea* / *khoh knea* | **the same / similar / different** — see [Same, Similar, & Different](/khmer-grammar-wiki/comparisons-and-degree/same-similar-different-knea/) |
 | `មានគ្នា + [Verb]` | *mean knea + [Verb]* | to have company / do something **with others** (not alone) |
 
@@ -28,7 +28,7 @@ related:
 
 > **Reciprocal / joint action ("together / each other"):** `[Verb] + គ្នា (*knea*)`
 >
-> **"Everyone":** `[Phrase] + ទាំងអស់គ្នា (*dteang auh knea*)`
+> **"Everyone":** `[Phrase] + ទាំងអស់គ្នា (*teang auh knea*)`
 >
 > **Having company ("with others"):** `មានគ្នា (*mean knea*) + [Verb]`
 
@@ -42,12 +42,12 @@ related:
 | ជួបគ្នា។ | *juop knea.* | To meet / see each other. |
 | ជួបគ្នាស្អែក! | *juop knea s'aek!* | See you tomorrow! *(lit. "meet each other tomorrow")* |
 
-### 2. "Everyone" (`ទាំងអស់គ្នា` *dteang auh knea*)
+### 2. "Everyone" (`ទាំងអស់គ្នា` *teang auh knea*)
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| សួស្ដីទាំងអស់គ្នា! | *suo-sdey dteang auh knea!* | Hello everyone! |
-| ទៅទាំងអស់គ្នា! | *dteuv dteang auh knea!* | Let's all go together! |
+| សួស្ដីទាំងអស់គ្នា! | *suo-sdey teang auh knea!* | Hello everyone! |
+| ទៅទាំងអស់គ្នា! | *teuv teang auh knea!* | Let's all go together! |
 
 ### 3. "The same / similar / different" (`ដូចគ្នា` / `ស្រដៀងគ្នា` / `ខុសគ្នា`)
 
@@ -57,7 +57,7 @@ See [Same, Similar, & Different: ដូចគ្នា (doech knea), ស្រ�
 
 | Khmer | Romanization | English |
 | :--- | :--- | :--- |
-| មានគ្នាហាត់ប្រាណ។ | *mean knea haat braan.* | Having someone / others to work out with. |
+| មានគ្នាហាត់ប្រាណ។ | *mean knea haat praan.* | Having someone / others to work out with. |
 | មានគ្នាញ៉ាំបាយ។ | *mean knea nham baay.* | Having someone / others to eat with. |
 
 ## Notes & Common Mistakes
@@ -66,4 +66,4 @@ See [Same, Similar, & Different: ដូចគ្នា (doech knea), ស្រ�
   - **`មានគ្នា` (*mean knea*)** focuses on **having company / not doing something alone** (`មានគ្នាញ៉ាំបាយ` *mean knea nham baay*, "having someone to eat with").
   - **`ជាមួយគ្នា` (*jea-muoy knea*)** means **together / with each other** and goes after the action (`ញ៉ាំបាយជាមួយគ្នា` *nham baay jea-muoy knea*, "eat together").
   - *(TODO: Add more examples comparing subtle differences between `ជាមួយគ្នា` jea-muoy knea and `មានគ្នា` mean knea.)*
-- **Why `ទាំងអស់គ្នា` (*dteang auh knea*) uses `គ្នា` (*knea*):** `ទាំងអស់` (*dteang auh*) means *"all"* (for things or people); adding **`គ្នា` (*knea*)** turns it specifically into **"everyone / all of us"** (people together).
+- **Why `ទាំងអស់គ្នា` (*teang auh knea*) uses `គ្នា` (*knea*):** `ទាំងអស់` (*teang auh*) means *"all"* (for things or people); adding **`គ្នា` (*knea*)** turns it specifically into **"everyone / all of us"** (people together).

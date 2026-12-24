@@ -1,0 +1,305 @@
+---
+import { getCollection } from 'astro:content';
+import { resolveLevelStudyPlan, type StudyLevel } from '../data/study-plans';
+
+interface Props {
+  level: StudyLevel;
+}
+
+const { level } = Astro.props;
+const allDocs = await getCollection('docs');
+const plan = resolveLevelStudyPlan(level, allDocs);
+const stageCount = plan.stages.length;
+const totalNotes = plan.totalNotes;
+---
+
+<div
+  class="kgw-plan-filter not-content"
+  data-study-filter
+  data-total-notes={String(totalNotes)}
+  data-stage-count={String(stageCount)}
+>
+  <div class="kgw-plan-filter__bar">
+    <div class="kgw-plan-filter__input-wrap">
+      <svg
+        class="kgw-plan-filter__icon"
+        xmlns="http://www.w3.org/2000/svg"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.34-4.34"></path>
+      </svg>
+      <input
+        type="search"
+        class="kgw-plan-filter__input"
+        placeholder={`Filter ${level} by English, romanization, or Khmer...`}
+        aria-label={`Filter ${level} study plan`}
+        autocomplete="off"
+        spellcheck="false"
+        data-plan-input
+      />
+      <button
+        type="button"
+        class="kgw-plan-filter__clear"
+        aria-label="Clear filter"
+        hidden
+        data-plan-clear
+      >
+        &times;
+      </button>
+    </div>
+
+    <p class="kgw-plan-filter__summary" data-plan-summary>
+      {totalNotes} grammar points across {stageCount} stages
+    </p>
+  </div>
+
+  <p class="kgw-plan-filter__empty" hidden data-plan-empty>
+    No {level} grammar points match that filter.
+  </p>
+</div>
+
+<script>
+  const setupStudyPlanFilter = () => {
+    const filterRoot = document.querySelector<HTMLElement>('[data-study-filter]');
+    if (!filterRoot) return;
+
+    const input = filterRoot.querySelector<HTMLInputElement>('[data-plan-input]');
+    const clearBtn = filterRoot.querySelector<HTMLButtonElement>('[data-plan-clear]');
+    const summaryEl = filterRoot.querySelector<HTMLElement>('[data-plan-summary]');
+    const emptyEl = filterRoot.querySelector<HTMLElement>('[data-plan-empty]');
+    if (!input || !clearBtn || !summaryEl || !emptyEl) return;
+
+    const totalNotes = Number(filterRoot.dataset.totalNotes ?? '0');
+    const stageCount = Number(filterRoot.dataset.stageCount ?? '0');
+    const defaultSummary = `${totalNotes} grammar points across ${stageCount} stages`;
+
+    const stageEls = Array.from(
+      document.querySelectorAll<HTMLElement>('[data-study-stage]'),
+    );
+
+    // Pair each stage element with its preceding heading wrapper and intro paragraph(s)
+    // so hiding an empty stage also hides its section heading and intro.
+    const stageGroups = stageEls.map((stageEl) => {
+      const associated: HTMLElement[] = [];
+      let prev = stageEl.previousElementSibling as HTMLElement | null;
+      while (prev) {
+        if (
+          prev.hasAttribute('data-study-stage') ||
+          prev.hasAttribute('data-study-filter') ||
+          prev.hasAttribute('data-plan-next')
+        ) {
+          break;
+        }
+        associated.push(prev);
+        if (
+          prev.matches('h2, h3, .sl-heading-wrapper') ||
+          prev.querySelector('h2, h3')
+        ) {
+          break;
+        }
+        prev = prev.previousElementSibling as HTMLElement | null;
+      }
+
+      const items = Array.from(
+        stageEl.querySelectorAll<HTMLElement>('[data-study-item]'),
+      );
+      return { stageEl, associated, items };
+    });
+
+    const applyFilter = () => {
+      const raw = input.value;
+      const query = raw.trim().toLowerCase();
+      clearBtn.hidden = raw.length === 0;
+
+      let matchedTotal = 0;
+      let visibleStages = 0;
+
+      for (const group of stageGroups) {
+        let stageMatches = 0;
+        for (const item of group.items) {
+          const matches = !query || (item.dataset.search ?? '').includes(query);
+          item.hidden = !matches;
+          if (matches) stageMatches++;
+        }
+
+        const hideStage = stageMatches === 0;
+        group.stageEl.hidden = hideStage;
+        for (const el of group.associated) {
+          el.hidden = hideStage;
+        }
+
+        if (!hideStage) visibleStages++;
+        matchedTotal += stageMatches;
+      }
+
+      if (!query) {
+        summaryEl.textContent = defaultSummary;
+      } else {
+        const stageWord = visibleStages === 1 ? 'stage' : 'stages';
+        summaryEl.textContent = `Showing ${matchedTotal} of ${totalNotes} across ${visibleStages} ${stageWord}`;
+      }
+
+      emptyEl.hidden = matchedTotal > 0;
+    };
+
+    input.addEventListener('input', applyFilter);
+
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && input.value) {
+        event.preventDefault();
+        input.value = '';
+        applyFilter();
+      }
+    });
+
+    clearBtn.addEventListener('click', () => {
+      input.value = '';
+      applyFilter();
+      input.focus();
+    });
+
+    // Make entire stage rows clickable for ergonomics (matching prior index behavior).
+    for (const stageEl of stageEls) {
+      stageEl.addEventListener('click', (event) => {
+        const target = event.target as HTMLElement | null;
+        if (!target || target.closest('a')) return;
+        if (window.getSelection()?.toString()) return;
+        const item = target.closest<HTMLElement>('[data-study-item]');
+        const link = item?.querySelector<HTMLAnchorElement>('[data-study-link]');
+        if (!link) return;
+        if (event.metaKey || event.ctrlKey || event.shiftKey) {
+          window.open(link.href, '_blank', 'noopener');
+        } else {
+          window.location.href = link.href;
+        }
+      });
+
+      stageEl.addEventListener('auxclick', (event) => {
+        if (event.button !== 1) return;
+        const target = event.target as HTMLElement | null;
+        if (!target || target.closest('a')) return;
+        const item = target.closest<HTMLElement>('[data-study-item]');
+        const link = item?.querySelector<HTMLAnchorElement>('[data-study-link]');
+        if (link) {
+          window.open(link.href, '_blank', 'noopener');
+        }
+      });
+    }
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupStudyPlanFilter, {
+      once: true,
+    });
+  } else {
+    setupStudyPlanFilter();
+  }
+</script>
+
+<style>
+  .kgw-plan-filter {
+    margin: 1rem 0 1.75rem;
+  }
+
+  .kgw-plan-filter__bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+  }
+
+  .kgw-plan-filter__input-wrap {
+    position: relative;
+    flex: 1 1 18rem;
+    min-width: 0;
+  }
+
+  .kgw-plan-filter__icon {
+    position: absolute;
+    left: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--sl-color-gray-3);
+    pointer-events: none;
+  }
+
+  .kgw-plan-filter__input {
+    width: 100%;
+    height: 2.45rem;
+    padding: 0.4rem 2.25rem 0.4rem 2.3rem;
+    border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    border-radius: 0.55rem;
+    background-color: var(--sl-color-bg-nav, transparent);
+    color: var(--sl-color-text);
+    font-family: var(--sl-font);
+    font-size: 0.9rem;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .kgw-plan-filter__input::placeholder {
+    color: var(--sl-color-gray-3);
+  }
+
+  .kgw-plan-filter__input:focus {
+    outline: none;
+    border-color: var(--sl-color-text-accent);
+    box-shadow: 0 0 0 2px var(--sl-color-accent-low);
+  }
+
+  .kgw-plan-filter__input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .kgw-plan-filter__clear {
+    position: absolute;
+    right: 0.4rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.65rem;
+    height: 1.65rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0.35rem;
+    background: transparent;
+    color: var(--sl-color-gray-2);
+    font-size: 1.15rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .kgw-plan-filter__clear:hover {
+    background-color: var(--sl-color-accent-low);
+    color: var(--sl-color-text-accent);
+  }
+
+  .kgw-plan-filter__summary {
+    margin: 0;
+    font-size: 0.84rem;
+    color: var(--sl-color-gray-2);
+    white-space: nowrap;
+  }
+
+  .kgw-plan-filter__empty {
+    margin: 1.25rem 0 0;
+    padding: 1.25rem;
+    border: 1px dashed var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    border-radius: 0.65rem;
+    text-align: center;
+    font-size: 0.92rem;
+    color: var(--sl-color-gray-2);
+  }
+</style>

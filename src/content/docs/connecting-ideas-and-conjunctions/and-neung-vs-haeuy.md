@@ -38,14 +38,14 @@ related:
 | Khmer | Romanization | Casual | English | Nuance |
 | :--- | :--- | :--- | :--- | :--- |
 | ខ្ញុំសុំបាយឆានិងកាហ្វេមួយ។ | *knhom som baay chaa neung kaa-fe muoy.* | *nhom som baay chaa neung kaa-fe muoy.* | I'd like fried rice **and** a coffee. | Decided right away—two items grouped cleanly with **`និង` (*neung*)**. |
-| ខ្ញុំសុំបាយឆាមួយ... ហើយ... កាហ្វេមួយ... ហើយទឹកសុទ្ធមួយ។ | *knhom som baay chaa muoy... haeuy... kaa-fe muoy... haeuy dteuk sot muoy.* | *nhom som baay chaa muoy... haeuy... kaa-fe muoy... haeuy dteuk sot muoy.* | I'd like fried rice... **and**... a coffee... **and** a water. | Thinking/adding items one by one—uses **`ហើយ` (*haeuy*)** like *"and then..."*. |
-| បងខ្ញុំនិងមិត្តភក្តិទៅសៀមរាប។ | *bong knhom neung mit-peak dteuv seam reap.* | *bong nhom neung mit-peak dteuv seam reap.* | My older sibling **and** my friend went to Siem Reap. | Joining two people (nouns) with **`និង` (*neung*)**. |
-| ខ្ញុំញ៉ាំបាយហើយទៅគេង។ | *knhom nham baay haeuy dteuv keng.* | *nhom nham baay haeuy dteuv keng.* | I ate **and then** went to sleep. | Chaining two actions in sequence with **`ហើយ` (*haeuy*)**. |
-| ខ្ញុំចូលចិត្តកាហ្វេនិងតែ។ | *knhom jol-jet kaa-fe neung dtae.* | *nhom jol-jet kaa-fe neung dtae.* | I like coffee **and** tea. | Joining two nouns as a pair with **`និង` (*neung*)**. |
+| ខ្ញុំសុំបាយឆាមួយ... ហើយ... កាហ្វេមួយ... ហើយទឹកសុទ្ធមួយ។ | *knhom som baay chaa muoy... haeuy... kaa-fe muoy... haeuy teuk sot muoy.* | *nhom som baay chaa muoy... haeuy... kaa-fe muoy... haeuy teuk sot muoy.* | I'd like fried rice... **and**... a coffee... **and** a water. | Thinking/adding items one by one—uses **`ហើយ` (*haeuy*)** like *"and then..."*. |
+| បងខ្ញុំនិងមិត្តភក្តិទៅសៀមរាប។ | *bong knhom neung mit-pheak teuv seam reap.* | *bong nhom neung mit-pheak teuv seam reap.* | My older sibling **and** my friend went to Siem Reap. | Joining two people (nouns) with **`និង` (*neung*)**. |
+| ខ្ញុំញ៉ាំបាយហើយទៅគេង។ | *knhom nham baay haeuy teuv keng.* | *nhom nham baay haeuy teuv keng.* | I ate **and then** went to sleep. | Chaining two actions in sequence with **`ហើយ` (*haeuy*)**. |
+| ខ្ញុំចូលចិត្តកាហ្វេនិងតែ។ | *knhom jol-jet kaa-fe neung tae.* | *nhom jol-jet kaa-fe neung tae.* | I like coffee **and** tea. | Joining two nouns as a pair with **`និង` (*neung*)**. |
 
 ## Notes & Common Mistakes
 
-- **Don't use `និង` (*neung*) to link verbs/actions:** To say *"I ate and went to sleep"*, use **`ហើយ` (*haeuy*)** (`ញ៉ាំបាយហើយទៅគេង` *nham baay haeuy dteuv keng*), not `និង` (*neung*).
+- **Don't use `និង` (*neung*) to link verbs/actions:** To say *"I ate and went to sleep"*, use **`ហើយ` (*haeuy*)** (`ញ៉ាំបាយហើយទៅគេង` *nham baay haeuy teuv keng*), not `និង` (*neung*).
 - **Common spoken combo — `ហើយនិង` (*haeuy neung*):** In everyday speech, people frequently combine both as **`ហើយនិង` (*haeuy neung*, *"and also"*)** when listing items (`បាយឆា ហើយនិងកាហ្វេ` *baay chaa, haeuy neung kaa-fe*).
 - **Don't mix up `និង` (*neung*, *"and"*) with [`ហ្នឹង` (*nung*, *"that"*)](/khmer-grammar-wiki/explaining-and-framing-ideas/that-in-context-nung/):** They sound nearly identical in casual speech, but `និង` (*"and"*) sits **between** two nouns while `ហ្នឹង` (*"that"*) comes **after** a noun (`មួយហ្នឹង` *muoy nung*, *"that one"*).
 - **More on sequential `ហើយ` (*haeuy*):** See [And / And Then: ហើយ (haeuy)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/and-then-haeuy/) for more action-chaining examples.

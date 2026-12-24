@@ -1,9 +1,26 @@
 const PHONETIC_EQUIVALENTS: ReadonlyArray<readonly string[]> = [
   ['khnyom', 'knhom', 'knyom'],
   ['haeuy', 'heuy', 'haey'],
-  ['teuw', 'touv', 'tov'],
+  ['teuv', 'dteuv', 'teuw', 'touv', 'tov'],
   ['seuv', 'sov'],
   ['gaw', 'kor'],
+  ['te', 'dte'],
+  ['tae', 'dtae'],
+  ['ta', 'dta'],
+  ['tik', 'dtik'],
+  ['tuoan', 'dtuoan'],
+  ['teup', 'dteup'],
+  ['taam', 'dtaam'],
+  ['teang', 'dteang'],
+  ['tang', 'dtang'],
+  ['pii', 'bpii'],
+  ['pel', 'bpel'],
+  ['pek', 'bpek'],
+  ['pinh', 'bpinh'],
+  ['puok', 'bpuok'],
+  ['pon', 'bpon'],
+  ['pong', 'bpong'],
+  ['proah', 'broah'],
 ];
 
 function addVariant(set: Set<string>, value: string): void {
@@ -50,6 +67,28 @@ export function expandRomanizations(entries: readonly string[]): string[] {
       const simplified = item.replace(/([aeiou])\1+/gi, '$1');
       if (simplified !== item) {
         addVariant(candidates, simplified);
+      }
+    }
+
+    // Consonant convention fallbacks so learners searching with or without 'h'
+    // (th/ph -> t/p), 'pr' vs 'br', or legacy 'dt'/'bp' always find the page.
+    for (const item of Array.from(candidates)) {
+      // Initial or syllable-initial th -> t, ph -> p (never touch final -t/-p)
+      const droppedH = item.replace(/(^|[\s\-'])([tp])h/gi, '$1$2');
+      if (droppedH !== item) {
+        addVariant(candidates, droppedH);
+      }
+      // Initial or syllable-initial pr -> br
+      const prToBr = item.replace(/(^|[\s\-'])pr/gi, '$1br');
+      if (prToBr !== item) {
+        addVariant(candidates, prToBr);
+      }
+      // Legacy dt -> t, bp -> p
+      const legacyPlain = item
+        .replace(/(^|[\s\-'])dt/gi, '$1t')
+        .replace(/(^|[\s\-'])bp/gi, '$1p');
+      if (legacyPlain !== item) {
+        addVariant(candidates, legacyPlain);
       }
     }
 

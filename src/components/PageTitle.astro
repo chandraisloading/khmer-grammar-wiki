@@ -6,15 +6,12 @@ const entry = Astro.locals.starlightRoute.entry;
 const title = entry.data.title;
 const level = entry.data.level;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const guideHref = `${base}/getting-started/how-to-use/#cefr-difficulty-levels-a1b2`;
+const levelHref = level ? `${base}/grammar-index/${level.toLowerCase()}/` : '';
 
 const showCategory = isGrammarNoteId(entry.id);
 const { categoryId, categoryLabel } = showCategory
   ? getCategoryMeta(entry.id)
   : { categoryId: '', categoryLabel: '' };
-const categoryHref = showCategory
-  ? `${base}/getting-started/grammar-index/?category=${encodeURIComponent(categoryId)}`
-  : '';
 const categoryIconPaths = showCategory
   ? (CATEGORY_ICON_PATHS[categoryId] ?? '')
   : '';
@@ -23,11 +20,7 @@ const categoryIconPaths = showCategory
 {
   showCategory && categoryLabel && (
     <div class="kgw-page-category" data-pagefind-ignore>
-      <a
-        class="kgw-page-category__link"
-        href={categoryHref}
-        title={`Browse all notes in ${categoryLabel}`}
-      >
+      <span class="kgw-page-category__label">
         {categoryIconPaths && (
           <svg
             class="kgw-page-category__icon"
@@ -45,7 +38,7 @@ const categoryIconPaths = showCategory
           />
         )}
         <span>{categoryLabel}</span>
-      </a>
+      </span>
     </div>
   )
 }
@@ -57,8 +50,8 @@ const categoryIconPaths = showCategory
         class="kgw-page-title__level kgw-level-badge"
         data-level={level}
         data-pagefind-ignore
-        href={guideHref}
-        title={`CEFR Level ${level} — view level guide`}
+        href={levelHref}
+        title={`CEFR Level ${level} — browse all ${level} grammar points`}
       >
         {level}
       </a>
@@ -82,7 +75,7 @@ const categoryIconPaths = showCategory
     margin-bottom: 0.3rem;
   }
 
-  .kgw-page-category__link {
+  .kgw-page-category__label {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
@@ -91,18 +84,10 @@ const categoryIconPaths = showCategory
     letter-spacing: 0.04em;
     text-transform: uppercase;
     color: var(--sl-color-text-accent);
-    text-decoration: none;
-    transition: opacity 150ms ease;
   }
 
   .kgw-page-category__icon {
     flex-shrink: 0;
-  }
-
-  .kgw-page-category__link:hover {
-    opacity: 0.85;
-    text-decoration: underline;
-    text-underline-offset: 3px;
   }
 
   .kgw-page-title--with-category {
@@ -125,7 +110,7 @@ const categoryIconPaths = showCategory
     transition: opacity 150ms ease;
   }
 
-  .kgw-page-title__level:hover {
+  a.kgw-page-title__level:hover {
     opacity: 0.9;
     text-decoration: underline;
     text-underline-offset: 2px;

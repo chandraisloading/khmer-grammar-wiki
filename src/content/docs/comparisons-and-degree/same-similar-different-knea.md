@@ -34,15 +34,15 @@ In casual speech, `ស្រដៀងគ្នា` (*sro-deang knea*) compresses
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ពីរនេះដូចគ្នា។ | *bpii nih doech knea.* | — | These two are the same. |
-| ម្ហូបពីរនេះមានរសជាតិស្រដៀងគ្នា។ | *ma-hop bpii nih mean roah-jeat sro-deang knea.* | *ma-hop bpii nih mean roah-jeat s'deang knea.* | These two dishes taste similar. |
-| ពណ៌ពីរនេះស្រដៀងគ្នាណាស់។ | *bpoa bpii nih sro-deang knea nah.* | *bpoa bpii nih s'deang knea nah.* | These two colors are very similar. |
-| ពាក្យពីរនេះមានន័យខុសគ្នា។ | *bpeak bpii nih mean ney khoh knea.* | — | These two words have different meanings. |
+| ពីរនេះដូចគ្នា។ | *pii nih doech knea.* | — | These two are the same. |
+| ម្ហូបពីរនេះមានរសជាតិស្រដៀងគ្នា។ | *ma-hop pii nih mean roah-jeat sro-deang knea.* | *ma-hop pii nih mean roah-jeat s'deang knea.* | These two dishes taste similar. |
+| ពណ៌ពីរនេះស្រដៀងគ្នាណាស់។ | *poa pii nih sro-deang knea nah.* | *poa pii nih s'deang knea nah.* | These two colors are very similar. |
+| ពាក្យពីរនេះមានន័យខុសគ្នា។ | *peak pii nih mean ney khoh knea.* | — | These two words have different meanings. |
 | ខ្ញុំគិតខុសគ្នា។ | *knhom kit khoh knea.* | *nhom kit khoh knea.* | I think differently. |
 
 ## Notes & Common Mistakes
 
 - **Why `គ្នា` (*knea*) is in all three:** `គ្នា` (*knea*) means *"each other"*, so these three expressions naturally compare two or more things **with one another**—you don't need an extra word for *"from each other"* or *"to each other"*.
-- **Negating `ដូចគ្នា` (*doech knea*):** Saying `អត់ដូចគ្នាទេ` (*ot doech knea dte*, *"not the same"*) is a softer way to say two things are different (`ខុសគ្នា` *khoh knea*).
-- **Comparing A *from* B (`ខុសពី` *khoh bpii*):** When you put B **after** the word *"different"* (*"A is different **from** B"*), swap `គ្នា` (*knea*) for `ពី` (*bpii*, "from"): `A ខុសពី B` (*A khoh bpii B*).
+- **Negating `ដូចគ្នា` (*doech knea*):** Saying `អត់ដូចគ្នាទេ` (*ot doech knea te*, *"not the same"*) is a softer way to say two things are different (`ខុសគ្នា` *khoh knea*).
+- **Comparing A *from* B (`ខុសពី` *khoh pii*):** When you put B **after** the word *"different"* (*"A is different **from** B"*), swap `គ្នា` (*knea*) for `ពី` (*pii*, "from"): `A ខុសពី B` (*A khoh pii B*).
 - **Standalone `ដូចគ្នា!` (*doech knea!*):** In conversation, `ដូចគ្នា!` (*doech knea!*) on its own is an everyday way to say *"Same here!"* or *"Me too!"*.

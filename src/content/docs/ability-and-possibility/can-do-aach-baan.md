@@ -32,10 +32,10 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih knhom tveu ma-hop baan.* | *yup nih nhom tveu ma-hop baan.* | I can cook tonight. |
-| ស្អែកខ្ញុំទៅបាន។ | *s'aek knhom dteuv baan.* | *s'aek nhom dteuv baan.* | I can go tomorrow. *(availability)* |
-| គាត់និយាយភាសាខ្មែរបាន។ | *kuot ni-yeay pea-saa khmae baan.* | — | He/she can speak Khmer. *(ability)* |
-| បងអង្គុយទីនេះបាន។ | *bong ong-guoy dtii nih baan.* | *bong ng'guoy dtii nih baan.* | You can sit here. *(permission)* |
+| យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih knhom thveu ma-hop baan.* | *yup nih nhom thveu ma-hop baan.* | I can cook tonight. |
+| ស្អែកខ្ញុំទៅបាន។ | *s'aek knhom teuv baan.* | *s'aek nhom teuv baan.* | I can go tomorrow. *(availability)* |
+| គាត់និយាយភាសាខ្មែរបាន។ | *kuot ni-yeay phea-saa khmae baan.* | — | He/she can speak Khmer. *(ability)* |
+| បងអង្គុយទីនេះបាន។ | *bong ong-guoy tii nih baan.* | *bong ng'guoy tii nih baan.* | You can sit here. *(permission)* |
 
 ## Notes & Common Mistakes
 

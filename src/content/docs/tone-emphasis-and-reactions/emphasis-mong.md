@@ -9,7 +9,7 @@ sidebar:
   order: 4
 related:
   - comparisons-and-degree/very-nah-men-ten
-  - comparisons-and-degree/too-much-bpek
+  - comparisons-and-degree/too-much-pek
   - tone-emphasis-and-reactions/frustration-meh
 ---
 
@@ -18,9 +18,9 @@ related:
 `ហ្មង` (*mong*) is an ultra-common spoken particle placed at the **end** of a phrase. It has two main everyday uses:
 
 1. **Strong emphasizer (with adjectives):** Adds punchy, enthusiastic emphasis—like English **"so..."**, **"super..."**, or **"seriously...!"** (`ឆ្ងាញ់ហ្មង!` *chnganh mong!*, *"So delicious!"*).
-2. **Directness / "straightaway" (with actions):** Emphasizes doing something **directly, immediately, or with no detours**—like English **"just straight..."** or **"right away"** (`ខ្ញុំទៅផ្ទះហ្មង` *knhom dteuv pteah mong*, *"I just went straight home"*).
+2. **Directness / "straightaway" (with actions):** Emphasizes doing something **directly, immediately, or with no detours**—like English **"just straight..."** or **"right away"** (`ខ្ញុំទៅផ្ទះហ្មង` *knhom teuv phteah mong*, *"I just went straight home"*).
 
-`ហ្មង` (*mong*) is the casual contraction of formal `តែម្ដង` (*dtae m'dong*), compressed into a single syllable.
+`ហ្មង` (*mong*) is the casual contraction of formal `តែម្ដង` (*tae m'dong*), compressed into a single syllable.
 
 ## Structure
 
@@ -42,11 +42,11 @@ related:
 
 | Khmer | Romanization | Casual | English |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំទៅផ្ទះហ្មង។ | *knhom dteuv pteah mong.* | *nhom dteuv pteah mong.* | I just went straight home. |
+| ខ្ញុំទៅផ្ទះហ្មង។ | *knhom teuv phteah mong.* | *nhom teuv phteah mong.* | I just went straight home. |
 | ញ៉ាំឥឡូវហ្មង! | *nham ey-leuv mong!* | — | Let's just eat right now! |
 
 ## Notes & Common Mistakes
 
-- **Origin (`តែម្ដង` *dtae m'dong* → `ហ្មង` *mong*):** In formal writing or news, you will see the full form `តែម្ដង` (*dtae m'dong*), while in daily conversation almost everyone says **`ហ្មង` (*mong*)**.
+- **Origin (`តែម្ដង` *tae m'dong* → `ហ្មង` *mong*):** In formal writing or news, you will see the full form `តែម្ដង` (*tae m'dong*), while in daily conversation almost everyone says **`ហ្មង` (*mong*)**.
 - **Always goes at the end:** Place `ហ្មង` (*mong*) right at the end of the adjective or action phrase it emphasizes.
-- **`ហ្មង` (*mong*) vs. `ពេក` (*bpek*):** [`ពេក` (*bpek*)](/khmer-grammar-wiki/comparisons-and-degree/too-much-bpek/) means *"too / overly"* (excessive), whereas **`ហ្មង` (*mong*)** is a natural intensifier (*"so / totally / seriously!"*) or highlights doing something **straightaway**.
+- **`ហ្មង` (*mong*) vs. `ពេក` (*pek*):** [`ពេក` (*pek*)](/khmer-grammar-wiki/comparisons-and-degree/too-much-pek/) means *"too / overly"* (excessive), whereas **`ហ្មង` (*mong*)** is a natural intensifier (*"so / totally / seriously!"*) or highlights doing something **straightaway**.

@@ -10,6 +10,10 @@ const base = '/khmer-grammar-wiki';
 export default defineConfig({
   site: 'https://chandraisloading.github.io',
   base,
+  redirects: {
+    '/getting-started/grammar-index': `${base}/grammar-index/a1/`,
+    '/grammar-index': `${base}/grammar-index/a1/`,
+  },
   markdown: {
     rehypePlugins: [
       [rehypeAudioLinks, { base }],
@@ -69,7 +73,16 @@ export default defineConfig({
             { label: 'Spoken Khmer & Register', slug: 'getting-started/spoken-khmer-register' },
             { label: 'Romanization Guide', slug: 'getting-started/romanization-guide' },
             { label: 'Casual Pronunciation Patterns', slug: 'getting-started/casual-pronunciation-patterns' },
-            { label: 'Grammar Index', slug: 'getting-started/grammar-index' },
+          ],
+        },
+        {
+          label: 'Grammar Index',
+          collapsed: false,
+          items: [
+            { label: 'A1 — Foundational', slug: 'grammar-index/a1' },
+            { label: 'A2 — Beginner', slug: 'grammar-index/a2' },
+            { label: 'B1 — Intermediate', slug: 'grammar-index/b1' },
+            { label: 'B2 — Upper-Intermediate', slug: 'grammar-index/b2' },
           ],
         },
         {

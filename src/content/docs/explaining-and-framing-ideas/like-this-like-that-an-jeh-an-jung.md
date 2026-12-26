@@ -30,14 +30,14 @@ In casual speech, both words drop their opening *a-*, sounding like **`n'jeh`** 
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ធ្វើអញ្ចេះ។ | *thveu an-jeh.* | *thveu n'jeh.* | Do it like this. *(showing how / current situation)* |
-| រាំអញ្ចេះ! | *rom an-jeh!* | *rom n'jeh!* | Dance like this! |
-| និយាយអញ្ចេះក៏បានដែរ។ | *ni-yeay an-jeh kaw baan dae.* | *ni-yeay n'jeh kaw baan dae.* | Saying it like this is fine too. |
-| ខ្ញុំអត់បានគិតអញ្ចឹងទេ។ | *knhom ot baan kit an-jung te.* | *nhom ot baan kit n'jung te.* | I didn't think that way. |
-| កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* | Don't do that! / Don't act like that! |
-| វាអត់មែនអញ្ចឹងទេ។ | *vea ot men an-jung te.* | *vea ot men n'jung te.* | It's not like that. |
+| Do it like this. *(showing how / current situation)* | ធ្វើអញ្ចេះ។ | *thveu an-jeh.* | *thveu n'jeh.* |
+| Dance like this! | រាំអញ្ចេះ! | *rom an-jeh!* | *rom n'jeh!* |
+| Saying it like this is fine too. | និយាយអញ្ចេះក៏បានដែរ។ | *ni-yeay an-jeh kaw baan dae.* | *ni-yeay n'jeh kaw baan dae.* |
+| I didn't think that way. | ខ្ញុំអត់បានគិតអញ្ចឹងទេ។ | *knhom ot baan kit an-jung te.* | *nhom ot baan kit n'jung te.* |
+| Don't do that! / Don't act like that! | កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* |
+| It's not like that. | វាអត់មែនអញ្ចឹងទេ។ | *vea ot men an-jung te.* | *vea ot men n'jung te.* |
 
 ## Notes & Common Mistakes
 

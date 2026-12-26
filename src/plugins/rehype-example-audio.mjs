@@ -9,6 +9,9 @@ const DEFAULT_MANIFEST_PATH = path.resolve(__dirname, '../data/audio-manifest.js
 function getTextWithBreaks(node) {
   if (!node) return '';
   if (node.type === 'text') return node.value || '';
+  if (node.type === 'raw') {
+    return (node.value || '').replace(/<br\s*\/?>/gi, '\n');
+  }
   if (node.type === 'element' && node.tagName === 'br') return '\n';
   if (Array.isArray(node.children)) {
     return node.children.map(getTextWithBreaks).join('');

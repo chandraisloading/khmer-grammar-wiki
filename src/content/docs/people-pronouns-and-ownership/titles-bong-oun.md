@@ -35,35 +35,35 @@ For this reason, **example sentences throughout this guide will never use `អ�
 
 Family titles are used both for your own relatives and respectfully for older people in everyday life, based on their age relative to you and your parents:
 
-| Khmer | Romanization | Meaning | Notes |
+| Meaning | Khmer | Romanization | Notes |
 | :--- | :--- | :--- | :--- |
-| `ប៉ា` | *paa* | Dad | Everyday spoken word for father. |
-| `ម៉ាក់` | *mak* | Mom | Everyday spoken word for mother. |
-| `អ៊ំ` | *om* | Aunt or uncle **older** than your parents | Gender-neutral. |
-| `ពូ` | *puu* | Uncle **younger** than your parents | Also commonly used for middle-aged men (e.g., drivers, vendors). |
-| `មីង` | *ming* | Aunt **younger** than your parents | Also commonly used for middle-aged women. |
-| `អ៊ី` | *ee* | Aunt | From Teochew 阿姨. Used more in the *khmae kat jen* community, and in everyday Khmer it is also sometimes used when speaking politely to **female service workers**. |
-| `តា` | *taa* | Grandpa | Also used respectfully for elderly men. |
-| `យាយ` | *yeay* | Grandma | Also used respectfully for elderly women. |
+| Dad | `ប៉ា` | *paa* | Everyday spoken word for father. |
+| Mom | `ម៉ាក់` | *mak* | Everyday spoken word for mother. |
+| Aunt or uncle **older** than your parents | `អ៊ំ` | *om* | Gender-neutral. |
+| Uncle **younger** than your parents | `ពូ` | *puu* | Also commonly used for middle-aged men (e.g., drivers, vendors). |
+| Aunt **younger** than your parents | `មីង` | *ming* | Also commonly used for middle-aged women. |
+| Aunt | `អ៊ី` | *ee* | From Teochew 阿姨. Used more in the *khmae kat jen* community, and in everyday Khmer it is also sometimes used when speaking politely to **female service workers**. |
+| Grandpa | `តា` | *taa* | Also used respectfully for elderly men. |
+| Grandma | `យាយ` | *yeay* | Also used respectfully for elderly women. |
 
 ## Khmer-Chinese (*Khmae Kat Jen*) Family Titles
 
 These grandparent titles come from **Teochew Chinese** and are used specifically in **Khmer-Chinese (`ខ្មែរកាត់ចិន` *khmae kat jen*)** families:
 
-| Khmer | Romanization | Meaning | Origin & Usage |
+| Meaning | Khmer | Romanization | Origin & Usage |
 | :--- | :--- | :--- | :--- |
-| `កុង` | *kong* | Grandpa | From Teochew 阿公. Used mainly in *khmae kat jen* families. |
-| `ម៉ា` | *maa* | Grandma | From Teochew 阿妈. Used mainly in *khmae kat jen* families. |
+| Grandpa | `កុង` | *kong* | From Teochew 阿公. Used mainly in *khmae kat jen* families. |
+| Grandma | `ម៉ា` | *maa* | From Teochew 阿妈. Used mainly in *khmae kat jen* families. |
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បងញ៉ាំបាយហើយឬនៅ? | *bong nham baay haeuy reu neuv?* | — | Have you eaten yet? *(to someone older)* |
-| អូនទៅណា? | *oun teuv naa?* | — | Where are you going? *(to someone younger)* |
-| ពូ អានេះថ្លៃប៉ុន្មាន? | *puu, aa nih thlai pon-maan?* | *puu, aa nih thlai p'maan?* | Uncle, how much is this? *(to an older man/vendor)* |
-| អ៊ី សុំកាហ្វេមួយកែវ។ | *ee, som kaa-fe muoy kaev.* | — | Ma'am / Auntie, could I get a cup of coffee? *(politely to a female server)* |
-| មីងសុខសប្បាយអត់? | *ming sok sab-baay ot?* | — | Auntie, how are you doing? |
+| Have you eaten yet? *(to someone older)* | បងញ៉ាំបាយហើយឬនៅ? | *bong nham baay haeuy reu neuv?* | — |
+| Where are you going? *(to someone younger)* | អូនទៅណា? | *oun teuv naa?* | — |
+| Uncle, how much is this? *(to an older man/vendor)* | ពូ អានេះថ្លៃប៉ុន្មាន? | *puu, aa nih thlai pon-maan?* | *puu, aa nih thlai p'maan?* |
+| Ma'am / Auntie, could I get a cup of coffee? *(politely to a female server)* | អ៊ី សុំកាហ្វេមួយកែវ។ | *ee, som kaa-fe muoy kaev.* | — |
+| Auntie, how are you doing? | មីងសុខសប្បាយអត់? | *ming sok sab-baay ot?* | — |
 
 ## Notes & Common Mistakes
 

@@ -34,13 +34,13 @@ In casual speech, `មក` (*maok*) drops its final *-k* so `មកពី` (*mao
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| មកពីភ្លៀង! | *maok pii phleang!* | *mao-pii phleang!* | Because of the rain! |
-| មកពីគាត់ហ្នឹង! | *maok pii kuot nung!* | *mao-pii kuot nung!* | It's because of them / him / her! |
-| មកពីឯងហ្នឹង! | *maok pii aeng nung!* | *mao-pii aeng nung!* | It's your fault! / Because of you! *(casual)* |
-| មកពីបងភ្លេចប្រាប់ខ្ញុំ! | *maok pii bong phlech prap knhom!* | *mao-pii bong phlech prap nhom!* | It's because you forgot to tell me! |
-| មកពីស្ទះផ្លូវ បានជាខ្ញុំមកយឺត! | *maok pii steah phleuv, baan jea knhom maok yeut!* | *mao-pii steah phleuv, baan jea nhom maok yeut!* | It's because of traffic that I arrived late! |
+| Because of the rain! | មកពីភ្លៀង! | *maok pii phleang!* | *mao-pii phleang!* |
+| It's because of them / him / her! | មកពីគាត់ហ្នឹង! | *maok pii kuot nung!* | *mao-pii kuot nung!* |
+| It's your fault! / Because of you! *(casual)* | មកពីឯងហ្នឹង! | *maok pii aeng nung!* | *mao-pii aeng nung!* |
+| It's because you forgot to tell me! | មកពីបងភ្លេចប្រាប់ខ្ញុំ! | *maok pii bong phlech prap knhom!* | *mao-pii bong phlech prap nhom!* |
+| It's because of traffic that I arrived late! | មកពីស្ទះផ្លូវ បានជាខ្ញុំមកយឺត! | *maok pii steah phleuv, baan jea knhom maok yeut!* | *mao-pii steah phleuv, baan jea nhom maok yeut!* |
 
 ## Notes & Common Mistakes
 

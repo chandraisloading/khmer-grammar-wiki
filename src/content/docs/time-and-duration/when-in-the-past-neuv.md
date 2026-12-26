@@ -6,7 +6,7 @@ romanization: ["pel ... neuv", "pel", "pel ... neuw", "kal ... neuw", "kal ... n
 level: B1
 tags: ["verbs", "aspect", "past", "time"]
 sidebar:
-  order: 12
+  order: 14
 related:
   - time-and-duration/before-in-the-past-pii-mun
   - sequencing-events/originally-at-first-dom-boung
@@ -31,20 +31,20 @@ When talking about a **past stage of life, role, or ongoing state** (*"when I wa
 
 ### 1. Past Stages, Roles & Physical States (with `នៅ` *neuv*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| កាលខ្ញុំនៅក្មេង | *kal knhom neuv kmeng* | *kal nhom neuv kmeng* | When I was young |
-| កាលខ្ញុំនៅរៀន | *kal knhom neuv rean* | *kal nhom neuv rean* | When I was a student *(lit. "when I was still studying")* |
-| កាលគាត់នៅបង្រៀន | *kal kuot neuv bong-rean* | *kal kuot neuv b'rean* | When he was a teacher *(lit. "when he was still teaching")* |
-| ពេលគាត់នៅឈឺ ខ្ញុំធ្វើបបរឱ្យគាត់។ | *pel kuot neuv cheu, knhom thveu bo-bo aoy kuot.* | *pel kuot neuv cheu, nhom thveu bo-bo aoy kuot.* | When he was sick, I made porridge for him. |
-| ពេលគាត់នៅធ្វើមេខ្ញុំ យើងអត់ជិតស្និទ្ធដូចឥឡូវ។ | *pel kuot neuv thveu may knhom, yeung ot jet-s'net doech ey-leuv.* | *pel kuot neuv thveu may nhom, yeung ot jet-s'net doech ey-leuv.* | When she was my manager, we weren't as close as we are now. *(lit. "when she worked as my boss...")* |
+| When I was young | កាលខ្ញុំនៅក្មេង | *kal knhom neuv kmeng* | *kal nhom neuv kmeng* |
+| When I was a student *(lit. "when I was still studying")* | កាលខ្ញុំនៅរៀន | *kal knhom neuv rean* | *kal nhom neuv rean* |
+| When he was a teacher *(lit. "when he was still teaching")* | កាលគាត់នៅបង្រៀន | *kal kuot neuv bong-rean* | *kal kuot neuv b'rean* |
+| When he was sick, I made porridge for him. | ពេលគាត់នៅឈឺ ខ្ញុំធ្វើបបរឱ្យគាត់។ | *pel kuot neuv cheu, knhom thveu bo-bo aoy kuot.* | *pel kuot neuv cheu, nhom thveu bo-bo aoy kuot.* |
+| When she was my manager, we weren't as close as we are now. *(lit. "when she worked as my boss...")* | ពេលគាត់នៅធ្វើមេខ្ញុំ យើងអត់ជិតស្និទ្ធដូចឥឡូវ។ | *pel kuot neuv thveu may knhom, yeung ot jet-s'net doech ey-leuv.* | *pel kuot neuv thveu may nhom, yeung ot jet-s'net doech ey-leuv.* |
 
 ### 2. Feelings & Emotions (drop `នៅ` *neuv*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| កាលគាត់ពិបាកចិត្ត... | *kal kuot pi-baak jet...* | *kal kuot p'baak jet...* | When she was sad... |
-| ពេលគាត់ខឹង គាត់អត់និយាយជាមួយអ្នកណាទេ។ | *pel kuot kheung, kuot ot ni-yeay jea-muoy neak naa te.* | — | When he was angry, he didn't talk to anyone. |
+| When she was sad... | កាលគាត់ពិបាកចិត្ត... | *kal kuot pi-baak jet...* | *kal kuot p'baak jet...* |
+| When he was angry, he didn't talk to anyone. | ពេលគាត់ខឹង គាត់អត់និយាយជាមួយអ្នកណាទេ។ | *pel kuot kheung, kuot ot ni-yeay jea-muoy neak naa te.* | — |
 
 ## Notes & Common Mistakes
 

@@ -34,13 +34,13 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `គ្�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ម៉ាក់ ខ្ញុំគ្រាន់តែទៅផ្សារទេ អត់បាច់បារម្ភទេ។ | *mak, knhom kroan tae teuv phsaa te, ot bach baa-rom te.* | *mak, nhom kroan ta teuv phsaa te, ot bach baa-rom te.* | Mom, I'm just going to the market, no need to worry. |
-| ខ្ញុំគ្រាន់តែចង់ដើរមើលលេងទេ ប៉ុន្តែអ្នកលក់សួរខ្ញុំរហូត។ | *knhom kroan tae jong daeu meul lang te, pon-tae neak luok suo knhom ro-hoat.* | *nhom kroan ta jong daeu meul lang te, pon-tae neak luok suo nhom lo'hoat.* | I just wanted to look around, but the seller asked me questions the whole time. |
-| ខ្ញុំគ្រាន់តែចង់សាកមើលសិន អត់ទាន់ទិញទេ។ | *knhom kroan tae jong saak meul sin, ot tuoan tinh te.* | *nhom kroan ta jong saak meul sin, ot tuoan tinh te.* | I just want to try it out first, I'm not buying yet. |
-| ខ្ញុំគ្រាន់តែលេងសើចទេ! | *knhom kroan tae lang saech te!* | *nhom kroan ta lang saech te!* | I'm just joking! |
-| ពួកយើងគ្រាន់តែជាមិត្តភក្តិទេ។ | *puok yeung kroan tae jea mit-pheak te.* | *puok yeung kroan ta jea mit-pheak te.* | We're just friends. |
+| Mom, I'm just going to the market, no need to worry. | ម៉ាក់ ខ្ញុំគ្រាន់តែទៅផ្សារទេ អត់បាច់បារម្ភទេ។ | *mak, knhom kroan tae teuv phsaa te, ot bach baa-rom te.* | *mak, nhom kroan ta teuv phsaa te, ot bach baa-rom te.* |
+| I just wanted to look around, but the seller asked me questions the whole time. | ខ្ញុំគ្រាន់តែចង់ដើរមើលលេងទេ ប៉ុន្តែអ្នកលក់សួរខ្ញុំរហូត។ | *knhom kroan tae jong daeu meul lang te, pon-tae neak luok suo knhom ro-hoat.* | *nhom kroan ta jong daeu meul lang te, pon-tae neak luok suo nhom lo'hoat.* |
+| I just want to try it out first, I'm not buying yet. | ខ្ញុំគ្រាន់តែចង់សាកមើលសិន អត់ទាន់ទិញទេ។ | *knhom kroan tae jong saak meul sin, ot tuoan tinh te.* | *nhom kroan ta jong saak meul sin, ot tuoan tinh te.* |
+| I'm just joking! | ខ្ញុំគ្រាន់តែលេងសើចទេ! | *knhom kroan tae lang saech te!* | *nhom kroan ta lang saech te!* |
+| We're just friends. | ពួកយើងគ្រាន់តែជាមិត្តភក្តិទេ។ | *puok yeung kroan tae jea mit-pheak te.* | *puok yeung kroan ta jea mit-pheak te.* |
 
 ## Notes & Common Mistakes
 

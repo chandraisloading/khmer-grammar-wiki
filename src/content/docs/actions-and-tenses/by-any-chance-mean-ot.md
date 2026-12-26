@@ -24,11 +24,10 @@ It is especially common when checking whether someone happened to see, take, or 
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| មានឃើញទូរស័ព្ទខ្ញុំអត់? | *mean kheunh tuu-ro-sop knhom ot?* | *mean kheunh tuu-r'sop nhom ot?* | Did you happen to see my phone? |
-| មានឃើញសោខ្ញុំអត់? | *mean kheunh sao knhom ot?* | *mean kheunh sao nhom ot?* | Did you happen to see my keys? |
-| មានញ៉ាំសូកូឡាខ្ញុំអត់? | *mean nham so-ko-laa knhom ot?* | *mean nham so-ko-laa nhom ot?* | Did you happen to eat my chocolate? |
+| Did you happen to see my phone? | មានឃើញទូរស័ព្ទខ្ញុំអត់? | *mean kheunh tuu-ro-sop knhom ot?* | *mean kheunh tuu-r'sop nhom ot?* |
+| Did you happen to see my keys? | មានឃើញសោខ្ញុំអត់? | *mean kheunh sao knhom ot?* | *mean kheunh sao nhom ot?* |
 
 ## Notes & Common Mistakes
 

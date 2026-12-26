@@ -26,14 +26,11 @@ In casual speech, `ទើប` (*teup*) is almost always pronounced **`tum`** (fi
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំទើបញ៉ាំបាយ។ | *knhom teup nham baay.* | *nhom tum nham baay.* | I just ate. |
-| គាត់ទើបតែមកដល់។ | *kuot teup tae maok dol.* | *kuot tum ta ma'dol.* | He/she just arrived. |
-| ខ្ញុំទើបតែភ្ញាក់ពីគេង។ | *knhom teup tae phnhak pii keng.* | *nhom tum ta phnhak pii keng.* | I just woke up. |
-| មេឃទើបតែឈប់ភ្លៀង។ | *mek teup tae chop phleang.* | *mek tum ta chop phleang.* | It just stopped raining. |
-| គាត់ទើបតែចេញទៅ។ | *kuot teup tae jenh teuv.* | *kuot tum ta jenh teuv.* | He/she just left. |
-| ខ្ញុំទើបតែរៀនខ្មែរបានពីរខែទេ។ | *knhom teup tae rean khmae baan pii khae te.* | *nhom tum ta rean khmae baan pii khae te.* | I've only just been studying Khmer for two months. |
+| I just ate. | ខ្ញុំទើបញ៉ាំបាយ។ | *knhom teup nham baay.* | *nhom tum nham baay.* |
+| He/she just arrived. | គាត់ទើបតែមកដល់។ | *kuot teup tae maok dol.* | *kuot tum ta ma'dol.* |
+| It just stopped raining. | មេឃទើបតែឈប់ភ្លៀង។ | *mek teup tae chop phleang.* | *mek tum ta chop phleang.* |
 
 ## Notes & Common Mistakes
 

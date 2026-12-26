@@ -29,13 +29,11 @@ Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| គាត់ចេះនិយាយខ្មែរ។ | *kuot jeh ni-yeay khmae.* | — | He/she knows how to speak Khmer. / He/she speaks Khmer. |
-| បងចេះធ្វើម្ហូបខ្មែរអត់? | *bong jeh thveu ma-hop khmae ot?* | — | Do you know how to cook Khmer food? |
-| ខ្ញុំអត់ចេះហែលទឹកទេ។ | *knhom ot jeh hael teuk te.* | *nhom ot jeh hael teuk te.* | I don't know how to swim. |
-| គាត់ចេះបើកឡាន។ | *kuot jeh baeuk laan.* | — | He/she knows how to drive a car. |
-| ខ្ញុំអត់ទាន់ចេះអានខ្មែរទេ។ | *knhom ot tuoan jeh aan khmae te.* | *nhom ot tuoan jeh aan khmae te.* | I don't know how to read Khmer yet. |
+| He/she knows how to speak Khmer. / He/she speaks Khmer. | គាត់ចេះនិយាយខ្មែរ។ | *kuot jeh ni-yeay khmae.* | — |
+| Do you know how to cook Khmer food? | បងចេះធ្វើម្ហូបខ្មែរអត់? | *bong jeh thveu ma-hop khmae ot?* | — |
+| I don't know how to swim. | ខ្ញុំអត់ចេះហែលទឹកទេ។ | *knhom ot jeh hael teuk te.* | *nhom ot jeh hael teuk te.* |
 
 ## Notes & Common Mistakes
 

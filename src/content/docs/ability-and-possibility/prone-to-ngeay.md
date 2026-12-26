@@ -24,14 +24,11 @@ Unlike English *"easy"*, everyday spoken Khmer does **not** use `ងាយ` (*ng
 
 ## Examples
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| កូនសោនេះងាយបាត់ណាស់! | *koun-sao nih ngeay bat nah!* | This key is really prone to getting lost! |
-| អាវពណ៌សងាយប្រឡាក់ណាស់! | *aav poa saw ngeay pro-lak nah!* | White shirts get dirty very easily! |
-| កែវនេះងាយបែកណាស់! | *kaev nih ngeay baek nah!* | This glass breaks easily! |
-| គាត់ងាយឈឺណាស់! | *kuot ngeay cheu nah!* | He/she gets sick very easily! |
-| ឈ្មោះនេះងាយភ្លេចណាស់! | *chmuoh nih ngeay phlech nah!* | This name is very easy to forget / prone to being forgotten! |
-| គាត់ងាយខឹងណាស់! | *kuot ngeay kheung nah!* | He/she gets angry easily! |
+| This key is really prone to getting lost! | កូនសោនេះងាយបាត់ណាស់! | *koun-sao nih ngeay bat nah!* |
+| White shirts get dirty very easily! | អាវពណ៌សងាយប្រឡាក់ណាស់! | *aav poa saw ngeay pro-lak nah!* |
+| He/she gets sick very easily! | គាត់ងាយឈឺណាស់! | *kuot ngeay cheu nah!* |
 
 ## Notes & Common Mistakes
 

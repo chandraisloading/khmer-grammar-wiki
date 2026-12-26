@@ -23,12 +23,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំខ្លាចថាភ្លៀងស្អែក។ | *Knhom khlaach thaa phleang s'aek.* | *nhom khlaach thaa phleang s'aek.* | I'm afraid that it will rain tomorrow. |
-| ខ្ញុំខ្លាចថាគាត់អត់ចូលចិត្តខ្ញុំ។ | *Knhom khlaach thaa kuot ot jol-jet knhom.* | *nhom khlaach thaa kuot ot jol-jet nhom.* | I'm afraid that she doesn't like me. |
-| ខ្ញុំខ្លាចថាខ្ញុំទៅយឺត។ | *Knhom khlaach thaa knhom teuv yeut.* | *nhom khlaach thaa nhom teuv yeut.* | I'm afraid that I'll be late. |
-| ខ្ញុំខ្លាចថាគាត់ភ្លេច។ | *Knhom khlaach thaa kuot phlech.* | *nhom khlaach thaa kuot phlech.* | I'm afraid that he/she forgot. |
+| I'm afraid that it will rain tomorrow. | ខ្ញុំខ្លាចថាភ្លៀងស្អែក។ | *Knhom khlaach thaa phleang s'aek.* | *nhom khlaach thaa phleang s'aek.* |
+| I'm afraid that she doesn't like me. | ខ្ញុំខ្លាចថាគាត់អត់ចូលចិត្តខ្ញុំ។ | *Knhom khlaach thaa kuot ot jol-jet knhom.* | *nhom khlaach thaa kuot ot jol-jet nhom.* |
+| I'm afraid that I'll be late. | ខ្ញុំខ្លាចថាខ្ញុំទៅយឺត។ | *Knhom khlaach thaa knhom teuv yeut.* | *nhom khlaach thaa nhom teuv yeut.* |
+| I'm afraid that he/she forgot. | ខ្ញុំខ្លាចថាគាត់ភ្លេច។ | *Knhom khlaach thaa kuot phlech.* | *nhom khlaach thaa kuot phlech.* |
 
 ## Notes & Common Mistakes
 

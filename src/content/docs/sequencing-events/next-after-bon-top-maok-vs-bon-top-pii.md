@@ -19,10 +19,10 @@ related:
 
 > **Quick rule:** Use **`បន្ទាប់មក` (*bon-top maok*)** on its own to move to the **next step** (*"Next, ... / After that, ..."*), and **`បន្ទាប់ពី` (*bon-top pii*)** directly **before an event or noun** (*"After [event], ..."*).
 
-| Phrase | Romanization | Followed By | Meaning |
+| Meaning | Phrase | Romanization | Followed By |
 | :--- | :--- | :--- | :--- |
-| `បន្ទាប់មក` | *bon-top maok* | **The next clause / step** | **Next, ... / Then, ... / After that, ...** |
-| `បន្ទាប់ពី` | *bon-top pii* | **The earlier event or noun** | **After [event / noun], ...** |
+| **Next, ... / Then, ... / After that, ...** | `បន្ទាប់មក` | *bon-top maok* | **The next clause / step** |
+| **After [event / noun], ...** | `បន្ទាប់ពី` | *bon-top pii* | **The earlier event or noun** |
 
 In casual speech, `មក` (*maok*) often drops its final *-k* so `បន្ទាប់មក` (*bon-top maok*) sounds like **`bon-top mao`**.
 
@@ -34,13 +34,13 @@ In casual speech, `មក` (*maok*) often drops its final *-k* so `បន្ទ�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ដំបូងដាក់ប្រេងឆាចូលខ្ទះ។ បន្ទាប់មក ដាក់ខ្ទឹមសចូល។ | *dom-boung dak preng chaa jol k'teah. bon-top maok, dak k'teum saw jol.* | *d'boung dak preng chaa jol k'teah. bon-top maok, dak k'teum saw jol.* | First, put cooking oil in the pan. Next, add the garlic. *(recipe / steps)* |
-| បន្ទាប់ពីទឹកពុះ ដាក់មីចូល។ | *bon-top pii teuk puh, dak mii jol.* | — | After the water boils, put the noodles in. *(recipe / steps)* |
-| គាត់រៀនចប់សាកលវិទ្យាល័យ។ បន្ទាប់មក គាត់ផ្លាស់ទៅធ្វើការនៅភ្នំពេញ។ | *kuot rean jop saa-kol-vit-yea-lai. bon-top maok, kuot phlah teuv thveu kaa neuv phnom pinh.* | — | He/she graduated from university. After that, he/she moved to Phnom Penh for work. *(storytelling)* |
-| បន្ទាប់ពីរៀនចប់ គាត់បើកហាងកាហ្វេមួយ។ | *bon-top pii rean jop, kuot baek haang kaa-fe muoy.* | — | After graduating, he/she opened a coffee shop. *(storytelling)* |
-| បត់ស្ដាំនៅភ្លើងស្តុប។ បន្ទាប់ពីហ្នឹង ដើរត្រង់ប្រហែលប្រាំនាទី។ | *bot s'dam neuv phleung stop. bon-top pii nung, daeu trong pro-hael pram nea-tii.* | *bot s'dam neuv phleung stop. bon-top pii nung, daeu trong p'hael pram nea-tii.* | Turn right at the traffic light. After that, walk straight for about 5 minutes. *(directions)* |
+| First, put cooking oil in the pan. Next, add the garlic. *(recipe / steps)* | ដំបូងដាក់ប្រេងឆាចូលខ្ទះ។ បន្ទាប់មក ដាក់ខ្ទឹមសចូល។ | *dom-boung dak preng chaa jol k'teah. bon-top maok, dak k'teum saw jol.* | *d'boung dak preng chaa jol k'teah. bon-top maok, dak k'teum saw jol.* |
+| After the water boils, put the noodles in. *(recipe / steps)* | បន្ទាប់ពីទឹកពុះ ដាក់មីចូល។ | *bon-top pii teuk puh, dak mii jol.* | — |
+| He/she graduated from university. After that, he/she moved to Phnom Penh for work. *(storytelling)* | គាត់រៀនចប់សាកលវិទ្យាល័យ។ បន្ទាប់មក គាត់ផ្លាស់ទៅធ្វើការនៅភ្នំពេញ។ | *kuot rean jop saa-kol-vit-yea-lai. bon-top maok, kuot phlah teuv thveu kaa neuv phnom pinh.* | — |
+| After graduating, he/she opened a coffee shop. *(storytelling)* | បន្ទាប់ពីរៀនចប់ គាត់បើកហាងកាហ្វេមួយ។ | *bon-top pii rean jop, kuot baek haang kaa-fe muoy.* | — |
+| Turn right at the traffic light. After that, walk straight for about 5 minutes. *(directions)* | បត់ស្ដាំនៅភ្លើងស្តុប។ បន្ទាប់ពីហ្នឹង ដើរត្រង់ប្រហែលប្រាំនាទី។ | *bot s'dam neuv phleung stop. bon-top pii nung, daeu trong pro-hael pram nea-tii.* | *bot s'dam neuv phleung stop. bon-top pii nung, daeu trong p'hael pram nea-tii.* |
 
 ## Notes & Common Mistakes
 

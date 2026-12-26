@@ -17,12 +17,12 @@ related:
 
 `ដូច` (*doech*) means **"like"**, **"as"**, or **"similar to"**. It connects two things being compared (`A + ដូច + B`), and combines with everyday words to form several high-frequency expressions:
 
-| Khmer | Romanization | Casual | Meaning |
+| Meaning | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| `ដូច + [Noun]` | *doech + [Noun]* | — | like [something / someone] |
-| `ដូចគ្នា` | *doech knea* | — | the same / alike *(also "same here!")* |
-| `ដូចអញ្ចេះ` | *doech an-jeh* | *doech n'jeh* | like this |
-| `ដូចរាល់ដង` | *doech roal-dong* | — | like usual / as usual |
+| like [something / someone] | `ដូច + [Noun]` | *doech + [Noun]* | — |
+| the same / alike *(also "same here!")* | `ដូចគ្នា` | *doech knea* | — |
+| like this | `ដូចអញ្ចេះ` | *doech an-jeh* | *doech n'jeh* |
+| like usual / as usual | `ដូចរាល់ដង` | *doech roal-dong* | — |
 
 ## Structure
 
@@ -34,13 +34,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| គាត់និយាយដូចខ្មែរ។ | *kuot ni-yeay doech khmae.* | — | He/she speaks like a Cambodian. |
-| ពីរនេះដូចគ្នា។ | *pii nih doech knea.* | — | These two are the same / alike. |
-| ខ្ញុំគិតដូចគ្នា។ | *knhom kit doech knea.* | *nhom kit doech knea.* | I agree. (literally: I think the same.) |
-| ធ្វើដូចអញ្ចេះ។ | *thveu doech an-jeh.* | *thveu doech n'jeh.* | Do it like this. |
-| ថ្ងៃនេះខ្ញុំផឹកកាហ្វេដូចរាល់ដង។ | *thngai nih knhom pheuk kaa-fe doech roal-dong.* | *ngai nih nhom pheuk kaa-fe doech roal-dong.* | Today I'm drinking coffee like usual. |
+| He/she speaks like a Cambodian. | គាត់និយាយដូចខ្មែរ។ | *kuot ni-yeay doech khmae.* | — |
+| These two are the same / alike. | ពីរនេះដូចគ្នា។ | *pii nih doech knea.* | — |
+| I agree. (literally: I think the same.) | ខ្ញុំគិតដូចគ្នា។ | *knhom kit doech knea.* | *nhom kit doech knea.* |
+| Do it like this. | ធ្វើដូចអញ្ចេះ។ | *thveu doech an-jeh.* | *thveu doech n'jeh.* |
+| Today I'm drinking coffee like usual. | ថ្ងៃនេះខ្ញុំផឹកកាហ្វេដូចរាល់ដង។ | *thngai nih knhom pheuk kaa-fe doech roal-dong.* | *ngai nih nhom pheuk kaa-fe doech roal-dong.* |
 
 ## Notes & Common Mistakes
 

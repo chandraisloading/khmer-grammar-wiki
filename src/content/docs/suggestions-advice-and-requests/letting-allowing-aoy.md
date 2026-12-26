@@ -6,7 +6,7 @@ romanization: ["aoy", "oy", "ot aoy", "ot aoy te", "kom aoy", "a"]
 level: B1
 tags: ["sentence-structure", "verbs", "permission", "requests"]
 sidebar:
-  order: 8
+  order: 9
 related:
   - suggestions-advice-and-requests/having-someone-do-aoy
   - suggestions-advice-and-requests/recommendations-aoy
@@ -36,27 +36,27 @@ In casual fast speech, unstressed `ឱ្យ` (*aoy*) can occasionally soften to
 
 ### 1. Letting / Allowing (`ឱ្យ` *aoy*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ប៉ាម៉ាក់ឱ្យខ្ញុំគេងនៅផ្ទះពួកគាត់។ | *paa mak aoy knhom keng neuv phteah puok kuot.* | *paa mak aoy nhom keng neuv phteah pu-kuot.* | Mom and Dad let me sleep over at their house. |
-| ឱ្យខ្ញុំជួយបង។ | *aoy knhom juoy bong.* | *aoy nhom juoy bong.* | Let me help you. |
-| បងឱ្យខ្ញុំមើលបន្តិចបានអត់? | *bong aoy knhom meul bon-tik baan ot?* | *bong aoy nhom meul n'tik baan ot?* | Can you let me take a quick look? |
-| គ្រូឱ្យសិស្សចេញមុនម៉ោង។ | *kruu aoy seh jenh mun maong.* | — | The teacher let the students leave early. |
+| Mom and Dad let me sleep over at their house. | ប៉ាម៉ាក់ឱ្យខ្ញុំគេងនៅផ្ទះពួកគាត់។ | *paa mak aoy knhom keng neuv phteah puok kuot.* | *paa mak aoy nhom keng neuv phteah pu-kuot.* |
+| Let me help you. | ឱ្យខ្ញុំជួយបង។ | *aoy knhom juoy bong.* | *aoy nhom juoy bong.* |
+| Can you let me take a quick look? | បងឱ្យខ្ញុំមើលបន្តិចបានអត់? | *bong aoy knhom meul bon-tik baan ot?* | *bong aoy nhom meul n'tik baan ot?* |
+| The teacher let the students leave early. | គ្រូឱ្យសិស្សចេញមុនម៉ោង។ | *kruu aoy seh jenh mun maong.* | — |
 
 ### 2. Not Letting / Not Allowing (`អត់ឱ្យ ... ទេ` *ot aoy ... te*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ម៉ាក់អត់ឱ្យខ្ញុំទៅដើរលេងយប់ទេ។ | *mak ot aoy knhom teuv daeu lang yup te.* | *mak ot aoy nhom teuv daeu lang yup te.* | Mom doesn't let me go out at night. |
-| គ្រូអត់ឱ្យសិស្សប្រើទូរស័ព្ទក្នុងថ្នាក់ទេ។ | *kruu ot aoy seh praeu tuu-ro-sop knong thnak te.* | *kruu ot aoy seh praeu tuu-r'sop knong thnak te.* | The teacher doesn't allow students to use phones in class. |
-| គាត់អត់ឱ្យខ្ញុំជួយទេ។ | *kuot ot aoy knhom juoy te.* | *kuot ot aoy nhom juoy te.* | He/she wouldn't let me help. |
+| Mom doesn't let me go out at night. | ម៉ាក់អត់ឱ្យខ្ញុំទៅដើរលេងយប់ទេ។ | *mak ot aoy knhom teuv daeu lang yup te.* | *mak ot aoy nhom teuv daeu lang yup te.* |
+| The teacher doesn't allow students to use phones in class. | គ្រូអត់ឱ្យសិស្សប្រើទូរស័ព្ទក្នុងថ្នាក់ទេ។ | *kruu ot aoy seh praeu tuu-ro-sop knong thnak te.* | *kruu ot aoy seh praeu tuu-r'sop knong thnak te.* |
+| He/she wouldn't let me help. | គាត់អត់ឱ្យខ្ញុំជួយទេ។ | *kuot ot aoy knhom juoy te.* | *kuot ot aoy nhom juoy te.* |
 
 ### 3. Don't Let (`កុំឱ្យ` *kom aoy*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| កុំឱ្យគាត់ចាំយូរពេក។ | *kom aoy kuot jam yuu pek.* | — | Don't let him/her wait too long. |
-| កុំឱ្យប្អូនលេងទូរស័ព្ទច្រើនពេក។ | *kom aoy p'oun lang tuu-ro-sop jreun pek.* | *kom aoy p'oun lang tuu-r'sop jreun pek.* | Don't let your younger sibling play on the phone too much. |
+| Don't let him/her wait too long. | កុំឱ្យគាត់ចាំយូរពេក។ | *kom aoy kuot jam yuu pek.* | — |
+| Don't let your younger sibling play on the phone too much. | កុំឱ្យប្អូនលេងទូរស័ព្ទច្រើនពេក។ | *kom aoy p'oun lang tuu-ro-sop jreun pek.* | *kom aoy p'oun lang tuu-r'sop jreun pek.* |
 
 ## Notes & Common Mistakes
 

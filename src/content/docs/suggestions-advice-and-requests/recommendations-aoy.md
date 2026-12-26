@@ -6,7 +6,7 @@ romanization: ["aoy", "oy", "puk tuk aoy jreun", "som-rak aoy jreun"]
 level: B1
 tags: ["conversation", "requests", "verbs", "adjectives"]
 sidebar:
-  order: 6
+  order: 7
 related:
   - suggestions-advice-and-requests/encouragement-teuv
   - suggestions-advice-and-requests/while-at-it-phong
@@ -24,14 +24,14 @@ While `ឱ្យ` (*aoy*) literally means **"to give"** or **"so that"**, placin
 
 ## Examples
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| ផឹកទឹកឱ្យច្រើន! | *pheuk teuk aoy jreun!* | Drink a lot of water! |
-| សម្រាកឱ្យច្រើន! | *som-raak aoy jreun!* | Get a lot of rest! |
-| ញ៉ាំបាយឱ្យឆ្អែត! | *nham baay aoy ch'aet!* | Eat until you're full! |
-| បើកឡានឱ្យប្រយ័ត្ន! | *baek laan aoy pro-yat!* | Drive carefully! |
-| គេងឱ្យលឿន! | *keng aoy leun!* | Go to sleep early! |
-| រៀនឱ្យពូកែ! | *rean aoy puu-kae!* | Study hard / well! |
+| Drink a lot of water! | ផឹកទឹកឱ្យច្រើន! | *pheuk teuk aoy jreun!* |
+| Get a lot of rest! | សម្រាកឱ្យច្រើន! | *som-raak aoy jreun!* |
+| Eat until you're full! | ញ៉ាំបាយឱ្យឆ្អែត! | *nham baay aoy ch'aet!* |
+| Drive carefully! | បើកឡានឱ្យប្រយ័ត្ន! | *baek laan aoy pro-yat!* |
+| Go to sleep early! | គេងឱ្យលឿន! | *keng aoy leun!* |
+| Study hard / well! | រៀនឱ្យពូកែ! | *rean aoy puu-kae!* |
 
 ## Notes & Common Mistakes
 

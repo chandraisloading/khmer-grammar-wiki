@@ -25,20 +25,20 @@ Placing **`អត់បាន` (*ot baan*)** **before** an action means **"didn'
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ម្សិលមិញខ្ញុំអត់បានទៅកន្លែងហាត់ប្រាណទេ។ | *mi-sil-minh knhom ot baan teuv kon-laeng haat praan te.* | *m'sil-minh nhom ot baan teuv k'laeng haat praan te.* | I didn't go to the gym yesterday. |
-| ព្រឹកមិញគាត់អត់បានញ៉ាំបាយព្រឹកទេ។ | *preuk minh kuot ot baan nham baay preuk te.* | — | She didn't eat breakfast this morning. |
-| យប់មិញគាត់អត់បានខលមកទេ។ | *yup minh kuot ot baan call maok te.* | — | He didn't call me last night. |
-| យើងអត់បានមើលរឿងទេ។ | *yeung ot baan meul reung te.* | — | We didn't watch the movie. |
-| ខ្ញុំអត់បានធ្វើការងារចប់ទាន់ពេលទេ។ | *knhom ot baan thveu kaa-ngea jop tuoan pel te.* | *nhom ot baan thveu kaa-ngea jop tuoan pel te.* | I didn't finish my work on time. |
+| I didn't go to the gym yesterday. | ម្សិលមិញខ្ញុំអត់បានទៅកន្លែងហាត់ប្រាណទេ។ | *mi-sil-minh knhom ot baan teuv kon-laeng haat praan te.* | *m'sil-minh nhom ot baan teuv k'laeng haat praan te.* |
+| She didn't eat breakfast this morning. | ព្រឹកមិញគាត់អត់បានញ៉ាំបាយព្រឹកទេ។ | *preuk minh kuot ot baan nham baay preuk te.* | — |
+| He didn't call me last night. | យប់មិញគាត់អត់បានខលមកទេ។ | *yup minh kuot ot baan call maok te.* | — |
+| We didn't watch the movie. | យើងអត់បានមើលរឿងទេ។ | *yeung ot baan meul reung te.* | — |
+| I didn't finish my work on time. | ខ្ញុំអត់បានធ្វើការងារចប់ទាន់ពេលទេ។ | *knhom ot baan thveu kaa-ngea jop tuoan pel te.* | *nhom ot baan thveu kaa-ngea jop tuoan pel te.* |
 
 ## Critical Word Order: `អត់បាន + [Action]` vs. `[Action] + អត់បាន`
 
-| Position | Khmer | Romanization | Casual | Meaning |
+| Meaning | Position | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- | :--- |
-| **`អត់បាន` BEFORE action** | ខ្ញុំ**អត់បាន**ទៅទេ។ | *knhom **ot baan** teuv te.* | *nhom **ot baan** teuv te.* | I **didn't** go. *(simply didn't happen)* |
-| **`អត់បាន` AFTER action** | ខ្ញុំទៅ**អត់បាន**ទេ។ | *knhom teuv **ot baan** te.* | *nhom teuv **ot baan** te.* | I **couldn't / can't** go. *(there was an obstacle preventing it)* |
+| I **didn't** go. *(simply didn't happen)* | **`អត់បាន` BEFORE action** | ខ្ញុំ**អត់បាន**ទៅទេ។ | *knhom **ot baan** teuv te.* | *nhom **ot baan** teuv te.* |
+| I **couldn't / can't** go. *(there was an obstacle preventing it)* | **`អត់បាន` AFTER action** | ខ្ញុំទៅ**អត់បាន**ទេ។ | *knhom teuv **ot baan** te.* | *nhom teuv **ot baan** te.* |
 
 ## Notes & Common Mistakes
 

@@ -33,22 +33,22 @@ You can express purpose in two main ways:
 
 ### 1. In Order To (`ដើម្បី` *dam-bei* + Verb)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *knhom rean phea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | *nhom rean phea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | I'm learning Khmer in order to speak with my family. |
-| គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy dam-bei tinh phteah.* | — | He/she is saving money to buy a house. |
-| ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *knhom thveu nih dam-bei sok-pheap la-aw.* | *nhom thveu nih dam-bei sok-pheap la-aw.* | I'm doing this in order to have good health. |
-| ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal thngai.* | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal ngai.* | In order to know Khmer, you have to practice speaking every day. |
+| I'm learning Khmer in order to speak with my family. | ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *knhom rean phea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | *nhom rean phea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* |
+| He/she is saving money to buy a house. | គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy dam-bei tinh phteah.* | — |
+| I'm doing this in order to have good health. | ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *knhom thveu nih dam-bei sok-pheap la-aw.* | *nhom thveu nih dam-bei sok-pheap la-aw.* |
+| In order to know Khmer, you have to practice speaking every day. | ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal thngai.* | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal ngai.* |
 
 ### 2. So That (`ឱ្យ` *aoy*)
 
 In everyday speech, just **`ឱ្យ` (*aoy*)** is used for *"so that"* (adding `ដើម្បី` *dam-bei* in front as `ដើម្បីឱ្យ` *dam-bei aoy* is more formal/verbose). Literally, `ឱ្យ` (*aoy*) is the word for **"give"**, and here it carries the sense of **"to allow"** (e.g., *"open the window to allow air to come in"*):
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| សូមនិយាយយឺតៗ ឱ្យខ្ញុំយល់។ | *som ni-yeay yeut-yeut aoy knhom yol.* | *som ni-yeay yeut-yeut aoy nhom yol.* | Please speak slowly so that I can understand. |
-| ខ្ញុំសរសេរទុក ឱ្យគាត់ងាយស្រួលអាន។ | *knhom saw-seh tok aoy kuot ngeay-sruol aan.* | *nhom saw-seh tok aoy kuot ngeay-sruol aan.* | I wrote it down so that it's easy for him/her to read. |
-| បើកបង្អួច ឱ្យខ្យល់ចូល។ | *baek bong-uoch aoy khyol jol.* | — | Open the window so that air comes in. |
+| Please speak slowly so that I can understand. | សូមនិយាយយឺតៗ ឱ្យខ្ញុំយល់។ | *som ni-yeay yeut-yeut aoy knhom yol.* | *som ni-yeay yeut-yeut aoy nhom yol.* |
+| I wrote it down so that it's easy for him/her to read. | ខ្ញុំសរសេរទុក ឱ្យគាត់ងាយស្រួលអាន។ | *knhom saw-seh tok aoy kuot ngeay-sruol aan.* | *nhom saw-seh tok aoy kuot ngeay-sruol aan.* |
+| Open the window so that air comes in. | បើកបង្អួច ឱ្យខ្យល់ចូល។ | *baek bong-uoch aoy khyol jol.* | — |
 
 ## Notes & Common Mistakes
 

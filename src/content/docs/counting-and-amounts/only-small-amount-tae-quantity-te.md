@@ -6,7 +6,7 @@ romanization: ["tae ... te", "ta ... te", "baan tae ... te", "tae pii te", "tae 
 level: A2
 tags: ["sentence-structure", "quantity", "degree", "only", "just", "basics"]
 sidebar:
-  order: 5
+  order: 8
 related:
   - counting-and-amounts/only-tae-te
   - tone-emphasis-and-reactions/just-merely-kroan-tae-te
@@ -31,14 +31,14 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, placing the 
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំប្រើក្រដាសតែពីរទេ។ | *knhom praeu kro-daah tae pii te.* | *nhom praeu kro-daah ta pii te.* | I only used 2 napkins. |
-| ខ្ញុំគេងបានតែបីម៉ោងទេ។ | *knhom keng baan tae bey maong te.* | *nhom keng baan ta bey maong te.* | I slept for only 3 hours. |
-| ខ្ញុំមានលុយតែប្រាំដុល្លារទេ។ | *knhom mean luoy tae pram do-laa te.* | *nhom mean luoy ta pram do-laa te.* | I only have 5 dollars. |
-| ផ្សារនៅសល់ផ្លែប៉ោមតែមួយទេ! | *phsaa neuv-sol phlae paom tae muoy te!* | *phsaa neuv-sol phlae paom ta muoy te!* | The market only had one apple left! |
-| គាត់នៅភ្នំពេញបានតែពីរថ្ងៃទេ។ | *kuot neuv phnom pinh baan tae pii thngai te.* | *kuot neuv phnom pinh baan ta pii ngai te.* | He/she only stayed in Phnom Penh for 2 days. |
-| ខ្ញុំរៀនខ្មែរបានតែមួយខែទេ។ | *knhom rean khmae baan tae muoy khae te.* | *nhom rean khmae baan ta m'khae te.* | I've only studied Khmer for 1 month. |
+| I only used 2 napkins. | ខ្ញុំប្រើក្រដាសតែពីរទេ។ | *knhom praeu kro-daah tae pii te.* | *nhom praeu kro-daah ta pii te.* |
+| I slept for only 3 hours. | ខ្ញុំគេងបានតែបីម៉ោងទេ។ | *knhom keng baan tae bey maong te.* | *nhom keng baan ta bey maong te.* |
+| I only have 5 dollars. | ខ្ញុំមានលុយតែប្រាំដុល្លារទេ។ | *knhom mean luoy tae pram do-laa te.* | *nhom mean luoy ta pram do-laa te.* |
+| The market only had one apple left! | ផ្សារនៅសល់ផ្លែប៉ោមតែមួយទេ! | *phsaa neuv-sol phlae paom tae muoy te!* | *phsaa neuv-sol phlae paom ta muoy te!* |
+| He/she only stayed in Phnom Penh for 2 days. | គាត់នៅភ្នំពេញបានតែពីរថ្ងៃទេ។ | *kuot neuv phnom pinh baan tae pii thngai te.* | *kuot neuv phnom pinh baan ta pii ngai te.* |
+| I've only studied Khmer for 1 month. | ខ្ញុំរៀនខ្មែរបានតែមួយខែទេ។ | *knhom rean khmae baan tae muoy khae te.* | *nhom rean khmae baan ta m'khae te.* |
 
 ## Notes & Common Mistakes
 

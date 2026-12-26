@@ -6,7 +6,7 @@ romanization: ["kan tae", "gan tae", "kan ta", "kan tae ... kan tae"]
 level: B1
 tags: ["adjectives", "degree", "comparison"]
 sidebar:
-  order: 9
+  order: 10
 related:
   - comparisons-and-degree/more-and-more-teuv
   - comparisons-and-degree/comparisons-jeang
@@ -28,14 +28,11 @@ In casual speech, unstressed `តែ` (*tae*) often lightens to **`ta`**, so `�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះមេឃកាន់តែក្តៅ។ | *thngai nih mek kan tae kdav.* | *ngai nih mek kan ta kdav.* | Today the weather is even hotter. |
-| ភាសាខ្មែរកាន់តែស្រួល។ | *phea-saa khmae kan tae sruol.* | *phea-saa khmae kan ta sruol.* | Khmer is getting even easier. |
-| គាត់កាន់តែស្អាត។ | *kuot kan tae s'aat.* | *kuot kan ta s'aat.* | She is getting even prettier. |
-| ឥឡូវអីវ៉ាន់កាន់តែថ្លៃជាងមុន។ | *ey-leuv ey-van kan tae thlai jeang mun.* | *ey-leuv ey-van kan ta thlai jeang mun.* | Nowadays things are even more expensive than before. |
-| កាន់តែរៀន កាន់តែយល់។ | *kan tae rean, kan tae yul.* | *kan ta rean, kan ta yul.* | The more you study, the more you understand. |
-| កាន់តែញ៉ាំ កាន់តែឆ្ងាញ់។ | *kan tae nham, kan tae chnganh.* | *kan ta nham, kan ta chnganh.* | The more you eat it, the more delicious it gets. |
+| Today the weather is even hotter. | ថ្ងៃនេះមេឃកាន់តែក្តៅ។ | *thngai nih mek kan tae kdav.* | *ngai nih mek kan ta kdav.* |
+| Nowadays things are even more expensive than before. | ឥឡូវអីវ៉ាន់កាន់តែថ្លៃជាងមុន។ | *ey-leuv ey-van kan tae thlai jeang mun.* | *ey-leuv ey-van kan ta thlai jeang mun.* |
+| The more you study, the more you understand. | កាន់តែរៀន កាន់តែយល់។ | *kan tae rean, kan tae yul.* | *kan ta rean, kan ta yul.* |
 
 ## Notes & Common Mistakes
 

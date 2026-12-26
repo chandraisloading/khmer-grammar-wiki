@@ -30,19 +30,19 @@ related:
 
 ### 1. "Nothing at all" (`អត់ ... អីសោះ` *ot ... ey sawh*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំអត់យល់អីសោះ! | *knhom ot yul ey sawh!* | *nhom ot yul ey sawh!* | I don't understand anything at all! |
-| ខ្ញុំអត់ដឹងអីសោះ។ | *knhom ot deung ey sawh.* | *nhom ot deung ey sawh.* | I don't know anything at all. |
-| អត់មានអីសោះ។ | *ot mean ey sawh.* | — | There's nothing at all. |
+| I don't understand anything at all! | ខ្ញុំអត់យល់អីសោះ! | *knhom ot yul ey sawh!* | *nhom ot yul ey sawh!* |
+| I don't know anything at all. | ខ្ញុំអត់ដឹងអីសោះ។ | *knhom ot deung ey sawh.* | *nhom ot deung ey sawh.* |
+| There's nothing at all. | អត់មានអីសោះ។ | *ot mean ey sawh.* | — |
 
 ### 2. "Not ... at all" (`អត់ ... សោះ` *ot ... sawh*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| អត់ឆ្ងាញ់សោះ។ | *ot chnganh sawh.* | — | Not delicious at all. |
-| ខ្ញុំអត់ចេះនិយាយខ្មែរសោះ។ | *knhom ot jeh ni-yeay khmae sawh.* | *nhom ot jeh ni-yeay khmae sawh.* | I can't speak Khmer at all. |
-| គាត់អត់ខ្វល់សោះ។ | *kuot ot khwol sawh.* | — | He/she doesn't care at all. |
+| Not delicious at all. | អត់ឆ្ងាញ់សោះ។ | *ot chnganh sawh.* | — |
+| I can't speak Khmer at all. | ខ្ញុំអត់ចេះនិយាយខ្មែរសោះ។ | *knhom ot jeh ni-yeay khmae sawh.* | *nhom ot jeh ni-yeay khmae sawh.* |
+| He/she doesn't care at all. | គាត់អត់ខ្វល់សោះ។ | *kuot ot khwol sawh.* | — |
 
 ## Notes & Common Mistakes
 

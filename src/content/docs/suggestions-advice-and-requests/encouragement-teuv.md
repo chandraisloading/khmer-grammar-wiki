@@ -6,7 +6,7 @@ romanization: ["teuv", "teuw", "-euv", "meul'euv", "puk-euv", "touv"]
 level: A2
 tags: ["particles", "conversation", "requests", "verbs"]
 sidebar:
-  order: 3
+  order: 4
 related:
   - suggestions-advice-and-requests/recommendations-aoy
   - suggestions-advice-and-requests/while-at-it-phong
@@ -25,14 +25,14 @@ In casual speech, sentence-final `ទៅ` (*teuv*) drops its initial *t-* and fu
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| មើលទៅ! | *meul teuv!* | *meul'euv!* | Go watch it! / Go ahead and watch it! |
-| ផឹកទៅ! | *pheuk teuv!* | *pheuk-euv!* | Drink it! / Go ahead and drink it! |
-| ញ៉ាំទៅ! | *nham teuv!* | *nham-euv!* | Go ahead and eat! |
-| សាកទៅ! | *saak teuv!* | *saak-euv!* | Go ahead and try it! |
-| ទិញទៅ! | *tinh teuv!* | *tinh-euv!* | Go ahead and buy it! |
-| សម្រាកសិនទៅ! | *som-raak sin teuv!* | *som-raak sin-euv!* | Go ahead and rest first! |
+| Go watch it! / Go ahead and watch it! | មើលទៅ! | *meul teuv!* | *meul'euv!* |
+| Drink it! / Go ahead and drink it! | ផឹកទៅ! | *pheuk teuv!* | *pheuk-euv!* |
+| Go ahead and eat! | ញ៉ាំទៅ! | *nham teuv!* | *nham-euv!* |
+| Go ahead and try it! | សាកទៅ! | *saak teuv!* | *saak-euv!* |
+| Go ahead and buy it! | ទិញទៅ! | *tinh teuv!* | *tinh-euv!* |
+| Go ahead and rest first! | សម្រាកសិនទៅ! | *som-raak sin teuv!* | *som-raak sin-euv!* |
 
 ## Notes & Common Mistakes
 

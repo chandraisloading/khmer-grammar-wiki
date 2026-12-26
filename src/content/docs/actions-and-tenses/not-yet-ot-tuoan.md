@@ -30,14 +30,11 @@ It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khm
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំអត់ទាន់ញ៉ាំបាយទេ។ | *knhom ot tuoan nham baay te.* | *nhom ot tuoan nham baay te.* | I haven't eaten yet. |
-| គាត់អត់ទាន់មកដល់ទេ។ | *kuot ot tuoan maok dol te.* | *kuot ot tuoan ma'dol te.* | He/she hasn't arrived yet. |
-| ខ្ញុំអត់ទាន់ធ្វើរួចទេ។ | *knhom ot tuoan thveu ruoch te.* | *nhom ot tuoan thveu ruoch te.* | I haven't finished doing it yet. |
-| ខ្ញុំអត់ទាន់ដឹងទេ។ | *knhom ot tuoan deung te.* | *nhom ot tuoan deung te.* | I don't know yet. |
-| គាត់នៅអត់ទាន់គេងទេ។ | *kuot neuv ot tuoan keng te.* | — | He/she still hasn't gone to sleep yet. |
-| អត់ទាន់ទេ។ | *ot tuoan te.* | — | Not yet. |
+| I haven't eaten yet. | ខ្ញុំអត់ទាន់ញ៉ាំបាយទេ។ | *knhom ot tuoan nham baay te.* | *nhom ot tuoan nham baay te.* |
+| He/she hasn't arrived yet. | គាត់អត់ទាន់មកដល់ទេ។ | *kuot ot tuoan maok dol te.* | *kuot ot tuoan ma'dol te.* |
+| Not yet. | អត់ទាន់ទេ។ | *ot tuoan te.* | — |
 
 ## Notes & Common Mistakes
 

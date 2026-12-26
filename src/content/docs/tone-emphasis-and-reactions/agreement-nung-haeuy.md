@@ -27,11 +27,11 @@ In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into **`nung-e
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះក្តៅណាស់មែន?<br>ហ្នឹងហើយ! | *thngai nih kdav nah men?*<br>*nung haeuy!* | *thngai nih kdav nah men?*<br>*nung-ey!* | It's really hot today, right?<br>That's right! |
-| គាត់មកពីភ្នំពេញមែន?<br>ហ្នឹងហើយ ហ្នឹងហើយ! | *kuot maok pii phnom pinh men?*<br>*nung haeuy nung haeuy!* | *kuot mao-pii phnom pinh men?*<br>*nung-ey nung-ey!* | He/she is from Phnom Penh, right?<br>Yes, exactly! |
-| ហ្នឹងហើយ ខ្ញុំចូលចិត្តដែរ។ | *nung haeuy, knhom jol-jet dae.* | *nung-ey, nhom jol-jet dae.* | Right, I like it too. |
+| It's really hot today, right?<br>That's right! | ថ្ងៃនេះក្តៅណាស់មែន?<br>ហ្នឹងហើយ! | *thngai nih kdav nah men?*<br>*nung haeuy!* | *thngai nih kdav nah men?*<br>*nung-ey!* |
+| He/she is from Phnom Penh, right?<br>Yes, exactly! | គាត់មកពីភ្នំពេញមែន?<br>ហ្នឹងហើយ ហ្នឹងហើយ! | *kuot maok pii phnom pinh men?*<br>*nung haeuy nung haeuy!* | *kuot mao-pii phnom pinh men?*<br>*nung-ey nung-ey!* |
+| Right, I like it too. | ហ្នឹងហើយ ខ្ញុំចូលចិត្តដែរ។ | *nung haeuy, knhom jol-jet dae.* | *nung-ey, nhom jol-jet dae.* |
 
 :::tip[Bonus: Rapid Repetition for Emphatic Agreement]
 Native speakers very often repeat **`nung-ey`** quickly in succession (**`ហ្នឹងហើយ ហ្នឹងហើយ`**, *nung-ey nung-ey!*) to express enthusiastic or emphatic agreement, much like English *"Yeah, yeah!"*, *"Totally!"*, or *"Right, right!"*.

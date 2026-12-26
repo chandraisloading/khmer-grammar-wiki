@@ -33,10 +33,10 @@ In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and s
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** ខែមុនខ្ញុំឈឺមួយខែពេញ!<br/>**B:** អញ្ចឹង! | **A:** *khae mun knhom cheu muoy khae pinh!*<br/>**B:** *an-jung!* | **A:** *khae mun nhom cheu m'khae pinh!*<br/>**B:** *n'jung!* | **A:** I was sick all of last month!<br/>**B:** Is that so? / Really?! |
-| ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើអីអញ្ចឹង។ | *knhom jol-jet nham phlae cheu ey an-jung.* | *nhom jol-jet nham phlae cheu ey n'jung.* | I like eating fruit and stuff like that. |
+| **A:** I was sick all of last month!<br/>**B:** Is that so? / Really?! | **A:** ខែមុនខ្ញុំឈឺមួយខែពេញ!<br/>**B:** អញ្ចឹង! | **A:** *khae mun knhom cheu muoy khae pinh!*<br/>**B:** *an-jung!* | **A:** *khae mun nhom cheu m'khae pinh!*<br/>**B:** *n'jung!* |
+| I like eating fruit and stuff like that. | ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើអីអញ្ចឹង។ | *knhom jol-jet nham phlae cheu ey an-jung.* | *nhom jol-jet nham phlae cheu ey n'jung.* |
 
 ## Notes & Common Mistakes
 

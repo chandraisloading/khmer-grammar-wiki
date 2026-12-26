@@ -25,12 +25,12 @@ To say **"Although [A], [B]"** for **real facts or things that already happened*
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ម្ហូបថ្លៃមែន ប៉ុន្តែឆ្ងាញ់។ | *ma-hop thlai men, pon-tae chnganh.* | — | Although the food was expensive, it was delicious. |
-| យប់មែន ប៉ុន្តែយើងនៅតែនិយាយគ្នា។ | *yup men, pon-tae yeung neuv tae ni-yeay knea.* | *yup men, pon-tae yeung neuv ta ni-yeay knea.* | Although it was late, we still kept talking (with each other). |
-| ភ័យមែន ប៉ុន្តែខ្ញុំនិយាយខ្មែរជាមួយគាត់។ | *phey men, pon-tae knhom ni-yeay khmae jea-muoy kuot.* | *phey men, pon-tae nhom ni-yeay khmae jea-muoy kuot.* | Although I was nervous, I talked to him in Khmer. |
-| គាត់សុំទោសមែន ប៉ុន្តែគាត់នៅតែអន់ចិត្ត។ | *kuot som-toh men, pon-tae kuot neuv tae on-jet.* | *kuot som-toh men, pon-tae kuot neuv ta on-jet.* | Although she apologized, he was still upset. |
+| Although the food was expensive, it was delicious. | ម្ហូបថ្លៃមែន ប៉ុន្តែឆ្ងាញ់។ | *ma-hop thlai men, pon-tae chnganh.* | — |
+| Although it was late, we still kept talking (with each other). | យប់មែន ប៉ុន្តែយើងនៅតែនិយាយគ្នា។ | *yup men, pon-tae yeung neuv tae ni-yeay knea.* | *yup men, pon-tae yeung neuv ta ni-yeay knea.* |
+| Although I was nervous, I talked to him in Khmer. | ភ័យមែន ប៉ុន្តែខ្ញុំនិយាយខ្មែរជាមួយគាត់។ | *phey men, pon-tae knhom ni-yeay khmae jea-muoy kuot.* | *phey men, pon-tae nhom ni-yeay khmae jea-muoy kuot.* |
+| Although she apologized, he was still upset. | គាត់សុំទោសមែន ប៉ុន្តែគាត់នៅតែអន់ចិត្ត។ | *kuot som-toh men, pon-tae kuot neuv tae on-jet.* | *kuot som-toh men, pon-tae kuot neuv ta on-jet.* |
 
 ## Notes & Common Mistakes
 

@@ -31,14 +31,14 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| សុំនិយាយម្ដងទៀត។ | *som ni-yeay m'dong teat.* | — | Please say that one more time. |
-| សុំនិយាយយឺតៗបន្តិចបានអត់? | *som ni-yeay yeut-yeut bon-tik baan ot?* | *som ni-yeay yeut-yeut n'tik baan ot?* | Could you please speak a little slower? |
-| សុំកាហ្វេទឹកដោះគោមួយ។ | *som kaa-fe teuk-doh-ko muoy.* | — | One iced milk coffee, please. |
-| សុំមើលមួយភ្លែតបានអត់? | *som meul muoy phlet baan ot?* | *som meul m'phlet baan ot?* | May I take a quick look? |
-| សុំជួយខ្ញុំបន្តិចផង។ | *som juoy knhom bon-tik phong.* | *som juoy nhom n'tik phong.* | Please help me out for a bit. |
-| សុំទោស! | *som-toh!* | — | Excuse me! / Sorry! *(lit. "ask for pardon")* |
+| Please say that one more time. | សុំនិយាយម្ដងទៀត។ | *som ni-yeay m'dong teat.* | — |
+| Could you please speak a little slower? | សុំនិយាយយឺតៗបន្តិចបានអត់? | *som ni-yeay yeut-yeut bon-tik baan ot?* | *som ni-yeay yeut-yeut n'tik baan ot?* |
+| One iced milk coffee, please. | សុំកាហ្វេទឹកដោះគោមួយ។ | *som kaa-fe teuk-doh-ko muoy.* | — |
+| May I take a quick look? | សុំមើលមួយភ្លែតបានអត់? | *som meul muoy phlet baan ot?* | *som meul m'phlet baan ot?* |
+| Please help me out for a bit. | សុំជួយខ្ញុំបន្តិចផង។ | *som juoy knhom bon-tik phong.* | *som juoy nhom n'tik phong.* |
+| Excuse me! / Sorry! *(lit. "ask for pardon")* | សុំទោស! | *som-toh!* | — |
 
 ## Notes & Common Mistakes
 

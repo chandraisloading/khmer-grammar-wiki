@@ -30,13 +30,13 @@ In casual speech, `អំពី` (*om-pii*) is frequently shortened to **`ពី
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| សៀវភៅនេះនិយាយអំពីប្រវត្តិសាស្ត្រខ្មែរ។ | *seav-pheuv nih ni-yeay om-pii pro-voat-te-sah khmae.* | — | This book is about Cambodian history. |
-| រឿងនេះនិយាយពីអី? | *reung nih ni-yeay pii ey?* | — | What is this movie about? |
-| ថ្ងៃនេះ យើងនឹងរៀនអំពីវប្បធម៌ខ្មែរ។ | *thngai nih, yeung neung rean om-pii voap-po-thoa khmae.* | *ngai nih, yeung neung rean om-pii voap-po-thoa khmae.* | Today, we will learn about Cambodian culture. |
-| វីដេអូនេះនិយាយពីរបៀបធ្វើម្ហូបខ្មែរ។ | *vi-de-o nih ni-yeay pii ro-beap thveu ma-hop khmae.* | — | This video is about how to cook Khmer food. |
-| គ្រូកំពុងបង្រៀនអំពីវេយ្យាករណ៍ខ្មែរ។ | *kruu kom-pong bong-rean om-pii vey-yaa-kaw khmae.* | *kruu k'pong b'rean om-pii vey-yaa-kaw khmae.* | The teacher is teaching about Khmer grammar. |
+| This book is about Cambodian history. | សៀវភៅនេះនិយាយអំពីប្រវត្តិសាស្ត្រខ្មែរ។ | *seav-pheuv nih ni-yeay om-pii pro-voat-te-sah khmae.* | — |
+| What is this movie about? | រឿងនេះនិយាយពីអី? | *reung nih ni-yeay pii ey?* | — |
+| Today, we will learn about Cambodian culture. | ថ្ងៃនេះ យើងនឹងរៀនអំពីវប្បធម៌ខ្មែរ។ | *thngai nih, yeung neung rean om-pii voap-po-thoa khmae.* | *ngai nih, yeung neung rean om-pii voap-po-thoa khmae.* |
+| This video is about how to cook Khmer food. | វីដេអូនេះនិយាយពីរបៀបធ្វើម្ហូបខ្មែរ។ | *vi-de-o nih ni-yeay pii ro-beap thveu ma-hop khmae.* | — |
+| The teacher is teaching about Khmer grammar. | គ្រូកំពុងបង្រៀនអំពីវេយ្យាករណ៍ខ្មែរ។ | *kruu kom-pong bong-rean om-pii vey-yaa-kaw khmae.* | *kruu k'pong b'rean om-pii vey-yaa-kaw khmae.* |
 
 ## Notes & Common Mistakes
 

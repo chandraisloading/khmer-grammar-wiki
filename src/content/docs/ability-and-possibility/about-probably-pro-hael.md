@@ -17,10 +17,10 @@ related:
 
 **`ប្រហែល` (*pro-hael*)** works on its own for two closely related meanings depending on what follows it:
 
-| Followed By | Meaning | Example |
+| Meaning | Followed By | Example |
 | :--- | :--- | :--- |
-| **Number, time, price, or quantity** | **about / approximately / around** | `ប្រហែលម៉ោងបី` (*pro-hael maong bey*, *"about 3 o'clock"*) |
-| **Clause or verb** | **maybe / probably** | `គាត់ប្រហែលអត់មកទេ` (*kuot pro-hael ot maok te*, *"he/she probably isn't coming"*) |
+| **about / approximately / around** | **Number, time, price, or quantity** | `ប្រហែលម៉ោងបី` (*pro-hael maong bey*, *"about 3 o'clock"*) |
+| **maybe / probably** | **Clause or verb** | `គាត់ប្រហែលអត់មកទេ` (*kuot pro-hael ot maok te*, *"he/she probably isn't coming"*) |
 
 In casual speech, `ប្រហែល` (*pro-hael*) compresses to **`p'hael`**.
 
@@ -32,14 +32,14 @@ In casual speech, `ប្រហែល` (*pro-hael*) compresses to **`p'hael`**.
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ប្រហែលម៉ោងបីខ្ញុំទៅដល់។ | *pro-hael maong bey knhom teuv dol.* | *p'hael maong bey nhom te'dol.* | I'll arrive around 3 o'clock. |
-| អានេះថ្លៃប្រហែលដប់ដុល្លារ។ | *a-nih thlai pro-hael dop do-laa.* | *a-nih thlai p'hael dop do-laa.* | This costs about \$10. |
-| គាត់អាយុប្រហែលសាមសិបឆ្នាំ។ | *kuot a-yu pro-hael saam-sep chnam.* | *kuot a-yu p'hael saam-sep chnam.* | He/she is about 30 years old. |
-| ប្រហែលថ្ងៃនេះភ្លៀង។ | *pro-hael thngai nih phleang.* | *p'hael ngai nih phleang.* | Maybe it will rain today. |
-| គាត់ប្រហែលអត់មកទេ។ | *kuot pro-hael ot maok te.* | *kuot p'hael ot maok te.* | He/she probably isn't coming. |
-| ស្អែកបងទៅអត់?<br>ប្រហែលទៅ។ | *s'aek bong teuv ot?*<br>*pro-hael teuv.* | *s'aek bong teuv ot?*<br>*p'hael teuv.* | Are you going tomorrow?<br>Probably yes. |
+| I'll arrive around 3 o'clock. | ប្រហែលម៉ោងបីខ្ញុំទៅដល់។ | *pro-hael maong bey knhom teuv dol.* | *p'hael maong bey nhom te'dol.* |
+| This costs about \$10. | អានេះថ្លៃប្រហែលដប់ដុល្លារ។ | *a-nih thlai pro-hael dop do-laa.* | *a-nih thlai p'hael dop do-laa.* |
+| He/she is about 30 years old. | គាត់អាយុប្រហែលសាមសិបឆ្នាំ។ | *kuot a-yu pro-hael saam-sep chnam.* | *kuot a-yu p'hael saam-sep chnam.* |
+| Maybe it will rain today. | ប្រហែលថ្ងៃនេះភ្លៀង។ | *pro-hael thngai nih phleang.* | *p'hael ngai nih phleang.* |
+| He/she probably isn't coming. | គាត់ប្រហែលអត់មកទេ។ | *kuot pro-hael ot maok te.* | *kuot p'hael ot maok te.* |
+| Are you going tomorrow?<br>Probably yes. | ស្អែកបងទៅអត់?<br>ប្រហែលទៅ។ | *s'aek bong teuv ot?*<br>*pro-hael teuv.* | *s'aek bong teuv ot?*<br>*p'hael teuv.* |
 
 ## Notes & Common Mistakes
 

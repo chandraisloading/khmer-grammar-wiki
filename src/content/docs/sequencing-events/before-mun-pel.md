@@ -28,19 +28,19 @@ To express **"before"** when connecting two events, Khmer uses **`មុន` (*m
 
 ### 1. At the Beginning of a Sentence (`មុនពេល` *mun pel*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| មុនពេលទៅធ្វើការ ខ្ញុំផឹកកាហ្វេ។ | *mun pel teuv thveu kaa, knhom pheuk kaa-fe.* | *mun pel teuv thveu kaa, nhom pheuk kaa-fe.* | Before going to work, I drink coffee. |
-| មុនពេលញ៉ាំបាយ លាងដៃសិន។ | *mun pel nham baay, leang dai sin.* | — | Before eating, wash your hands first. |
-| មុនពេលគាត់មកដល់ យើងរៀបចំផ្ទះរួចហើយ។ | *mun pel kuot maok dol, yeung reap-jom phteah ruoch haeuy.* | *mun pel kuot ma'dol, yeung reap-jom phteah ruoch haeuy.* | Before he/she arrived, we had already tidied up the house. |
+| Before going to work, I drink coffee. | មុនពេលទៅធ្វើការ ខ្ញុំផឹកកាហ្វេ។ | *mun pel teuv thveu kaa, knhom pheuk kaa-fe.* | *mun pel teuv thveu kaa, nhom pheuk kaa-fe.* |
+| Before eating, wash your hands first. | មុនពេលញ៉ាំបាយ លាងដៃសិន។ | *mun pel nham baay, leang dai sin.* | — |
+| Before he/she arrived, we had already tidied up the house. | មុនពេលគាត់មកដល់ យើងរៀបចំផ្ទះរួចហើយ។ | *mun pel kuot maok dol, yeung reap-jom phteah ruoch haeuy.* | *mun pel kuot ma'dol, yeung reap-jom phteah ruoch haeuy.* |
 
 ### 2. In the Middle of a Sentence (`មុន` *mun*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំលាងដៃមុនញ៉ាំបាយ។ | *knhom leang dai mun nham baay.* | *nhom leang dai mun nham baay.* | I wash my hands before eating. |
-| ខ្ញុំមកដល់មុនម៉ោងប្រាំ។ | *knhom maok dol mun maong pram.* | *nhom ma'dol mun maong pram.* | I arrived before 5 o'clock. |
-| ប្រាប់ខ្ញុំផងមុនបងចេញទៅ។ | *prap knhom phong mun bong jenh teuv.* | *prap nhom phong mun bong jenh teuv.* | Let me know before you head out. |
+| I wash my hands before eating. | ខ្ញុំលាងដៃមុនញ៉ាំបាយ។ | *knhom leang dai mun nham baay.* | *nhom leang dai mun nham baay.* |
+| I arrived before 5 o'clock. | ខ្ញុំមកដល់មុនម៉ោងប្រាំ។ | *knhom maok dol mun maong pram.* | *nhom ma'dol mun maong pram.* |
+| Let me know before you head out. | ប្រាប់ខ្ញុំផងមុនបងចេញទៅ។ | *prap knhom phong mun bong jenh teuv.* | *prap nhom phong mun bong jenh teuv.* |
 
 ## Notes & Common Mistakes
 

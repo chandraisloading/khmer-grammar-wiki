@@ -17,10 +17,10 @@ related:
 
 To talk about **the first time** an event happened, Khmer uses **`ទីមួយ` (*tii muoy*, "first")** and **`ដំបូង` (*dom-boung*, "first / initial")** in two main patterns depending on where the phrase goes in the sentence:
 
-| Pattern | Romanization | Meaning & Where It Goes |
+| Meaning & Where It Goes | Pattern | Romanization |
 | :--- | :--- | :--- |
-| `(លើក)ទីមួយដែល ...` / `(លើក)ដំបូងដែល ...` | *(leuk) tii muoy dael ...* / *(leuk) dom-boung dael ...* | **"the first time that..."** (often used in the **middle of a sentence** to describe something as the first time) |
-| `ពេល [Event] ដំបូង` | *pel [event] dom-boung* → *pel [event] d'boung* | **"when [event] happened for the first time..."** (usually used to **start a sentence**) |
+| **"the first time that..."** (often used in the **middle of a sentence** to describe something as the first time) | `(លើក)ទីមួយដែល ...` / `(លើក)ដំបូងដែល ...` | *(leuk) tii muoy dael ...* / *(leuk) dom-boung dael ...* |
+| **"when [event] happened for the first time..."** (usually used to **start a sentence**) | `ពេល [Event] ដំបូង` | *pel [event] dom-boung* → *pel [event] d'boung* |
 
 > Looking for **"originally / at first"** (`ដំបូងៗ` *dom-boung dom-boung*)? See ['Originally / At First': ដំបូងៗ (dom-boung dom-boung)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/).
 
@@ -38,20 +38,20 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 
 ### 1. "The First Time That..." (`(លើក)ទីមួយដែល` / `(លើក)ដំបូងដែល`)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| នេះជាលើកទីមួយដែលខ្ញុំមកស្រុកខ្មែរ។ | *nih jea leuk tii muoy dael knhom maok srok khmae.* | *nih jea leuk tii muoy dae nhom maok srok khmae.* | This is the first time that I've visited Cambodia. |
-| នោះជាលើកដំបូងដែលយើងជួបគ្នា។ | *nuh jea leuk dom-boung dael yeung juop knea.* | *nuh jea leuk d'boung dae yeung juop knea.* | That was the first time that we met. |
-| នេះជាលើកដំបូងដែលខ្ញុំញ៉ាំប្រហុក។ | *nih jea leuk dom-boung dael knhom nham pro-hok.* | *nih jea leuk d'boung dae nhom nham pro-hok.* | This is the first time I've eaten prahok. |
-| គាត់ជាមនុស្សទីមួយដែលខ្ញុំស្គាល់នៅទីនេះ។ | *kuot jea m'nuh tii muoy dael knhom skoal neuv tii nih.* | *kuot jea m'nuh tii muoy dae nhom skoal neuv tii nih.* | He/she is the first person that I knew here. |
+| This is the first time that I've visited Cambodia. | នេះជាលើកទីមួយដែលខ្ញុំមកស្រុកខ្មែរ។ | *nih jea leuk tii muoy dael knhom maok srok khmae.* | *nih jea leuk tii muoy dae nhom maok srok khmae.* |
+| That was the first time that we met. | នោះជាលើកដំបូងដែលយើងជួបគ្នា។ | *nuh jea leuk dom-boung dael yeung juop knea.* | *nuh jea leuk d'boung dae yeung juop knea.* |
+| This is the first time I've eaten prahok. | នេះជាលើកដំបូងដែលខ្ញុំញ៉ាំប្រហុក។ | *nih jea leuk dom-boung dael knhom nham pro-hok.* | *nih jea leuk d'boung dae nhom nham pro-hok.* |
+| He/she is the first person that I knew here. | គាត់ជាមនុស្សទីមួយដែលខ្ញុំស្គាល់នៅទីនេះ។ | *kuot jea m'nuh tii muoy dael knhom skoal neuv tii nih.* | *kuot jea m'nuh tii muoy dae nhom skoal neuv tii nih.* |
 
 ### 2. "When [Event] Happened for the First Time..." (`ពេល ... ដំបូង`)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ពេលខ្ញុំមកស្រុកខ្មែរដំបូង ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។ | *pel knhom maok srok khmae dom-boung, knhom ot jeh ni-yeay khmae te.* | *pel nhom maok srok khmae d'boung, nhom ot jeh ni-yeay khmae te.* | When I came to Cambodia for the first time, I didn't know how to speak Khmer. |
-| ពេលយើងជួបគ្នាដំបូង គាត់ខ្មាសអៀនណាស់! | *pel yeung juop knea dom-boung, kuot khmah-ean nah!* | *pel yeung juop knea d'boung, kuot khmah-ean nah!* | When we first met, he/she was very shy! |
-| ពេលខ្ញុំចាប់ផ្ដើមធ្វើការដំបូង ខ្ញុំភ័យណាស់! | *pel knhom jap-phdaem thveu kaa dom-boung, knhom phey nah!* | *pel nhom jap-phdaem thveu kaa d'boung, nhom phey nah!* | When I first started working, I was very nervous! |
+| When I came to Cambodia for the first time, I didn't know how to speak Khmer. | ពេលខ្ញុំមកស្រុកខ្មែរដំបូង ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។ | *pel knhom maok srok khmae dom-boung, knhom ot jeh ni-yeay khmae te.* | *pel nhom maok srok khmae d'boung, nhom ot jeh ni-yeay khmae te.* |
+| When we first met, he/she was very shy! | ពេលយើងជួបគ្នាដំបូង គាត់ខ្មាសអៀនណាស់! | *pel yeung juop knea dom-boung, kuot khmah-ean nah!* | *pel yeung juop knea d'boung, kuot khmah-ean nah!* |
+| When I first started working, I was very nervous! | ពេលខ្ញុំចាប់ផ្ដើមធ្វើការដំបូង ខ្ញុំភ័យណាស់! | *pel knhom jap-phdaem thveu kaa dom-boung, knhom phey nah!* | *pel nhom jap-phdaem thveu kaa d'boung, nhom phey nah!* |
 
 ## Notes & Common Mistakes
 

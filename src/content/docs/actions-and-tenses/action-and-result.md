@@ -24,16 +24,16 @@ Putting **`អត់` (*ot*)** in the **middle** (between the action and the res
 
 ## Common Action + Result Pairs
 
-| Positive (Result Achieved) | Negative (Result Not Achieved) | Meaning |
+| Meaning | Positive (Result Achieved) | Negative (Result Not Achieved) |
 | :--- | :--- | :--- |
-| `ស្ដាប់ឮ` (*sdaap leu*) | `ស្ដាប់អត់ឮ` (*sdaap ot leu*) | listen & hear / can't hear |
-| `គេងលក់` (*keng luok*) | `គេងអត់លក់` (*keng ot luok*) | fall asleep / can't fall asleep |
-| `មើលឃើញ` (*meul kheunh*) | `មើលអត់ឃើញ` (*meul ot kheunh*) | look & see / can't see |
-| `រកឃើញ` (*rok kheunh*) | `រកអត់ឃើញ` (*rok ot kheunh*) | look & find / can't or couldn't find |
-| `គិតឃើញ` (*kit kheunh*) | `គិតអត់ឃើញ` (*kit ot kheunh*) | figure it out, decide / can't figure it out |
-| `ញ៉ាំអស់` (*nham auh*) | `ញ៉ាំអត់អស់` (*nham ot auh*) | finish the food / can't finish the food |
-| `ដើររួច` (*daeu ruoch*) | `ដើរអត់រួច` (*daeu ot ruoch*) | able to walk / can't walk *(e.g., after numbness, injury, or pain)* |
-| `ប្រឡងជាប់` (*pro-long juop*) | `ប្រឡងអត់ជាប់` (*pro-long ot juop*) | pass an exam / didn't pass an exam |
+| listen & hear / can't hear | `ស្ដាប់ឮ` (*sdaap leu*) | `ស្ដាប់អត់ឮ` (*sdaap ot leu*) |
+| fall asleep / can't fall asleep | `គេងលក់` (*keng luok*) | `គេងអត់លក់` (*keng ot luok*) |
+| look & see / can't see | `មើលឃើញ` (*meul kheunh*) | `មើលអត់ឃើញ` (*meul ot kheunh*) |
+| look & find / can't or couldn't find | `រកឃើញ` (*rok kheunh*) | `រកអត់ឃើញ` (*rok ot kheunh*) |
+| figure it out, decide / can't figure it out | `គិតឃើញ` (*kit kheunh*) | `គិតអត់ឃើញ` (*kit ot kheunh*) |
+| finish the food / can't finish the food | `ញ៉ាំអស់` (*nham auh*) | `ញ៉ាំអត់អស់` (*nham ot auh*) |
+| able to walk / can't walk *(e.g., after numbness, injury, or pain)* | `ដើររួច` (*daeu ruoch*) | `ដើរអត់រួច` (*daeu ot ruoch*) |
+| pass an exam / didn't pass an exam | `ប្រឡងជាប់` (*pro-long juop*) | `ប្រឡងអត់ជាប់` (*pro-long ot juop*) |
 
 ## Structure
 
@@ -45,20 +45,20 @@ Putting **`អត់` (*ot*)** in the **middle** (between the action and the res
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំស្ដាប់អត់ឮទេ។ | *knhom sdaap ot leu te.* | *nhom sdaap ot leu te.* | I can't hear. *(I'm listening, but can't hear.)* |
-| យប់មិញខ្ញុំគេងអត់លក់ទេ។ | *yup minh knhom keng ot luok te.* | *yup minh nhom keng ot luok te.* | Last night I couldn't fall asleep. |
-| ខ្ញុំមើលអត់ឃើញទេ។ | *knhom meul ot kheunh te.* | *nhom meul ot kheunh te.* | I can't see it. *(I'm looking, but can't see.)* |
-| ខ្ញុំរកសោអត់ឃើញទេ។ | *knhom rok sao ot kheunh te.* | *nhom rok sao ot kheunh te.* | I couldn't find my keys. *(I looked, but didn't find them.)* |
-| ខ្ញុំគិតឃើញហើយ! | *knhom kit kheunh haeuy!* | *nhom kit kheunh haeuy!* | I figured it out! / I've decided! |
-| ខ្ញុំគិតអត់ឃើញទេ។ | *knhom kit ot kheunh te.* | *nhom kit ot kheunh te.* | I can't figure it out. / I can't decide. |
-| ខ្ញុំញ៉ាំអត់អស់ទេ។ | *knhom nham ot auh te.* | *nhom nham ot auh te.* | I can't finish the food. |
-| ឥឡូវខ្ញុំដើររួចហើយ! | *ey-leuv knhom daeu ruoch haeuy!* | *ey-leuv nhom daeu ruoch haeuy!* | I can walk now! *(e.g., after numbness, injury, or pain on a hike)* |
-| ជើងខ្ញុំឈឺ ដើរអត់រួចទេ។ | *jeung knhom cheu, daeu ot ruoch te.* | *jeung nhom cheu, daeu ot ruoch te.* | My leg hurts. I can't walk. |
-| គាត់ប្រឡងជាប់ហើយ។ | *kuot pro-long juop haeuy.* | *kuot p'long juop haeuy.* | He/she passed the exam. |
-| ខ្ញុំប្រឡងអត់ជាប់ទេ។ | *knhom pro-long ot juop te.* | *nhom p'long ot juop te.* | I didn't pass the exam. |
-| ស្ដាប់ឮអត់? | *sdaap leu ot?* | — | Can you hear? |
+| Can you hear? | ស្ដាប់ឮអត់? | *sdaap leu ot?* | — |
+| I can't hear. *(I'm listening, but can't hear.)* | ខ្ញុំស្ដាប់អត់ឮទេ។ | *knhom sdaap ot leu te.* | *nhom sdaap ot leu te.* |
+| Last night I couldn't fall asleep. | យប់មិញខ្ញុំគេងអត់លក់ទេ។ | *yup minh knhom keng ot luok te.* | *yup minh nhom keng ot luok te.* |
+| I can't see it. *(I'm looking, but can't see.)* | ខ្ញុំមើលអត់ឃើញទេ។ | *knhom meul ot kheunh te.* | *nhom meul ot kheunh te.* |
+| I couldn't find my keys. *(I looked, but didn't find them.)* | ខ្ញុំរកសោអត់ឃើញទេ។ | *knhom rok sao ot kheunh te.* | *nhom rok sao ot kheunh te.* |
+| I figured it out! / I've decided! | ខ្ញុំគិតឃើញហើយ! | *knhom kit kheunh haeuy!* | *nhom kit kheunh haeuy!* |
+| I can't figure it out. / I can't decide. | ខ្ញុំគិតអត់ឃើញទេ។ | *knhom kit ot kheunh te.* | *nhom kit ot kheunh te.* |
+| I can't finish the food. | ខ្ញុំញ៉ាំអត់អស់ទេ។ | *knhom nham ot auh te.* | *nhom nham ot auh te.* |
+| I can walk now! *(e.g., after numbness, injury, or pain on a hike)* | ឥឡូវខ្ញុំដើររួចហើយ! | *ey-leuv knhom daeu ruoch haeuy!* | *ey-leuv nhom daeu ruoch haeuy!* |
+| My leg hurts. I can't walk. | ជើងខ្ញុំឈឺ ដើរអត់រួចទេ។ | *jeung knhom cheu, daeu ot ruoch te.* | *jeung nhom cheu, daeu ot ruoch te.* |
+| He/she passed the exam. | គាត់ប្រឡងជាប់ហើយ។ | *kuot pro-long juop haeuy.* | *kuot p'long juop haeuy.* |
+| I didn't pass the exam. | ខ្ញុំប្រឡងអត់ជាប់ទេ។ | *knhom pro-long ot juop te.* | *nhom p'long ot juop te.* |
 
 ## Notes & Common Mistakes
 

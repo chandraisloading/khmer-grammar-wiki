@@ -71,8 +71,10 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'people-pronouns-and-ownership/personal-pronouns-knhom-kuot',
         'people-pronouns-and-ownership/titles-bong-oun',
         'sentence-basics/polite-yes-jaa-baat',
-        'sentence-basics/to-be-keu-jea',
+        'sentence-basics/saying-no-te-ot-te',
         'sentence-basics/negation-te',
+        'sentence-basics/to-be-keu-jea',
+        'direction-and-placement/this-and-that-nih-nuh',
       ],
     },
     {
@@ -101,6 +103,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'comparisons-and-degree/very-nah-men-ten',
         'comparisons-and-degree/too-much-pek',
         'counting-and-amounts/a-little-bon-tik-vs-tik-tik',
+        'counting-and-amounts/a-lot-jreun',
       ],
     },
     {
@@ -120,6 +123,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
       slugs: [
         'suggestions-advice-and-requests/polite-please-som',
         'suggestions-advice-and-requests/dont-kom',
+        'suggestions-advice-and-requests/lets-go-tawh',
         'ability-and-possibility/need-trov-kaa',
         'ability-and-possibility/must-have-to-trov-tae',
         'ability-and-possibility/know-how-to-jeh',
@@ -146,6 +150,8 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
       slugs: [
         'counting-and-amounts/common-classifiers',
         'counting-and-amounts/some-khlah',
+        'counting-and-amounts/a-few-pii-bey',
+        'counting-and-amounts/more-again-teat',
         'counting-and-amounts/only-tae-te',
         'counting-and-amounts/only-small-amount-tae-quantity-te',
         'direction-and-placement/direction-maok-vs-teuv',
@@ -160,6 +166,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'comparisons-and-degree/comparisons-jeang',
         'comparisons-and-degree/like-doech',
         'comparisons-and-degree/same-similar-different-knea',
+        'comparisons-and-degree/other-another-phseng',
         'comparisons-and-degree/not-really-not-very-ot-seuv-min-seuv',
         'people-pronouns-and-ownership/each-other-together-knea',
         'people-pronouns-and-ownership/alone-vs-myself-m-neak-aeng-vs-khluon-aeng',
@@ -185,6 +192,8 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
       id: 'daily-routines',
       title: '4. Daily Routines',
       slugs: [
+        'time-and-duration/times-of-day-pel',
+        'time-and-duration/recent-past-time-minh',
         'time-and-duration/before-in-the-past-pii-mun',
         'time-and-duration/ago-the-other-day-mun',
         'time-and-duration/later-after-kraoy',

@@ -6,7 +6,7 @@ romanization: ["keu jea", "jea", "geu jea"]
 level: A1
 tags: ["sentence-structure", "verbs", "basics"]
 sidebar:
-  order: 3
+  order: 2
 related:
   - explaining-and-framing-ideas/introducing-idea-keu
 ---
@@ -21,13 +21,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| គាត់ជាគ្រូបង្រៀន។ | *kuot jea kruu bong-rean.* | *kuot jea kruu b'rean.* | He/she is a teacher. |
-| គាត់ជាមិត្តភក្តិខ្ញុំ។ | *kuot jea mit-pheak knhom.* | *kuot jea mit-pheak nhom.* | He/she is my friend. |
-| នេះជាម្ហូបខ្មែរ។ | *nih jea ma-hop khmae.* | — | This is Khmer food. |
-| នេះគឺជាផ្ទះខ្ញុំ។ | *nih keu jea phteah knhom.* | *nih keu jea phteah nhom.* | This is my house. |
-| ភ្នំពេញគឺជារាជធានីនៃប្រទេសកម្ពុជា។ | *phnom pinh keu jea reach-thea-nii ney pro-teh kam-pu-jea.* | — | Phnom Penh is the capital of Cambodia. |
+| He/she is a teacher. | គាត់ជាគ្រូបង្រៀន។ | *kuot jea kruu bong-rean.* | *kuot jea kruu b'rean.* |
+| He/she is my friend. | គាត់ជាមិត្តភក្តិខ្ញុំ។ | *kuot jea mit-pheak knhom.* | *kuot jea mit-pheak nhom.* |
+| This is Khmer food. | នេះជាម្ហូបខ្មែរ។ | *nih jea ma-hop khmae.* | — |
+| This is my house. | នេះគឺជាផ្ទះខ្ញុំ។ | *nih keu jea phteah knhom.* | *nih keu jea phteah nhom.* |
+| Phnom Penh is the capital of Cambodia. | ភ្នំពេញគឺជារាជធានីនៃប្រទេសកម្ពុជា។ | *phnom pinh keu jea reach-thea-nii ney pro-teh kam-pu-jea.* | — |
 
 ## Notes & Common Mistakes
 

@@ -33,14 +33,11 @@ In casual speech, `ត្រូវតែ` (*trov-tae*) lightens to **`trov-ta`**
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំត្រូវទៅផ្ទះហើយ។ | *knhom trov teuv phteah haeuy.* | *nhom trov teuv phteah haeuy.* | I have to go home now. *(neutral)* |
-| ខ្ញុំត្រូវតែទៅធ្វើការថ្ងៃនេះ។ | *knhom trov-tae teuv thveu-kaa thngai nih.* | *nhom trov-ta teuv thveu-kaa ngai nih.* | I must / really have to go to work today. *(strong)* |
-| យើងត្រូវតែប្រញាប់។ | *yeung trov-tae pro-nhap.* | *yeung trov-ta pro-nhap.* | We must hurry. |
-| បងត្រូវតែញ៉ាំថ្នាំរាល់ថ្ងៃ។ | *bong trov-tae nham thnam roal thngai.* | *bong trov-ta nham thnam roal thngai.* | You must take your medicine every day. |
-| ខ្ញុំត្រូវតែផឹកទឹកឱ្យបានច្រើន។ | *knhom trov-tae pheuk teuk aoy baan jreun.* | *nhom trov-ta pheuk teuk aoy baan jreun.* | I have to drink plenty of water. |
-| ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal thngai.* | — | In order to know Khmer, you have to practice speaking every day. |
+| I have to go home now. *(neutral)* | ខ្ញុំត្រូវទៅផ្ទះហើយ។ | *knhom trov teuv phteah haeuy.* | *nhom trov teuv phteah haeuy.* |
+| I must / really have to go to work today. *(strong)* | ខ្ញុំត្រូវតែទៅធ្វើការថ្ងៃនេះ។ | *knhom trov-tae teuv thveu-kaa thngai nih.* | *nhom trov-ta teuv thveu-kaa ngai nih.* |
+| We must hurry. | យើងត្រូវតែប្រញាប់។ | *yeung trov-tae pro-nhap.* | *yeung trov-ta pro-nhap.* |
 
 ## Notes & Common Mistakes
 

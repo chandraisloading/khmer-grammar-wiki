@@ -28,12 +28,12 @@ In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and s
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *phleang haeuy, an-jung knhom neuv phteah.* | *phleang haeuy, n'jung nhom neuv phteah.* | It's raining, so I'm staying home. |
-| គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot tom-ne te, an-jung yeung teuv s'aek vinh.* | *kuot ot tom-ne te, n'jung yeung teuv s'aek vinh.* | He/she isn't free, so let's go tomorrow instead. |
-| ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, an-jung yeung teuv haang phseng.* | *haang nih bet haeuy, n'jung yeung teuv haang phseng.* | This shop is closed, so let's go to another one. |
-| ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, an-jung knhom teuv keng mun haeuy.* | *nhom hot nah, n'jung nhom teuv keng mun haeuy.* | I'm really tired, so I'm going to sleep first. |
+| It's raining, so I'm staying home. | ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *phleang haeuy, an-jung knhom neuv phteah.* | *phleang haeuy, n'jung nhom neuv phteah.* |
+| He/she isn't free, so let's go tomorrow instead. | គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot tom-ne te, an-jung yeung teuv s'aek vinh.* | *kuot ot tom-ne te, n'jung yeung teuv s'aek vinh.* |
+| This shop is closed, so let's go to another one. | ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, an-jung yeung teuv haang phseng.* | *haang nih bet haeuy, n'jung yeung teuv haang phseng.* |
+| I'm really tired, so I'm going to sleep first. | ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, an-jung knhom teuv keng mun haeuy.* | *nhom hot nah, n'jung nhom teuv keng mun haeuy.* |
 
 ## Notes & Common Mistakes
 

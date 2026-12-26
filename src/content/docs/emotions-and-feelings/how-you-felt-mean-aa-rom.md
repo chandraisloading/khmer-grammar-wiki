@@ -34,14 +34,14 @@ To ask **"How do / did you feel?"**, pair `មានអារម្មណ៍` (*
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំមានអារម្មណ៍ថាសប្បាយចិត្ត។ | *knhom mean aa-rom thaa sab-baay-jet.* | *nhom mean aa-rom thaa sab-baay-jet.* | I feel happy. *(in short sentences, usually just `ខ្ញុំសប្បាយចិត្ត` knhom sab-baay-jet)* |
-| ខ្ញុំមានអារម្មណ៍ថាភាសាខ្មែរកាន់តែស្រួល។ | *knhom mean aa-rom thaa phea-saa khmae kan tae sruol.* | *nhom mean aa-rom thaa phea-saa khmae kan ta sruol.* | I feel that Khmer is getting easier. |
-| ថ្ងៃនេះខ្ញុំមានអារម្មណ៍ថាអស់កម្លាំងណាស់ អត់ចង់ទៅណាទេ។ | *thngai nih knhom mean aa-rom thaa auh kom-lang nah, ot jong teuv naa te.* | *ngai nih nhom mean aa-rom thaa auh kom-lang nah, ot jong teuv naa te.* | Today I feel really exhausted, I don't want to go anywhere. |
-| ខ្ញុំមានអារម្មណ៍ថាគាត់ដូចជាខឹងខ្ញុំ។ | *knhom mean aa-rom thaa kuot doech jea kheung knhom.* | *nhom mean aa-rom thaa kuot doech jea kheung nhom.* | I have a feeling that he/she is mad at me. |
-| ពេលខ្ញុំត្រឡប់ទៅស្រុកខ្មែរ ខ្ញុំមានអារម្មណ៍ថាកក់ក្ដៅណាស់! | *pel knhom tro-lop teuv srok khmae, knhom mean aa-rom thaa kok-kdao nah!* | *pel nhom t'lop teuv srok khmae, nhom mean aa-rom thaa kok-kdao nah!* | When I went back to Cambodia, I felt so warm / welcomed! |
-| ពេលបងឮដំណឹងហ្នឹង បងមានអារម្មណ៍ម៉េចដែរ? | *pel bong leu dom-neung nung, bong mean aa-rom mich-dae?* | — | When you heard that news, how did you feel? |
+| I feel happy. *(in short sentences, usually just `ខ្ញុំសប្បាយចិត្ត` knhom sab-baay-jet)* | ខ្ញុំមានអារម្មណ៍ថាសប្បាយចិត្ត។ | *knhom mean aa-rom thaa sab-baay-jet.* | *nhom mean aa-rom thaa sab-baay-jet.* |
+| I feel that Khmer is getting easier. | ខ្ញុំមានអារម្មណ៍ថាភាសាខ្មែរកាន់តែស្រួល។ | *knhom mean aa-rom thaa phea-saa khmae kan tae sruol.* | *nhom mean aa-rom thaa phea-saa khmae kan ta sruol.* |
+| Today I feel really exhausted, I don't want to go anywhere. | ថ្ងៃនេះខ្ញុំមានអារម្មណ៍ថាអស់កម្លាំងណាស់ អត់ចង់ទៅណាទេ។ | *thngai nih knhom mean aa-rom thaa auh kom-lang nah, ot jong teuv naa te.* | *ngai nih nhom mean aa-rom thaa auh kom-lang nah, ot jong teuv naa te.* |
+| I have a feeling that he/she is mad at me. | ខ្ញុំមានអារម្មណ៍ថាគាត់ដូចជាខឹងខ្ញុំ។ | *knhom mean aa-rom thaa kuot doech jea kheung knhom.* | *nhom mean aa-rom thaa kuot doech jea kheung nhom.* |
+| When I went back to Cambodia, I felt so warm / welcomed! | ពេលខ្ញុំត្រឡប់ទៅស្រុកខ្មែរ ខ្ញុំមានអារម្មណ៍ថាកក់ក្ដៅណាស់! | *pel knhom tro-lop teuv srok khmae, knhom mean aa-rom thaa kok-kdao nah!* | *pel nhom t'lop teuv srok khmae, nhom mean aa-rom thaa kok-kdao nah!* |
+| When you heard that news, how did you feel? | ពេលបងឮដំណឹងហ្នឹង បងមានអារម្មណ៍ម៉េចដែរ? | *pel bong leu dom-neung nung, bong mean aa-rom mich-dae?* | — |
 
 ## Notes & Common Mistakes
 

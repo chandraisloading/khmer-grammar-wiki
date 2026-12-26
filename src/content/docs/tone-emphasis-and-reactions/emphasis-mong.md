@@ -32,18 +32,18 @@ related:
 
 ### 1. Strong Emphasis (`[Adjective] + ហ្មង` *mong*)
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| ខ្លាំងហ្មង! | *khlang mong!* | Super intense / really strong! |
-| ឆ្ងាញ់ហ្មង! | *chnganh mong!* | Seriously delicious! |
-| ស្អាតហ្មង! | *s'aat mong!* | Super pretty! |
+| Super intense / really strong! | ខ្លាំងហ្មង! | *khlang mong!* |
+| Seriously delicious! | ឆ្ងាញ់ហ្មង! | *chnganh mong!* |
+| Super pretty! | ស្អាតហ្មង! | *s'aat mong!* |
 
 ### 2. Directness (`[Action] + ហ្មង` *mong*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំទៅផ្ទះហ្មង។ | *knhom teuv phteah mong.* | *nhom teuv phteah mong.* | I just went straight home. |
-| ញ៉ាំឥឡូវហ្មង! | *nham ey-leuv mong!* | — | Let's just eat right now! |
+| I just went straight home. | ខ្ញុំទៅផ្ទះហ្មង។ | *knhom teuv phteah mong.* | *nhom teuv phteah mong.* |
+| Let's just eat right now! | ញ៉ាំឥឡូវហ្មង! | *nham ey-leuv mong!* | — |
 
 ## Notes & Common Mistakes
 

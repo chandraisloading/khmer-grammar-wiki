@@ -24,13 +24,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំសុខសប្បាយទេ។ ចុះបងវិញ? | *knhom sok sab-baay te. joh, bong vinh?* | *nhom sok sab-baay te. joh, bong vinh?* | I'm doing well. What about you? |
-| ចុះគាត់ទៅណាហើយ? | *joh, kuot teuv naa haeuy?* | — | And where did he/she go? |
-| ចុះស្អែកយើងទៅម៉ោងប៉ុន្មាន? | *joh, s'aek yeung teuv maong pon-maan?* | *joh, s'aek yeung teuv maong p'maan?* | And what time are we going tomorrow? |
-| ចុះអាហ្នឹងថ្លៃប៉ុន្មាន? | *joh, a-nung thlai pon-maan?* | *joh, a-nung thlai p'maan?* | And how much is that one? |
-| ចុះបើមេឃភ្លៀង? | *joh, ba mek phleang?* | — | What if it rains? |
+| I'm doing well. What about you? | ខ្ញុំសុខសប្បាយទេ។ ចុះបងវិញ? | *knhom sok sab-baay te. joh, bong vinh?* | *nhom sok sab-baay te. joh, bong vinh?* |
+| And where did he/she go? | ចុះគាត់ទៅណាហើយ? | *joh, kuot teuv naa haeuy?* | — |
+| And what time are we going tomorrow? | ចុះស្អែកយើងទៅម៉ោងប៉ុន្មាន? | *joh, s'aek yeung teuv maong pon-maan?* | *joh, s'aek yeung teuv maong p'maan?* |
+| And how much is that one? | ចុះអាហ្នឹងថ្លៃប៉ុន្មាន? | *joh, a-nung thlai pon-maan?* | *joh, a-nung thlai p'maan?* |
+| What if it rains? | ចុះបើមេឃភ្លៀង? | *joh, ba mek phleang?* | — |
 
 ## Notes & Common Mistakes
 

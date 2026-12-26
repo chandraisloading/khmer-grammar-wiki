@@ -44,26 +44,26 @@ In casual speech, `របស់` (*ro-boh*) shifts its initial *r-* to *l-* (**`
 
 Use `រឿង` (*reung*) whenever the "thing" is a **topic, issue, or matter** being talked, heard, or thought about:
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| អានេះរឿងដែលខ្ញុំនិយាយ។ | *a-nih reung dael knhom ni-yeay.* | *a-nih reung dae nhom ni-yeay.* | This is the thing that I was talking about. |
-| និយាយគ្នារឿងអី? | *ni-yeay knea reung ey?* | — | What are you guys talking about? |
+| This is the thing that I was talking about. | អានេះរឿងដែលខ្ញុំនិយាយ។ | *a-nih reung dael knhom ni-yeay.* | *a-nih reung dae nhom ni-yeay.* |
+| What are you guys talking about? | និយាយគ្នារឿងអី? | *ni-yeay knea reung ey?* | — |
 
 ### 2. Physical Object: `របស់` (*ro-boh*)
 
 Use `របស់` (*ro-boh*) when the "thing" is a **physical item**:
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| គាត់រកឃើញរបស់គាត់បាត់ម្សិលមិញ។ | *kuot rok kheunh ro-boh kuot bat mi-sil-minh.* | *kuot rok kheunh lo-boh kuot bat m'sil-minh.* | She found the thing that she lost yesterday. |
+| She found the thing that she lost yesterday. | គាត់រកឃើញរបស់គាត់បាត់ម្សិលមិញ។ | *kuot rok kheunh ro-boh kuot bat mi-sil-minh.* | *kuot rok kheunh lo-boh kuot bat m'sil-minh.* |
 
 ### 3. General / Abstract "Thing / What": `អី` (*ey*)
 
 Use `អី` (*ey*) for an **abstract or general "thing / what"** (such as a behavior, situation, or quality):
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| អាហ្នឹងអីដែលធ្វើឲ្យខ្ញុំធុញជាងគេ។ | *a-nung ey dael thveu aoy knhom thoinh jeang ke.* | *a-nung ey dae thveu aoy nhom thoinh jeang ke.* | That's the thing that annoys me most. |
+| That's the thing that annoys me most. | អាហ្នឹងអីដែលធ្វើឲ្យខ្ញុំធុញជាងគេ។ | *a-nung ey dael thveu aoy knhom thoinh jeang ke.* | *a-nung ey dae thveu aoy nhom thoinh jeang ke.* |
 
 ## Notes & Common Mistakes
 

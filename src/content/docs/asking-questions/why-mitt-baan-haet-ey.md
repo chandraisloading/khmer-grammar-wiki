@@ -34,30 +34,29 @@ In casual speech, `ម៉េចបាន` (*mich baan*) shifts to **`mitt baan`*
 
 ### 1. Asking "Why?" on Its Own
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ម៉េចអញ្ចឹង? | *mich an-jung?* | *mitt n'jung?* | Why? / Why is that? *(casual)* |
-| ហេតុអី? | *haet ey?* | — | Why? *(more formal)* |
+| Why? / Why is that? *(casual)* | ម៉េចអញ្ចឹង? | *mich an-jung?* | *mitt n'jung?* |
+| Why? *(more formal)* | ហេតុអី? | *haet ey?* | — |
 
 ### 2. Everyday / Casual "Why?" (`ម៉េចបាន` *mich baan*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ម៉េចបានបងចង់រៀនខ្មែរ? | *mich baan bong jong rean khmae?* | *mitt baan bong jong rean khmae?* | Why do you want to learn Khmer? |
-| ម៉េចបានថ្ងៃនេះបងមកយឺត? | *mich baan thngai nih bong maok yeut?* | *mitt baan ngai nih bong maok yeut?* | Why are you late today? |
-| ម៉េចបានម្សិលមិញបងអត់បានមក? | *mich baan mi-sil-minh bong ot baan maok?* | *mitt baan m'sil-minh bong ot baan maok?* | Why didn't you come yesterday? |
-| ម៉េចបានគាត់សើច? | *mich baan kuot saeuch?* | *mitt baan kuot saeuch?* | Why is she laughing? |
-| ម៉េចបានបងអន់ចិត្ត? | *mich baan bong on-jet?* | *mitt baan bong on-jet?* | Why were you upset? |
-| ម៉េចបានគាត់ខលមកបង? | *mich baan kuot call maok bong?* | *mitt baan kuot call maok bong?* | Why did he call you? |
+| Why do you want to learn Khmer? | ម៉េចបានបងចង់រៀនខ្មែរ? | *mich baan bong jong rean khmae?* | *mitt baan bong jong rean khmae?* |
+| Why are you late today? | ម៉េចបានថ្ងៃនេះបងមកយឺត? | *mich baan thngai nih bong maok yeut?* | *mitt baan ngai nih bong maok yeut?* |
+| Why didn't you come yesterday? | ម៉េចបានម្សិលមិញបងអត់បានមក? | *mich baan mi-sil-minh bong ot baan maok?* | *mitt baan m'sil-minh bong ot baan maok?* |
+| Why is she laughing? | ម៉េចបានគាត់សើច? | *mich baan kuot saeuch?* | *mitt baan kuot saeuch?* |
+| Why were you upset? | ម៉េចបានបងអន់ចិត្ត? | *mich baan bong on-jet?* | *mitt baan bong on-jet?* |
+| Why did he call you? | ម៉េចបានគាត់ខលមកបង? | *mich baan kuot call maok bong?* | *mitt baan kuot call maok bong?* |
 
 ### 3. Polite / Professional "Why?" (`ហេតុអី` *haet ey*)
 
-| Khmer | Romanization | Casual | English |
-| :--- | :--- | :--- | :--- |
-| ហេតុអីបងចង់រៀនភាសាខ្មែរ? | *haet ey bong jong rean phea-saa khmae?* | — | Why do you want to learn the Khmer language? |
-| ហេតុអីបងជ្រើសរើសការងារនេះ? | *haet ey bong jreuh-reuh kaa-ngea nih?* | — | Why did you choose this job? |
-| ហេតុអីការប្រជុំថ្ងៃនេះត្រូវលើកពេល? | *haet ey kaa pro-jum thngai nih trov leuk pel?* | *haet ey kaa pro-jum ngai nih trov leuk pel?* | Why was today's meeting postponed? |
-| ហេតុអីឯកសារនេះអត់ទាន់រួច? | *haet ey aek-saa nih ot tuoan ruoch?* | — | Why isn't this document finished yet? |
+| English | Khmer | Romanization |
+| :--- | :--- | :--- |
+| Why do you want to learn the Khmer language? | ហេតុអីបងចង់រៀនភាសាខ្មែរ? | *haet ey bong jong rean phea-saa khmae?* |
+| Why did you choose this job? | ហេតុអីបងជ្រើសរើសការងារនេះ? | *haet ey bong jreuh-reuh kaa-ngea nih?* |
+| Why did you stop eating meat? | ហេតុអីបងឈប់ញ៉ាំសាច់? | *haet ey bong chop nham sach?* |
 
 ## Notes & Common Mistakes
 

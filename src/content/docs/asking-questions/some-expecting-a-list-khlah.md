@@ -26,13 +26,13 @@ When placed **at the end of a question**, **`ខ្លះ` (*khlah*, literally "
 
 ## Examples
 
-| Khmer | Romanization | Casual | English | Nuance |
+| English | Khmer | Romanization | Casual | Nuance |
 | :--- | :--- | :--- | :--- | :--- |
-| ប៉ា បានអីញ៉ាំខ្លះ? | *paa, baan ey nham khlah?* | — | Dad, what do we have to eat? | Expects a list of dishes, not just one item. |
-| ឥឡូវបងធ្វើអីខ្លះ? | *ey-leuv bong thveu ey khlah?* | — | What are you doing / up to these days? | Expects multiple activities or a general life update. |
-| បងចង់ទិញអីខ្លះ? | *bong jong tinh ey khlah?* | — | What do you want to buy? | Assumes you're buying several things (a shopping list). |
-| ថ្ងៃនេះអ្នកណាខ្លះមក? | *thngai nih neak naa khlah maok?* | *ngai nih neak naa khlah maok?* | Who is coming today? | Expects more than one person (a list of names). |
-| បងទៅលេងណាខ្លះ? | *bong teuv lang naa khlah?* | *bong te-lang naa khlah?* | Where did you go / visit? | Expects multiple places or stops from the trip. |
+| Dad, what do we have to eat? | ប៉ា បានអីញ៉ាំខ្លះ? | *paa, baan ey nham khlah?* | — | Expects a list of dishes, not just one item. |
+| What are you doing / up to these days? | ឥឡូវបងធ្វើអីខ្លះ? | *ey-leuv bong thveu ey khlah?* | — | Expects multiple activities or a general life update. |
+| What do you want to buy? | បងចង់ទិញអីខ្លះ? | *bong jong tinh ey khlah?* | — | Assumes you're buying several things (a shopping list). |
+| Who is coming today? | ថ្ងៃនេះអ្នកណាខ្លះមក? | *thngai nih neak naa khlah maok?* | *ngai nih neak naa khlah maok?* | Expects more than one person (a list of names). |
+| What places did you visit? | បងទៅលេងកន្លែងណាខ្លះ? | *bong teuv lang kon-laeng naa khlah?* | *bong te-lang k'laeng naa khlah?* | Expects multiple places or stops from the trip. |
 
 ## Notes & Common Mistakes
 

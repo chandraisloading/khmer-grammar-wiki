@@ -18,11 +18,11 @@ related:
 
 To say someone has **never** done something before, negate it with **`អត់ធ្លាប់` (*ot thloap*)**:
 
-| Form | Khmer | Romanization | Meaning |
+| Meaning | Form | Khmer | Romanization |
 | :--- | :--- | :--- | :--- |
-| **Positive** | `ធ្លាប់` + [Action] | *thloap* + [Action] | **have [done] before / used to [do]** |
-| **Negative** | `អត់ធ្លាប់` + [Action] + (`ទេ`) | *ot thloap* + [Action] + (*te*) | **have never [done] before** |
-| **Question** | `ធ្លាប់` + [Action] + `អត់?` | *thloap* + [Action] + *ot?* | **have you ever [done]...?** |
+| **have [done] before / used to [do]** | **Positive** | `ធ្លាប់` + [Action] | *thloap* + [Action] |
+| **have never [done] before** | **Negative** | `អត់ធ្លាប់` + [Action] + (`ទេ`) | *ot thloap* + [Action] + (*te*) |
+| **have you ever [done]...?** | **Question** | `ធ្លាប់` + [Action] + `អត់?` | *thloap* + [Action] + *ot?* |
 
 ## Structure
 
@@ -34,14 +34,13 @@ To say someone has **never** done something before, negate it with **`អត់�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំធ្លាប់ទៅកម្ពុជាពីរដង។ | *knhom thloap teuv kam-pu-jea pii dong.* | *nhom thloap teuv kam-pu-jea pii dong.* | I've been to Cambodia twice. |
-| ពីមុន ខ្ញុំធ្លាប់នៅភ្នំពេញ។ | *pii mun, knhom thloap neuv phnom pinh.* | *pii mun, nhom thloap neuv phnom pinh.* | Before, I used to live in Phnom Penh. |
-| ខ្ញុំអត់ធ្លាប់ទៅជប៉ុនទេ។ | *knhom ot thloap teuv ja-pon te.* | *nhom ot thloap teuv ja-pon te.* | I've never been to Japan. |
-| គាត់អត់ធ្លាប់ញ៉ាំទុរេនទេ។ | *kuot ot thloap nham tu-ren te.* | — | He/she has never eaten durian. |
-| បងធ្លាប់ទៅសៀមរាបអត់? | *bong thloap teuv seam reap ot?* | — | Have you ever been to Siem Reap? |
-| បងធ្លាប់មកទីនេះពីមុនអត់? | *bong thloap maok tii nih pii mun ot?* | — | Have you ever been here before? |
+| I've been to Cambodia twice. | ខ្ញុំធ្លាប់ទៅកម្ពុជាពីរដង។ | *knhom thloap teuv kam-pu-jea pii dong.* | *nhom thloap teuv kam-pu-jea pii dong.* |
+| Before, I used to live in Phnom Penh. | ពីមុន ខ្ញុំធ្លាប់នៅភ្នំពេញ។ | *pii mun, knhom thloap neuv phnom pinh.* | *pii mun, nhom thloap neuv phnom pinh.* |
+| I've never been to Japan. | ខ្ញុំអត់ធ្លាប់ទៅជប៉ុនទេ។ | *knhom ot thloap teuv ja-pon te.* | *nhom ot thloap teuv ja-pon te.* |
+| He/she has never eaten durian. | គាត់អត់ធ្លាប់ញ៉ាំទុរេនទេ។ | *kuot ot thloap nham tu-ren te.* | — |
+| Have you ever been to Siem Reap? | បងធ្លាប់ទៅសៀមរាបអត់? | *bong thloap teuv seam reap ot?* | — |
 
 ## Notes & Common Mistakes
 

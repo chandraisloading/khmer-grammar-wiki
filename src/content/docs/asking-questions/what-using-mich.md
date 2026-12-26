@@ -39,13 +39,13 @@ Swapping `ម៉េច` (*mich*) and `អី` (*ey*) on the exact same verb chan
 
 ## Examples
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| គិតម៉េច? | *kit mich?* | What do you think? *(opinion)* |
-| គាត់ថាម៉េច? | *kuot thaa mich?* | What did he/she say? |
-| គាត់ប្រាប់បងថាម៉េច? | *kuot prap bong thaa mich?* | What did he/she tell you? *(pattern: `ប្រាប់ [someone] ថាម៉េច?`)* |
-| ធ្វើម៉េចល្អ? | *thveu mich la-aw?* | What should I do? / How should I do it? *(lit. "do how [is] good?")* |
-| គាត់ម៉េចដែរ? | *kuot mich dae?* | What is he/she like? *(asking about characteristics)* |
+| What do you think? *(opinion)* | គិតម៉េច? | *kit mich?* |
+| What did he/she say? | គាត់ថាម៉េច? | *kuot thaa mich?* |
+| What did he/she tell you? *(pattern: `ប្រាប់ [someone] ថាម៉េច?`)* | គាត់ប្រាប់បងថាម៉េច? | *kuot prap bong thaa mich?* |
+| What should I do? / How should I do it? *(lit. "do how [is] good?")* | ធ្វើម៉េចល្អ? | *thveu mich la-aw?* |
+| What is he/she like? *(asking about characteristics)* | គាត់ម៉េចដែរ? | *kuot mich dae?* |
 
 :::tip[Fun Note: Annoyed "What?!" with ម៉េច?! (mich?!)]
 If someone keeps pestering or calling you and you're annoyed (like snapping back *"What (do you want)?!"*), say **`ម៉េច?!` (*mich?!*)**, **not** `អី` (*ey*).

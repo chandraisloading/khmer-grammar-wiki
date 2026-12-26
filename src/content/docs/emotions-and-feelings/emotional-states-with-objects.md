@@ -18,12 +18,12 @@ related:
 
 In English, emotional states require *"to be"* plus a preposition (*"angry **with**"*, *"annoyed **with**"*, *"scared **of**"*). In everyday Khmer, most emotion words work directly like transitive verbs: you place the person or thing **right after the emotion word** with no *"to be"* and no preposition:
 
-| Emotion | Romanization | Meaning |
+| Meaning | Emotion | Romanization |
 | :--- | :--- | :--- |
-| `ខឹង` | *kheung* | angry / mad (with) |
-| `ធុញ` | *thoinh* | annoyed / fed up (with) |
-| `ខ្លាច` | *khlaach* | scared / afraid (of) |
-| `ខកចិត្តនឹង` | *khok-jet neung* | disappointed (in); **exception: requires `នឹង` (*neung*)** |
+| angry / mad (with) | `ខឹង` | *kheung* |
+| annoyed / fed up (with) | `ធុញ` | *thoinh* |
+| scared / afraid (of) | `ខ្លាច` | *khlaach* |
+| disappointed (in); **exception: requires `នឹង` (*neung*)** | `ខកចិត្តនឹង` | *khok-jet neung* |
 
 In casual speech, `ងងឹត` (*ngo-ngeut*) often shifts to **`l'ngeut`**.
 
@@ -37,17 +37,17 @@ In casual speech, `ងងឹត` (*ngo-ngeut*) often shifts to **`l'ngeut`**.
 
 ### 1. Standard Pattern (`Subject + [Emotion] + [Object]`)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំខឹងគាត់។ | *Knhom kheung kuot.* | *nhom kheung kuot.* | I was angry with him. |
-| ខ្ញុំធុញអ្នកធ្វើការ។ | *Knhom thoinh neak thveu kaa.* | *nhom thoinh neak thveu kaa.* | I am annoyed with my colleagues. |
-| ខ្ញុំខ្លាចងងឹត។ | *Knhom khlaach ngo-ngeut.* | *nhom khlaach l'ngeut.* | I'm scared of the dark. |
+| I was angry with him. | ខ្ញុំខឹងគាត់។ | *Knhom kheung kuot.* | *nhom kheung kuot.* |
+| I am annoyed with my colleagues. | ខ្ញុំធុញអ្នកធ្វើការ។ | *Knhom thoinh neak thveu kaa.* | *nhom thoinh neak thveu kaa.* |
+| I'm scared of the dark. | ខ្ញុំខ្លាចងងឹត។ | *Knhom khlaach ngo-ngeut.* | *nhom khlaach l'ngeut.* |
 
 ### 2. Exception: Disappointed (`ខកចិត្តនឹង` *khok-jet neung*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំខកចិត្តនឹងបង។ | *Knhom khok-jet neung bong.* | *nhom khok-jet neung bong.* | I'm disappointed in you. |
+| I'm disappointed in you. | ខ្ញុំខកចិត្តនឹងបង។ | *Knhom khok-jet neung bong.* | *nhom khok-jet neung bong.* |
 
 ## Notes & Common Mistakes
 

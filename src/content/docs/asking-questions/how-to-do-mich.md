@@ -27,12 +27,12 @@ In casual speech, formal `យ៉ាងម៉េច` (*yaang mech*) / `ដូច�
 
 ## Examples
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| អានេះខ្មែរថាម៉េច? | *a-nih khmae thaa mich?* | How do you say this in Khmer? |
-| ធ្វើម៉េច? | *thveu mich?* | How do you do it? / What do we do? |
-| ម្ហូបនេះធ្វើម៉េច? | *ma-hop nih thveu mich?* | How do you make this dish? |
-| ពាក្យនេះអានម៉េច? | *peak nih aan mich?* | How do you read/pronounce this word? |
+| How do you say this in Khmer? | អានេះខ្មែរថាម៉េច? | *a-nih khmae thaa mich?* |
+| How do you do it? / What do we do? | ធ្វើម៉េច? | *thveu mich?* |
+| How do you make this dish? | ម្ហូបនេះធ្វើម៉េច? | *ma-hop nih thveu mich?* |
+| How do you read/pronounce this word? | ពាក្យនេះអានម៉េច? | *peak nih aan mich?* |
 
 ## Notes & Common Mistakes
 

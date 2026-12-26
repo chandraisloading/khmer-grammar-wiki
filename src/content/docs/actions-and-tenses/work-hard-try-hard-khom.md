@@ -25,13 +25,12 @@ It is most commonly used for **studying**, **working**, and **practicing skills*
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| គាត់ខំរៀនណាស់! | *kuot khom rean nah!* | — | He/she studies very hard! |
-| ខ្ញុំត្រូវតែខំធ្វើការ។ | *knhom trov-tae khom thveu kaa.* | *nhom trov-ta khom thveu kaa.* | I have to work hard. |
-| បងខំហាត់និយាយខ្មែររាល់ថ្ងៃ។ | *bong khom hat ni-yeay khmae roal thngai.* | — | You practice speaking Khmer hard every day. |
-| គាត់ខំហាត់ប្រាណដើម្បីឱ្យមានសុខភាពល្អ។ | *kuot khom haat praan dam-bei aoy mean sok-pheap la-aw.* | — | He/she works out hard in order to be healthy. |
-| ខំរៀនទៅ! | *khom rean teuv!* | — | Study hard! *(encouraging someone)* |
+| I have to work hard. | ខ្ញុំត្រូវតែខំធ្វើការ។ | *knhom trov-tae khom thveu kaa.* | *nhom trov-ta khom thveu kaa.* |
+| You practice speaking Khmer hard every day. | បងខំហាត់និយាយខ្មែររាល់ថ្ងៃ។ | *bong khom hat ni-yeay khmae roal thngai.* | — |
+| He/she works out hard for good health. | គាត់ខំហាត់ប្រាណដើម្បីសុខភាពល្អ។ | *kuot khom haat praan dam-bei sok-pheap la-aw.* | — |
+| Study hard! *(encouraging someone)* | ខំរៀនទៅ! | *khom rean teuv!* | — |
 
 ## Notes & Common Mistakes
 

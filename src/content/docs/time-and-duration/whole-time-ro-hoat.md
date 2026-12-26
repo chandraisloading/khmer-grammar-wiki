@@ -6,7 +6,7 @@ romanization: ["ro-hoat", "lo'hoat", "lo-hoat"]
 level: A2
 tags: ["verbs", "aspect", "time", "frequency"]
 sidebar:
-  order: 8
+  order: 10
 related:
   - time-and-duration/whole-time-period-pinh
   - time-and-duration/number-of-times-dong
@@ -24,11 +24,11 @@ In casual speech, the initial *r-* in `រហូត` (*ro-hoat*) shifts to *l-*,
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះភ្លៀងរហូត។ | *thngai nih phleang ro-hoat.* | *thngai nih phleang lo'hoat.* | It rained all the time / non-stop today. |
-| គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។ | *kuot ro-vuol pon-naa, kaw call teuv paa mak ro-hoat.* | *kuot l'vuul pon-naa, kaw call teuv paa mak lo'hoat.* | No matter how busy she is, she always calls her parents. |
-| គាត់មកយឺតរហូត។ | *kuot maok yeut ro-hoat.* | *kuot maok yeut lo'hoat.* | He/she is always late. |
+| It rained all the time / non-stop today. | ថ្ងៃនេះភ្លៀងរហូត។ | *thngai nih phleang ro-hoat.* | *thngai nih phleang lo'hoat.* |
+| No matter how busy she is, she always calls her parents. | គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។ | *kuot ro-vuol pon-naa, kaw call teuv paa mak ro-hoat.* | *kuot l'vuul pon-naa, kaw call teuv paa mak lo'hoat.* |
+| He/she is always late. | គាត់មកយឺតរហូត។ | *kuot maok yeut ro-hoat.* | *kuot maok yeut lo'hoat.* |
 
 ## Notes & Common Mistakes
 

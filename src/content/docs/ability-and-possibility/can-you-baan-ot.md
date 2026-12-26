@@ -26,19 +26,19 @@ This is different from [`បាន + [Action] + អត់?` (*baan ... ot?*)](/k
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ធ្វើបានអត់? | *thveu baan ot?* | — | Can you do it? |
-| ជួយខ្ញុំបន្តិចបានអត់? | *juoy knhom bon-tik baan ot?* | *juoy nhom n'tik baan ot?* | Could you help me out for a bit? |
-| ស្អែកបងទៅបានអត់? | *s'aek bong teuv baan ot?* | — | Can you go tomorrow? |
-| ខ្ញុំអង្គុយទីនេះបានអត់? | *knhom ong-guoy tii nih baan ot?* | *nhom ng'guoy tii nih baan ot?* | Can I sit here? |
+| Can you do it? | ធ្វើបានអត់? | *thveu baan ot?* | — |
+| Could you help me out for a bit? | ជួយខ្ញុំបន្តិចបានអត់? | *juoy knhom bon-tik baan ot?* | *juoy nhom n'tik baan ot?* |
+| Can you go tomorrow? | ស្អែកបងទៅបានអត់? | *s'aek bong teuv baan ot?* | — |
+| Can I sit here? | ខ្ញុំអង្គុយទីនេះបានអត់? | *knhom ong-guoy tii nih baan ot?* | *nhom ng'guoy tii nih baan ot?* |
 
 ## Word Order: `[Action] + បានអត់?` vs. `បាន + [Action] + អត់?`
 
-| Position | Khmer | Romanization | Meaning |
+| Meaning | Position | Khmer | Romanization |
 | :--- | :--- | :--- | :--- |
-| **`បាន` AFTER action** | ទៅសៀមរាប**បានអត់**? | *teuv seam reap **baan ot**?* | **Can** you go to Siem Reap? *(ability / possibility)* |
-| **`បាន` BEFORE action** | **បាន**ទៅសៀមរាប**អត់**? | ***baan** teuv seam reap **ot**?* | **Did you (get to)** go to Siem Reap? *(past chance / experience)* |
+| **Can** you go to Siem Reap? *(ability / possibility)* | **`បាន` AFTER action** | ទៅសៀមរាប**បានអត់**? | *teuv seam reap **baan ot**?* |
+| **Did you (get to)** go to Siem Reap? *(past chance / experience)* | **`បាន` BEFORE action** | **បាន**ទៅសៀមរាប**អត់**? | ***baan** teuv seam reap **ot**?* |
 
 ## Notes & Common Mistakes
 

@@ -14,14 +14,15 @@ const levelOverviewMatch = entry.id.startsWith('learning-progression/')
 const overviewLevel = levelOverviewMatch?.[1] ?? '';
 const overviewName = levelOverviewMatch?.[2] ?? '';
 
+const isGrammarNote = isGrammarNoteId(entry.id);
 const showCategory =
-  isGrammarNoteId(entry.id) ||
+  isGrammarNote ||
   entry.id.startsWith('learning-progression/') ||
   entry.id.startsWith('getting-started/');
 const { categoryId, categoryLabel } = showCategory
   ? getCategoryMeta(entry.id)
   : { categoryId: '', categoryLabel: '' };
-const categoryIconPaths = showCategory
+const categoryIconPaths = isGrammarNote
   ? (CATEGORY_ICON_PATHS[categoryId] ?? '')
   : '';
 ---

@@ -13,7 +13,7 @@ Welcome to **Khmer Grammar Wiki**! This guide focuses on conversational Khmer sp
 
 1. **Meaning & Usage:** When and why to use the pattern, plus any casual pronunciation shifts for the target word (e.g., `ដែល` *dael* → *dae*).
 2. **Structure:** The sentence pattern in Khmer script and romanization.
-3. **Examples:** Real sentences with Khmer script, careful romanization, and English translation. When natural speech shortens or blends words, a **Careful | Casual** toggle appears above the table to compare clear and everyday pronunciation.
+3. **Examples:** Real sentences with English translation, Khmer script, and careful romanization. When natural speech shortens or blends words, a **Careful | Casual** toggle appears above the table to compare clear and everyday pronunciation.
 4. **Notes & Common Mistakes:** Nuances, emphasis variations, and common pitfalls.
 5. **Related Grammar Notes:** Linked cards at the bottom for closely connected patterns.
 

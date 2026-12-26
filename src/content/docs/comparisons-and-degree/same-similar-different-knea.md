@@ -9,6 +9,7 @@ sidebar:
   order: 6
 related:
   - comparisons-and-degree/like-doech
+  - comparisons-and-degree/other-another-phseng
   - people-pronouns-and-ownership/each-other-together-knea
 ---
 
@@ -16,11 +17,11 @@ related:
 
 Khmer expresses **"the same"**, **"similar"**, and **"different"** as a clean trio that all end in **`គ្នា` (*knea*, "each other")**:
 
-| Khmer | Romanization | Meaning | Literal Sense |
+| Meaning | Khmer | Romanization | Literal Sense |
 | :--- | :--- | :--- | :--- |
-| `ដូចគ្នា` | *doech knea* | **the same / alike** | *"like each other"* |
-| `ស្រដៀងគ្នា` | *sro-deang knea* | **similar** | *"similar to each other"* |
-| `ខុសគ្នា` | *khoh knea* | **different** | *"different from each other"* |
+| **the same / alike** | `ដូចគ្នា` | *doech knea* | *"like each other"* |
+| **similar** | `ស្រដៀងគ្នា` | *sro-deang knea* | *"similar to each other"* |
+| **different** | `ខុសគ្នា` | *khoh knea* | *"different from each other"* |
 
 In casual speech, `ស្រដៀងគ្នា` (*sro-deang knea*) compresses its opening syllable to **`s'deang knea`**.
 
@@ -32,13 +33,13 @@ In casual speech, `ស្រដៀងគ្នា` (*sro-deang knea*) compresses
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ពីរនេះដូចគ្នា។ | *pii nih doech knea.* | — | These two are the same. |
-| ម្ហូបពីរនេះមានរសជាតិស្រដៀងគ្នា។ | *ma-hop pii nih mean roah-jeat sro-deang knea.* | *ma-hop pii nih mean roah-jeat s'deang knea.* | These two dishes taste similar. |
-| ពណ៌ពីរនេះស្រដៀងគ្នាណាស់! | *poa pii nih sro-deang knea nah!* | *poa pii nih s'deang knea nah!* | These two colors are very similar! |
-| ពាក្យពីរនេះមានន័យខុសគ្នា។ | *peak pii nih mean ney khoh knea.* | — | These two words have different meanings. |
-| ខ្ញុំគិតខុសគ្នា។ | *knhom kit khoh knea.* | *nhom kit khoh knea.* | I think differently. |
+| These two are the same. | ពីរនេះដូចគ្នា។ | *pii nih doech knea.* | — |
+| These two dishes taste similar. | ម្ហូបពីរនេះមានរសជាតិស្រដៀងគ្នា។ | *ma-hop pii nih mean roah-jeat sro-deang knea.* | *ma-hop pii nih mean roah-jeat s'deang knea.* |
+| These two colors are very similar! | ពណ៌ពីរនេះស្រដៀងគ្នាណាស់! | *poa pii nih sro-deang knea nah!* | *poa pii nih s'deang knea nah!* |
+| These two words have different meanings. | ពាក្យពីរនេះមានន័យខុសគ្នា។ | *peak pii nih mean ney khoh knea.* | — |
+| I think differently. | ខ្ញុំគិតខុសគ្នា។ | *knhom kit khoh knea.* | *nhom kit khoh knea.* |
 
 ## Notes & Common Mistakes
 

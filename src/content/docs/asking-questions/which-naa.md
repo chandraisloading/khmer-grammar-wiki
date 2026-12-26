@@ -20,13 +20,13 @@ To ask **"Which?"**, Khmer places **`ណា` (*naa*)** directly **after** a noun
 
 In fact, **`ណា` (*naa*)** is the building block behind several other core Khmer question words. They all literally mean **"which [X]?"**:
 
-| Khmer | Romanization | Literal Meaning | Everyday English |
+| Everyday English | Khmer | Romanization | Literal Meaning |
 | :--- | :--- | :--- | :--- |
-| `មួយណា?` | *muoy naa?* | which one? | **Which one?** |
-| [`អ្នកណា?`](/khmer-grammar-wiki/asking-questions/who-neak-naa/) | *neak naa?* | which person? | **Who?** |
-| [`នៅណា?`](/khmer-grammar-wiki/asking-questions/where-neuv-naa/) | *neuv naa?* | at which [place]? | **Where?** |
-| [`ពេលណា?`](/khmer-grammar-wiki/asking-questions/when-pel-naa-kal-naa/) / `ថ្ងៃណា?` | *pel naa?* / *thngai naa?* | which time / which day? | **When? / Which day?** |
-| `កន្លែងណា?` | *kon-laeng naa?* | which place? | **Which place?** |
+| **Which one?** | `មួយណា?` | *muoy naa?* | which one? |
+| **Who?** | [`អ្នកណា?`](/khmer-grammar-wiki/asking-questions/who-neak-naa/) | *neak naa?* | which person? |
+| **Where?** | [`នៅណា?`](/khmer-grammar-wiki/asking-questions/where-neuv-naa/) | *neuv naa?* | at which [place]? |
+| **When? / Which day?** | [`ពេលណា?`](/khmer-grammar-wiki/asking-questions/when-pel-naa-kal-naa/) / `ថ្ងៃណា?` | *pel naa?* / *thngai naa?* | which time / which day? |
+| **Which place?** | `កន្លែងណា?` | *kon-laeng naa?* | which place? |
 
 Just like other Khmer question words, `[Noun] + ណា` (*naa*) or `មួយណា` (*muoy naa*) stays in the exact same spot in the sentence where the answer belongs.
 
@@ -42,22 +42,22 @@ Just like other Khmer question words, `[Noun] + ណា` (*naa*) or `មួយណ
 
 ### 1. Asking "Which One?" (`មួយណា` *muoy naa*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បងចង់យកមួយណា? | *bong jong youk muoy naa?* | — | Which one do you want to take? |
-| បងចូលចិត្តមួយណាជាង? | *bong jol-jet muoy naa jeang?* | — | Which one do you like more? |
-| មួយណាស្អាតជាង? | *muoy naa s'aat jeang?* | — | Which one is prettier / nicer? |
-| ទូរស័ព្ទបងមួយណា? | *tuu-ro-sop bong muoy naa?* | *tuu-r'sop bong muoy naa?* | Which one is your phone? |
+| Which one do you want to take? | បងចង់យកមួយណា? | *bong jong youk muoy naa?* | — |
+| Which one do you like more? | បងចូលចិត្តមួយណាជាង? | *bong jol-jet muoy naa jeang?* | — |
+| Which one is prettier / nicer? | មួយណាស្អាតជាង? | *muoy naa s'aat jeang?* | — |
+| Which one is your phone? | ទូរស័ព្ទបងមួយណា? | *tuu-ro-sop bong muoy naa?* | *tuu-r'sop bong muoy naa?* |
 
 ### 2. Asking "Which [Noun]?" (`[Noun] + ណា` *naa*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បងចូលចិត្តពណ៌ណា? | *bong jol-jet poa naa?* | — | Which color do you like? |
-| អូនចង់ទិញអាវណា? | *oun jong tinh aav naa?* | — | Which shirt do you want to buy? |
-| ហាងណាឆ្ងាញ់ជាង? | *haang naa chnganh jeang?* | — | Which restaurant is more delicious? |
-| បងទៅកន្លែងណា? | *bong teuv kon-laeng naa?* | *bong teuv k'laeng naa?* | Which place are you going to? |
-| បងទំនេរថ្ងៃណា? | *bong tom-ne thngai naa?* | *bong tom-ne ngai naa?* | Which day are you free? |
+| Which color do you like? | បងចូលចិត្តពណ៌ណា? | *bong jol-jet poa naa?* | — |
+| Which shirt do you want to buy? | អូនចង់ទិញអាវណា? | *oun jong tinh aav naa?* | — |
+| Which restaurant is more delicious? | ហាងណាឆ្ងាញ់ជាង? | *haang naa chnganh jeang?* | — |
+| Which place are you going to? | បងទៅកន្លែងណា? | *bong teuv kon-laeng naa?* | *bong teuv k'laeng naa?* |
+| Which day are you free? | បងទំនេរថ្ងៃណា? | *bong tom-ne thngai naa?* | *bong tom-ne ngai naa?* |
 
 ## Notes & Common Mistakes
 

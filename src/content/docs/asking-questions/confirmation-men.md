@@ -24,12 +24,12 @@ Unlike a neutral yes/no question, ending with `មែន?` (*men?*) implies that
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បងជាជនជាតិខ្មែរមែន? | *bong jea jon-jeat khmae men?* | — | You're Cambodian, right? |
-| ថ្ងៃនេះបងអត់ទៅធ្វើការទេមែន? | *thngai nih bong ot teuv thveu kaa te men?* | *ngai nih bong ot teuv thveu kaa te men?* | You're not going to work today, right? |
-| ហាងនេះឆ្ងាញ់ណាស់មែន? | *haang nih chnganh nah men?* | — | This restaurant is really delicious, right? |
-| គាត់មកពីភ្នំពេញមែនអត់? | *kuot maok pii phnom pinh men ot?* | *kuot mao-pii phnom pinh men ot?* | He/she is from Phnom Penh, right? |
+| You're Cambodian, right? | បងជនជាតិខ្មែរមែន? | *bong jon-jeat khmae men?* | — |
+| You're not going to work today, right? | ថ្ងៃនេះបងអត់ទៅធ្វើការទេមែន? | *thngai nih bong ot teuv thveu kaa te men?* | *ngai nih bong ot teuv thveu kaa te men?* |
+| This restaurant is delicious, right? | ហាងនេះឆ្ងាញ់មែន? | *haang nih chnganh men?* | — |
+| He/she is from Phnom Penh, right? | គាត់មកពីភ្នំពេញមែន? | *kuot maok pii phnom pinh men?* | *kuot mao-pii phnom pinh men?* |
 
 ## Notes & Common Mistakes
 

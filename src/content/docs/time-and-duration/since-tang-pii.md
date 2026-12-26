@@ -6,7 +6,7 @@ romanization: ["tang pii", "tang pii ... maok"]
 level: B1
 tags: ["verbs", "aspect", "past", "time"]
 sidebar:
-  order: 10
+  order: 12
 related:
   - time-and-duration/duration-for-how-long-baan-haeuy
   - time-and-duration/when-in-the-past-neuv
@@ -28,13 +28,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| តាំងពីខ្ញុំនៅក្មេង ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើ។ | *tang pii knhom neuv kmeng, knhom jol-jet nham phlae cheu.* | *tang pii nhom neuv kmeng, nhom jol-jet nham phlae cheu.* | Since I was a kid, I've liked eating fruit. |
-| ខ្ញុំរស់នៅទីនេះតាំងពីឆ្នាំ២០១០។ | *knhom roah neuv tii nih tang pii chnam pii poun dop.* | *nhom roah neuv tii nih tang pii chnam pii poun dop.* | I've lived here since 2010. |
-| គាត់ធ្វើការនៅទីនេះតាំងពីឆ្នាំមុន។ | *kuot thveu-kaa neuv tii nih tang pii chnam mun.* | — | He/she has worked here since last year. |
-| តាំងពីព្រឹកមក ខ្ញុំអត់ទាន់ញ៉ាំអីទេ។ | *tang pii preuk maok, knhom ot tuoan nham ey te.* | *tang pii preuk maok, nhom ot tuoan nham ey te.* | Since this morning, I haven't eaten anything yet. |
-| យើងស្គាល់គ្នាតាំងពីនៅរៀន។ | *yeung skoal knea tang pii neuv rean.* | — | We've known each other since we were in school. |
+| Since I was a kid, I've liked eating fruit. | តាំងពីខ្ញុំនៅក្មេង ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើ។ | *tang pii knhom neuv kmeng, knhom jol-jet nham phlae cheu.* | *tang pii nhom neuv kmeng, nhom jol-jet nham phlae cheu.* |
+| I've lived here since 2010. | ខ្ញុំរស់នៅទីនេះតាំងពីឆ្នាំ២០១០។ | *knhom roah neuv tii nih tang pii chnam pii poun dop.* | *nhom roah neuv tii nih tang pii chnam pii poun dop.* |
+| He/she has worked here since last year. | គាត់ធ្វើការនៅទីនេះតាំងពីឆ្នាំមុន។ | *kuot thveu-kaa neuv tii nih tang pii chnam mun.* | — |
+| Since this morning, I haven't eaten anything yet. | តាំងពីព្រឹកមក ខ្ញុំអត់ទាន់ញ៉ាំអីទេ។ | *tang pii preuk maok, knhom ot tuoan nham ey te.* | *tang pii preuk maok, nhom ot tuoan nham ey te.* |
+| We've known each other since we were in school. | យើងស្គាល់គ្នាតាំងពីនៅរៀន។ | *yeung skoal knea tang pii neuv rean.* | — |
 
 ## Notes & Common Mistakes
 

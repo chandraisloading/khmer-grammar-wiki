@@ -33,13 +33,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បងផឹកកាហ្វេឬតែ? | *bong pheuk kaa-fe reu tae?* | — | Would you like coffee or tea? |
-| ញ៉ាំបាយហើយឬនៅ? | *nham baay haeuy reu neuv?* | — | Have you eaten yet? *(lit. "eaten rice already or not yet?")* |
-| ថ្ងៃនេះយើងនៅផ្ទះ ឬក៏ទៅក្រៅ? | *thngai nih yeung neuv phteah, reu-kaw teuv kraov?* | *ngai nih yeung neuv phteah, reu-kaw teuv kraov?* | Are we staying home today, or going out? |
-| បងចង់ទៅថ្ងៃនេះ ឬក៏ថ្ងៃស្អែក? | *bong jong teuv thngai nih, reu-kaw thngai s'aek?* | *bong jong teuv ngai nih, reu-kaw ngai s'aek?* | Do you want to go today, or tomorrow? |
-| បងទៅឬអត់? | *bong teuv reu ot?* | — | Are you going or not? |
+| Would you like coffee or tea? | បងផឹកកាហ្វេឬតែ? | *bong pheuk kaa-fe reu tae?* | — |
+| Have you eaten yet? *(lit. "eaten rice already or not yet?")* | ញ៉ាំបាយហើយឬនៅ? | *nham baay haeuy reu neuv?* | — |
+| Are we staying home today, or going out? | ថ្ងៃនេះយើងនៅផ្ទះ ឬក៏ទៅក្រៅ? | *thngai nih yeung neuv phteah, reu-kaw teuv kraov?* | *ngai nih yeung neuv phteah, reu-kaw teuv kraov?* |
+| Do you want to go today, or tomorrow? | បងចង់ទៅថ្ងៃនេះ ឬក៏ថ្ងៃស្អែក? | *bong jong teuv thngai nih, reu-kaw thngai s'aek?* | *bong jong teuv ngai nih, reu-kaw ngai s'aek?* |
+| Are you going or not? | បងទៅឬអត់? | *bong teuv reu ot?* | — |
 
 ## Notes & Common Mistakes
 

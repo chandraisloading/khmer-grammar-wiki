@@ -22,13 +22,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំចង់ទៅ ប៉ុន្តែខ្ញុំរវល់ណាស់! | *knhom jong teuv, pon-tae knhom ro-vuol nah!* | *nhom jong teuv, pon-tae nhom l'vuul nah!* | I want to go, but I'm very busy! |
-| ហាងនេះឆ្ងាញ់ ប៉ុន្តែថ្លៃបន្តិច។ | *haang nih chnganh, pon-tae thlai bon-tik.* | *haang nih chnganh, pon-tae thlai n'tik.* | This restaurant is delicious, but a little expensive. |
-| ថ្ងៃនេះក្តៅ ប៉ុន្តែមានខ្យល់។ | *thngai nih kdav, pon-tae mean khyol.* | *ngai nih kdav, pon-tae mean khyol.* | Today is hot, but it's breezy. |
-| គាត់រៀនខ្មែរថ្មីៗ ប៉ុន្តែនិយាយច្បាស់ណាស់! | *kuot rean khmae thmey-thmey, pon-tae ni-yeay chbah nah!* | — | He/she just started learning Khmer, but speaks very clearly! |
-| ខ្ញុំខលទៅគាត់ ប៉ុន្តែគាត់អត់លើក។ | *knhom call teuv kuot, pon-tae kuot ot leuk.* | *nhom call teuv kuot, pon-tae kuot ot leuk.* | I called him/her, but they didn't pick up. |
+| I want to go, but I'm very busy! | ខ្ញុំចង់ទៅ ប៉ុន្តែខ្ញុំរវល់ណាស់! | *knhom jong teuv, pon-tae knhom ro-vuol nah!* | *nhom jong teuv, pon-tae nhom l'vuul nah!* |
+| This restaurant is delicious, but a little expensive. | ហាងនេះឆ្ងាញ់ ប៉ុន្តែថ្លៃបន្តិច។ | *haang nih chnganh, pon-tae thlai bon-tik.* | *haang nih chnganh, pon-tae thlai n'tik.* |
+| Today is hot, but it's breezy. | ថ្ងៃនេះក្តៅ ប៉ុន្តែមានខ្យល់។ | *thngai nih kdav, pon-tae mean khyol.* | *ngai nih kdav, pon-tae mean khyol.* |
+| He/she just started learning Khmer, but speaks very clearly! | គាត់រៀនខ្មែរថ្មីៗ ប៉ុន្តែនិយាយច្បាស់ណាស់! | *kuot rean khmae thmey-thmey, pon-tae ni-yeay chbah nah!* | — |
+| I called him/her, but they didn't pick up. | ខ្ញុំខលទៅគាត់ ប៉ុន្តែគាត់អត់លើក។ | *knhom call teuv kuot, pon-tae kuot ot leuk.* | *nhom call teuv kuot, pon-tae kuot ot leuk.* |
 
 ## Notes & Common Mistakes
 

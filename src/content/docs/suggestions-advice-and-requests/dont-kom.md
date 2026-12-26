@@ -29,14 +29,14 @@ Unlike regular negative statements (`អត់ ... ទេ` *ot ... te*), `កុ
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| កុំទៅ! | *kom teuv!* | — | Don't go! |
-| កុំភ្លេចណា! | *kom phlech naa!* | — | Don't forget, okay! |
-| កុំបារម្ភអី។ | *kom baa-rom ey.* | — | Don't worry about it. |
-| កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* | Don't do that! |
-| កុំធ្វើការច្រើនពេក។ | *kom thveu-kaa jreun pek.* | — | Don't work too much. |
-| បងកុំភ្លេចផឹកទឹកណា។ | *bong kom phlech pheuk teuk naa.* | — | Don't forget to drink water, okay. |
+| Don't go! | កុំទៅ! | *kom teuv!* | — |
+| Don't forget, okay! | កុំភ្លេចណា! | *kom phlech naa!* | — |
+| Don't worry about it. | កុំបារម្ភអី។ | *kom baa-rom ey.* | — |
+| Don't do that! | កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* |
+| Don't work too much. | កុំធ្វើការច្រើនពេក។ | *kom thveu-kaa jreun pek.* | — |
+| Don't forget to drink water, okay. | បងកុំភ្លេចផឹកទឹកណា។ | *bong kom phlech pheuk teuk naa.* | — |
 
 ## Notes & Common Mistakes
 

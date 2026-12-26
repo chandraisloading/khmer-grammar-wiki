@@ -37,18 +37,18 @@ Most position words have a **casual (short)** form and a **complete** form (addi
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| កៅអីនៅជាប់តុ។ | *kao-ey neuv juop tok.* | — | The chair is next to the table. |
-| ឡាននៅមុខផ្ទះ។ | *laan neuv mouk phteah.* | — | The car is in front of the house. |
-| ហាងកាហ្វេនៅទល់មុខសាលា។ | *haang kaa-fe neuv tol mouk saa-laa.* | — | The coffee shop is right in front of / across from the school. |
-| សួនច្បារនៅខាងក្រោយផ្ទះ។ | *suon-jbaa neuv khaang kraoy phteah.* | — | The garden is behind the house. |
-| ទូរស័ព្ទនៅលើតុ។ | *tuu-ro-sop neuv leu tok.* | *tuu-r'sop neuv leu tok.* | The phone is on the table. |
-| ឆ្មាដេកនៅក្រោមតុ។ | *chmaa dek neuv kraom tok.* | — | The cat is sleeping under the table. |
-| កូនសោនៅក្នុងកាបូប។ | *koun-sao neuv knong kaa-boup.* | — | The key is inside the bag. |
-| ឆ្កែនៅខាងក្រៅផ្ទះ។ | *chkae neuv khaang kraov phteah.* | — | The dog is outside the house. |
-| បន្ទប់ទឹកនៅខាងស្ដាំ។ | *bon-top teuk neuv khaang s'dam.* | *b'top teuk neuv khaang s'dam.* | The bathroom is on the right side. |
-| ផ្ទះខ្ញុំនៅខាងឆ្វេង។ | *phteah knhom neuv khaang chvaeng.* | *phteah nhom neuv khaang chvaeng.* | My house is on the left side. |
+| The chair is next to the table. | កៅអីនៅជាប់តុ។ | *kao-ey neuv juop tok.* | — |
+| The car is in front of the house. | ឡាននៅមុខផ្ទះ។ | *laan neuv mouk phteah.* | — |
+| The coffee shop is right in front of / across from the school. | ហាងកាហ្វេនៅទល់មុខសាលា។ | *haang kaa-fe neuv tol mouk saa-laa.* | — |
+| The garden is behind the house. | សួនច្បារនៅខាងក្រោយផ្ទះ។ | *suon-jbaa neuv khaang kraoy phteah.* | — |
+| The phone is on the table. | ទូរស័ព្ទនៅលើតុ។ | *tuu-ro-sop neuv leu tok.* | *tuu-r'sop neuv leu tok.* |
+| The cat is sleeping under the table. | ឆ្មាដេកនៅក្រោមតុ។ | *chmaa dek neuv kraom tok.* | — |
+| The key is inside the bag. | កូនសោនៅក្នុងកាបូប។ | *koun-sao neuv knong kaa-boup.* | — |
+| The dog is outside the house. | ឆ្កែនៅខាងក្រៅផ្ទះ។ | *chkae neuv khaang kraov phteah.* | — |
+| The bathroom is on the right side. | បន្ទប់ទឹកនៅខាងស្ដាំ។ | *bon-top teuk neuv khaang s'dam.* | *b'top teuk neuv khaang s'dam.* |
+| My house is on the left side. | ផ្ទះខ្ញុំនៅខាងឆ្វេង។ | *phteah knhom neuv khaang chvaeng.* | *phteah nhom neuv khaang chvaeng.* |
 
 ## Notes & Common Mistakes
 

@@ -30,13 +30,13 @@ In casual speech, `ដោយសារ` (*daoy-saa*) compresses to **`d'saa`**, a
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *knhom maok yeut daoy-saa steah phleuv.* | *nhom maok yeut d'saa steah phleuv.* | I arrived late because of traffic. |
-| ដោយសារភ្លៀងខ្លាំង ខ្ញុំអត់ទៅក្រៅទេ។ | *daoy-saa phleang khlang, knhom ot teuv kraov te.* | *d'saa phleang khlang, nhom ot teuv kraov te.* | Because it's raining heavily, I'm not going out. |
-| គាត់អត់ទៅទេដោយសារគាត់ឈឺ។ | *kuot ot teuv te daoy-saa kuot cheu.* | *kuot ot teuv te d'saa kuot cheu.* | He/she isn't going because he/she is sick. |
-| ខ្ញុំនៅផ្ទះពីព្រោះភ្លៀង។ | *knhom neuv phteah pii proah phleang.* | *nhom neuv phteah proah phleang.* | I am staying home because it is raining. |
-| គាត់មិនទៅទេព្រោះគាត់ឈឺ។ | *kuot min teuv te proah kuot cheu.* | — | He/she is not going because he/she is sick. |
+| I arrived late because of traffic. | ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *knhom maok yeut daoy-saa steah phleuv.* | *nhom maok yeut d'saa steah phleuv.* |
+| Because it's raining heavily, I'm not going out. | ដោយសារភ្លៀងខ្លាំង ខ្ញុំអត់ទៅក្រៅទេ។ | *daoy-saa phleang khlang, knhom ot teuv kraov te.* | *d'saa phleang khlang, nhom ot teuv kraov te.* |
+| He/she isn't going because he/she is sick. | គាត់អត់ទៅទេដោយសារគាត់ឈឺ។ | *kuot ot teuv te daoy-saa kuot cheu.* | *kuot ot teuv te d'saa kuot cheu.* |
+| I am staying home because it is raining. | ខ្ញុំនៅផ្ទះពីព្រោះភ្លៀង។ | *knhom neuv phteah pii proah phleang.* | *nhom neuv phteah proah phleang.* |
+| He/she is not going because he/she is sick. | គាត់មិនទៅទេព្រោះគាត់ឈឺ។ | *kuot min teuv te proah kuot cheu.* | — |
 
 ## Notes & Common Mistakes
 

@@ -24,12 +24,12 @@ While everyday *"can [do]"* (ability, availability, permission) usually drops `�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ពេលយប់អាចត្រជាក់។ | *pel yup aach tro-jeak.* | *pel yup aach t'jeak.* | It can get cold at night. *(possibility / prediction)* |
-| ស្អែកអាចភ្លៀង។ | *s'aek aach phleang.* | — | It might rain tomorrow. |
-| ផ្លូវនេះអាចស្ទះ។ | *phleuv nih aach steh.* | — | This road might be congested / have traffic. |
-| គាត់អាចមកយឺត។ | *kuot aach maok yeut.* | — | He/she might arrive late. |
+| It can get cold at night. *(possibility / prediction)* | ពេលយប់អាចត្រជាក់។ | *pel yup aach tro-jeak.* | *pel yup aach t'jeak.* |
+| It might rain tomorrow. | ស្អែកអាចភ្លៀង។ | *s'aek aach phleang.* | — |
+| This road might be congested / have traffic. | ផ្លូវនេះអាចស្ទះ។ | *phleuv nih aach steh.* | — |
+| He/she might arrive late. | គាត់អាចមកយឺត។ | *kuot aach maok yeut.* | — |
 
 ## Notes & Common Mistakes
 

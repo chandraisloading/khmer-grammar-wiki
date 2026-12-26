@@ -25,12 +25,12 @@ It carries the natural nuance of *"Did you end up / manage to / get the chance t
 
 ## Examples
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| បានទៅសៀមរាបអត់? | *baan teuv seam reap ot?* | Did you (get to) go to Siem Reap? |
-| បានញ៉ាំបាយអត់? | *baan nham baay ot?* | Did you get to eat? |
-| យប់មិញបានគេងលក់អត់? | *yup minh baan keng luok ot?* | Did you manage to sleep well last night? |
-| បានជួបគាត់អត់? | *baan juop kuot ot?* | Did you get to meet him/her? |
+| Did you (get to) go to Siem Reap? | បានទៅសៀមរាបអត់? | *baan teuv seam reap ot?* |
+| Did you get to eat? | បានញ៉ាំបាយអត់? | *baan nham baay ot?* |
+| Did you manage to sleep well last night? | យប់មិញបានគេងលក់អត់? | *yup minh baan keng luok ot?* |
+| Did you get to meet him/her? | បានជួបគាត់អត់? | *baan juop kuot ot?* |
 
 ## Notes & Common Mistakes
 

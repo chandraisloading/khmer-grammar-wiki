@@ -30,12 +30,12 @@ In casual speech, `ពីអង្កាល់` (*pii ang-kal*) often drops *ang
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បងមកលេងស្រុកខ្មែរពីអង្កាល់? | *bong maok lang srok khmae pii ang-kal?* | *bong ma-lang srok khmae pii-kal?* | When did you visit Cambodia? |
-| បងមកដល់ពីអង្កាល់? | *bong maok dol pii ang-kal?* | *bong ma'dol pii-kal?* | When did you arrive? |
-| ភ្លៀងឈប់ពីអង្កាល់? | *phleang chop pii ang-kal?* | *phleang chop pii-kal?* | When did the rain stop? |
-| គេរៀបការពីអង្កាល់? | *ke reap-kaa pii ang-kal?* | *ke reap-kaa pii-kal?* | When did they get married? |
+| When did you visit Cambodia? | បងមកលេងស្រុកខ្មែរពីអង្កាល់? | *bong maok lang srok khmae pii ang-kal?* | *bong ma-lang srok khmae pii-kal?* |
+| When did you arrive? | បងមកដល់ពីអង្កាល់? | *bong maok dol pii ang-kal?* | *bong ma'dol pii-kal?* |
+| When did the rain stop? | ភ្លៀងឈប់ពីពេលណា? | *phleang chop pii pel naa?* | — |
+| When did they get married? | គេរៀបការពីពេលណា? | *ke reap-kaa pii pel naa?* | — |
 
 ## Notes & Common Mistakes
 

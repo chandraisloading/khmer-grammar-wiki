@@ -6,7 +6,7 @@ romanization: ["baan ... haeuy", "baan ... haey", "baan"]
 level: B1
 tags: ["verbs", "aspect", "time", "duration"]
 sidebar:
-  order: 11
+  order: 13
 related:
   - time-and-duration/since-tang-pii
   - time-and-duration/whole-time-period-pinh
@@ -29,14 +29,14 @@ Placing **`បាន` (*baan*, literally "got / reached")** before a length of t
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំរៀនខ្មែរបានបីខែហើយ។ | *knhom rean khmae baan bey khae haeuy.* | *nhom rean khmae baan bey khae haeuy.* | I have studied Khmer for 3 months. |
-| ខ្ញុំគេងបានបីបួនម៉ោង។ | *knhom keng baan bey buon maong.* | *nhom keng baan bey buon maong.* | I slept for 3–4 hours. |
-| មុនគេង មើលទូរស័ព្ទបានសាមសិបនាទី។ | *mun keng meul tuu-ro-sop baan sam-sep nea-tii.* | *mun keng meul tuu-r'sop baan sam-sep nea-tii.* | Before I went to sleep, I was on my phone for 30 minutes. |
-| គាត់រស់នៅភ្នំពេញបានប្រាំឆ្នាំហើយ។ | *kuot roah neuv phnom pinh baan pram chnam haeuy.* | — | He/she has lived in Phnom Penh for 5 years. |
-| ខ្ញុំចាំគាត់បានកន្លះម៉ោងហើយ។ | *knhom jam kuot baan kon-lah maong haeuy.* | *nhom jam kuot baan kon-lah maong haeuy.* | I've been waiting for him/her for half an hour. |
-| បងធ្វើការនៅទីនេះបានប៉ុន្មានឆ្នាំហើយ? | *bong thveu-kaa neuv tii nih baan pon-maan chnam haeuy?* | *bong thveu-kaa neuv tii nih baan p'maan chnam haeuy?* | How many years have you worked here? |
+| I have studied Khmer for 3 months. | ខ្ញុំរៀនខ្មែរបានបីខែហើយ។ | *knhom rean khmae baan bey khae haeuy.* | *nhom rean khmae baan bey khae haeuy.* |
+| I slept for 3–4 hours. | ខ្ញុំគេងបានបីបួនម៉ោង។ | *knhom keng baan bey buon maong.* | *nhom keng baan bey buon maong.* |
+| Before I went to sleep, I was on my phone for 30 minutes. | មុនគេង មើលទូរស័ព្ទបានសាមសិបនាទី។ | *mun keng meul tuu-ro-sop baan sam-sep nea-tii.* | *mun keng meul tuu-r'sop baan sam-sep nea-tii.* |
+| He/she has lived in Phnom Penh for 5 years. | គាត់រស់នៅភ្នំពេញបានប្រាំឆ្នាំហើយ។ | *kuot roah neuv phnom pinh baan pram chnam haeuy.* | — |
+| I've been waiting for him/her for half an hour. | ខ្ញុំចាំគាត់បានកន្លះម៉ោងហើយ។ | *knhom jam kuot baan kon-lah maong haeuy.* | *nhom jam kuot baan kon-lah maong haeuy.* |
+| How many years have you worked here? | បងធ្វើការនៅទីនេះបានប៉ុន្មានឆ្នាំហើយ? | *bong thveu-kaa neuv tii nih baan pon-maan chnam haeuy?* | *bong thveu-kaa neuv tii nih baan p'maan chnam haeuy?* |
 
 ## Notes & Common Mistakes
 

@@ -6,7 +6,7 @@ romanization: ["kraoy", "dop ni-tii kraoy", "pi thngai kraoy", "atet kraoy", "ch
 level: A2
 tags: ["verbs", "aspect", "time", "sequence"]
 sidebar:
-  order: 6
+  order: 8
 related:
   - time-and-duration/ago-the-other-day-mun
   - sequencing-events/later-on-kraoy-maok
@@ -17,12 +17,12 @@ related:
 
 Placed **after** a time amount or unit, **`ក្រោយ` (*kraoy*, "after / later")** expresses **"[time] later"** or **"next [week / month / year]"**. It is the exact opposite of [`មុន` (*mun*, "ago / last")](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/):
 
-| Khmer | Romanization | Meaning | Mirror with `មុន` (*mun*) |
+| Meaning | Khmer | Romanization | Mirror with `មុន` (*mun*) |
 | :--- | :--- | :--- | :--- |
-| `ដប់នាទីក្រោយ` | *dop nea-tii kraoy* | **10 minutes later** | `ដប់នាទីមុន` (*dop nea-tii mun*, "10 minutes ago") |
-| `ពីរថ្ងៃក្រោយ` | *pii thngai kraoy* | **2 days later** | `ពីរថ្ងៃមុន` (*pii thngai mun*, "2 days ago") |
-| `អាទិត្យក្រោយ` | *aa-tet kraoy* | **next week** | `អាទិត្យមុន` (*aa-tet mun*, "last week") |
-| `ឆ្នាំក្រោយ` | *chnam kraoy* | **next year** | `ឆ្នាំមុន` (*chnam mun*, "last year") |
+| **10 minutes later** | `ដប់នាទីក្រោយ` | *dop nea-tii kraoy* | `ដប់នាទីមុន` (*dop nea-tii mun*, "10 minutes ago") |
+| **2 days later** | `ពីរថ្ងៃក្រោយ` | *pii thngai kraoy* | `ពីរថ្ងៃមុន` (*pii thngai mun*, "2 days ago") |
+| **next week** | `អាទិត្យក្រោយ` | *aa-tet kraoy* | `អាទិត្យមុន` (*aa-tet mun*, "last week") |
+| **next year** | `ឆ្នាំក្រោយ` | *chnam kraoy* | `ឆ្នាំមុន` (*chnam mun*, "last year") |
 
 :::note[Why does `ក្រោយ` (*kraoy*, "behind") mean "later"?]
 Think of events standing in a **line** rather than you looking forward down a road:
@@ -40,13 +40,13 @@ English actually uses the same logic when we say *"the days **following**"*.
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ដប់នាទីក្រោយ គាត់មកដល់។ | *dop nea-tii kraoy, kuot maok dol.* | *dop nea-tii kraoy, kuot ma'dol.* | Ten minutes later, he/she arrived. |
-| ពីរថ្ងៃក្រោយ មេឃឈប់ភ្លៀង។ | *pii thngai kraoy, mek chop phleang.* | — | Two days later, it stopped raining. |
-| ប៉ុន្មានខែក្រោយ គេរៀបការ។ | *pon-maan khae kraoy, ke reap-kaa.* | *p'maan khae kraoy, ke reap-kaa.* | A few months later, they got married. |
-| អាទិត្យក្រោយ ខ្ញុំទៅសៀមរាប។ | *aa-tet kraoy, knhom teuv seam reap.* | *aa-tet kraoy, nhom teuv seam reap.* | Next week, I'm going to Siem Reap. |
-| ឆ្នាំក្រោយ បងរៀនចប់ហើយ។ | *chnam kraoy, bong rean jop haeuy.* | — | Next year, you'll graduate. |
+| Ten minutes later, he/she arrived. | ដប់នាទីក្រោយ គាត់មកដល់។ | *dop nea-tii kraoy, kuot maok dol.* | *dop nea-tii kraoy, kuot ma'dol.* |
+| Two days later, it stopped raining. | ពីរថ្ងៃក្រោយ មេឃឈប់ភ្លៀង។ | *pii thngai kraoy, mek chop phleang.* | — |
+| A few months later, they got married. | ប៉ុន្មានខែក្រោយ គេរៀបការ។ | *pon-maan khae kraoy, ke reap-kaa.* | *p'maan khae kraoy, ke reap-kaa.* |
+| Next week, I'm going to Siem Reap. | អាទិត្យក្រោយ ខ្ញុំទៅសៀមរាប។ | *aa-tet kraoy, knhom teuv seam reap.* | *aa-tet kraoy, nhom teuv seam reap.* |
+| Next year, you'll graduate. | ឆ្នាំក្រោយ បងរៀនចប់ហើយ។ | *chnam kraoy, bong rean jop haeuy.* | — |
 
 ## Notes & Common Mistakes
 

@@ -8,6 +8,7 @@ tags: ["nouns", "pronouns", "demonstratives", "conversation"]
 sidebar:
   order: 2
 related:
+  - direction-and-placement/this-and-that-nih-nuh
   - tone-emphasis-and-reactions/agreement-nung-haeuy
   - comparisons-and-degree/degree-extent-pon-naa
 ---
@@ -18,14 +19,14 @@ related:
 
 **Context is required** to use `ហ្នឹង` (*nung*): both speakers must already know what thing, place, time, or amount is being talked about. Because of this, `ហ្នឹង` (*nung*) appears in many of Khmer's most frequent everyday expressions:
 
-| Khmer | Romanization | Meaning |
+| Meaning | Khmer | Romanization |
 | :--- | :--- | :--- |
-| `ពេលហ្នឹង` | *pel-nung* | **that time / at that time** |
-| `កាលហ្នឹង` | *kal-nung* | **that time (in the past) / back then** |
-| `ប៉ុណ្ណឹង` | *pon-nung* | **that much** *(see [Degree & Extent: ប៉ុណ្ណា / ប៉ុណ្ណេះ / ប៉ុណ្ណឹង](/khmer-grammar-wiki/comparisons-and-degree/degree-extent-pon-naa/))* |
-| `អាហ្នឹង` | *a-nung* | **that one / that thing** *(casual)* |
-| `កន្លែងហ្នឹង` | *kon-laeng nung* | **that place** |
-| `មានប៉ុណ្ណឹង!` | *mean pon-nung!* | **That's all!** *(lit. "there is only that much")* |
+| **that time / at that time** | `ពេលហ្នឹង` | *pel-nung* |
+| **that time (in the past) / back then** | `កាលហ្នឹង` | *kal-nung* |
+| **that much** *(see [Degree & Extent: ប៉ុណ្ណា / ប៉ុណ្ណេះ / ប៉ុណ្ណឹង](/khmer-grammar-wiki/comparisons-and-degree/degree-extent-pon-naa/))* | `ប៉ុណ្ណឹង` | *pon-nung* |
+| **that one / that thing** *(casual)* | `អាហ្នឹង` | *a-nung* |
+| **that place** | `កន្លែងហ្នឹង` | *kon-laeng nung* |
+| **That's all!** *(lit. "there is only that much")* | `មានប៉ុណ្ណឹង!` | *mean pon-nung!* |
 
 ## Structure
 
@@ -39,13 +40,13 @@ related:
 
 Each example below sets up the context first, then refers back to it with **`ហ្នឹង` (*nung*)**:
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បងឃើញទូរស័ព្ទខ្ញុំអត់? អាហ្នឹងថ្មីណាស់! | *bong kheunh tuu-ro-sop knhom ot? a-nung thmey nah!* | *bong kheunh tuu-r'sop nhom ot? a-nung thmey nah!* | Have you seen my phone? That one is brand new! |
-| ម្សិលមិញខ្ញុំទៅហាងកាហ្វេថ្មី។ កន្លែងហ្នឹងស្អាតណាស់! | *mi-sil-minh knhom teuv haang kaa-fe thmey. kon-laeng nung s'aat nah!* | *m'sil-minh nhom teuv haang kaa-fe thmey. k'laeng nung s'aat nah!* | Yesterday I went to a new café. That place is really nice! |
-| យប់មិញភ្លៀងខ្លាំងណាស់! ពេលហ្នឹងខ្ញុំនៅខាងក្រៅ។ | *yup minh phleang khlang nah! pel-nung knhom neuv khaang kraov.* | *yup minh phleang khlang nah! pel-nung nhom neuv khaang kraov.* | Last night it rained heavily! At that time I was outside. |
-| ឆ្នាំមុនខ្ញុំទៅសៀមរាប។ កាលហ្នឹងអាកាសធាតុល្អណាស់! | *chnam mun knhom teuv seam reap. kal-nung aa-kaah-theat la-aw nah!* | *chnam mun nhom teuv seam reap. kal-nung aa-kaah-theat la-aw nah!* | Last year I went to Siem Reap. Back then the weather was great! |
-| មានអីទៀតអត់?<br>អត់ទេ មានប៉ុណ្ណឹង! | *mean ey teat ot?*<br>*ot te, mean pon-nung!* | — | Is there anything else?<br>No, that's all! |
+| Have you seen my phone? That one is brand new! | បងឃើញទូរស័ព្ទខ្ញុំអត់? អាហ្នឹងថ្មីណាស់! | *bong kheunh tuu-ro-sop knhom ot? a-nung thmey nah!* | *bong kheunh tuu-r'sop nhom ot? a-nung thmey nah!* |
+| Yesterday I went to a new café. That place is really nice! | ម្សិលមិញខ្ញុំទៅហាងកាហ្វេថ្មី។ កន្លែងហ្នឹងស្អាតណាស់! | *mi-sil-minh knhom teuv haang kaa-fe thmey. kon-laeng nung s'aat nah!* | *m'sil-minh nhom teuv haang kaa-fe thmey. k'laeng nung s'aat nah!* |
+| Last night it rained heavily! At that time I was outside. | យប់មិញភ្លៀងខ្លាំងណាស់! ពេលហ្នឹងខ្ញុំនៅខាងក្រៅ។ | *yup minh phleang khlang nah! pel-nung knhom neuv khaang kraov.* | *yup minh phleang khlang nah! pel-nung nhom neuv khaang kraov.* |
+| Last year I went to Siem Reap. Back then the weather was great! | ឆ្នាំមុនខ្ញុំទៅសៀមរាប។ កាលហ្នឹងអាកាសធាតុល្អណាស់! | *chnam mun knhom teuv seam reap. kal-nung aa-kaah-theat la-aw nah!* | *chnam mun nhom teuv seam reap. kal-nung aa-kaah-theat la-aw nah!* |
+| Is there anything else?<br>No, that's all! | មានអីទៀតអត់?<br>អត់ទេ មានប៉ុណ្ណឹង! | *mean ey teat ot?*<br>*ot te, mean pon-nung!* | — |
 
 ## Notes & Common Mistakes
 

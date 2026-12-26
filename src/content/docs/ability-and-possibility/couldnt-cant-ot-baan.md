@@ -26,20 +26,20 @@ Because Khmer verbs don't change for tense, `[Action] + អត់បាន` work
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| យប់មិញគាត់ខលមកអត់បានទេ។ | *yup minh kuot call maok ot baan te.* | — | He couldn't call me last night. |
-| ម្សិលមិញខ្ញុំទៅកន្លែងហាត់ប្រាណអត់បានទេ។ | *mi-sil-minh knhom teuv kon-laeng haat praan ot baan te.* | *m'sil-minh nhom teuv k'laeng haat praan ot baan te.* | I couldn't go to the gym yesterday. |
-| ខ្ញុំធ្វើការងារចប់ទាន់ពេលអត់បានទេ។ | *knhom thveu kaa-ngea jop tuoan pel ot baan te.* | *nhom thveu kaa-ngea jop tuoan pel ot baan te.* | I can't / couldn't finish my work on time. |
-| ថ្ងៃនេះខ្ញុំទៅអត់បានទេ ខ្ញុំរវល់។ | *thngai nih knhom teuv ot baan te, knhom ro-vuol.* | *ngai nih nhom teuv ot baan te, nhom l'vuul.* | I can't go today, I'm busy. |
-| ខ្ញុំគេងអត់បានទេ។ | *knhom keng ot baan te.* | *nhom keng ot baan te.* | I can't / couldn't sleep. |
+| He couldn't call me last night. | យប់មិញគាត់ខលមកអត់បានទេ។ | *yup minh kuot call maok ot baan te.* | — |
+| I couldn't go to the gym yesterday. | ម្សិលមិញខ្ញុំទៅកន្លែងហាត់ប្រាណអត់បានទេ។ | *mi-sil-minh knhom teuv kon-laeng haat praan ot baan te.* | *m'sil-minh nhom teuv k'laeng haat praan ot baan te.* |
+| I can't / couldn't finish my work on time. | ខ្ញុំធ្វើការងារចប់ទាន់ពេលអត់បានទេ។ | *knhom thveu kaa-ngea jop tuoan pel ot baan te.* | *nhom thveu kaa-ngea jop tuoan pel ot baan te.* |
+| I can't go today, I'm busy. | ថ្ងៃនេះខ្ញុំទៅអត់បានទេ ខ្ញុំរវល់។ | *thngai nih knhom teuv ot baan te, knhom ro-vuol.* | *ngai nih nhom teuv ot baan te, nhom l'vuul.* |
+| I can't / couldn't sleep. | ខ្ញុំគេងអត់បានទេ។ | *knhom keng ot baan te.* | *nhom keng ot baan te.* |
 
 ## Critical Word Order: `[Action] + អត់បាន` vs. `អត់បាន + [Action]`
 
-| Position | Khmer | Romanization | Meaning |
+| Meaning | Position | Khmer | Romanization |
 | :--- | :--- | :--- | :--- |
-| **`អត់បាន` AFTER action** | យប់មិញគាត់ខលមក**អត់បាន**ទេ។ | *yup minh kuot call maok **ot baan** te.* | He **couldn't** call me last night. *(something prevented him)* |
-| **`អត់បាន` BEFORE action** | យប់មិញគាត់**អត់បាន**ខលមកទេ។ | *yup minh kuot **ot baan** call maok te.* | He **didn't** call me last night. *(simply didn't happen)* |
+| He **couldn't** call me last night. *(something prevented him)* | **`អត់បាន` AFTER action** | យប់មិញគាត់ខលមក**អត់បាន**ទេ។ | *yup minh kuot call maok **ot baan** te.* |
+| He **didn't** call me last night. *(simply didn't happen)* | **`អត់បាន` BEFORE action** | យប់មិញគាត់**អត់បាន**ខលមកទេ។ | *yup minh kuot **ot baan** call maok te.* |
 
 ## Notes & Common Mistakes
 

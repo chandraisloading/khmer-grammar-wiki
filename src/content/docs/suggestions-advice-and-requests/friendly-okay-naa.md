@@ -6,7 +6,7 @@ romanization: ["naa", "na", "nah"]
 level: B1
 tags: ["particles", "conversation", "suggestions", "requests"]
 sidebar:
-  order: 5
+  order: 6
 related:
   - suggestions-advice-and-requests/dont-kom
   - suggestions-advice-and-requests/encouragement-teuv
@@ -30,15 +30,15 @@ Speakers add it to **suggestions, reminders, invitations, and gentle requests** 
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| កុំភ្លេចណា! | *kom phlech naa!* | — | Don't forget, okay! |
-| បើកឡានប្រយ័ត្នណា! | *baek laan pro-yat naa!* | — | Drive carefully, okay! |
-| ផឹកទឹកឱ្យច្រើនណា។ | *pheuk teuk aoy jreun naa.* | — | Make sure to drink plenty of water, okay. |
-| សម្រាកឱ្យច្រើនណា។ | *som-raak aoy jreun naa.* | — | Get plenty of rest, okay. |
-| ញ៉ាំបាយសិនណា។ | *nham baay sin naa.* | — | Eat first, okay. |
-| មកលេងផ្ទះខ្ញុំណា! | *maok lang phteah knhom naa!* | *ma-lang phteah nhom naa!* | Come visit my house, okay! |
-| ដល់ផ្ទះប្រាប់ខ្ញុំផងណា។ | *dol phteah prap knhom phong naa.* | *dol phteah prap nhom phong naa.* | Let me know when you get home, okay. |
+| Don't forget, okay! | កុំភ្លេចណា! | *kom phlech naa!* | — |
+| Drive carefully, okay! | បើកឡានប្រយ័ត្នណា! | *baek laan pro-yat naa!* | — |
+| Make sure to drink plenty of water, okay. | ផឹកទឹកឱ្យច្រើនណា។ | *pheuk teuk aoy jreun naa.* | — |
+| Get plenty of rest, okay. | សម្រាកឱ្យច្រើនណា។ | *som-raak aoy jreun naa.* | — |
+| Eat first, okay. | ញ៉ាំបាយសិនណា។ | *nham baay sin naa.* | — |
+| Come visit my house, okay! | មកលេងផ្ទះខ្ញុំណា! | *maok lang phteah knhom naa!* | *ma-lang phteah nhom naa!* |
+| Let me know when you get home, okay. | ដល់ផ្ទះប្រាប់ខ្ញុំផងណា។ | *dol phteah prap knhom phong naa.* | *dol phteah prap nhom phong naa.* |
 
 ## Notes & Common Mistakes
 

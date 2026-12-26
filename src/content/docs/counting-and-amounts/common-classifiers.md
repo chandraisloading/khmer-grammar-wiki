@@ -5,8 +5,9 @@ khmer: "នាក់ / ក្បាល / ដើម / គ្រាប់ / គ្
 romanization: ["neak", "kbaal", "kbaa", "daeum", "kroap", "kroeung"]
 level: A2
 tags: ["nouns", "classifiers", "counting"]
+audioAllTables: true
 sidebar:
-  order: 2
+  order: 3
 ---
 
 ## Meaning & Usage
@@ -29,15 +30,15 @@ In casual speech, the final *-l* in `ក្បាល` (*kbaal*) often drops to *
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| មានប៉ុន្មាននាក់? | *mean pon-maan neak?* | *mean p'maan neak?* | How many people? |
-| សិស្សបីនាក់ | *seh bey neak* | — | three students |
-| ឆ្កែពីរក្បាល | *chkae pii kbaal* | *chkae pii kbaa* | two dogs |
-| ប៊ិចមួយដើម | *bich muoy daeum* | *bich m'daeum* | one pen |
-| ដើមឈើមួយដើម | *daeum cheu muoy daeum* | *daeum cheu m'daeum* | one tree |
-| ថ្នាំមួយគ្រាប់ | *th'nam muoy kroap* | *th'nam m'kroap* | one medicine tablet |
-| ទូរស័ព្ទមួយគ្រឿង | *tuu-ro-sop muoy kroeung* | *tuu-r'sop m'kroeung* | one phone |
+| How many people? | មានប៉ុន្មាននាក់? | *mean pon-maan neak?* | *mean p'maan neak?* |
+| three students | សិស្សបីនាក់ | *seh bey neak* | — |
+| two dogs | ឆ្កែពីរក្បាល | *chkae pii kbaal* | *chkae pii kbaa* |
+| five pens | ប៊ិចប្រាំដើម | *bich pram daeum* | — |
+| four trees | ដើមឈើបួនដើម | *daeum cheu buon daeum* | — |
+| one medicine tablet | ថ្នាំមួយគ្រាប់ | *th'nam muoy kroap* | *th'nam m'kroap* |
+| two phones | ទូរស័ព្ទពីរគ្រឿង | *tuu-ro-sop pii kroeung* | *tuu-r'sop pii kroeung* |
 
 ## Tricky Case: When the Noun Matches Its Classifier
 

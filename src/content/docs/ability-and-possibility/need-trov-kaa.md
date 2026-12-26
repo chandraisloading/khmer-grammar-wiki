@@ -33,15 +33,11 @@ Do not drop `ការ` (*kaa*) when you mean *"need [something]"*. Plain **`ត
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំត្រូវការទឹក។ | *knhom trov-kaa teuk.* | *nhom trov-kaa teuk.* | I need water. |
-| ខ្ញុំត្រូវការពេលវេលាបន្ថែម។ | *knhom trov-kaa pel-ve-lea bon-thaem.* | *nhom trov-kaa pel-ve-lea bon-thaem.* | I need more time. |
-| ខ្ញុំត្រូវការលុយ។ | *knhom trov-kaa luoy.* | *nhom trov-kaa luoy.* | I need money. |
-| ខ្ញុំត្រូវការសម្រាក។ | *knhom trov-kaa som-raak.* | *nhom trov-kaa som-raak.* | I need rest / I need to rest. |
-| បើត្រូវការឱ្យខ្ញុំជួយ ប្រាប់ខ្ញុំ។ | *ba trov-kaa aoy knhom juoy, prap knhom.* | *ba trov-kaa aoy nhom juoy, prap nhom.* | If you need help, tell me. *(lit. "if you need me to help, tell me")* |
-| ខ្ញុំត្រូវការឱ្យបងជួយ។ | *knhom trov-kaa aoy bong juoy.* | *nhom trov-kaa aoy bong juoy.* | I need you to help. |
-| ខ្ញុំអត់ត្រូវការទេ។ | *knhom ot trov-kaa te.* | *nhom ot trov-kaa te.* | I don't need it. |
+| I need water. | ខ្ញុំត្រូវការទឹក។ | *knhom trov-kaa teuk.* | *nhom trov-kaa teuk.* |
+| I need you to help. | ខ្ញុំត្រូវការឱ្យបងជួយ។ | *knhom trov-kaa aoy bong juoy.* | *nhom trov-kaa aoy bong juoy.* |
+| I don't need it. | ខ្ញុំអត់ត្រូវការទេ។ | *knhom ot trov-kaa te.* | *nhom ot trov-kaa te.* |
 
 ## Notes & Common Mistakes
 

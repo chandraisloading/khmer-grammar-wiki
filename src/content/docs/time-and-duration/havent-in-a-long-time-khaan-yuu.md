@@ -6,7 +6,7 @@ romanization: ["khaan ... yuu", "kaan yuu", "khaan yuu", "kaan"]
 level: B2
 tags: ["verbs", "aspect", "time"]
 sidebar:
-  order: 13
+  order: 15
 related:
   - time-and-duration/duration-for-how-long-baan-haeuy
   - time-and-duration/since-tang-pii
@@ -22,12 +22,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខានជួបគ្នាយូរ! | *khaan juop knea yuu!* | — | Haven't seen each other for a long time! / Long time no see! |
-| ខ្ញុំខានញ៉ាំម្ហូបខ្មែរយូរហើយ។ | *knhom khaan nham ma-hop khmae yuu haeuy.* | *nhom khaan nham ma-hop khmae yuu haeuy.* | I haven't eaten Khmer food for a long time. |
-| ខ្ញុំខានទៅលេងស្រុកយូរហើយ។ | *knhom khaan teuv lang srok yuu haeuy.* | *nhom khaan te-lang srok yuu haeuy.* | I haven't visited home/the countryside for a long time. |
-| គាត់ខាននិយាយភាសាខ្មែរយូរ។ | *kuot khaan ni-yeay phea-saa khmae yuu.* | — | He/she hasn't spoken Khmer for a long time. |
+| Haven't seen each other for a long time! / Long time no see! | ខានជួបគ្នាយូរ! | *khaan juop knea yuu!* | — |
+| I haven't eaten Khmer food for a long time. | ខ្ញុំខានញ៉ាំម្ហូបខ្មែរយូរហើយ។ | *knhom khaan nham ma-hop khmae yuu haeuy.* | *nhom khaan nham ma-hop khmae yuu haeuy.* |
+| I haven't visited home/the countryside for a long time. | ខ្ញុំខានទៅលេងស្រុកយូរហើយ។ | *knhom khaan teuv lang srok yuu haeuy.* | *nhom khaan te-lang srok yuu haeuy.* |
+| He/she hasn't spoken Khmer for a long time. | គាត់ខាននិយាយភាសាខ្មែរយូរ។ | *kuot khaan ni-yeay phea-saa khmae yuu.* | — |
 
 ## Notes & Common Mistakes
 

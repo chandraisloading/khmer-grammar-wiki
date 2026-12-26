@@ -6,7 +6,7 @@ romanization: ["pinh", "penh", "m'ngai pinh", "m'yup pinh", "m'atet pinh", "m'ka
 level: B1
 tags: ["verbs", "aspect", "time", "duration"]
 sidebar:
-  order: 9
+  order: 11
 related:
   - time-and-duration/whole-time-ro-hoat
   - time-and-duration/duration-for-how-long-baan-haeuy
@@ -17,13 +17,13 @@ related:
 
 `ពេញ` (*pinh*) literally means **"full"**. Placed after `មួយ` (*muoy*, "one"; spoken *m'-*) + a time unit, it means **"the whole [day / night / week / month / year]"** or **"all [day / month / year]"**.
 
-| Khmer | Romanization | Casual | Meaning |
+| Meaning | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| `មួយថ្ងៃពេញ` | *muoy thngai pinh* | *m'ngai pinh* | the whole day / all day |
-| `មួយយប់ពេញ` | *muoy yup pinh* | *m'yup pinh* | the whole night / all night |
-| `មួយអាទិត្យពេញ` | *muoy aa-tet pinh* | *m'atet pinh* | the whole week / all week |
-| `មួយខែពេញ` | *muoy khae pinh* | *m'khae pinh* | the whole month / all month |
-| `មួយឆ្នាំពេញ` | *muoy chnam pinh* | *m'chnam pinh* | the whole year / all year |
+| the whole day / all day | `មួយថ្ងៃពេញ` | *muoy thngai pinh* | *m'ngai pinh* |
+| the whole night / all night | `មួយយប់ពេញ` | *muoy yup pinh* | *m'yup pinh* |
+| the whole week / all week | `មួយអាទិត្យពេញ` | *muoy aa-tet pinh* | *m'atet pinh* |
+| the whole month / all month | `មួយខែពេញ` | *muoy khae pinh* | *m'khae pinh* |
+| the whole year / all year | `មួយឆ្នាំពេញ` | *muoy chnam pinh* | *m'chnam pinh* |
 
 ## Structure
 
@@ -31,12 +31,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំធ្វើការមួយថ្ងៃពេញ។ | *knhom thveu kaa muoy thngai pinh.* | *nhom thveu kaa m'ngai pinh.* | I worked the whole day. |
-| ភ្លៀងមួយអាទិត្យពេញ។ | *phleang muoy aa-tet pinh.* | *phleang m'atet pinh.* | It rained the whole week. |
-| ខែមុនខ្ញុំឈឺមួយខែពេញ។ | *khae mun knhom cheu muoy khae pinh.* | *khae mun nhom cheu m'khae pinh.* | I was sick all of last month. |
-| ខ្ញុំរៀនភាសាខ្មែរមួយឆ្នាំពេញ។ | *knhom rean phea-saa khmae muoy chnam pinh.* | *nhom rean phea-saa khmae m'chnam pinh.* | I studied Khmer for a whole year. |
+| I worked the whole day. | ខ្ញុំធ្វើការមួយថ្ងៃពេញ។ | *knhom thveu kaa muoy thngai pinh.* | *nhom thveu kaa m'ngai pinh.* |
+| It rained the whole week. | ភ្លៀងមួយអាទិត្យពេញ។ | *phleang muoy aa-tet pinh.* | *phleang m'atet pinh.* |
+| I was sick all of last month. | ខែមុនខ្ញុំឈឺមួយខែពេញ។ | *khae mun knhom cheu muoy khae pinh.* | *khae mun nhom cheu m'khae pinh.* |
+| I studied Khmer for a whole year. | ខ្ញុំរៀនភាសាខ្មែរមួយឆ្នាំពេញ។ | *knhom rean phea-saa khmae muoy chnam pinh.* | *nhom rean phea-saa khmae m'chnam pinh.* |
 
 ## Notes & Common Mistakes
 

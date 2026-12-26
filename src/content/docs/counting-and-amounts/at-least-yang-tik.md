@@ -6,7 +6,7 @@ romanization: ["yang tik", "yang-tik", "yang tech", "yaang tech"]
 level: B1
 tags: ["sentence-structure", "quantity", "degree"]
 sidebar:
-  order: 6
+  order: 9
 related:
   - counting-and-amounts/only-small-amount-tae-quantity-te
   - counting-and-amounts/a-little-bon-tik-vs-tik-tik
@@ -24,12 +24,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| មួយភូមិមានវត្តយ៉ាងតិចមួយ។ | *muoy phuum mean wat yang-tik muoy.* | — | Each village has at least one wat (Buddhist temple). |
-| យ៉ាងតិចពីរម៉ោង។ | *yang tik pii maong.* | — | At least two hours. |
-| ត្រូវការលុយយ៉ាងតិចដប់ដុល្លារ។ | *trov-kaa luoy yang tik dop do-laa.* | — | You need at least ten dollars. |
-| ខ្ញុំផឹកទឹកយ៉ាងតិចពីរលីត្រក្នុងមួយថ្ងៃ។ | *knhom pheuk teuk yang tik pii lit knong muoy thngai.* | *nhom pheuk teuk yang tik pii lit knong m'ngai.* | I drink at least two liters of water a day. |
+| Each village has at least one wat (Buddhist temple). | មួយភូមិមានវត្តយ៉ាងតិចមួយ។ | *muoy phuum mean wat yang-tik muoy.* | — |
+| At least two hours. | យ៉ាងតិចពីរម៉ោង។ | *yang tik pii maong.* | — |
+| You need at least ten dollars. | ត្រូវការលុយយ៉ាងតិចដប់ដុល្លារ។ | *trov-kaa luoy yang tik dop do-laa.* | — |
+| I drink at least two liters of water a day. | ខ្ញុំផឹកទឹកយ៉ាងតិចពីរលីត្រក្នុងមួយថ្ងៃ។ | *knhom pheuk teuk yang tik pii lit knong muoy thngai.* | *nhom pheuk teuk yang tik pii lit knong m'ngai.* |
 
 ## Notes & Common Mistakes
 

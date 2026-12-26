@@ -26,10 +26,10 @@ In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`h
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំបាយហើយ។ | *knhom nham baay haeuy.* | *nhom nham baay haeuy.* | I have already eaten rice. |
-| គាត់ទៅផ្ទះហើយ។ | *kuot teuv phteah haeuy.* | — | He/she already went home. |
+| I have already eaten rice. | ខ្ញុំញ៉ាំបាយហើយ។ | *knhom nham baay haeuy.* | *nhom nham baay haeuy.* |
+| He/she already went home. | គាត់ទៅផ្ទះហើយ។ | *kuot teuv phteah haeuy.* | — |
 
 ## Notes & Common Mistakes
 

@@ -13,6 +13,7 @@
 .sl-markdown-content table td,
 .sl-markdown-content table th {
   line-height: 1.85;
+  vertical-align: top;
 }
 
 /* Responsive horizontally scrollable Markdown tables */
@@ -577,15 +578,15 @@
 }
 
 .sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(1) {
-  width: 30%;
+  width: 32%;
 }
 
 .sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(2) {
-  width: 38%;
+  width: 30%;
 }
 
 .sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(3) {
-  width: 32%;
+  width: 38%;
 }
 
 @media (max-width: 49.999rem) {

@@ -26,14 +26,12 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `នៅ�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| មេឃនៅតែភ្លៀង។ | *mek neuv tae phleang.* | *mek neuv ta phleang.* | It's still raining. |
-| ខ្ញុំនៅតែហត់។ | *knhom neuv tae hot.* | *nhom neuv ta hot.* | I'm still tired. |
-| គាត់នៅតែធ្វើការនៅទីនោះ។ | *kuot neuv tae thveu kaa neuv tii nuh.* | *kuot neuv ta thveu kaa neuv tii nuh.* | He/she still works there. |
-| ខ្ញុំនៅតែនឹកគាត់។ | *knhom neuv tae neuk kuot.* | *nhom neuv ta neuk kuot.* | I still miss him/her. |
-| យូរហើយ តែខ្ញុំនៅតែចាំ។ | *yuu haeuy, tae knhom neuv tae jam.* | *yuu haeuy, ta nhom neuv ta jam.* | It's been a long time, yet I still remember. |
-| ភ្លៀងក៏ដោយ ក៏យើងនៅតែទៅក្រៅ។ | *phleang kaw daeoy, kaw yeung neuv tae teuv kraov.* | *phleang kaw daeoy, kaw yeung neuv ta teuv kraov.* | Even if it rains, we're still going out. |
+| It's still raining. | មេឃនៅតែភ្លៀង។ | *mek neuv tae phleang.* | *mek neuv ta phleang.* |
+| I still live with my parents. | ខ្ញុំនៅតែរស់នៅជាមួយប៉ាម៉ាក់។ | *knhom neuv tae roah neuv jea-muoy paa mak.* | *nhom neuv ta roah neuv jea-muoy paa mak.* |
+| I still miss him/her. | ខ្ញុំនៅតែនឹកគាត់។ | *knhom neuv tae neuk kuot.* | *nhom neuv ta neuk kuot.* |
+| It's been a long time, yet I still remember. | យូរហើយ តែខ្ញុំនៅតែចាំ។ | *yuu haeuy, tae knhom neuv tae jam.* | *yuu haeuy, ta nhom neuv ta jam.* |
 
 ## Notes & Common Mistakes
 

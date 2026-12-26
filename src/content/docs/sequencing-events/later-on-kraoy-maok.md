@@ -30,13 +30,13 @@ In casual speech, `មក` (*maok*) often drops its final *-k* so `ក្រោ�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។ | *dom-boung dom-boung knhom ot jol-jet kaa-fe te, tae kraoy maok jol-jet vinh.* | *d'boung d'boung nhom ot jol-jet kaa-fe te, ta kraoy maok jol-jet vinh.* | At first I didn't like coffee, but later on I started liking it. |
-| ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae kraoy maok b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta kraoy maok b'do jet.* | Originally we planned to go to Siem Reap, but later on we changed our minds. |
-| ក្រោយមក គាត់បានផ្លាស់ទៅនៅភ្នំពេញ។ | *kraoy maok, kuot baan phlah teuv neuv phnom pinh.* | — | Later on, he/she moved to Phnom Penh. |
-| ក្រោយមកទៀត ពួកយើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok teat, puok yeung klaay jea mit-pheak jet-s'net.* | — | Later on after that, we became close friends. |
-| យើងឈ្លោះគ្នាបន្តិច តែក្រោយមកត្រូវគ្នាវិញ។ | *yeung chluoh knea bon-tik, tae kraoy maok trov knea vinh.* | *yeung chluoh knea n'tik, ta kraoy maok trov knea vinh.* | We argued a bit, but later on we made up. |
+| At first I didn't like coffee, but later on I started liking it. | ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។ | *dom-boung dom-boung knhom ot jol-jet kaa-fe te, tae kraoy maok jol-jet vinh.* | *d'boung d'boung nhom ot jol-jet kaa-fe te, ta kraoy maok jol-jet vinh.* |
+| Originally we planned to go to Siem Reap, but later on we changed our minds. | ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae kraoy maok b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta kraoy maok b'do jet.* |
+| Later on, he/she moved to Phnom Penh. | ក្រោយមក គាត់បានផ្លាស់ទៅនៅភ្នំពេញ។ | *kraoy maok, kuot baan phlah teuv neuv phnom pinh.* | — |
+| Later on after that, we became close friends. | ក្រោយមកទៀត ពួកយើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok teat, puok yeung klaay jea mit-pheak jet-s'net.* | — |
+| We argued a bit, but later on we made up. | យើងឈ្លោះគ្នាបន្តិច តែក្រោយមកត្រូវគ្នាវិញ។ | *yeung chluoh knea bon-tik, tae kraoy maok trov knea vinh.* | *yeung chluoh knea n'tik, ta kraoy maok trov knea vinh.* |
 
 ## Notes & Common Mistakes
 

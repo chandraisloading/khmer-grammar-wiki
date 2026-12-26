@@ -28,13 +28,13 @@ A very common everyday phrase is **`ក្រៅពីហ្នឹង` (*kraov p
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ក្រៅពីធ្វើការ បងចូលចិត្តធ្វើអីខ្លះ? | *kraov pii thveu kaa, bong jol-jet thveu ey khlah?* | — | Outside of work, what do you like to do? |
-| ក្រៅពីភាសាអង់គ្លេស ខ្ញុំរៀនភាសាខ្មែរដែរ។ | *kraov pii phea-saa ong-kleh, knhom rean phea-saa khmae dae.* | *kraov pii phea-saa ong-kleh, nhom rean phea-saa khmae dae.* | Besides English, I study Khmer too. |
-| ក្រៅពីហ្នឹង មានអីទៀតអត់? | *kraov pii nung, mean ey teat ot?* | — | Besides that, is there anything else? |
-| ក្រៅពីភ្នំពេញ បងទៅណាខ្លះ? | *kraov pii phnom pinh, bong teuv naa khlah?* | — | Outside of Phnom Penh, where did you go? |
-| ក្រៅពីគាត់ អត់មានអ្នកណាដឹងទេ។ | *kraov pii kuot, ot mean neak naa deung te.* | — | Other than him/her, nobody knows. |
+| Outside of work, what do you like to do? | ក្រៅពីធ្វើការ បងចូលចិត្តធ្វើអីខ្លះ? | *kraov pii thveu kaa, bong jol-jet thveu ey khlah?* | — |
+| Besides English, I study Khmer too. | ក្រៅពីភាសាអង់គ្លេស ខ្ញុំរៀនភាសាខ្មែរដែរ។ | *kraov pii phea-saa ong-kleh, knhom rean phea-saa khmae dae.* | *kraov pii phea-saa ong-kleh, nhom rean phea-saa khmae dae.* |
+| Besides that, is there anything else? | ក្រៅពីហ្នឹង មានអីទៀតអត់? | *kraov pii nung, mean ey teat ot?* | — |
+| Outside of Phnom Penh, where did you go? | ក្រៅពីភ្នំពេញ បងទៅណាខ្លះ? | *kraov pii phnom pinh, bong teuv naa khlah?* | — |
+| Other than him/her, nobody knows. | ក្រៅពីគាត់ អត់មានអ្នកណាដឹងទេ។ | *kraov pii kuot, ot mean neak naa deung te.* | — |
 
 ## Notes & Common Mistakes
 

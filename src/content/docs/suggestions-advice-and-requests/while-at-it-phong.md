@@ -6,7 +6,7 @@ romanization: ["phong", "paong"]
 level: A2
 tags: ["particles", "requests", "conversation"]
 sidebar:
-  order: 4
+  order: 5
 related:
   - suggestions-advice-and-requests/recommendations-aoy
   - suggestions-advice-and-requests/encouragement-teuv
@@ -27,12 +27,12 @@ It is one of the most natural ways to ask someone for a small favor, especially 
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំទៅផ្សារ។<br>ទិញបន្លែផង! | *knhom teuv phsaa.*<br>*tinh bon-lae phong!* | *nhom teuv phsaa.*<br>*tinh bon-lae phong!* | I'm going to the market.<br>Buy some veggies while you're at it! |
-| បងនៅហាងកាហ្វេ? ទិញឲ្យផង។ | *bong neuv haang kaa-fe? tinh aoy phong.* | — | You're at the cafe? Get me (something) too. |
-| ជួយមើលផង។ | *juoy meul phong.* | — | Please help take a look too (when you get a chance). |
-| ប្រាប់គាត់ផង។ | *prap kuot phong.* | — | Let him/her know too (while you're at it). |
+| I'm going to the market.<br>Buy some veggies while you're at it! | ខ្ញុំទៅផ្សារ។<br>ទិញបន្លែផង! | *knhom teuv phsaa.*<br>*tinh bon-lae phong!* | *nhom teuv phsaa.*<br>*tinh bon-lae phong!* |
+| You're at the cafe? Get me (something) too. | បងនៅហាងកាហ្វេ? ទិញឲ្យផង។ | *bong neuv haang kaa-fe? tinh aoy phong.* | — |
+| Please help take a look too (when you get a chance). | ជួយមើលផង។ | *juoy meul phong.* | — |
+| Let him/her know too (while you're at it). | ប្រាប់គាត់ផង។ | *prap kuot phong.* | — |
 
 ## Notes & Common Mistakes
 

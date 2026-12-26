@@ -15,10 +15,10 @@ related:
 
 > **Quick rule:** Use **`និង` (*neung*)** to join **nouns/items cleanly as a pair or set** (*"A and B"*), and **`ហើយ` (*haeuy*)** to chain **actions in sequence** (*"A, and then B"*), or to add items **one by one while thinking** (*"A, and... B..."*).
 
-| Word | Spoken | Used For | Meaning & Feel |
+| Meaning & Feel | Word | Spoken | Used For |
 | :--- | :--- | :--- | :--- |
-| `និង` | *neung* | **Nouns & items** | **"A and B":** cleanly links things/people together as one unit |
-| `ហើយ` | *haeuy* | **Actions & on-the-fly lists** | **"A, and then B":** links sequential actions, or bridges items you're adding one after another while thinking |
+| **"A and B":** cleanly links things/people together as one unit | `និង` | *neung* | **Nouns & items** |
+| **"A, and then B":** links sequential actions, or bridges items you're adding one after another while thinking | `ហើយ` | *haeuy* | **Actions & on-the-fly lists** |
 
 ### Real-Life Feel: Ordering at a Restaurant
 
@@ -35,13 +35,13 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English | Nuance |
+| English | Khmer | Romanization | Casual | Nuance |
 | :--- | :--- | :--- | :--- | :--- |
-| ខ្ញុំសុំបាយឆានិងកាហ្វេមួយ។ | *knhom som baay chaa neung kaa-fe muoy.* | *nhom som baay chaa neung kaa-fe muoy.* | I'd like fried rice **and** a coffee. | Decided right away: two items grouped cleanly with **`និង` (*neung*)**. |
-| ខ្ញុំសុំបាយឆាមួយ... ហើយ... កាហ្វេមួយ... ហើយទឹកសុទ្ធមួយ។ | *knhom som baay chaa muoy... haeuy... kaa-fe muoy... haeuy teuk sot muoy.* | *nhom som baay chaa muoy... haeuy... kaa-fe muoy... haeuy teuk sot muoy.* | I'd like fried rice... **and**... a coffee... **and** a water. | Thinking/adding items one by one: uses **`ហើយ` (*haeuy*)** like *"and then..."*. |
-| បងខ្ញុំនិងមិត្តភក្តិទៅសៀមរាប។ | *bong knhom neung mit-pheak teuv seam reap.* | *bong nhom neung mit-pheak teuv seam reap.* | My older sibling **and** my friend went to Siem Reap. | Joining two people (nouns) with **`និង` (*neung*)**. |
-| ខ្ញុំញ៉ាំបាយហើយទៅគេង។ | *knhom nham baay haeuy teuv keng.* | *nhom nham baay haeuy teuv keng.* | I ate **and then** went to sleep. | Chaining two actions in sequence with **`ហើយ` (*haeuy*)**. |
-| ខ្ញុំចូលចិត្តកាហ្វេនិងតែ។ | *knhom jol-jet kaa-fe neung tae.* | *nhom jol-jet kaa-fe neung tae.* | I like coffee **and** tea. | Joining two nouns as a pair with **`និង` (*neung*)**. |
+| I'd like fried rice **and** a coffee. | ខ្ញុំសុំបាយឆានិងកាហ្វេមួយ។ | *knhom som baay chaa neung kaa-fe muoy.* | *nhom som baay chaa neung kaa-fe muoy.* | Decided right away: two items grouped cleanly with **`និង` (*neung*)**. |
+| I'd like fried rice... **and**... a coffee... **and** a water. | ខ្ញុំសុំបាយឆាមួយ... ហើយ... កាហ្វេមួយ... ហើយទឹកសុទ្ធមួយ។ | *knhom som baay chaa muoy... haeuy... kaa-fe muoy... haeuy teuk sot muoy.* | *nhom som baay chaa muoy... haeuy... kaa-fe muoy... haeuy teuk sot muoy.* | Thinking/adding items one by one: uses **`ហើយ` (*haeuy*)** like *"and then..."*. |
+| My older sibling **and** my friend went to Siem Reap. | បងខ្ញុំនិងមិត្តភក្តិទៅសៀមរាប។ | *bong knhom neung mit-pheak teuv seam reap.* | *bong nhom neung mit-pheak teuv seam reap.* | Joining two people (nouns) with **`និង` (*neung*)**. |
+| I ate **and then** went to sleep. | ខ្ញុំញ៉ាំបាយហើយទៅគេង។ | *knhom nham baay haeuy teuv keng.* | *nhom nham baay haeuy teuv keng.* | Chaining two actions in sequence with **`ហើយ` (*haeuy*)**. |
+| I like coffee **and** tea. | ខ្ញុំចូលចិត្តកាហ្វេនិងតែ។ | *knhom jol-jet kaa-fe neung tae.* | *nhom jol-jet kaa-fe neung tae.* | Joining two nouns as a pair with **`និង` (*neung*)**. |
 
 ## Notes & Common Mistakes
 

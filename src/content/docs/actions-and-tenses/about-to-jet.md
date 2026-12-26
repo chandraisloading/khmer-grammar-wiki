@@ -24,12 +24,12 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំជិតដល់ហើយ។ | *knhom jet dol haeuy.* | *nhom jet dol haeuy.* | I'm about to arrive. / I'm almost there. |
-| មេឃជិតភ្លៀងហើយ។ | *mek jet phleang haeuy.* | — | It's about to rain. |
-| ខ្ញុំជិតធ្វើការចប់ហើយ។ | *knhom jet thveu kaa jop haeuy.* | *nhom jet thveu kaa jop haeuy.* | I'm almost finished working. |
-| រឿងជិតចាប់ផ្តើមហើយ។ | *reung jet jap-phdaeum haeuy.* | — | The movie is about to start. |
+| I'm about to arrive. / I'm almost there. | ខ្ញុំជិតដល់ហើយ។ | *knhom jet dol haeuy.* | *nhom jet dol haeuy.* |
+| It's about to rain. | មេឃជិតភ្លៀងហើយ។ | *mek jet phleang haeuy.* | — |
+| I'm almost finished working. | ខ្ញុំជិតធ្វើការចប់ហើយ។ | *knhom jet thveu kaa jop haeuy.* | *nhom jet thveu kaa jop haeuy.* |
+| The movie is about to start. | រឿងជិតចាប់ផ្តើមហើយ។ | *reung jet jap-phdaeum haeuy.* | — |
 
 ## Notes & Common Mistakes
 

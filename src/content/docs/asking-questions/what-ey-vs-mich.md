@@ -28,17 +28,17 @@ Unlike English, Khmer keeps **`អី` (*ey*)** in the **same spot where the ans
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| នេះអីគេ? | *nih ey ke?* | — | What is this? |
-| ញ៉ាំអី? | *nham ey?* | — | What are you eating? |
-| កំពុងធ្វើអី? | *kom-pong thveu ey?* | *k'pong thveu ey?* | What are you doing? |
-| បងចង់ទិញអី? | *bong jong tinh ey?* | — | What do you want to buy? |
-| បងឈ្មោះអី? | *bong chmuoh ey?* | — | What is your name? |
+| What is this? | នេះអីគេ? | *nih ey ke?* | — |
+| Mom, what are you eating? | ម៉ាក់ញ៉ាំអី? | *mak nham ey?* | — |
+| Dad, what are you doing? | ប៉ាកំពុងធ្វើអី? | *paa kom-pong thveu ey?* | *paa k'pong thveu ey?* |
+| What do you want to buy? | បងចង់ទិញអី? | *bong jong tinh ey?* | — |
+| What is your name? | អូនឈ្មោះអី? | *oun chmuoh ey?* | — |
 
 ## Notes & Common Mistakes
 
-- **Keep `អី` (*ey*) at the end:** Don't move `អី` (*ey*) to the front like English *"What"*. Say `អ្នកញ៉ាំអី?` (*neak nham ey?*, lit. "You eat what?").
+- **Keep `អី` (*ey*) at the end:** Don't move `អី` (*ey*) to the front like English *"What"*. Say `ម៉ាក់ញ៉ាំអី?` (*mak nham ey?*, lit. "Mom eat what?").
 - **Formal `អ្វី` (*a-vey*) vs. spoken `អី` (*ey*):** `អ្វី` (*a-vey*) appears in news, books, and formal speeches, while `អី` (*ey*) (or `អីគេ` *ey ke*) is standard in everyday conversation.
 
 :::note[Next: Asking 'What' for Opinions, Speech, or Elaboration]

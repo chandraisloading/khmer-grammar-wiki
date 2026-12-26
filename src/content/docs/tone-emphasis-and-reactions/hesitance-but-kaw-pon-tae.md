@@ -25,13 +25,13 @@ Even if no one else said the same thing first, pairing `ក៏` (*kaw*) with `�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំក៏ចង់ទៅដែរ ប៉ុន្តែ... | *knhom kaw jong teuv dae, pon-tae...* | *nhom kaw jong teuv dae, pon-tae...* | I want to go too, but... |
-| ខ្ញុំក៏ចូលចិត្តឆ្មាដែរ ប៉ុន្តែខ្ញុំអាលែកហ្ស៊ីជាមួយឆ្មា។ | *knhom kaw jol-jet chmaa dae, pon-tae knhom a-leak-zee jea-muoy chmaa.* | *nhom kaw jol-jet chmaa dae, pon-tae nhom a-leak-zee jea-muoy chmaa.* | I like cats too, but I'm allergic to cats. |
-| ខ្ញុំក៏ចង់ជួយដែរ ប៉ុន្តែថ្ងៃនេះខ្ញុំរវល់ណាស់! | *knhom kaw jong juoy dae, pon-tae thngai nih knhom ro-vuol nah!* | *nhom kaw jong juoy dae, pon-tae thngai nih nhom l'vuul nah!* | I want to help too, but I'm really busy today! |
-| អាវនេះក៏ស្អាត ប៉ុន្តែថ្លៃពេក។ | *aav nih kaw s'aat, pon-tae thlai pek.* | — | This shirt is nice, but it's too expensive. |
-| ម្ហូបនេះក៏ឆ្ងាញ់ ប៉ុន្តែហឹរបន្តិច។ | *ma-hop nih kaw chnganh, pon-tae heul bon-tik.* | *ma-hop nih kaw chnganh, pon-tae heul n'tik.* | This food is delicious, but it's a little spicy. |
+| I want to go too, but... | ខ្ញុំក៏ចង់ទៅដែរ ប៉ុន្តែ... | *knhom kaw jong teuv dae, pon-tae...* | *nhom kaw jong teuv dae, pon-tae...* |
+| I like cats too, but I'm allergic to cats. | ខ្ញុំក៏ចូលចិត្តឆ្មាដែរ ប៉ុន្តែខ្ញុំអាលែកហ្ស៊ីជាមួយឆ្មា។ | *knhom kaw jol-jet chmaa dae, pon-tae knhom a-leak-zee jea-muoy chmaa.* | *nhom kaw jol-jet chmaa dae, pon-tae nhom a-leak-zee jea-muoy chmaa.* |
+| I want to help too, but I'm really busy today! | ខ្ញុំក៏ចង់ជួយដែរ ប៉ុន្តែថ្ងៃនេះខ្ញុំរវល់ណាស់! | *knhom kaw jong juoy dae, pon-tae thngai nih knhom ro-vuol nah!* | *nhom kaw jong juoy dae, pon-tae thngai nih nhom l'vuul nah!* |
+| This shirt is nice, but it's too expensive. | អាវនេះក៏ស្អាត ប៉ុន្តែថ្លៃពេក។ | *aav nih kaw s'aat, pon-tae thlai pek.* | — |
+| This food is delicious, but it's a little spicy. | ម្ហូបនេះក៏ឆ្ងាញ់ ប៉ុន្តែហឹរបន្តិច។ | *ma-hop nih kaw chnganh, pon-tae heul bon-tik.* | *ma-hop nih kaw chnganh, pon-tae heul n'tik.* |
 
 ## Notes & Common Mistakes
 

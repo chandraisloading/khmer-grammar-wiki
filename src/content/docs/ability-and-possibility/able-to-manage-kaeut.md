@@ -31,11 +31,11 @@ Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manage
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ដៃបងឈឺ ថ្ងៃនេះធ្វើម្ហូបកើតអត់? | *daai bong cheu, thngai nih thveu ma-hop kaeut ot?* | *daai bong cheu, ngai nih thveu ma-hop kaeut ot?* | Your hands hurt. Can you cook today? |
-| ខ្ញុំទៅជាមួយបងអត់កើតទេ ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *knhom teuv jea-muoy bong ot kaeut te, thngai nih knhom mean kaa-ngea jreun.* | *nhom teuv jea-muoy bong ot kaeut te, ngai nih nhom mean kaa-ngea jreun.* | I cannot go with you, I have a lot of work today. |
-| ម្ហូបនេះញ៉ាំអត់កើតទេ។ | *ma-hop nih nham ot kaeut te.* | — | This food cannot be eaten. *(for safety or because it's gross; implies it looks or seems bad)* |
+| Your hands hurt. Can you cook today? | ដៃបងឈឺ ថ្ងៃនេះធ្វើម្ហូបកើតអត់? | *daai bong cheu, thngai nih thveu ma-hop kaeut ot?* | *daai bong cheu, ngai nih thveu ma-hop kaeut ot?* |
+| I cannot go with you, I have a lot of work today. | ខ្ញុំទៅជាមួយបងអត់កើតទេ ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *knhom teuv jea-muoy bong ot kaeut te, thngai nih knhom mean kaa-ngea jreun.* | *nhom teuv jea-muoy bong ot kaeut te, ngai nih nhom mean kaa-ngea jreun.* |
+| This food cannot be eaten. *(for safety or because it's gross; implies it looks or seems bad)* | ម្ហូបនេះញ៉ាំអត់កើតទេ។ | *ma-hop nih nham ot kaeut te.* | — |
 
 ## Notes & Common Mistakes
 

@@ -28,11 +28,11 @@ Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy ba
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *thveu kaa-ngea phteah sin haeuy baan meul tuu-ro-tuah.* | *thveu kaa-ngea phteah sin haeuy baan meul tuu-r'tuah.* | Finish your homework first, and only then watch TV. |
-| ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan pheuk th'nam.* | *nhom nham baay sin haeuy baan pheuk th'nam.* | I eat first, and only then take my medicine. |
-| គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea thveu.* | — | He/she finished studying first, and only then looked for a job. |
+| Finish your homework first, and only then watch TV. | ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *thveu kaa-ngea phteah sin haeuy baan meul tuu-ro-tuah.* | *thveu kaa-ngea phteah sin haeuy baan meul tuu-r'tuah.* |
+| I eat first, and only then take my medicine. | ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan pheuk th'nam.* | *nhom nham baay sin haeuy baan pheuk th'nam.* |
+| He/she finished studying first, and only then looked for a job. | គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea thveu.* | — |
 
 ## Notes & Common Mistakes
 

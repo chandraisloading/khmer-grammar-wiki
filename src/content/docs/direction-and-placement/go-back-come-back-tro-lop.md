@@ -6,7 +6,7 @@ romanization: ["tro-lop teuv", "tro-lop teuw", "tro-lop maok", "tra-lop teuw", "
 level: A2
 tags: ["verbs", "direction", "movement", "basics"]
 sidebar:
-  order: 3
+  order: 4
 related:
   - direction-and-placement/direction-maok-vs-teuv
 ---
@@ -15,10 +15,10 @@ related:
 
 **`ត្រឡប់` (*tro-lop*)** means **"to return / turn back."** In Khmer, it is paired with a directional verb, [`ទៅ` (*teuv*, "go") or `មក` (*maok*, "come")](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/), to show whether the return movement is **away from** or **toward** the speaker:
 
-| Khmer | Romanization | Direction | Meaning |
+| Meaning | Khmer | Romanization | Direction |
 | :--- | :--- | :--- | :--- |
-| `ត្រឡប់ទៅ` | *tro-lop teuv* | **Away from the speaker** | **to go back / return (there)** |
-| `ត្រឡប់មក` | *tro-lop maok* | **Toward the speaker** | **to come back / return (here)** |
+| **to go back / return (there)** | `ត្រឡប់ទៅ` | *tro-lop teuv* | **Away from the speaker** |
+| **to come back / return (here)** | `ត្រឡប់មក` | *tro-lop maok* | **Toward the speaker** |
 
 Very often, speakers also add **`វិញ` (*vinh*, "back")** at the end of the phrase (`ត្រឡប់ទៅវិញ` *tro-lop teuv vinh*, `ត្រឡប់មកវិញ` *tro-lop maok vinh*) to make it sound even more natural.
 
@@ -34,14 +34,11 @@ In casual speech, `ត្រឡប់` (*tro-lop*) often compresses to **`t'lop`
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ម៉ាក់ ខ្ញុំត្រឡប់ទៅផ្ទះហើយ។ | *mak, knhom tro-lop teuv phteah haeuy.* | *mak, nhom t'lop teuv phteah haeuy.* | Mom, I'm going back home. *(away from speaker)* |
-| ពេលណាបងត្រឡប់មកវិញ? | *pel naa bong tro-lop maok vinh?* | *pel naa bong t'lop mao vinh?* | When are you coming back? *(toward speaker)* |
-| អាទិត្យក្រោយគាត់ត្រឡប់ទៅស្រុកខ្មែរ។ | *aa-tet kraoy kuot tro-lop teuv srok khmae.* | *aa-tet kraoy kuot t'lop teuv srok khmae.* | Next week he/she is going back to Cambodia. |
-| គាត់ត្រឡប់មកផ្ទះវិញហើយ។ | *kuot tro-lop maok phteah vinh haeuy.* | *kuot t'lop mao phteah vinh haeuy.* | He/she has come back home already. |
-| ស្អែកខ្ញុំត្រូវត្រឡប់ទៅធ្វើការវិញ។ | *s'aek knhom trov tro-lop teuv thveu kaa vinh.* | *s'aek nhom trov t'lop teuv thveu kaa vinh.* | Tomorrow I have to go back to work. |
-| ចាំបន្តិច ខ្ញុំត្រឡប់មកវិញឥឡូវហើយ។ | *jam bon-tik, knhom tro-lop maok vinh ey-leuv haeuy.* | *jam n'tik, nhom t'lop mao vinh ey-leuv haeuy.* | Wait a bit, I'll be right back. |
+| Mom, I'm going back home. *(away from speaker)* | ម៉ាក់ ខ្ញុំត្រឡប់ទៅផ្ទះហើយ។ | *mak, knhom tro-lop teuv phteah haeuy.* | *mak, nhom t'lop teuv phteah haeuy.* |
+| When are you coming back? *(toward speaker)* | ពេលណាបងត្រឡប់មកវិញ? | *pel naa bong tro-lop maok vinh?* | *pel naa bong t'lop mao vinh?* |
+| Next week he/she is going back to Cambodia. | អាទិត្យក្រោយគាត់ត្រឡប់ទៅស្រុកខ្មែរ។ | *aa-tet kraoy kuot tro-lop teuv srok khmae.* | *aa-tet kraoy kuot t'lop teuv srok khmae.* |
 
 ## Notes & Common Mistakes
 

@@ -5,7 +5,7 @@ export const VOICE_SREYMOM = 'km-KH-SreymomNeural';
 export const DEFAULT_VOICE = VOICE_PISETH;
 export const DEFAULT_RATE = '-15%';
 export const DEFAULT_SPACE_PAUSE = '250ms';
-export const DEFAULT_DIALOGUE_PAUSE = '500ms';
+export const DEFAULT_DIALOGUE_PAUSE = '0ms';
 
 function otherVoice(voice) {
   return voice === VOICE_PISETH ? VOICE_SREYMOM : VOICE_PISETH;
@@ -124,7 +124,8 @@ export function escapeXml(str) {
 }
 
 function formatKhmerBody(text, spacePause) {
-  return escapeXml(text).replace(
+  const segmented = String(text).replace(/ពីរបី/g, '\u200Bពីរ\u200Bបី\u200B');
+  return escapeXml(segmented).replace(
     /(?<![។?!…]) +/g,
     `<break time="${escapeXml(spacePause)}"/>`
   );
@@ -132,8 +133,9 @@ function formatKhmerBody(text, spacePause) {
 
 /**
  * Builds Azure AI Speech SSML for a normalized Khmer example sentence.
- * - Multi-line dialogue turns (`\n`) receive a 500ms pause between speakers and
- *   alternate voices between A and B unless forced to a single voice.
+ * - Multi-line dialogue turns (`\n`) alternate voices between A and B unless
+ *   forced to a single voice (with no extra break by default, relying on
+ *   Azure's natural voice-switch pause).
  * - Clause spaces in Khmer (spaces not already following sentence-ending
  *   punctuation like `។`, `?`, `!`, `…`) receive a brief 250ms pause.
  */
@@ -172,11 +174,12 @@ export function buildSsml(normalizedText, options = {}) {
     );
   }
 
+  const hasDialogueBreak = dialoguePause && dialoguePause !== '0ms' && dialoguePause !== '0s';
   const uniqueVoices = [...new Set(turns.map((t) => t.voice))];
   if (uniqueVoices.length === 1) {
     const body = turns
       .map((t) => formatKhmerBody(t.text, spacePause))
-      .join(`<break time="${escapeXml(dialoguePause)}"/>`);
+      .join(hasDialogueBreak ? `<break time="${escapeXml(dialoguePause)}"/>` : ' ');
     return (
       `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="km-KH">` +
       `<voice name="${escapeXml(uniqueVoices[0])}">` +
@@ -189,7 +192,9 @@ export function buildSsml(normalizedText, options = {}) {
     .map((t, idx) => {
       const body = formatKhmerBody(t.text, spacePause);
       const trailingBreak =
-        idx < turns.length - 1 ? `<break time="${escapeXml(dialoguePause)}"/>` : '';
+        hasDialogueBreak && idx < turns.length - 1
+          ? `<break time="${escapeXml(dialoguePause)}"/>`
+          : '';
       return (
         `<voice name="${escapeXml(t.voice)}">` +
         `<prosody rate="${escapeXml(rate)}">${body}${trailingBreak}</prosody>` +

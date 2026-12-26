@@ -26,70 +26,70 @@ Both **new learners** (bridging textbook words to fast speech) and **heritage sp
 
 Khmer stresses the **last syllable** of a word. At natural speed, an unstressed opening (or middle) syllable drops its vowel and turns into a quick consonant lead-in (`'`):
 
-| Khmer | Careful | Casual | Meaning |
+| Meaning | Khmer | Careful | Casual |
 | :--- | :--- | :--- | :--- |
-| `ប្រហែល` | *pro-hael* | **`p'hael`** | probably / about |
-| `ដំបូង` | *dom-boung* | **`d'boung`** | first / at first |
-| `កំពុង` | *kom-pong* | **`k'pong`** | currently (`-ing`) |
-| `កន្លែង` | *kon-laeng* | **`k'laeng`** | place |
+| probably / about | `ប្រហែល` | *pro-hael* | **`p'hael`** |
+| first / at first | `ដំបូង` | *dom-boung* | **`d'boung`** |
+| currently (`-ing`) | `កំពុង` | *kom-pong* | **`k'pong`** |
+| place | `កន្លែង` | *kon-laeng* | **`k'laeng`** |
 
 ## 2. Dropping an Opening Consonant or Vowel
 
 When a common word starts with a tight consonant cluster or an unstressed vowel before a nasal sound, the opening sound often drops completely:
 
-| Khmer | Careful | Casual | Meaning |
+| Meaning | Khmer | Careful | Casual |
 | :--- | :--- | :--- | :--- |
-| `ខ្ញុំ` | *knhom* | **`nhom`** | I / me |
-| `អញ្ចឹង` | *an-jung* | **`n'jung`** / **`jung`** | so / like that |
-| `បន្តិច` | *bon-tik* | **`n'tik`** | a little / a bit |
+| I / me | `ខ្ញុំ` | *knhom* | **`nhom`** |
+| so / like that | `អញ្ចឹង` | *an-jung* | **`n'jung`** / **`jung`** |
+| a little / a bit | `បន្តិច` | *bon-tik* | **`n'tik`** |
 
 ## 3. Initial `r` Shifting to `l`
 
 In everyday spoken Khmer, an initial `រ` (*r-*) in several high-frequency words shifts to **`l-`**, often combined with first-syllable compression:
 
-| Khmer | Careful | Casual | Meaning |
+| Meaning | Khmer | Careful | Casual |
 | :--- | :--- | :--- | :--- |
-| `រហូត` | *ro-hoat* | **`lo'hoat`** | always / all the time |
-| `រវល់` | *ro-vuol* | **`l'vuul`** | busy |
-| `របស់` | *ro-boh* | **`lo-boh`** | of / thing |
+| always / all the time | `រហូត` | *ro-hoat* | **`lo'hoat`** |
+| busy | `រវល់` | *ro-vuol* | **`l'vuul`** |
+| of / thing | `របស់` | *ro-boh* | **`lo-boh`** |
 
 ## 4. Compressing `មួយ` (*muoy*, "One") into `m'-`
 
 Before a time unit or classifier, `មួយ` (*muoy*, "one") routinely attaches as a quick **`m'-`** prefix:
 
-| Khmer | Careful | Casual | Meaning |
+| Meaning | Khmer | Careful | Casual |
 | :--- | :--- | :--- | :--- |
-| `មួយភ្លែត` | *muoy phlet* | **`m'phlet`** | a moment / a second |
-| `មួយថ្ងៃ` | *muoy thngai* | **`m'ngai`** | one day |
-| `មួយឆ្នាំ` | *muoy chnam* | **`m'chnam`** | one year |
+| a moment / a second | `មួយភ្លែត` | *muoy phlet* | **`m'phlet`** |
+| one day | `មួយថ្ងៃ` | *muoy thngai* | **`m'ngai`** |
+| one year | `មួយឆ្នាំ` | *muoy chnam* | **`m'chnam`** |
 
 ## 5. Fusing Common Verb & Phrase Pairs
 
 Ultra-common function words like `មក` (*maok*, "come"), `ទៅ` (*teuv*, "go"), and `មិន` (*min*, "not") clip their ending and blend directly into the next word:
 
-| Khmer | Careful | Casual | Meaning |
+| Meaning | Khmer | Careful | Casual |
 | :--- | :--- | :--- | :--- |
-| `មកដល់` | *maok dol* | **`ma'dol`** | arrive (here) |
-| `ទៅដល់` | *teuv dol* | **`te'dol`** | arrive (there) |
-| `ទៅលេង` | *teuv lang* | **`te-lang`** | go visit / hang out |
-| `មិនបាច់` | *min bach* | **`m'bach`** | no need / don't have to |
+| arrive (here) | `មកដល់` | *maok dol* | **`ma'dol`** |
+| arrive (there) | `ទៅដល់` | *teuv dol* | **`te'dol`** |
+| go visit / hang out | `ទៅលេង` | *teuv lang* | **`te-lang`** |
+| no need / don't have to | `មិនបាច់` | *min bach* | **`m'bach`** |
 
 ## 6. Dropping Final `-l`
 
 Final `ល` (*-l*) softens or disappears in everyday speech on a few very common words:
 
-| Khmer | Careful | Casual | Meaning |
+| Meaning | Khmer | Careful | Casual |
 | :--- | :--- | :--- | :--- |
-| `ដែល` | *dael* | **`dae`** | that / which / who |
-| `ក្បាល` | *kbaal* | **`kbaa`** | classifier for animals & books |
+| that / which / who | `ដែល` | *dael* | **`dae`** |
+| classifier for animals & books | `ក្បាល` | *kbaal* | **`kbaa`** |
 
 ## 7. Lightening Unstressed `តែ` (*tae* → *ta*)
 
 When standalone `តែ` (*tae*, "only / just / still") sits unstressed inside a sentence, its vowel relaxes to **`ta`**:
 
-| Khmer | Careful | Casual | Meaning |
+| Meaning | Khmer | Careful | Casual |
 | :--- | :--- | :--- | :--- |
-| `នៅតែ` | *neuv tae* | **`neuv ta`** | still |
-| `គ្រាន់តែ` | *kroan tae* | **`kroan ta`** | just / merely |
+| still | `នៅតែ` | *neuv tae* | **`neuv ta`** |
+| just / merely | `គ្រាន់តែ` | *kroan tae* | **`kroan ta`** |
 
 *(Note: `ប៉ុន្តែ` *pon-tae*, "but", keeps its stressed final syllable and stays **`pon-tae`**.)*

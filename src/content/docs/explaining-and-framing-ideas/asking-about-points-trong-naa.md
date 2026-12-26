@@ -29,26 +29,26 @@ In English, we often ask *"What do you like about X?"* or *"What's hard about X?
 
 ### 1. Reasons for liking or disliking things
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ចូលចិត្តស្រុកខ្មែរត្រង់ណា? | *jol-jet srok khmae trong naa?* | — | What do you like about Cambodia? *(lit. "You like Cambodia on which points?")* |
-| ចូលចិត្តស្រុកខ្មែរត្រង់ម្ហូបឆ្ងាញ់។ | *jol-jet srok khmae trong ma-hop chnganh.* | — | I like Cambodia because the food is delicious. |
-| អត់ចូលចិត្តកន្លែងនេះត្រង់ណា? | *ot jol-jet kon-laeng nih trong naa?* | *ot jol-jet k'laeng nih trong naa?* | What do you dislike about this place? |
-| អត់ចូលចិត្តត្រង់វាអ៊ូអរពេក។ | *ot jol-jet trong vea uu-aw pek.* | — | I dislike that it's too noisy. |
+| What do you like about Cambodia? *(lit. "You like Cambodia on which points?")* | ចូលចិត្តស្រុកខ្មែរត្រង់ណា? | *jol-jet srok khmae trong naa?* | — |
+| I like Cambodia because the food is delicious. | ចូលចិត្តស្រុកខ្មែរត្រង់ម្ហូបឆ្ងាញ់។ | *jol-jet srok khmae trong ma-hop chnganh.* | — |
+| What do you dislike about this place? | អត់ចូលចិត្តកន្លែងនេះត្រង់ណា? | *ot jol-jet kon-laeng nih trong naa?* | *ot jol-jet k'laeng nih trong naa?* |
+| I dislike that it's too noisy. | អត់ចូលចិត្តត្រង់វាអ៊ូអរពេក។ | *ot jol-jet trong vea uu-aw pek.* | — |
 
 ### 2. Reasons for finding something difficult
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| រៀនភាសាខ្មែរពិបាកត្រង់ណា? | *rean phea-saa khmae pi-baak trong naa?* | *rean phea-saa khmae p'baak trong naa?* | What do you find difficult about learning Khmer? |
-| ពិបាកត្រង់អានអក្សរ។ | *pi-baak trong aan ak-saa.* | *p'baak trong aan ak-saa.* | The difficult part is reading the script. |
+| What do you find difficult about learning Khmer? | រៀនភាសាខ្មែរពិបាកត្រង់ណា? | *rean phea-saa khmae pi-baak trong naa?* | *rean phea-saa khmae p'baak trong naa?* |
+| The difficult part is reading the script. | ពិបាកត្រង់អានអក្សរ។ | *pi-baak trong aan ak-saa.* | *p'baak trong aan ak-saa.* |
 
 ### 3. Reasons for wanting to do something
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| បងចង់ធ្វើការនៅទីនេះត្រង់ណា? | *bong jong thveu kaa neuv tii nih trong naa?* | What makes you want to work here? |
-| ចង់ធ្វើការនៅទីនេះត្រង់ជិតផ្ទះ។ | *jong thveu kaa neuv tii nih trong jet phteah.* | I want to work here because it's close to home. |
+| What makes you want to work here? | បងចង់ធ្វើការនៅទីនេះត្រង់ណា? | *bong jong thveu kaa neuv tii nih trong naa?* |
+| I want to work here because it's close to home. | ចង់ធ្វើការនៅទីនេះត្រង់ជិតផ្ទះ។ | *jong thveu kaa neuv tii nih trong jet phteah.* |
 
 ## Notes & Common Mistakes
 

@@ -26,15 +26,17 @@ Just like a regular number, `ប៉ុន្មាន` (*pon-maan*) sits in the 
 
 ## Examples
 
-| Category | Khmer | Romanization | Casual | English |
+| Category | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- | :--- |
-| **Money / Price** | អានេះថ្លៃប៉ុន្មាន? | *aa-nih thlai pon-maan?* | *aa-nih thlai p'maan?* | How much does this cost? |
-| **Age** | អូនអាយុប៉ុន្មាន? | *oun aa-yu pon-maan?* | *oun aa-yu p'maan?* | How old are you? |
-| **Days / Duration** | បងទៅស្រុកខ្មែរប៉ុន្មានថ្ងៃ? | *bong teuv srok khmae pon-maan thngai?* | *bong teuv srok khmae p'maan thngai?* | How many days are you going to Cambodia? |
-| **Time** | ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong pon-maan haeuy?* | *ey-leuv maong p'maan haeuy?* | What time is it now? *(lit. "hour how many?")* |
-| **People** | មានប៉ុន្មាននាក់? | *mean pon-maan neak?* | *mean p'maan neak?* | How many people are there? |
+| **Money / Price** | How much does this cost? | អានេះថ្លៃប៉ុន្មាន? | *aa-nih thlai pon-maan?* | *aa-nih thlai p'maan?* |
+| **Age** | How old are you? | អូនអាយុប៉ុន្មាន? | *oun aa-yu pon-maan?* | *oun aa-yu p'maan?* |
+| **Days** | How many days are you going to Cambodia? | បងទៅស្រុកខ្មែរប៉ុន្មានថ្ងៃ? | *bong teuv srok khmae pon-maan thngai?* | *bong teuv srok khmae p'maan thngai?* |
+| **How Long** | How long do we have to wait? | ត្រូវចាំយូរប៉ុន្មាន? | *trov jam yuu pon-maan?* | *trov jam yuu p'maan?* |
+| **Time** | What time is it now? *(lit. "hour how many?")* | ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong pon-maan haeuy?* | *ey-leuv maong p'maan haeuy?* |
+| **People** | How many people are there? | មានប៉ុន្មាននាក់? | *mean pon-maan neak?* | *mean p'maan neak?* |
 
 ## Notes & Common Mistakes
 
 - **Same position as a number:** Simply replace the number in a statement with `ប៉ុន្មាន` (*pon-maan*) to form the question, e.g., `បីថ្ងៃ` (*bey thngai*, "three days") → `ប៉ុន្មានថ្ងៃ?` (*pon-maan thngai?*, "how many days?"); `បីនាក់` (*bey neak*, "three people") → `ប៉ុន្មាននាក់?` (*pon-maan neak?*, "how many people?").
 - **Telling time:** Where English asks *"What time is it?"*, Khmer uses `ប៉ុន្មាន` (*pon-maan*), not `អី` (*ey*): `ម៉ោងប៉ុន្មាន?` (*maong pon-maan?*).
+- **Asking *"how long?"* (`យូរប៉ុន្មាន` *yuu pon-maan*):** Combine `យូរ` (*yuu*, "long [time]") with `ប៉ុន្មាន` (*pon-maan*) to ask how long something takes or lasts without specifying a unit like days or hours.

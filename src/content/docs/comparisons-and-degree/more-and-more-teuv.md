@@ -6,7 +6,7 @@ romanization: ["teuv ... teuv", "teuw ... teuw", "kdav teuw kdav teuw", "thlai t
 level: B1
 tags: ["adjectives", "degree", "comparison", "verbs"]
 sidebar:
-  order: 8
+  order: 9
 related:
   - comparisons-and-degree/even-more-kan-tae
   - comparisons-and-degree/comparisons-jeang
@@ -26,14 +26,11 @@ Here, `ទៅ` (*teuv*, "to go / onward") signals ongoing progression forward in
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
-| :--- | :--- | :--- | :--- |
-| អាកាសធាតុក្តៅទៅ ក្តៅទៅ។ | *aa-kaah-theat kdav teuv, kdav teuv.* | — | The weather is getting hotter and hotter. |
-| អីវ៉ាន់ថ្លៃទៅ ថ្លៃទៅ។ | *ey-van thlai teuv, thlai teuv.* | — | Things are getting more and more expensive. |
-| ភាសាខ្មែរគាត់ល្អទៅ ល្អទៅ។ | *phea-saa khmae kuot la-aw teuv, la-aw teuv.* | — | His/her Khmer is getting better and better. |
-| កូនខ្ញុំធំទៅ ធំទៅ។ | *koun knhom thom teuv, thom teuv.* | *koun nhom thom teuv, thom teuv.* | My child is getting bigger and bigger. |
-| ការងារខ្ញុំរវល់ទៅ រវល់ទៅ។ | *kaa-ngea knhom ro-vuol teuv, ro-vuol teuv.* | *kaa-ngea nhom l'vuul teuv, l'vuul teuv.* | My work is getting busier and busier. |
-| ភ្លៀងខ្លាំងទៅ ខ្លាំងទៅ។ | *phleang khlang teuv, khlang teuv.* | — | The rain is getting heavier and heavier. |
+| English | Khmer | Romanization |
+| :--- | :--- | :--- |
+| The weather is getting hotter and hotter. | អាកាសធាតុក្តៅទៅ ក្តៅទៅ។ | *aa-kaah-theat kdav teuv, kdav teuv.* |
+| Things are getting more and more expensive. | អីវ៉ាន់ថ្លៃទៅ ថ្លៃទៅ។ | *ey-van thlai teuv, thlai teuv.* |
+| His/her Khmer is getting better and better. | ភាសាខ្មែរគាត់ល្អទៅ ល្អទៅ។ | *phea-saa khmae kuot la-aw teuv, la-aw teuv.* |
 
 ## Notes & Common Mistakes
 

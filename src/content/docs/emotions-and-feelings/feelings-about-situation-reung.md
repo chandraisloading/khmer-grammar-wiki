@@ -20,11 +20,11 @@ related:
 
 Notice that many Khmer emotion words end in `ចិត្ត` (*jet*, "heart / mind"):
 
-| Emotion | Romanization | Meaning |
+| Meaning | Emotion | Romanization |
 | :--- | :--- | :--- |
-| `ពិបាកចិត្ត` | *pi-baak-jet* | sad / troubled / upset |
-| `សប្បាយចិត្ត` | *sab-baay-jet* | happy / glad |
-| `តឹងចិត្ត` | *tung-jet* | frustrated / stressed / tense |
+| sad / troubled / upset | `ពិបាកចិត្ត` | *pi-baak-jet* |
+| happy / glad | `សប្បាយចិត្ត` | *sab-baay-jet* |
+| frustrated / stressed / tense | `តឹងចិត្ត` | *tung-jet* |
 
 ## Structure
 
@@ -32,11 +32,11 @@ Notice that many Khmer emotion words end in `ចិត្ត` (*jet*, "heart / m
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំពិបាកចិត្តរឿងយប់មិញ។ | *knhom pi-baak-jet reung yup minh.* | *nhom p'baak-jet reung yup minh.* | I feel sad about what happened last night. |
-| ខ្ញុំសប្បាយចិត្តរឿងដើរលេង។ | *knhom sab-baay-jet reung daeu lang.* | *nhom sab-baay-jet reung daeu lang.* | I feel happy about the trip. |
-| ខ្ញុំតឹងចិត្តរឿងយន្តហោះយឺត។ | *Knhom tung-jet reung yun-hauh yeut.* | *nhom tung-jet reung yun-hauh yeut.* | I feel frustrated about the delay of the flight. |
+| I feel sad about what happened last night. | ខ្ញុំពិបាកចិត្តរឿងយប់មិញ។ | *knhom pi-baak-jet reung yup minh.* | *nhom p'baak-jet reung yup minh.* |
+| I feel happy about the trip. | ខ្ញុំសប្បាយចិត្តរឿងដើរលេង។ | *knhom sab-baay-jet reung daeu lang.* | *nhom sab-baay-jet reung daeu lang.* |
+| I feel frustrated about the delay of the flight. | ខ្ញុំតឹងចិត្តរឿងយន្តហោះយឺត។ | *Knhom tung-jet reung yun-hauh yeut.* | *nhom tung-jet reung yun-hauh yeut.* |
 
 ## Notes & Common Mistakes
 

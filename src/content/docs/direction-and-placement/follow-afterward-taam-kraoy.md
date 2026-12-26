@@ -6,7 +6,7 @@ romanization: ["taam kraoy", "teuw taam kraoy", "maok taam kraoy"]
 level: B1
 tags: ["verbs", "sequence", "direction", "basics"]
 sidebar:
-  order: 5
+  order: 6
 related:
   - direction-and-placement/on-via-through-taam
   - direction-and-placement/direction-maok-vs-teuv
@@ -31,11 +31,11 @@ Literally *"follow behind / follow after"*, it is most often paired with a movem
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ទៅមុនបាន ខ្ញុំទៅតាមក្រោយ។ | *teuv mun baan, knhom teuv taam kraoy.* | *teuv mun baan, nhom teuv taam kraoy.* | You can go first, I'll join you later. *(suggestion)* |
-| គាត់មកតាមក្រោយ។ | *kuot maok taam kraoy.* | — | He/she is coming later / following afterward. |
-| បងញ៉ាំមុនទៅ ខ្ញុំទៅតាមក្រោយ។ | *bong nham mun teuv, knhom teuv taam kraoy.* | *bong nham mun teuv, nhom teuv taam kraoy.* | Go ahead and eat first, I'll follow afterward. |
+| You can go first, I'll join you later. *(suggestion)* | ទៅមុនបាន ខ្ញុំទៅតាមក្រោយ។ | *teuv mun baan, knhom teuv taam kraoy.* | *teuv mun baan, nhom teuv taam kraoy.* |
+| He/she is coming later / following afterward. | គាត់មកតាមក្រោយ។ | *kuot maok taam kraoy.* | — |
+| Go ahead and eat first, I'll follow afterward. | បងញ៉ាំមុនទៅ ខ្ញុំទៅតាមក្រោយ។ | *bong nham mun teuv, knhom teuv taam kraoy.* | *bong nham mun teuv, nhom teuv taam kraoy.* |
 
 ## Notes & Common Mistakes
 

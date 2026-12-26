@@ -26,12 +26,12 @@ In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to **`dol-
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ស្មានថាស្រួល ដល់តែពេលសាកមើល ពិបាកណាស់! | *smaan thaa sruol, dol-tae pel saak meul, pi-baak nah!* | *smaan thaa sruol, dol-ta pel saak meul, p'baak nah!* | I thought it would be easy, then when I actually tried it, it was super hard! |
-| គាត់ថាអត់ឃ្លាន ដល់តែពេលម្ហូបមក គាត់ញ៉ាំច្រើនជាងគេ! | *kuot thaa ot khlean, dol-tae pel ma-hop maok, kuot nham jreun jeang ke!* | *kuot thaa ot khlean, dol-ta pel ma-hop maok, kuot nham jreun jeang ke!* | He said he wasn't hungry, then when the food arrived, he ate the most! |
-| មុនខ្ញុំភ័យណាស់ តែពេលនិយាយជាមួយគាត់ គាត់ចិត្តល្អណាស់! | *mun knhom phey nah, tae pel ni-yeay jea-muoy kuot, kuot jet la-aw nah!* | *mun nhom phey nah, ta pel ni-yeay jea-muoy kuot, kuot jet la-aw nah!* | Before I was really nervous, but when I talked to him/her, they were super kind! |
-| ដល់តែពេលចង់ទៅ ភ្លៀងធ្លាក់ហ្មង! | *dol-tae pel jong teuv, phleang thleak mong!* | *dol-ta pel jong teuv, phleang thleak mong!* | Right when we wanted to go, it started pouring! |
+| I thought it would be easy, then when I actually tried it, it was super hard! | ស្មានថាស្រួល ដល់តែពេលសាកមើល ពិបាកណាស់! | *smaan thaa sruol, dol-tae pel saak meul, pi-baak nah!* | *smaan thaa sruol, dol-ta pel saak meul, p'baak nah!* |
+| He said he wasn't hungry, then when the food arrived, he ate the most! | គាត់ថាអត់ឃ្លាន ដល់តែពេលម្ហូបមក គាត់ញ៉ាំច្រើនជាងគេ! | *kuot thaa ot khlean, dol-tae pel ma-hop maok, kuot nham jreun jeang ke!* | *kuot thaa ot khlean, dol-ta pel ma-hop maok, kuot nham jreun jeang ke!* |
+| Before I was really nervous, but when I talked to him/her, they were super kind! | មុនខ្ញុំភ័យណាស់ តែពេលនិយាយជាមួយគាត់ គាត់ចិត្តល្អណាស់! | *mun knhom phey nah, tae pel ni-yeay jea-muoy kuot, kuot jet la-aw nah!* | *mun nhom phey nah, ta pel ni-yeay jea-muoy kuot, kuot jet la-aw nah!* |
+| Right when we wanted to go, it started pouring! | ដល់តែពេលចង់ទៅ ភ្លៀងធ្លាក់ហ្មង! | *dol-tae pel jong teuv, phleang thleak mong!* | *dol-ta pel jong teuv, phleang thleak mong!* |
 
 ## Notes & Common Mistakes
 

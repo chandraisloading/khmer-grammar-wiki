@@ -29,18 +29,11 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំអស់ហើយ។ | *knhom nham auh haeuy.* | *nhom nham auh haeuy.* | I ate everything. *(There's no food left.)* |
-| ញ៉ាំអស់ទៅ! | *nham auh teuv!* | — | Eat it all up! / Finish everything! |
-| ខ្ញុំញ៉ាំអត់អស់ទេ។ | *knhom nham ot auh te.* | *nhom nham ot auh te.* | I couldn't / can't finish the food. |
-| ខ្ញុំផឹកកាហ្វេអស់ហើយ។ | *knhom pheuk kaa-fe auh haeuy.* | *nhom pheuk kaa-fe auh haeuy.* | I drank all the coffee. |
-| ខ្ញុំផឹកអត់អស់ទេ។ | *knhom pheuk ot auh te.* | *nhom pheuk ot auh te.* | I can't finish drinking it all. |
-| គេលក់អស់ហើយ។ | *ke luok auh haeuy.* | — | They sold out. *(Sold everything.)* |
-| ខ្ញុំប្រាប់គាត់អស់ហើយ។ | *knhom prap kuot auh haeuy.* | *nhom prap kuot auh haeuy.* | I told him/her everything. |
-| ខ្ញុំភ្លេចអស់ហើយ។ | *knhom phlech auh haeuy.* | *nhom phlech auh haeuy.* | I completely forgot everything. |
-| ខ្ញុំញ៉ាំអត់ទាន់អស់ទេ។ | *knhom nham ot tuoan auh te.* | *nhom nham ot tuoan auh te.* | I haven't finished eating it all yet. |
-| និយាយអត់អស់ទេ។ | *ni-yeay ot auh te.* | — | I can't say it all. *(There's too much to tell.)* |
+| I ate everything. *(There's no food left.)* | ខ្ញុំញ៉ាំអស់ហើយ។ | *knhom nham auh haeuy.* | *nhom nham auh haeuy.* |
+| Eat it all up! / Finish everything! | ញ៉ាំអស់ទៅ! | *nham auh teuv!* | — |
+| I couldn't / can't finish the food. | ខ្ញុំញ៉ាំអត់អស់ទេ។ | *knhom nham ot auh te.* | *nhom nham ot auh te.* |
 
 ## Notes & Common Mistakes
 

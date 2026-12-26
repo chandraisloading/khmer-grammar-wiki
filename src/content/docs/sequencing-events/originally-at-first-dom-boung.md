@@ -28,12 +28,12 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ដំបូងៗខ្ញុំអត់ចូលចិត្តទេ តែឥឡូវចូលចិត្តហើយ។ | *dom-boung dom-boung knhom ot jol-jet te, tae ey-leuv jol-jet haeuy.* | *d'boung d'boung nhom ot jol-jet te, ta ey-leuv jol-jet haeuy.* | At first I didn't like it, but now I do. |
-| ដំបូងៗរៀនខ្មែរពិបាកណាស់! | *dom-boung dom-boung rean khmae pi-baak nah!* | *d'boung d'boung rean khmae p'baak nah!* | Originally, learning Khmer was very hard! |
-| ដំបូងៗខ្ញុំស្មានថាគាត់ជាគ្រូ។ | *dom-boung dom-boung knhom smaan thaa kuot jea kruu.* | *d'boung d'boung nhom smaan thaa kuot jea kruu.* | At first I thought he/she was a teacher. |
-| ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae kraoy maok b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta kraoy maok b'do jet.* | Originally we planned to go to Siem Reap, but later we changed our minds. |
+| At first I didn't like it, but now I do. | ដំបូងៗខ្ញុំអត់ចូលចិត្តទេ តែឥឡូវចូលចិត្តហើយ។ | *dom-boung dom-boung knhom ot jol-jet te, tae ey-leuv jol-jet haeuy.* | *d'boung d'boung nhom ot jol-jet te, ta ey-leuv jol-jet haeuy.* |
+| Originally, learning Khmer was very hard! | ដំបូងៗរៀនខ្មែរពិបាកណាស់! | *dom-boung dom-boung rean khmae pi-baak nah!* | *d'boung d'boung rean khmae p'baak nah!* |
+| At first I thought he/she was a teacher. | ដំបូងៗខ្ញុំស្មានថាគាត់ជាគ្រូ។ | *dom-boung dom-boung knhom smaan thaa kuot jea kruu.* | *d'boung d'boung nhom smaan thaa kuot jea kruu.* |
+| Originally we planned to go to Siem Reap, but later we changed our minds. | ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae kraoy maok b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta kraoy maok b'do jet.* |
 
 ## Notes & Common Mistakes
 

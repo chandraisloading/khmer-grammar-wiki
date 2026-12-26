@@ -23,13 +23,11 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះក្តៅពេក។ | *thngai nih kdav pek.* | *ngai nih kdav pek.* | Today is too hot. |
-| ម្ហូបនេះហឹរពេក។ | *ma-hop nih heul pek.* | — | This food is too spicy. |
-| អាវនេះថ្លៃពេកហើយ។ | *aav nih thlai pek haeuy.* | — | This shirt is way too expensive. |
-| កន្លែងនេះអ៊ូអរពេក។ | *kon-laeng nih uu-aw pek.* | *k'laeng nih uu-aw pek.* | This place is too noisy. |
-| កុំធ្វើការច្រើនពេក។ | *kom thveu kaa jreun pek.* | — | Don't work too much. |
+| Today is too hot. | ថ្ងៃនេះក្តៅពេក។ | *thngai nih kdav pek.* | *ngai nih kdav pek.* |
+| This food is too spicy. | ម្ហូបនេះហឹរពេក។ | *ma-hop nih heul pek.* | — |
+| This shirt is way too expensive. | អាវនេះថ្លៃពេកហើយ។ | *aav nih thlai pek haeuy.* | — |
 
 ## Notes & Common Mistakes
 

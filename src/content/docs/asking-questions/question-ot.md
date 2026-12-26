@@ -31,18 +31,18 @@ In modern spoken Khmer, turning a statement into a **yes/no question** depends o
 
 ### 1. Using `អត់?` (*ot?*) for Verbs & Adjectives
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ញ៉ាំបាយអត់? | *nham baay ot?* | — | Are you eating rice? / Want to eat? |
-| កាហ្វេនេះឆ្ងាញ់អត់? | *kaa-fe nih chnganh ot?* | — | Is this coffee delicious? |
-| ថ្ងៃនេះបងទំនេរអត់? | *thngai nih bong tom-ne ot?* | *ngai nih bong tom-ne ot?* | Are you free today? |
+| Are you eating rice? / Want to eat? | ញ៉ាំបាយអត់? | *nham baay ot?* | — |
+| Is this coffee delicious? | កាហ្វេនេះឆ្ងាញ់អត់? | *kaa-fe nih chnganh ot?* | — |
+| Are you free today? | ថ្ងៃនេះបងទំនេរអត់? | *thngai nih bong tom-ne ot?* | *ngai nih bong tom-ne ot?* |
 
 ### 2. Using `មែន?` (*men?*) to Ask If Something IS Something
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| គាត់គ្រូបង្រៀនមែន? | *kuot kruu bong-rean men?* | *kuot kruu b'rean men?* | Is she/he a teacher? |
-| នេះទូរស័ព្ទបងមែន? | *nih tuu-ro-sop bong men?* | *nih tuu-r'sop bong men?* | Is this your phone? |
+| Is she/he a teacher? | គាត់គ្រូបង្រៀនមែន? | *kuot kruu bong-rean men?* | *kuot kruu b'rean men?* |
+| Is this your phone? | នេះទូរស័ព្ទបងមែន? | *nih tuu-ro-sop bong men?* | *nih tuu-r'sop bong men?* |
 
 ## Notes & Common Mistakes
 

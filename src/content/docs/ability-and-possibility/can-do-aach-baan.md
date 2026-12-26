@@ -30,12 +30,13 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih knhom thveu ma-hop baan.* | *yup nih nhom thveu ma-hop baan.* | I can cook tonight. |
-| ស្អែកខ្ញុំទៅបាន។ | *s'aek knhom teuv baan.* | *s'aek nhom teuv baan.* | I can go tomorrow. *(availability)* |
-| គាត់និយាយភាសាខ្មែរបាន។ | *kuot ni-yeay phea-saa khmae baan.* | — | He/she can speak Khmer. *(ability)* |
-| បងអង្គុយទីនេះបាន។ | *bong ong-guoy tii nih baan.* | *bong ng'guoy tii nih baan.* | You can sit here. *(permission)* |
+| I can cook tonight. | យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih knhom thveu ma-hop baan.* | *yup nih nhom thveu ma-hop baan.* |
+| I can go tomorrow. *(availability)* | ស្អែកខ្ញុំទៅបាន។ | *s'aek knhom teuv baan.* | *s'aek nhom teuv baan.* |
+| He/she can speak Khmer. *(ability)* | គាត់និយាយភាសាខ្មែរបាន។ | *kuot ni-yeay phea-saa khmae baan.* | — |
+| You can sit here. *(permission)* | បងអង្គុយទីនេះបាន។ | *bong ong-guoy tii nih baan.* | *bong ng'guoy tii nih baan.* |
+| I can help you. *(more formal)* | ខ្ញុំអាចជួយបងបាន។ | *knhom aach juoy bong baan.* | *nhom aach juoy bong baan.* |
 
 ## Notes & Common Mistakes
 

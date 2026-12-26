@@ -31,14 +31,14 @@ They **soften** plain negation so your statement sounds polite and natural rathe
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំអត់សូវចូលចិត្តភ្លៀងទេ។ | *knhom ot seuv jol-jet phleang te.* | *nhom ot seuv jol-jet phleang te.* | I don't really like rain. |
-| គេងយឺតមិនសូវល្អទេ។ | *keng yeut min seuv la-aw te.* | — | Sleeping late isn't very good (for you). |
-| ថ្ងៃនេះខ្ញុំអត់សូវស្រួលខ្លួនទេ។ | *thngai nih knhom ot seuv sruol khluon te.* | *ngai nih nhom ot seuv sruol khluon te.* | Today I'm not feeling very well. |
-| ម្ហូបនេះអត់សូវឆ្ងាញ់ទេ។ | *ma-hop nih ot seuv chnganh te.* | — | This food isn't very delicious. *(softer than calling it bad)* |
-| ខ្ញុំអត់សូវដឹងទេ។ | *knhom ot seuv deung te.* | *nhom ot seuv deung te.* | I don't really know. |
-| គាត់មិនសូវនិយាយច្រើនទេ។ | *kuot min seuv ni-yeay jreun te.* | — | He/she doesn't really talk much. |
+| I don't really like rain. | ខ្ញុំអត់សូវចូលចិត្តភ្លៀងទេ។ | *knhom ot seuv jol-jet phleang te.* | *nhom ot seuv jol-jet phleang te.* |
+| Sleeping late isn't very good (for you). | គេងយឺតមិនសូវល្អទេ។ | *keng yeut min seuv la-aw te.* | — |
+| Today I'm not feeling very well. | ថ្ងៃនេះខ្ញុំអត់សូវស្រួលខ្លួនទេ។ | *thngai nih knhom ot seuv sruol khluon te.* | *ngai nih nhom ot seuv sruol khluon te.* |
+| This food isn't very delicious. *(softer than calling it bad)* | ម្ហូបនេះអត់សូវឆ្ងាញ់ទេ។ | *ma-hop nih ot seuv chnganh te.* | — |
+| I don't really know. | ខ្ញុំអត់សូវដឹងទេ។ | *knhom ot seuv deung te.* | *nhom ot seuv deung te.* |
+| He/she doesn't really talk much. | គាត់មិនសូវនិយាយច្រើនទេ។ | *kuot min seuv ni-yeay jreun te.* | — |
 
 ## Notes & Common Mistakes
 

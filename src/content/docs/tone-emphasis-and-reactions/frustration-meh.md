@@ -25,10 +25,10 @@ While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `�
 
 ## Examples
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| យូរម្ល៉េះ! | *yuu meh!* | Why is it taking so long! / So slow! |
-| ខ្ជិលម្ល៉េះ! | *k'jel meh!* | Why so lazy! / So lazy! |
+| Why is it taking so long! / So slow! | យូរម្ល៉េះ! | *yuu meh!* |
+| Why so lazy! / So lazy! | ខ្ជិលម្ល៉េះ! | *k'jel meh!* |
 
 *TODO: Add more examples.*
 

@@ -26,13 +26,13 @@ In Khmer, the same pair of words describes both **speed** (*fast / slow*) and **
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះគាត់មកលឿន។ | *thngai nih kuot maok leun.* | — | Today he/she arrived early. |
-| ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *knhom maok yeut daoy-saa steah phleuv.* | *nhom maok yeut d'saa steah phleuv.* | I arrived late because of traffic. |
-| យន្តហោះយឺតមួយម៉ោង។ | *yun-hauh yeut muoy maong.* | — | The flight is delayed / late by an hour. |
-| យើងមកដល់លឿនដប់នាទី។ | *yeung maok dol leun dop nea-tii.* | *yeung ma'dol leun dop nea-tii.* | We arrived ten minutes early. |
-| ថ្ងៃនេះខ្ញុំទៅផ្ទះលឿនជាងរាល់ដង។ | *thngai nih knhom teuv phteah leun jeang roal-dong.* | *thngai nih nhom teuv phteah leun jeang roal-dong.* | Today I'm going home earlier than usual. |
+| Today he/she arrived early. | ថ្ងៃនេះគាត់មកលឿន។ | *thngai nih kuot maok leun.* | — |
+| I arrived late because of traffic. | ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *knhom maok yeut daoy-saa steah phleuv.* | *nhom maok yeut d'saa steah phleuv.* |
+| The flight is delayed / late by an hour. | យន្តហោះយឺតមួយម៉ោង។ | *yun-hauh yeut muoy maong.* | — |
+| We arrived ten minutes early. | យើងមកដល់លឿនដប់នាទី។ | *yeung maok dol leun dop nea-tii.* | *yeung ma'dol leun dop nea-tii.* |
+| Today I'm going home earlier than usual. | ថ្ងៃនេះខ្ញុំទៅផ្ទះលឿនជាងរាល់ដង។ | *thngai nih knhom teuv phteah leun jeang roal-dong.* | *thngai nih nhom teuv phteah leun jeang roal-dong.* |
 
 ## Notes & Common Mistakes
 

@@ -41,15 +41,15 @@ In casual speech, `ពិបាកចិត្ត` (*pi-baak-jet*) compresses to
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះខ្ញុំសប្បាយចិត្តណាស់! | *thngai nih knhom sab-baay-jet nah!* | *ngai nih nhom sab-baay-jet nah!* | Today I'm very happy! |
-| កុំពិបាកចិត្ត! | *kom pi-baak-jet!* | *kom p'baak-jet!* | Don't be sad! |
-| ខ្ញុំភ្ញាក់ផ្អើលណាស់! | *knhom phnhak ph'aeul nah!* | *nhom phnhak ph'aeul nah!* | I was very surprised! |
-| នៅផ្ទះម្នាក់ឯងអផ្សុកណាស់! | *neuv phteah m'neak aeng op-sok nah!* | — | Staying home alone is so boring! |
-| អាទិត្យនេះខ្ញុំស្ត្រេសរឿងការងារ។ | *aa-tet nih knhom streh reung kaa-ngea.* | *aa-tet nih nhom streh reung kaa-ngea.* | This week I'm stressed about work. |
-| ខ្ញុំធុញណាស់ វាកើតឡើងរហូត។ | *knhom thoinh nah, vea kaeut laeung ro-hoat.* | *nhom thoinh nah, vea kaeut laeung lo'hoat.* | I'm so annoyed, it keeps happening over and over. |
-| ថ្ងៃនេះគាត់មួម៉ៅណាស់! | *thngai nih kuot muo-mao nah!* | *ngai nih kuot muo-mao nah!* | Today he/she is really annoyed / grumpy! |
+| Today I'm very happy! | ថ្ងៃនេះខ្ញុំសប្បាយចិត្តណាស់! | *thngai nih knhom sab-baay-jet nah!* | *ngai nih nhom sab-baay-jet nah!* |
+| Don't be sad! | កុំពិបាកចិត្ត! | *kom pi-baak-jet!* | *kom p'baak-jet!* |
+| I was very surprised! | ខ្ញុំភ្ញាក់ផ្អើលណាស់! | *knhom phnhak ph'aeul nah!* | *nhom phnhak ph'aeul nah!* |
+| Staying home alone is so boring! | នៅផ្ទះម្នាក់ឯងអផ្សុកណាស់! | *neuv phteah m'neak aeng op-sok nah!* | — |
+| This week I'm stressed about work. | អាទិត្យនេះខ្ញុំស្ត្រេសរឿងការងារ។ | *aa-tet nih knhom streh reung kaa-ngea.* | *aa-tet nih nhom streh reung kaa-ngea.* |
+| I'm so annoyed, it keeps happening over and over. | ខ្ញុំធុញណាស់ វាកើតឡើងរហូត។ | *knhom thoinh nah, vea kaeut laeung ro-hoat.* | *nhom thoinh nah, vea kaeut laeung lo'hoat.* |
+| Today he/she is really annoyed / grumpy! | ថ្ងៃនេះគាត់មួម៉ៅណាស់! | *thngai nih kuot muo-mao nah!* | *ngai nih kuot muo-mao nah!* |
 
 ## Notes & Common Mistakes
 

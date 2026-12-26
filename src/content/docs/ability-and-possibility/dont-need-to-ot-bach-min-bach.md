@@ -22,8 +22,8 @@ It is the standard way to negate obligation in Khmer, serving as the everyday ne
 
 | Phrase | Romanization | Tone / Register |
 | :--- | :--- | :--- |
-| `អត់បាច់` | *ot bach* | Everyday casual speech (very common in daily conversation) |
-| `មិនបាច់` | *min bach* | Standard / slightly more polite or written (often shortened to **`m'bach`** in speech) |
+| `មិនបាច់` | *min bach* | Most common in both everyday speech (often compressed to **`m'bach`**) and polite/written Khmer |
+| `អត់បាច់` | *ot bach* | Casual everyday speech |
 
 In casual speech, `មិនបាច់` (*min bach*) very often compresses to **`m'bach`** (e.g., `មិនបាច់ទេ` → **`m'bach te`**).
 
@@ -35,15 +35,11 @@ In casual speech, `មិនបាច់` (*min bach*) very often compresses to 
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បងអត់បាច់ទៅទេ។ | *bong ot bach teuv te.* | — | You don't have to go. |
-| អត់បាច់បារម្ភទេ។ | *ot bach baa-rom te.* | — | No need to worry. |
-| មិនបាច់អរគុណទេ។ | *min bach aw-kun te.* | *m'bach aw-kun te.* | No need to thank me. *(spoken: m'bach aw-kun te)* |
-| អត់បាច់ប្រញាប់ទេ ចាំខ្ញុំធ្វើឱ្យ។ | *ot bach pro-nhap te, jam knhom thveu aoy.* | *ot bach pro-nhap te, jam nhom thveu aoy.* | No need to rush, I'll do it for you. |
-| មិនបាច់ទិញអីមកទេ។ | *min bach tinh ey maok te.* | *m'bach tinh ey maok te.* | You don't need to buy anything to bring over. *(spoken: m'bach tinh ey maok te)* |
-| ថ្ងៃនេះខ្ញុំអត់បាច់ធ្វើការទេ។ | *thngai nih knhom ot bach thveu-kaa te.* | *ngai nih nhom ot bach thveu-kaa te.* | I don't have to work today. |
-| អត់បាច់ទេ អរគុណ។ | *ot bach te, aw-kun.* | — | No need, thank you. |
+| No need for a bag, thank you. *(lit. "no need to put it in a bag")* | មិនបាច់ដាក់ថង់ទេ អរគុណ។ | *min bach dak thong te, aw-kun.* | *m'bach dak thong te, aw-kun.* |
+| You don't need to buy anything to bring over. | មិនបាច់ទិញអីមកទេ។ | *min bach tinh ey maok te.* | *m'bach tinh ey maok te.* |
+| I don't have to work today. | ថ្ងៃនេះខ្ញុំអត់បាច់ធ្វើការទេ។ | *thngai nih knhom ot bach thveu-kaa te.* | *ngai nih nhom ot bach thveu-kaa te.* |
 
 ## Notes & Common Mistakes
 

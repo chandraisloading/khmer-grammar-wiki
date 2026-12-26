@@ -10,6 +10,7 @@ sidebar:
 related:
   - explaining-and-framing-ideas/the-thing-that-reung-ro-boh-ey
   - people-pronouns-and-ownership/personal-pronouns-knhom-kuot
+  - direction-and-placement/this-and-that-nih-nuh
 ---
 
 ## Meaning & Usage
@@ -22,12 +23,12 @@ Khmer does not have separate possessive pronouns like *"my"*, *"your"*, or *"his
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| អានេះទូរស័ព្ទខ្ញុំ។ | *aa-nih tuu-ro-sop knhom.* | *aa-nih tuu-r'sop nhom.* | This is my phone. |
-| ផ្ទះគាត់នៅជិតផ្សារ។ | *phteah kuot neuv jet phsaa.* | — | His/her house is near the market. |
-| កាបូបបងនៅលើតុ។ | *kaa-boup bong neuv leu tok.* | — | Your bag is on the table. |
-| ម៉ាក់ខ្ញុំនៅផ្ទះ។ | *mak knhom neuv phteah.* | *mak nhom neuv phteah.* | My mom is at home. |
+| This is my phone. | អានេះទូរស័ព្ទខ្ញុំ។ | *aa-nih tuu-ro-sop knhom.* | *aa-nih tuu-r'sop nhom.* |
+| His/her house is near the market. | ផ្ទះគាត់នៅជិតផ្សារ។ | *phteah kuot neuv jet phsaa.* | — |
+| Your bag is on the table. | កាបូបបងនៅលើតុ។ | *kaa-boup bong neuv leu tok.* | — |
+| My mom is at home. | ម៉ាក់ខ្ញុំនៅផ្ទះ។ | *mak knhom neuv phteah.* | *mak nhom neuv phteah.* |
 
 ## When to Use `របស់` (*ro-boh*)
 
@@ -45,12 +46,12 @@ In casual speech, `របស់` (*ro-boh*) shifts its initial *r-* to *l-* (**`
 >
 > **Textbook / formal form:** `[Noun] + របស់ (*ro-boh*) + [Owner]`
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| របស់ខ្ញុំ! | *ro-boh knhom!* | *boh nhom!* | It's mine! |
-| អាហ្នឹងរបស់គាត់។ | *aa-nung ro-boh kuot.* | *aa-nung boh kuot.* | That one is his/hers. |
-| កាបូបនេះរបស់អ្នកណា? | *kaa-boup nih ro-boh neak naa?* | *kaa-boup nih lo-boh neak naa?* | Whose bag is this? |
-| អានេះទូរស័ព្ទរបស់ខ្ញុំ។ | *aa-nih tuu-ro-sop ro-boh knhom.* | *aa-nih tuu-r'sop lo-boh nhom.* | This is my phone. *(textbook / more formal)* |
+| It's mine! | របស់ខ្ញុំ! | *ro-boh knhom!* | *boh nhom!* |
+| That one is his/hers. | អាហ្នឹងរបស់គាត់។ | *aa-nung ro-boh kuot.* | *aa-nung boh kuot.* |
+| Whose bag is this? | កាបូបនេះរបស់អ្នកណា? | *kaa-boup nih ro-boh neak naa?* | *kaa-boup nih lo-boh neak naa?* |
+| This is my phone. *(textbook / more formal)* | អានេះទូរស័ព្ទរបស់ខ្ញុំ។ | *aa-nih tuu-ro-sop ro-boh knhom.* | *aa-nih tuu-r'sop lo-boh nhom.* |
 
 ## Notes & Common Mistakes
 

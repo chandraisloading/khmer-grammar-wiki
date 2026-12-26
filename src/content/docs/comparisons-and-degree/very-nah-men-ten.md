@@ -17,10 +17,10 @@ related:
 
 Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **after an adjective** (or feeling verb like `ចូលចិត្ត` *jol-jet*, "to like") to mean **"very"**, **"very much"**, or **"really"**:
 
-| Particle | Romanization | Meaning & Nuance |
+| Meaning & Nuance | Particle | Romanization |
 | :--- | :--- | :--- |
-| `ណាស់` | *nah* | **very / very much:** the standard, everyday intensifier |
-| `មែនទែន` | *men ten* | **really / truly / very much:** stronger and more heartfelt *(lit. "truly / genuinely")* |
+| **very / very much:** the standard, everyday intensifier | `ណាស់` | *nah* |
+| **really / truly / very much:** stronger and more heartfelt *(lit. "truly / genuinely")* | `មែនទែន` | *men ten* |
 
 ## Structure
 
@@ -30,19 +30,19 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 
 ### 1. "Very" (`ណាស់` *nah*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ថ្ងៃនេះក្តៅណាស់! | *thngai nih kdav nah!* | *ngai nih kdav nah!* | Today is very hot! |
-| ម្ហូបនេះឆ្ងាញ់ណាស់! | *ma-hop nih chnganh nah!* | — | This food is very delicious! |
-| អាទិត្យនេះខ្ញុំរវល់ធ្វើការណាស់! | *aa-tet nih knhom ro-vuol thveu kaa nah!* | *aa-tet nih nhom l'vuul thveu kaa nah!* | This week I'm very busy with work! |
+| Today is very hot! | ថ្ងៃនេះក្តៅណាស់! | *thngai nih kdav nah!* | *ngai nih kdav nah!* |
+| This food is very delicious! | ម្ហូបនេះឆ្ងាញ់ណាស់! | *ma-hop nih chnganh nah!* | — |
+| This week I'm very busy with work! | អាទិត្យនេះខ្ញុំរវល់ធ្វើការណាស់! | *aa-tet nih knhom ro-vuol thveu kaa nah!* | *aa-tet nih nhom l'vuul thveu kaa nah!* |
 
 ### 2. "Really / Truly" (`មែនទែន` *men ten*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ទីនេះស្អាតមែនទែន! | *tii nih s'aat men ten!* | — | This place is really beautiful! |
-| ខ្ញុំហត់មែនទែន។ | *knhom hot men ten.* | *nhom hot men ten.* | I'm really tired. |
-| អ្នកធ្វើការជាមួយខ្ញុំចិត្តល្អមែនទែន។ | *neak thveu kaa jea-muoy knhom jet la-aw men ten.* | *neak thveu kaa jea-muoy nhom jet la-aw men ten.* | My coworkers are really great. |
+| This place is really beautiful! | ទីនេះស្អាតមែនទែន! | *tii nih s'aat men ten!* | — |
+| I'm really tired. | ខ្ញុំហត់មែនទែន។ | *knhom hot men ten.* | *nhom hot men ten.* |
+| My coworkers are really great. | អ្នកធ្វើការជាមួយខ្ញុំចិត្តល្អមែនទែន។ | *neak thveu kaa jea-muoy knhom jet la-aw men ten.* | *neak thveu kaa jea-muoy nhom jet la-aw men ten.* |
 
 ## Notes & Common Mistakes
 

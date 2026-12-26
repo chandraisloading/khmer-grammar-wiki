@@ -30,13 +30,13 @@ Just like other Khmer question words, `អ្នកណា` (*neak naa*) stays in
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| គាត់ជាអ្នកណា? | *kuot jea neak naa?* | — | Who is he/she? |
-| អ្នកណាខលមក? | *neak naa call maok?* | — | Who called? |
-| អ្នកណាធ្វើម្ហូបនេះ? | *neak naa thveu ma-hop nih?* | — | Who made this food? |
-| បងទៅលេងជាមួយអ្នកណា? | *bong teuv lang jea-muoy neak naa?* | *bong te-lang jea-muoy neak naa?* | Who are you going to hang out with? |
-| កាបូបនេះរបស់អ្នកណា? | *kaa-boup nih ro-boh neak naa?* | *kaa-boup nih lo-boh neak naa?* | Whose bag is this? |
+| Who is he/she? | គាត់ជាអ្នកណា? | *kuot jea neak naa?* | — |
+| Who called? | អ្នកណាខលមក? | *neak naa call maok?* | — |
+| Who made this food? | អ្នកណាធ្វើម្ហូបនេះ? | *neak naa thveu ma-hop nih?* | — |
+| Who are you going to hang out with? | បងទៅលេងជាមួយអ្នកណា? | *bong teuv lang jea-muoy neak naa?* | *bong te-lang jea-muoy neak naa?* |
+| Whose bag is this? | កាបូបនេះរបស់អ្នកណា? | *kaa-boup nih ro-boh neak naa?* | *kaa-boup nih lo-boh neak naa?* |
 
 ## Notes & Common Mistakes
 

@@ -26,13 +26,13 @@ In everyday casual speech, `ឥឡូវ` (*ey-leuv*) is commonly pronounced **`
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ឥឡូវបងធ្វើអីខ្លះ? | *ey-leuv bong thveu ey khlah?* | *a-leuv bong thveu ey khlah?* | What are you doing / up to these days? |
-| ឥឡូវខ្ញុំនៅភ្នំពេញ។ | *ey-leuv knhom neuv phnom pinh.* | *a-leuv nhom neuv phnom pinh.* | Now I live in Phnom Penh. |
-| ឥឡូវខ្ញុំរវល់ណាស់! | *ey-leuv knhom ro-vuol nah!* | *a-leuv nhom l'vuul nah!* | I'm really busy these days / right now! |
-| ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong pon-maan haeuy?* | *a-leuv maong p'maan haeuy?* | What time is it now? |
-| ពីមុនខ្ញុំអត់ចេះនិយាយខ្មែរទេ តែឥឡូវចេះហើយ។ | *pii mun knhom ot jeh ni-yeay khmae te, tae ey-leuv jeh haeuy.* | *pii mun nhom ot jeh ni-yeay khmae te, ta a-leuv jeh haeuy.* | Before I didn't know how to speak Khmer, but now I do. |
+| What are you doing / up to these days? | ឥឡូវបងធ្វើអីខ្លះ? | *ey-leuv bong thveu ey khlah?* | *a-leuv bong thveu ey khlah?* |
+| Now I live in Phnom Penh. | ឥឡូវខ្ញុំនៅភ្នំពេញ។ | *ey-leuv knhom neuv phnom pinh.* | *a-leuv nhom neuv phnom pinh.* |
+| I'm really busy these days / right now! | ឥឡូវខ្ញុំរវល់ណាស់! | *ey-leuv knhom ro-vuol nah!* | *a-leuv nhom l'vuul nah!* |
+| What time is it now? | ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong pon-maan haeuy?* | *a-leuv maong p'maan haeuy?* |
+| Before I didn't know how to speak Khmer, but now I do. | ពីមុនខ្ញុំអត់ចេះនិយាយខ្មែរទេ តែឥឡូវចេះហើយ។ | *pii mun knhom ot jeh ni-yeay khmae te, tae ey-leuv jeh haeuy.* | *pii mun nhom ot jeh ni-yeay khmae te, ta a-leuv jeh haeuy.* |
 
 ## Notes & Common Mistakes
 

@@ -23,13 +23,13 @@ In casual speech, `មួយ` (*muoy*, "one") compresses to **`m'-`**, so `ម�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ចាំមួយភ្លែត! | *jam muoy phlet!* | *jam m'phlet!* | Wait a moment! / Hold on a second! |
-| និយាយគ្នាមួយភ្លែតបានអត់? | *ni-yeay knea muoy phlet baan ot?* | *ni-yeay knea m'phlet baan ot?* | Can we speak for a moment? |
-| ខ្ញុំសម្រាកមួយភ្លែតសិន។ | *knhom som-raak muoy phlet sin.* | *nhom som-raak m'phlet sin.* | I'll rest for a moment first. |
-| សុំមើលមួយភ្លែតបានអត់? | *som meul muoy phlet baan ot?* | *som meul m'phlet baan ot?* | Can I take a quick look? |
-| ខ្ញុំចេញទៅក្រៅមួយភ្លែត។ | *knhom jenh teuv kraov muoy phlet.* | *nhom jenh teuv kraov m'phlet.* | I'm stepping outside for a moment. |
+| Wait a moment! / Hold on a second! | ចាំមួយភ្លែត! | *jam muoy phlet!* | *jam m'phlet!* |
+| Can we speak for a moment? | និយាយគ្នាមួយភ្លែតបានអត់? | *ni-yeay knea muoy phlet baan ot?* | *ni-yeay knea m'phlet baan ot?* |
+| I'll rest for a moment first. | ខ្ញុំសម្រាកមួយភ្លែតសិន។ | *knhom som-raak muoy phlet sin.* | *nhom som-raak m'phlet sin.* |
+| Can I take a quick look? | សុំមើលមួយភ្លែតបានអត់? | *som meul muoy phlet baan ot?* | *som meul m'phlet baan ot?* |
+| I'm stepping outside for a moment. | ខ្ញុំចេញទៅក្រៅមួយភ្លែត។ | *knhom jenh teuv kraov muoy phlet.* | *nhom jenh teuv kraov m'phlet.* |
 
 ## Notes & Common Mistakes
 

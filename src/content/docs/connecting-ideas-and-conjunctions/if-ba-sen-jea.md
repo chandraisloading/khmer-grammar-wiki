@@ -37,20 +37,20 @@ In casual speech, `បើសិនជា` (*ba-sen jea*) is almost always shorte
 
 ### 1. At the Beginning of a Sentence
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| បើត្រូវការឱ្យខ្ញុំជួយ ខលមកខ្ញុំបាន។ | *ba trov-kaa aoy knhom juoy, call maok knhom baan.* | *ba trov-kaa aoy nhom juoy, call maok nhom baan.* | If you need help, you can call me. |
-| បើមានពេល យើងទៅញ៉ាំបាយជាមួយគ្នា។ | *ba mean pel, yeung teuv nham baay jea-muoy knea.* | — | If we have time, let's go eat together. |
-| បើសិនជាភ្លៀង ខ្ញុំអត់ទៅក្រៅទេ។ | *ba-sen jea phleang, knhom ot teuv kraov te.* | *ba-sen jea phleang, nhom ot teuv kraov te.* | If it rains, I won't go out. |
-| បើហត់ សម្រាកសិនទៅ។ | *ba hot, som-raak sin teuv.* | — | If you're tired, rest first. |
+| If you need help, you can call me. | បើត្រូវការឱ្យខ្ញុំជួយ ខលមកខ្ញុំបាន។ | *ba trov-kaa aoy knhom juoy, call maok knhom baan.* | *ba trov-kaa aoy nhom juoy, call maok nhom baan.* |
+| If we have time, let's go eat together. | បើមានពេល យើងទៅញ៉ាំបាយជាមួយគ្នា។ | *ba mean pel, yeung teuv nham baay jea-muoy knea.* | — |
+| If it rains, I won't go out. | បើសិនជាភ្លៀង ខ្ញុំអត់ទៅក្រៅទេ។ | *ba-sen jea phleang, knhom ot teuv kraov te.* | *ba-sen jea phleang, nhom ot teuv kraov te.* |
+| If you're tired, rest first. | បើហត់ សម្រាកសិនទៅ។ | *ba hot, som-raak sin teuv.* | — |
 
 ### 2. In the Middle of a Sentence
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំទៅយកបើអត់ភ្លៀង។ | *knhom teuv youk ba ot phleang.* | *nhom teuv youk ba ot phleang.* | I'll go pick you up if it doesn't rain. |
-| ប្រាប់ខ្ញុំផងបើបងមកដល់។ | *prap knhom phong ba bong maok dol.* | *prap nhom phong ba bong ma'dol.* | Let me know if you arrive. |
-| យើងអាចទៅស្អែកបើថ្ងៃនេះបងរវល់។ | *yeung aach teuv s'aek ba thngai nih bong ro-vuol.* | *yeung aach teuv s'aek ba ngai nih bong l'vuul.* | We can go tomorrow if you're busy today. |
+| I'll go pick you up if it doesn't rain. | ខ្ញុំទៅយកបើអត់ភ្លៀង។ | *knhom teuv youk ba ot phleang.* | *nhom teuv youk ba ot phleang.* |
+| Let me know if you arrive. | ប្រាប់ខ្ញុំផងបើបងមកដល់។ | *prap knhom phong ba bong maok dol.* | *prap nhom phong ba bong ma'dol.* |
+| We can go tomorrow if you're busy today. | យើងអាចទៅស្អែកបើថ្ងៃនេះបងរវល់។ | *yeung aach teuv s'aek ba thngai nih bong ro-vuol.* | *yeung aach teuv s'aek ba ngai nih bong l'vuul.* |
 
 ## Notes & Common Mistakes
 

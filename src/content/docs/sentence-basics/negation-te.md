@@ -1,13 +1,14 @@
 ---
-title: "Negative Sentences: ទេ (te)"
+title: "Negative Sentences: អត់ / មិន ... ទេ (ot / min ... te)"
 description: "How to close negative sentences with ទេ (te) paired with អត់ (ot) or មិន (min)."
-khmer: "ទេ"
-romanization: ["te", "teh", "ot te", "min te"]
+khmer: "អត់ / មិន ... ទេ"
+romanization: ["ot ... te", "min ... te", "te", "teh", "ot te", "min te"]
 level: A1
 tags: ["particles", "negation"]
 sidebar:
-  order: 2
+  order: 5
 related:
+  - sentence-basics/saying-no-te-ot-te
   - asking-questions/question-ot
   - comparisons-and-degree/not-really-not-very-ot-seuv-min-seuv
   - tone-emphasis-and-reactions/not-at-all-sawh
@@ -17,7 +18,7 @@ related:
 
 `ទេ` (*te*) is a closing particle placed at the **end of a negative sentence**, working together with `អត់` (*ot*, everyday spoken) or `មិន` (*min*, more formal/written) before the verb or adjective to mean **"not"**.
 
-Said on its own (or as `អត់ទេ` *ot te*), `ទេ` (*te*) also means **"No"**.
+Said on its own (or as `អត់ទេ` *ot te*), `ទេ` (*te*) means **"No"**. See [Saying 'No': ទេ (te) & អត់ទេ (ot te)](/khmer-grammar-wiki/sentence-basics/saying-no-te-ot-te/) for standalone *"no"* and *"no problem"* (`អត់អីទេ` *ot ey te*) replies.
 
 ## Structure
 
@@ -25,13 +26,13 @@ Said on its own (or as `អត់ទេ` *ot te*), `ទេ` (*te*) also means **
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំអត់ដឹងទេ។ | *knhom ot deung te.* | *nhom ot deung te.* | I don't know. |
-| ខ្ញុំអត់ញ៉ាំហឹរទេ។ | *knhom ot nham heul te.* | *nhom ot nham heul te.* | I don't eat spicy food. |
-| គាត់អត់ទៅទេ។ | *kuot ot teuv te.* | — | He/she is not going. |
-| អាវនេះមិនថ្លៃទេ។ | *aav nih min thlai te.* | — | This shirt is not expensive. *(more formal)* |
-| អត់ទេ អរគុណ។ | *ot te, aw-kun.* | — | No, thank you. |
+| I don't know. | ខ្ញុំអត់ដឹងទេ។ | *knhom ot deung te.* | *nhom ot deung te.* |
+| I don't eat spicy food. | ខ្ញុំអត់ញ៉ាំហឹរទេ។ | *knhom ot nham heul te.* | *nhom ot nham heul te.* |
+| He/she is not going. | គាត់អត់ទៅទេ។ | *kuot ot teuv te.* | — |
+| This shirt is not expensive. | អាវនេះមិនថ្លៃទេ។ | *aav nih min thlai te.* | — |
+| No, thank you. | អត់ទេ អរគុណ។ | *ot te, aw-kun.* | — |
 
 ## Notes & Common Mistakes
 

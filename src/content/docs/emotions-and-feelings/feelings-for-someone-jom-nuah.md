@@ -26,12 +26,12 @@ In one-on-one conversation, it is very natural to **drop both the subject (*"I"*
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំសប្បាយចិត្តជំនួស! | *knhom sab-baay-jet jom-nuah!* | *nhom sab-baay-jet jom-nuah!* | I'm happy for you! |
-| សប្បាយចិត្តជំនួស! | *sab-baay-jet jom-nuah!* | — | Happy for you! *(dropping "I" and "you" one-on-one)* |
-| រំភើបជំនួស! | *rum-pheup jom-nuah!* | — | I'm excited for you! |
-| ខ្ញុំសប្បាយចិត្តជំនួសគាត់។ | *knhom sab-baay-jet jom-nuah kuot.* | *nhom sab-baay-jet jom-nuah kuot.* | I'm happy for him/her. |
+| I'm happy for you! | ខ្ញុំសប្បាយចិត្តជំនួស! | *knhom sab-baay-jet jom-nuah!* | *nhom sab-baay-jet jom-nuah!* |
+| Happy for you! *(dropping "I" and "you" one-on-one)* | សប្បាយចិត្តជំនួស! | *sab-baay-jet jom-nuah!* | — |
+| I'm excited for you! | រំភើបជំនួស! | *rum-pheup jom-nuah!* | — |
+| I'm happy for him/her. | ខ្ញុំសប្បាយចិត្តជំនួសគាត់។ | *knhom sab-baay-jet jom-nuah kuot.* | *nhom sab-baay-jet jom-nuah kuot.* |
 
 ## Notes & Common Mistakes
 

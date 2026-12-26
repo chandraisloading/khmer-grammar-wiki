@@ -28,12 +28,12 @@ In casual speech, `នៅតែ` (*neuv tae*, "still") lightens to **`neuv ta`**
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ភ្លៀងក៏ដោយ ក៏យើងនៅតែទៅក្រៅ។ | *phleang kaw daeoy, kaw yeung neuv tae teuv kraov.* | *phleang kaw daeoy, kaw yeung neuv ta teuv kraov.* | Even if it rains, we're still going out. |
-| ខ្ញុំអស់កម្លាំងក៏ដោយ ក៏ខ្ញុំធ្វើការងារចប់។ | *knhom auh kom-lang kaw daeoy, kaw knhom thveu kaa-ngea jop.* | *nhom auh k'lang kaw daeoy, kaw nhom thveu kaa-ngea jop.* | Even if I'm tired, I'll finish this task. |
-| រវល់ក៏ដោយ ក៏គាត់នៅតែខលមកសួរសុខទុក្ខ។ | *ro-vuol kaw daeoy, kaw kuot neuv tae call maok suo sok-tok.* | *l'vuul kaw daeoy, kaw kuot neuv ta call maok suo sok-tok.* | Even if he/she is busy, he/she still calls to check in. |
-| ថ្លៃប៉ុណ្ណាក៏ដោយ ក៏ខ្ញុំទិញដែរ។ | *thlai pon-naa kaw daeoy, kaw knhom tinh dae.* | *thlai p'naa kaw daeoy, kaw nhom tinh dae.* | Even if it's expensive *(no matter how expensive)*, I'll still buy it. |
+| Even if it rains, we're still going out. | ភ្លៀងក៏ដោយ ក៏យើងនៅតែទៅក្រៅ។ | *phleang kaw daeoy, kaw yeung neuv tae teuv kraov.* | *phleang kaw daeoy, kaw yeung neuv ta teuv kraov.* |
+| Even if I'm tired, I'll finish this task. | ខ្ញុំអស់កម្លាំងក៏ដោយ ក៏ខ្ញុំធ្វើការងារចប់។ | *knhom auh kom-lang kaw daeoy, kaw knhom thveu kaa-ngea jop.* | *nhom auh k'lang kaw daeoy, kaw nhom thveu kaa-ngea jop.* |
+| Even if he/she is busy, he/she still calls to check in. | រវល់ក៏ដោយ ក៏គាត់នៅតែខលមកសួរសុខទុក្ខ។ | *ro-vuol kaw daeoy, kaw kuot neuv tae call maok suo sok-tok.* | *l'vuul kaw daeoy, kaw kuot neuv ta call maok suo sok-tok.* |
+| Even if it's expensive *(no matter how expensive)*, I'll still buy it. | ថ្លៃប៉ុណ្ណាក៏ដោយ ក៏ខ្ញុំទិញដែរ។ | *thlai pon-naa kaw daeoy, kaw knhom tinh dae.* | *thlai p'naa kaw daeoy, kaw nhom tinh dae.* |
 
 ## Notes & Common Mistakes
 

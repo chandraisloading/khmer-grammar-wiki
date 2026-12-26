@@ -26,12 +26,12 @@ While its careful/textbook pronunciation is *taeu*, in this sentence-final role 
 
 ## Examples
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| ឆ្ងាញ់អត់?<br>ឆ្ងាញ់តើ! | *chnganh ot?*<br>*chnganh ta!* | Does it taste good?<br>It does! |
-| ស្អាតតើ! | *s'aat ta!* | It's actually pretty / nice! |
-| ស្រួលតើ! | *sruol ta!* | It's actually easy! *(reassuring someone)* |
-| មែនតើ! | *men ta!* | Oh, that's true! / Yeah, right! *(sudden agreement)* |
+| Does it taste good?<br>It does! | ឆ្ងាញ់អត់?<br>ឆ្ងាញ់តើ! | *chnganh ot?*<br>*chnganh ta!* |
+| It's actually pretty / nice! | ស្អាតតើ! | *s'aat ta!* |
+| It's actually easy! *(reassuring someone)* | ស្រួលតើ! | *sruol ta!* |
+| Oh, that's true! / Yeah, right! *(sudden agreement)* | មែនតើ! | *men ta!* |
 
 ## Notes & Common Mistakes
 

@@ -6,7 +6,7 @@ romanization: ["tae ... te", "ta ... te", "tae te", "ta te"]
 level: A2
 tags: ["sentence-structure", "focus", "only", "just", "basics"]
 sidebar:
-  order: 4
+  order: 7
 related:
   - counting-and-amounts/only-small-amount-tae-quantity-te
   - tone-emphasis-and-reactions/just-merely-kroan-tae-te
@@ -30,12 +30,12 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`** (e.g., `ញ�
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំតែបន្លែទេ។ | *knhom nham tae bon-lae te.* | *nhom nham ta bon-lae te.* | I only eat vegetables. |
-| ខ្ញុំចូលចិត្តតែច្រៀងទេ អត់ចូលចិត្តរាំទេ។ | *knhom jol-jet tae jreang te, ot jol-jet roam te.* | *nhom jol-jet ta jreang te, ot jol-jet roam te.* | I only like singing, I don't like dancing. |
-| ខ្ញុំចេះនិយាយតែភាសាអង់គ្លេសទេ។ | *knhom jeh ni-yeay tae phea-saa ong-kleh te.* | *nhom jeh ni-yeay ta phea-saa ong-kleh te.* | I only speak English. |
-| គាត់ផឹកតែទឹកទេ។ | *kuot pheuk tae teuk te.* | *kuot pheuk ta teuk te.* | He/she only drinks water. |
+| I only eat vegetables. | ខ្ញុំញ៉ាំតែបន្លែទេ។ | *knhom nham tae bon-lae te.* | *nhom nham ta bon-lae te.* |
+| I only like singing, I don't really like dancing. | ខ្ញុំចូលចិត្តតែច្រៀងទេ អត់សូវចូលចិត្តរាំ។ | *knhom jol-jet tae jreang te, ot seuv jol-jet roam.* | *nhom jol-jet ta jreang te, ot seuv jol-jet roam.* |
+| I only speak English. | ខ្ញុំចេះនិយាយតែភាសាអង់គ្លេសទេ។ | *knhom jeh ni-yeay tae phea-saa ong-kleh te.* | *nhom jeh ni-yeay ta phea-saa ong-kleh te.* |
+| The cafe only sells bubble tea. | ហាងកាហ្វេលក់តែតែគុជទេ។ | *haang kaa-fe luok tae tae kuch te.* | *haang kaa-fe luok ta tae kuch te.* |
 
 ## Notes & Common Mistakes
 

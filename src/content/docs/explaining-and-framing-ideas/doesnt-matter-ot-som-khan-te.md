@@ -26,12 +26,12 @@ To make the thought more complete and natural, speakers very often follow up imm
 
 ## Examples
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| ទិញមួយឬក៏ពីរអត់សំខាន់ទេ តម្លៃដូចគ្នា។ | *tinh muoy reu kaw pii ot som-khan te; dom-lai doech knea.* | It doesn't matter if you buy 1 or 2; it will be the same price. |
-| គេគិតដូចគ្នាអត់ អត់សំខាន់ទេ។ | *ke kit doech knea ot, ot som-khan te.* | It doesn't matter if they agree or not. |
-| មកយឺតអត់សំខាន់ទេ។ សំខាន់ បងមក។ | *maok yeut ot som-khan te. som-khan, bong maok.* | It doesn't matter if you're late. The important thing is, you came. |
-| ឈ្នះឬចាញ់អត់សំខាន់ទេ។ សំខាន់ យើងបានសប្បាយ។ | *chneah reu janh ot som-khan te. som-khan, yeung baan sab-baay.* | It doesn't matter if we win or lose. The important thing is, we had fun. |
+| It doesn't matter if you buy 1 or 2; it will be the same price. | ទិញមួយឬក៏ពីរអត់សំខាន់ទេ តម្លៃដូចគ្នា។ | *tinh muoy reu kaw pii ot som-khan te; dom-lai doech knea.* |
+| It doesn't matter if they agree or not. | គេគិតដូចគ្នាអត់ អត់សំខាន់ទេ។ | *ke kit doech knea ot, ot som-khan te.* |
+| It doesn't matter if you're late. The important thing is, you came. | មកយឺតអត់សំខាន់ទេ។ សំខាន់ បងមក។ | *maok yeut ot som-khan te. som-khan, bong maok.* |
+| It doesn't matter if we win or lose. The important thing is, we had fun. | ឈ្នះឬចាញ់អត់សំខាន់ទេ។ សំខាន់ យើងបានសប្បាយ។ | *chneah reu janh ot som-khan te. som-khan, yeung baan sab-baay.* |
 
 ## Notes & Common Mistakes
 

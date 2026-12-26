@@ -26,20 +26,20 @@ In casual speech, `ករណី` (*ka-ra-ney*) compresses its middle syllable to
 
 ### 1. Using `ករណី` (*ka-ra-ney*)
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| យកឆ័ត្រទៅករណីភ្លៀង។ | *youk chat teuv ka-ra-ney phleang.* | *youk chat teuv ka-n'ney phleang.* | Take an umbrella in case it rains. |
-| យកអាវរងាទៅករណីយប់នេះត្រជាក់។ | *youk aav ro-ngea teuv ka-ra-ney yup nih tro-jeak.* | *youk aav l'ngea teuv ka-n'ney yup nih t'jeak.* | Bring a jacket in case it gets cold tonight. |
-| យកលុយខ្លះទៅករណីគេអត់យកកាត។ | *youk luoy khlah teuv ka-ra-ney ke ot youk kaat.* | *youk luoy khlah teuv ka-n'ney ke ot youk kaat.* | Bring some cash in case they don't take card. |
+| Take an umbrella in case it rains. | យកឆ័ត្រទៅករណីភ្លៀង។ | *youk chat teuv ka-ra-ney phleang.* | *youk chat teuv ka-n'ney phleang.* |
+| Bring a jacket in case it gets cold tonight. | យកអាវរងាទៅករណីយប់នេះត្រជាក់។ | *youk aav ro-ngea teuv ka-ra-ney yup nih tro-jeak.* | *youk aav l'ngea teuv ka-n'ney yup nih t'jeak.* |
+| Bring some cash in case they don't take card. | យកលុយខ្លះទៅករណីគេអត់យកកាត។ | *youk luoy khlah teuv ka-ra-ney ke ot youk kaat.* | *youk luoy khlah teuv ka-n'ney ke ot youk kaat.* |
 
 ### 2. More Conversational Alternative: Using `ខ្លាច` (*khlaach*, "Afraid")
 
 When *"in case"* means you're **worried** about something happening, everyday spoken Khmer often sounds even more natural using **`ខ្លាច` (*khlaach*, "afraid")** instead of `ករណី` (*ka-ra-ney*):
 
-| Khmer | Romanization | English |
+| English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| យកលុយទៅ ខ្លាចគេអត់យកកាត។ | *youk luoy teuv, khlaach ke ot youk kaat.* | Bring some cash, in case they don't take card. *(lit. "...afraid they don't take card")* |
-| យកឆ័ត្រទៅ ខ្លាចភ្លៀង។ | *youk chat teuv, khlaach phleang.* | Take an umbrella, in case it rains. *(lit. "...afraid it rains")* |
+| Bring some cash, in case they don't take card. *(lit. "...afraid they don't take card")* | យកលុយទៅ ខ្លាចគេអត់យកកាត។ | *youk luoy teuv, khlaach ke ot youk kaat.* |
+| Take an umbrella, in case it rains. *(lit. "...afraid it rains")* | យកឆ័ត្រទៅ ខ្លាចភ្លៀង។ | *youk chat teuv, khlaach phleang.* |
 
 ## Notes & Common Mistakes
 

@@ -26,11 +26,11 @@ In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`h
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំបាយហើយទៅគេង។ | *knhom nham baay haeuy teuv keng.* | *nhom nham baay haeuy teuv keng.* | I ate rice and then went to sleep. |
-| គាត់ងូតទឹកហើយទៅធ្វើការ។ | *kuot nguut teuk haeuy teuv thveu kaa.* | — | He/she showered and then went to work. |
-| យើងទៅផ្សារហើយញ៉ាំកាហ្វេ។ | *yeung teuv phsaa haeuy nham kaa-fe.* | — | We're going to the market and then having coffee. |
+| I ate rice and then went to sleep. | ខ្ញុំញ៉ាំបាយហើយទៅគេង។ | *knhom nham baay haeuy teuv keng.* | *nhom nham baay haeuy teuv keng.* |
+| He/she showered and then went to work. | គាត់ងូតទឹកហើយទៅធ្វើការ។ | *kuot nguut teuk haeuy teuv thveu kaa.* | — |
+| We're going to the market and then having coffee. | យើងទៅផ្សារហើយញ៉ាំកាហ្វេ។ | *yeung teuv phsaa haeuy nham kaa-fe.* | — |
 
 ## Notes & Common Mistakes
 

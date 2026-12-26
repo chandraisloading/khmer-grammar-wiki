@@ -3,10 +3,6 @@
  * Shared between the sidebar category headers and the on-page category eyebrow.
  */
 export const CATEGORY_ICON_PATHS: Record<string, string> = {
-  'getting-started':
-    '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
-  'learning-progression':
-    '<rect width="8" height="18" x="3" y="3" rx="1"/><path d="M7 3v18"/><path d="M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z"/>',
   'sentence-basics':
     '<path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/>',
   'people-pronouns-and-ownership':
@@ -40,8 +36,6 @@ export const CATEGORY_ICON_PATHS: Record<string, string> = {
 };
 
 export const SIDEBAR_LABEL_ICON_PATHS: Record<string, string> = {
-  'Getting Started': CATEGORY_ICON_PATHS['getting-started'],
-  'Learning Journey': CATEGORY_ICON_PATHS['learning-progression'],
   'Sentence Basics': CATEGORY_ICON_PATHS['sentence-basics'],
   'People, Pronouns & Ownership':
     CATEGORY_ICON_PATHS['people-pronouns-and-ownership'],

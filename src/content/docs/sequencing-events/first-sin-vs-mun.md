@@ -17,10 +17,10 @@ related:
 
 Both `សិន` (*sin*) and `មុន` (*mun*) translate to English **"first"**, but they answer two different questions:
 
-| Word | Romanization | Core Meaning |
+| Core Meaning | Word | Romanization |
 | :--- | :--- | :--- |
-| `សិន` | *sin* | Do this action **first before doing other actions** (ordering your own tasks) |
-| `មុន` | *mun* | Do this action **first ahead of other people** doing the same thing (going ahead of others) |
+| Do this action **first before doing other actions** (ordering your own tasks) | `សិន` | *sin* |
+| Do this action **first ahead of other people** doing the same thing (going ahead of others) | `មុន` | *mun* |
 
 For example:
 - **`ខ្ញុំញ៉ាំសិន`** (*knhom nham sin*): *"I'll eat first"* (before doing other things).
@@ -34,13 +34,13 @@ For example:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English | Nuance |
+| English | Khmer | Romanization | Casual | Nuance |
 | :--- | :--- | :--- | :--- | :--- |
-| ខ្ញុំញ៉ាំសិន។ | *knhom nham sin.* | *nhom nham sin.* | I'll eat first. | Before doing other things |
-| ខ្ញុំញ៉ាំមុន។ | *knhom nham mun.* | *nhom nham mun.* | I'll eat first. | Ahead of everyone else |
-| ខ្ញុំងូតទឹកសិន។ | *knhom nguut teuk sin.* | *nhom nguut teuk sin.* | I'll shower first. | Before doing my next task |
-| បងទៅមុនចុះ។ | *bong teuv mun joh.* | — | You go ahead first. | Go ahead before me / the others |
-| ខ្ញុំទៅផ្ទះមុនហើយ។ | *knhom teuv phteah mun haeuy.* | *nhom teuv phteah mun haeuy.* | I'm heading home first. | Leaving before everyone else |
+| I'll eat first. | ខ្ញុំញ៉ាំសិន។ | *knhom nham sin.* | *nhom nham sin.* | Before doing other things |
+| I'll eat first. | ខ្ញុំញ៉ាំមុន។ | *knhom nham mun.* | *nhom nham mun.* | Ahead of everyone else |
+| I'll shower first. | ខ្ញុំងូតទឹកសិន។ | *knhom nguut teuk sin.* | *nhom nguut teuk sin.* | Before doing my next task |
+| You go ahead first. | បងទៅមុនចុះ។ | *bong teuv mun joh.* | — | Go ahead before me / the others |
+| I'm heading home first. | ខ្ញុំទៅផ្ទះមុនហើយ។ | *knhom teuv phteah mun haeuy.* | *nhom teuv phteah mun haeuy.* | Leaving before everyone else |
 
 ## Notes & Common Mistakes
 

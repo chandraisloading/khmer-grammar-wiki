@@ -23,11 +23,11 @@ related:
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ការងារថ្មីម៉េចដែរ? | *kaa-ngea thmey mich dae?* | — | How is your new job? |
-| ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *teuv lang srok khmae mich dae?* | *te-lang srok khmae mich dae?* | How was your trip to Cambodia? |
-| ម្ហូបនេះម៉េចដែរ? | *ma-hop nih mich dae?* | — | How is this food? |
+| How is your new job? | ការងារថ្មីម៉េចដែរ? | *kaa-ngea thmey mich dae?* | — |
+| How was your trip to Cambodia? | ទៅលេងស្រុកខ្មែរម៉េចដែរ? | *teuv lang srok khmae mich dae?* | *te-lang srok khmae mich dae?* |
+| How is this food? | ម្ហូបនេះម៉េចដែរ? | *ma-hop nih mich dae?* | — |
 
 :::tip[Casual Phrase: ម៉េចហើយ? (mich haeuy?), "How's it going?"]
 With **close friends, peers, or family**, you'll very commonly hear **`ម៉េចហើយ?` (*mich haeuy?*)** on its own as a casual *"How's it going?"* or *"How are things?"*.

@@ -24,13 +24,13 @@ Instead, **`គឺ` (*keu*)** is used to **introduce an idea, topic, explanation
 
 ## Examples
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| អីដែលខ្ញុំចង់និយាយគឺ... | *ey dael knhom jong ni-yeay keu...* | *ey dae nhom jong ni-yeay keu...* | What I want to say is... |
-| អីដែលពិបាកគឺ... | *ey dael pi-baak keu...* | *ey dae p'baak keu...* | The thing that is hard is... |
-| អីដែលខ្ញុំចូលចិត្តជាងគេគឺម្ហូបខ្មែរ។ | *ey dael knhom jol-jet jeang ke keu ma-hop khmae.* | *ey dae nhom jol-jet jeang ke keu ma-hop khmae.* | The thing I like the most is Khmer food. |
-| រឿងសំខាន់ជាងគេគឺសុខភាព។ | *reung som-khan jeang ke keu sok-pheap.* | — | The most important thing is health. |
-| មូលហេតុដែលខ្ញុំរៀនខ្មែរគឺខ្ញុំចង់និយាយជាមួយគ្រួសារ។ | *muol-haet dael knhom rean khmae keu knhom jong ni-yeay jea-muoy kruo-saa.* | *muol-haet dae nhom rean khmae keu nhom jong ni-yeay jea-muoy kruo-saa.* | The reason I'm learning Khmer is that I want to talk with my family. |
+| What I want to say is... | អីដែលខ្ញុំចង់និយាយគឺ... | *ey dael knhom jong ni-yeay keu...* | *ey dae nhom jong ni-yeay keu...* |
+| The thing that is hard is... | អីដែលពិបាកគឺ... | *ey dael pi-baak keu...* | *ey dae p'baak keu...* |
+| The thing I like the most is Khmer food. | អីដែលខ្ញុំចូលចិត្តជាងគេគឺម្ហូបខ្មែរ។ | *ey dael knhom jol-jet jeang ke keu ma-hop khmae.* | *ey dae nhom jol-jet jeang ke keu ma-hop khmae.* |
+| The most important thing is health. | រឿងសំខាន់ជាងគេគឺសុខភាព។ | *reung som-khan jeang ke keu sok-pheap.* | — |
+| The reason I'm learning Khmer is that I want to talk with my family. | មូលហេតុដែលខ្ញុំរៀនខ្មែរគឺខ្ញុំចង់និយាយជាមួយគ្រួសារ។ | *muol-haet dael knhom rean khmae keu knhom jong ni-yeay jea-muoy kruo-saa.* | *muol-haet dae nhom rean khmae keu nhom jong ni-yeay jea-muoy kruo-saa.* |
 
 ## Notes & Common Mistakes
 

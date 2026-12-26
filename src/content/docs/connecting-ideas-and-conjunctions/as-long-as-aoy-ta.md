@@ -28,17 +28,17 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `ឱ្�
 
 ### 1. At the Beginning of a Sentence
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ឱ្យតែបងសប្បាយចិត្ត ខ្ញុំសប្បាយចិត្ត។ | *aoy-tae bong sab-baay-jet, knhom sab-baay-jet.* | *aoy-ta bong sab-baay-jet, nhom sab-baay-jet.* | As long as you're happy, I'm happy. |
-| ឱ្យតែការងារចប់ម៉ោងប្រាំ ខ្ញុំសប្បាយចិត្ត។ | *aoy-tae kaa-ngea jop maong pram, knhom sab-baay-jet.* | *aoy-ta kaa-ngea jop maong pram, nhom sab-baay-jet.* | As long as work finishes at 5pm, I'm happy. |
+| As long as you're happy, I'm happy. | ឱ្យតែបងសប្បាយចិត្ត ខ្ញុំសប្បាយចិត្ត។ | *aoy-tae bong sab-baay-jet, knhom sab-baay-jet.* | *aoy-ta bong sab-baay-jet, nhom sab-baay-jet.* |
+| As long as work finishes at 5pm, I'm happy. | ឱ្យតែការងារចប់ម៉ោងប្រាំ ខ្ញុំសប្បាយចិត្ត។ | *aoy-tae kaa-ngea jop maong pram, knhom sab-baay-jet.* | *aoy-ta kaa-ngea jop maong pram, nhom sab-baay-jet.* |
 
 ### 2. In the Middle of a Sentence
 
-| Khmer | Romanization | Casual | English |
+| English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| ធ្វើអីធ្វើទៅ ឱ្យតែសប្បាយចិត្ត។ | *thveu ey thveu teuv, aoy-tae sab-baay-jet.* | *thveu ey thveu teuv, aoy-ta sab-baay-jet.* | Just do whatever you want, as long as you're happy. |
-| ទិញអីទិញទៅ ឱ្យតែមានលុយ។ | *tinh ey tinh teuv, aoy-tae mean luoy.* | *tinh ey tinh teuv, aoy-ta mean luoy.* | Just buy whatever you want, as long as you have money. |
+| Just do whatever you want, as long as you're happy. | ធ្វើអីធ្វើទៅ ឱ្យតែសប្បាយចិត្ត។ | *thveu ey thveu teuv, aoy-tae sab-baay-jet.* | *thveu ey thveu teuv, aoy-ta sab-baay-jet.* |
+| Just buy whatever you want, as long as you have money. | ទិញអីទិញទៅ ឱ្យតែមានលុយ។ | *tinh ey tinh teuv, aoy-tae mean luoy.* | *tinh ey tinh teuv, aoy-ta mean luoy.* |
 
 ## Notes & Common Mistakes
 

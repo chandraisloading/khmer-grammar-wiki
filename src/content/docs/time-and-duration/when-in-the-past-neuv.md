@@ -33,9 +33,9 @@ When talking about a **past stage of life, role, or ongoing state** (*"when I wa
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| When I was young | កាលខ្ញុំនៅក្មេង | *kal knhom neuv kmeng* | *kal nhom neuv kmeng* |
-| When I was a student *(lit. "when I was still studying")* | កាលខ្ញុំនៅរៀន | *kal knhom neuv rean* | *kal nhom neuv rean* |
-| When he was a teacher *(lit. "when he was still teaching")* | កាលគាត់នៅបង្រៀន | *kal kuot neuv bong-rean* | *kal kuot neuv b'rean* |
+| When I was young... | កាលខ្ញុំនៅក្មេង... | *kal knhom neuv kmeng...* | *kal nhom neuv kmeng...* |
+| When I was a student... *(lit. "when I was still studying...")* | កាលខ្ញុំនៅរៀន... | *kal knhom neuv rean...* | *kal nhom neuv rean...* |
+| When he was a teacher... *(lit. "when he was still teaching...")* | កាលគាត់នៅបង្រៀន... | *kal kuot neuv bong-rean...* | *kal kuot neuv b'rean...* |
 | When he was sick, I made porridge for him. | ពេលគាត់នៅឈឺ ខ្ញុំធ្វើបបរឱ្យគាត់។ | *pel kuot neuv cheu, knhom thveu bo-bo aoy kuot.* | *pel kuot neuv cheu, nhom thveu bo-bo aoy kuot.* |
 | When she was my manager, we weren't as close as we are now. *(lit. "when she worked as my boss...")* | ពេលគាត់នៅធ្វើមេខ្ញុំ យើងអត់ជិតស្និទ្ធដូចឥឡូវ។ | *pel kuot neuv thveu may knhom, yeung ot jet-s'net doech ey-leuv.* | *pel kuot neuv thveu may nhom, yeung ot jet-s'net doech ey-leuv.* |
 

@@ -10,7 +10,7 @@ sidebar:
 related:
   - emotions-and-feelings/afraid-to-do-ot-hean
   - connecting-ideas-and-conjunctions/in-case-ka-ra-ney
-  - emotions-and-feelings/feelings-that-happening-baan
+  - emotions-and-feelings/happy-glad-that-dael-baan
 ---
 
 ## Meaning & Usage

@@ -10,7 +10,7 @@ sidebar:
 related:
   - comparisons-and-degree/not-really-not-very-ot-seuv-min-seuv
   - sentence-basics/negation-te
-  - actions-and-tenses/all-entirely-auh
+  - actions-and-tenses/all-gone-out-of-auh
 ---
 
 ## Meaning & Usage

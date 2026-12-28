@@ -40,9 +40,9 @@ In casual speech, `ថ្ងៃ` (*thngai*) drops its opening *th-* to **`ngai`*
 | In the morning I like to drink coffee. | ពេលព្រឹកខ្ញុំចូលចិត្តផឹកកាហ្វេ។ | *pel preuk knhom jol-jet pheuk kaa-fe.* | *pel preuk nhom jol-jet pheuk kaa-fe.* |
 | Where do you eat lunch at noon? | ថ្ងៃត្រង់បងញ៉ាំបាយនៅណា? | *thngai trong bong nham baay neuv naa?* | *ngai trong bong nham baay neuv naa?* |
 | In the afternoon it is very hot. | ពេលរសៀលមេឃក្តៅណាស់។ | *pel ro-seal mek kdav nah.* | — |
-| Shall we go eat together this evening? | ល្ងាចនេះយើងទៅញ៉ាំបាយជាមួយគ្នាអត់? | *l'ngeach nih yeung teuv nham baay jea muoy knea ot?* | — |
+| This evening we will go watch a movie together. | ល្ងាចនេះយើងនឹងទៅមើលរឿងជាមួយគ្នា។ | *l'ngeach nih yeung neung teuv meul reung jea muoy knea.* | — |
 | At night I study Khmer. | ពេលយប់ខ្ញុំរៀនភាសាខ្មែរ។ | *pel yup knhom rean phea-saa khmae.* | *pel yup nhom rean phea-saa khmae.* |
-| Tomorrow morning he/she is going to Siem Reap. | ព្រឹកស្អែកគាត់ទៅសៀមរាប។ | *preuk s'aek kuot teuv seam reap.* | — |
+| Tomorrow morning he/she is going to Angkor Wat. | ព្រឹកស្អែកគាត់ទៅអង្គរវត្ត។ | *preuk s'aek kuot teuv ang-kaw wat.* | — |
 
 ## Notes & Common Mistakes
 

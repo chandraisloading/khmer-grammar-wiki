@@ -1,5 +1,5 @@
 ---
-title: "Personal Pronouns: ខ្ញុំ (knhom), ពួកយើង (puok yeung), គាត់ (kuot), ពួកគាត់ (puok kuot), & ពួកគេ (puok ke)"
+title: "Personal Pronouns: ខ្ញុំ (knhom), គាត់ (kuot), & More"
 description: "How to use everyday personal pronouns like ខ្ញុំ (knhom), ពួកយើង (puok yeung), and គាត់ (kuot)."
 khmer: "ខ្ញុំ / ពួកយើង / យើង / គាត់ / ពួកគាត់ / ពួកគេ / វា / នាង"
 romanization: ["puok yeung", "puok kuot", "puok ke", "knhom", "khnom", "nhom", "puk-yeung", "pouk-yeung", "pouk yeung", "pu-yeung", "yeung", "kuot", "koat", "puk-kuot", "pouk-kort", "pouk kuot", "pu-kuot", "puk-ke", "pouk-ke", "pouk ke", "pu-ke", "ke", "vea", "via", "neang"]

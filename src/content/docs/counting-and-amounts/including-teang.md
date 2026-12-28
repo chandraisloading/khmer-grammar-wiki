@@ -8,7 +8,6 @@ tags: ["nouns", "counting", "quantifiers"]
 sidebar:
   order: 10
 related:
-  - actions-and-tenses/all-entirely-auh
   - explaining-and-framing-ideas/besides-outside-of-kraov-pii
   - counting-and-amounts/some-khlah
 ---

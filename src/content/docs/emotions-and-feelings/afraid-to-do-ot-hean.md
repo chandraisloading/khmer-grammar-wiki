@@ -1,8 +1,8 @@
 ---
-title: "Afraid to Do Something: អត់ហ៊ាន (ot-hean) & ហ៊ាន (hean)"
-description: "How to say 'afraid to' do something with អត់ហ៊ាន (ot-hean) and 'dare to' with ហ៊ាន (hean)."
-khmer: "អត់ហ៊ាន / ហ៊ាន"
-romanization: ["ot-hean", "ot hean", "hean", "hien", "min hean"]
+title: "Dare to / Afraid to Do Something: ហ៊ាន (hean) & អត់ហ៊ាន (ot-hean)"
+description: "How to say 'dare to' with ហ៊ាន (hean) and 'afraid to' do something with អត់ហ៊ាន (ot-hean)."
+khmer: "ហ៊ាន / អត់ហ៊ាន"
+romanization: ["hean", "ot-hean", "ot hean", "hien", "min hean"]
 level: A2
 tags: ["verbs", "emotions", "negation"]
 sidebar:
@@ -18,34 +18,31 @@ related:
 
 | Meaning | Expression | Romanization |
 | :--- | :--- | :--- |
-| afraid / scared to [do something] *(lit. "don't dare to")* | `អត់ហ៊ាន + [Verb]` | *ot-hean + [Verb]* |
 | not afraid to / dare to [do something] | `ហ៊ាន + [Verb]` | *hean + [Verb]* |
+| afraid / scared to [do something] *(lit. "don't dare to")* | `អត់ហ៊ាន + [Verb]` | *ot-hean + [Verb]* |
 
 ## Structure
 
-> **Afraid to do something:** `[Subject] + អត់ហ៊ាន (*ot-hean*) + [Verb] (+ ទេ te)`
->
 > **Not afraid / Dare to do something:** `[Subject] + ហ៊ាន (*hean*) + [Verb]`
+>
+> **Afraid to do something:** `[Subject] + អត់ហ៊ាន (*ot-hean*) + [Verb] (+ ទេ te)`
 
 ## Examples
 
-### 1. Afraid to do something (`អត់ហ៊ាន` *ot-hean*)
+### 1. Not afraid / Dare to (`ហ៊ាន` *hean*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm afraid to stay alone at home. | ខ្ញុំអត់ហ៊ាននៅផ្ទះម្នាក់ឯង។ | *Knhom ot-hean neuv phteah m'neak aeng.* | *nhom ot-hean neuv phteah m'neak aeng.* |
-| I'm afraid to drive fast at night. | ខ្ញុំអត់ហ៊ានបើកឡានលឿនពេលយប់។ | *Knhom ot-hean baek laan leun pel yup.* | *nhom ot-hean baek laan leun pel yup.* |
-| I'm afraid to try new food. | ខ្ញុំអត់ហ៊ានសាកម្ហូបថ្មី។ | *Knhom ot-hean saak ma-hop thmey.* | *nhom ot-hean saak ma-hop thmey.* |
-| I'm afraid to cook next to my mom. | ខ្ញុំអត់ហ៊ានធ្វើម្ហូបនៅជិតម៉ា។ | *Knhom ot-hean thveu ma-hop neuv jet maa.* | *nhom ot-hean thveu ma-hop neuv jet maa.* |
-| I'm afraid to say no to people. | ខ្ញុំអត់ហ៊ាននិយាយ "អត់ទេ" ជាមួយគេ។ | *Knhom ot-hean ni-yeay "ot te" jea-muoy ke.* | *nhom ot-hean ni-yeay "ot te" jea-muoy ke.* |
-| I'm afraid of talking in front of a lot of people. | ខ្ញុំអត់ហ៊ាននិយាយនៅមុខមនុស្សច្រើន។ | *Knhom ot-hean ni-yeay neuv mouk m'nuh jreun.* | *nhom ot-hean ni-yeay neuv mouk m'nuh jreun.* |
-
-### 2. Not afraid / Dare to (`ហ៊ាន` *hean*)
-
-| English | Khmer | Romanization | Casual |
-| :--- | :--- | :--- | :--- |
-| I'm not afraid to try new food. | ខ្ញុំហ៊ានសាកម្ហូបថ្មី។ | *Knhom hean saak ma-hop thmey.* | *nhom hean saak ma-hop thmey.* |
+| I'm not afraid to try new food. | ខ្ញុំហ៊ានសាកម្ហូបថ្មី។ | *knhom hean saak ma-hop thmey.* | *nhom hean saak ma-hop thmey.* |
 | Are you not afraid to stay home alone? | អូនហ៊ាននៅផ្ទះម្នាក់ឯងអត់? | *oun hean neuv phteah m'neak aeng ot?* | — |
+
+### 2. Afraid to do something (`អត់ហ៊ាន` *ot-hean*)
+
+| English | Khmer | Romanization | Casual |
+| :--- | :--- | :--- | :--- |
+| I'm afraid to stay alone at home. | ខ្ញុំអត់ហ៊ាននៅផ្ទះម្នាក់ឯង។ | *knhom ot-hean neuv phteah m'neak aeng.* | *nhom ot-hean neuv phteah m'neak aeng.* |
+| I'm afraid to drive fast at night. | ខ្ញុំអត់ហ៊ានបើកឡានលឿនពេលយប់។ | *knhom ot-hean baek laan leun pel yup.* | *nhom ot-hean baek laan leun pel yup.* |
+| I'm afraid of talking in front of a lot of people. | ខ្ញុំអត់ហ៊ាននិយាយនៅមុខមនុស្សច្រើន។ | *knhom ot-hean ni-yeay neuv mouk m'nuh jreun.* | *nhom ot-hean ni-yeay neuv mouk m'nuh jreun.* |
 
 ## Notes & Common Mistakes
 

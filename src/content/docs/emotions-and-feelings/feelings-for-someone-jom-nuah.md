@@ -1,5 +1,5 @@
 ---
-title: "Feeling Something for Someone Else ('Happy/Excited for You'): ជំនួស (jom-nuah)"
+title: "Feeling for Someone Else ('Happy/Excited for You'): ជំនួស (jom-nuah)"
 description: "How to say you feel happy or excited for someone else using ជំនួស (jom-nuah)."
 khmer: "ជំនួស"
 romanization: ["jom-nuah", "jom-nuahh", "chom-nuos", "jom-nuos"]
@@ -28,14 +28,12 @@ In one-on-one conversation, it is very natural to **drop both the subject (*"I"*
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm happy for you! | ខ្ញុំសប្បាយចិត្តជំនួស! | *knhom sab-baay-jet jom-nuah!* | *nhom sab-baay-jet jom-nuah!* |
-| Happy for you! *(dropping "I" and "you" one-on-one)* | សប្បាយចិត្តជំនួស! | *sab-baay-jet jom-nuah!* | — |
+| Happy for you! | សប្បាយចិត្តជំនួស! | *sab-baay-jet jom-nuah!* | — |
 | I'm excited for you! | រំភើបជំនួស! | *rum-pheup jom-nuah!* | — |
 | I'm happy for him/her. | ខ្ញុំសប្បាយចិត្តជំនួសគាត់។ | *knhom sab-baay-jet jom-nuah kuot.* | *nhom sab-baay-jet jom-nuah kuot.* |
 
 ## Notes & Common Mistakes
 
 - **Don't use `សម្រាប់` (*som-rap*) for feelings:** Although `សម្រាប់` (*som-rap*) translates to English *"for"* (e.g., a gift *for* someone, or something meant *for* someone), Khmer does **not** use `សម្រាប់` (*som-rap*) to say you feel happy or excited *for* someone. Always use **`ជំនួស` (*jom-nuah*)** for empathy/shared feelings.
-- **Why `ជំនួស` (*jom-nuah*) works here:** Because `ជំនួស` (*jom-nuah*) also means *"instead / in place of"*, saying `សប្បាយចិត្តជំនួស` (*sab-baay-jet jom-nuah*) carries the warm nuance of *"I'm so happy as if I were in your place."*
-- **Dropping pronouns in one-on-one conversation:** When speaking directly to someone, dropping both `ខ្ញុំ` (*knhom*, "I") and the word for *"you"* (`សប្បាយចិត្តជំនួស!` *sab-baay-jet jom-nuah!*, `រំភើបជំនួស!` *rum-pheup jom-nuah!*) sounds completely natural and enthusiastic.
+- **Why `ជំនួស` (*jom-nuah*) works here:** Because `ជំនួស` (*jom-nuah*) means *"instead / in place of"*, saying `សប្បាយចិត្តជំនួស` (*sab-baay-jet jom-nuah*) carries the warm nuance of *"I'm so happy as if I were in your place."*
 - **Compare with feelings *toward* someone:** To express feelings directed **at** someone or something (*"angry with"*, *"annoyed with"*, *"scared of"*), see [Emotions Toward Someone or Something](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/).

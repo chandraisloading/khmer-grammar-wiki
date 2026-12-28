@@ -6,7 +6,7 @@ romanization: ["kraoy maok", "kraoy mok", "kraoy mao", "kraoy maok tiet"]
 level: B1
 tags: ["conjunctions", "sequence", "time", "storytelling"]
 sidebar:
-  order: 8
+  order: 9
 related:
   - sequencing-events/next-after-bon-top-maok-vs-bon-top-pii
   - time-and-duration/later-after-kraoy
@@ -20,8 +20,6 @@ related:
 
 It combines [`ក្រោយ` (*kraoy*, "after / behind")](/khmer-grammar-wiki/time-and-duration/later-after-kraoy/) + `មក` (*maok*, "come", literally *"coming after"*), and pairs especially naturally with [`ដំបូងៗ` (*dom-boung dom-boung*, *"at first / originally"*)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/) to show how a story or situation unfolded over time.
 
-In casual speech, `មក` (*maok*) often drops its final *-k* so `ក្រោយមក` (*kraoy maok*) sounds like **`kraoy mao`**.
-
 ## Structure
 
 > **Advancing a story ("Later on, ..."):** `ក្រោយមក (*kraoy maok*), [Next Event / Clause]`
@@ -32,11 +30,10 @@ In casual speech, `មក` (*maok*) often drops its final *-k* so `ក្រោ�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
+| Later on, he/she moved out. | ក្រោយមក គាត់បានរើផ្ទះ។ | *kraoy maok, kuot baan reu phteah.* | — |
+| Later on after that, we became close friends. | ក្រោយមកទៀត យើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok teat, yeung klaay jea mit-pheak jet-s'net.* | — |
 | At first I didn't like coffee, but later on I started liking it. | ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។ | *dom-boung dom-boung knhom ot jol-jet kaa-fe te, tae kraoy maok jol-jet vinh.* | *d'boung d'boung nhom ot jol-jet kaa-fe te, ta kraoy maok jol-jet vinh.* |
 | Originally we planned to go to Siem Reap, but later on we changed our minds. | ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae kraoy maok b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta kraoy maok b'do jet.* |
-| Later on, he/she moved to Phnom Penh. | ក្រោយមក គាត់បានផ្លាស់ទៅនៅភ្នំពេញ។ | *kraoy maok, kuot baan phlah teuv neuv phnom pinh.* | — |
-| Later on after that, we became close friends. | ក្រោយមកទៀត ពួកយើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok teat, puok yeung klaay jea mit-pheak jet-s'net.* | — |
-| We argued a bit, but later on we made up. | យើងឈ្លោះគ្នាបន្តិច តែក្រោយមកត្រូវគ្នាវិញ។ | *yeung chluoh knea bon-tik, tae kraoy maok trov knea vinh.* | *yeung chluoh knea n'tik, ta kraoy maok trov knea vinh.* |
 
 ## Notes & Common Mistakes
 

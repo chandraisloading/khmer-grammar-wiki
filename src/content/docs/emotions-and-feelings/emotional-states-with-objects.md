@@ -1,8 +1,8 @@
 ---
-title: "Emotions Toward Someone or Something: Subject + [Emotion] + [Object]"
-description: "How to express feelings directed at someone or something, like 'angry with' or 'scared of'."
-khmer: "ខឹង / ធុញ / ខ្លាច / ខកចិត្តនឹង"
-romanization: ["kheung", "keng", "thoinh", "khlaach", "klach", "khok-jet neung", "kawkh-jet neng", "khok-chet neng"]
+title: "Emotions Toward Someone or Something: [Emotion] + [Object / Verb]"
+description: "How to direct emotions at a person, thing, or action without 'to be' or a preposition."
+khmer: "ខឹង / ធុញ / ខ្លាច / ពេញចិត្ត / នឹក / ខកចិត្តនឹង"
+romanization: ["kheung", "keng", "thoinh", "khlaach", "klach", "pinh-jet", "neuk", "khok-jet neung", "kawkh-jet neng", "khok-chet neng"]
 level: A2
 tags: ["sentence-structure", "emotions", "verbs"]
 sidebar:
@@ -10,47 +10,35 @@ sidebar:
 related:
   - emotions-and-feelings/feelings-about-situation-reung
   - emotions-and-feelings/feelings-for-someone-jom-nuah
-  - emotions-and-feelings/feelings-that-happening-baan
+  - emotions-and-feelings/happy-glad-that-dael-baan
   - emotions-and-feelings/common-emotion-words
 ---
 
 ## Meaning & Usage
 
-In English, emotional states require *"to be"* plus a preposition (*"angry **with**"*, *"annoyed **with**"*, *"scared **of**"*). In everyday Khmer, most emotion words work directly like transitive verbs: you place the person or thing **right after the emotion word** with no *"to be"* and no preposition:
-
-| Meaning | Emotion | Romanization |
-| :--- | :--- | :--- |
-| angry / mad (with) | `ខឹង` | *kheung* |
-| annoyed / fed up (with) | `ធុញ` | *thoinh* |
-| scared / afraid (of) | `ខ្លាច` | *khlaach* |
-| disappointed (in); **exception: requires `នឹង` (*neung*)** | `ខកចិត្តនឹង` | *khok-jet neung* |
+In English, emotional states require *"to be"* plus a preposition (*"angry **with**"*, *"pleased **with**"*, *"scared **of**"*, *"tired **of**"*). In everyday Khmer, most emotion words work directly like transitive verbs: place the **person, thing, or action** right after the emotion word with no *"to be"* and no preposition.
 
 In casual speech, `ងងឹត` (*ngo-ngeut*) often shifts to **`l'ngeut`**.
 
+:::tip[Direct Target vs. រឿង (reung)]
+Use this direct pattern for the person, thing, or immediate action your feeling is aimed **at** (`ខ្ញុំខឹងគាត់` *knhom kheung kuot*, *"I'm angry at him"*). When reacting to a **situation, topic, or event**, add [`រឿង` (*reung*, "about")](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/) instead (`ខ្ញុំខឹងរឿងយប់មិញ` *knhom kheung reung yup minh*, *"I'm angry about last night"*).
+:::
+
 ## Structure
 
-> **Standard Pattern:** `[Subject] + [Emotion] + [Object]`
->
-> **Exception ("Disappointed in"):** `[Subject] + ខកចិត្ត (*khok-jet*) + នឹង (*neung*) + [Object]`
+> **[Subject] + [Emotion] + [Person / Thing / Action]**
 
 ## Examples
 
-### 1. Standard Pattern (`Subject + [Emotion] + [Object]`)
-
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I was angry with him. | ខ្ញុំខឹងគាត់។ | *Knhom kheung kuot.* | *nhom kheung kuot.* |
-| I am annoyed with my colleagues. | ខ្ញុំធុញអ្នកធ្វើការ។ | *Knhom thoinh neak thveu kaa.* | *nhom thoinh neak thveu kaa.* |
-| I'm scared of the dark. | ខ្ញុំខ្លាចងងឹត។ | *Knhom khlaach ngo-ngeut.* | *nhom khlaach l'ngeut.* |
-
-### 2. Exception: Disappointed (`ខកចិត្តនឹង` *khok-jet neung*)
-
-| English | Khmer | Romanization | Casual |
-| :--- | :--- | :--- | :--- |
-| I'm disappointed in you. | ខ្ញុំខកចិត្តនឹងបង។ | *Knhom khok-jet neung bong.* | *nhom khok-jet neung bong.* |
+| I was angry with him/her. | ខ្ញុំខឹងគាត់។ | *knhom kheung kuot.* | *nhom kheung kuot.* |
+| I'm scared of the dark. | ខ្ញុំខ្លាចងងឹត។ | *knhom khlaach ngo-ngeut.* | *nhom khlaach l'ngeut.* |
+| I'm really pleased with this job. | ខ្ញុំពេញចិត្តការងារនេះណាស់។ | *knhom pinh-jet kaa-ngea nih nah.* | *nhom pinh-jet kaa-ngea nih nah.* |
+| I'm really tired of waiting. | ខ្ញុំធុញចាំណាស់។ | *knhom thoinh jam nah.* | *nhom thoinh jam nah.* |
 
 ## Notes & Common Mistakes
 
-- **No *"to be"* needed:** Don't add a verb for *"am / is / was"* before Khmer emotions. `ខ្ញុំខឹងគាត់` (*Knhom kheung kuot*) works for present or past depending on context.
-- **No preposition for most everyday emotions:** Unlike English (*"angry **with**"*, *"scared **of**"*), everyday spoken Khmer goes straight from the emotion to the object (`ខឹងគាត់` *kheung kuot*, `ខ្លាចងងឹត` *khlaach ngo-ngeut*). (In more formal speech, you may occasionally hear `នឹង` *neung* after `ខឹង` *kheung* or `ធុញ` *thoinh*, e.g. `ខឹងនឹងគាត់` *kheung neung kuot*, but dropping it is standard in daily conversation.)
-- **Keep `នឹង` (*neung*) for `ខកចិត្ត` (*khok-jet*):** Unlike the emotions above, `ខកចិត្ត` (*khok-jet*, literally *"missed/failed heart"*) keeps the preposition `នឹង` (*neung*, "with / in") before the person or thing you are disappointed in (`ខកចិត្តនឹង...` *khok-jet neung...*).
+- **No *"to be"* needed:** Don't add a verb for *"am / is / was"* before Khmer emotions. `ខ្ញុំខឹងគាត់` (*knhom kheung kuot*) works for present or past depending on context.
+- **Exception with `នឹង` (*neung*, "with / in"):** `ខកចិត្ត` (*khok-jet*, "disappointed") keeps `នឹង` (*neung*) before a person or thing (`ខ្ញុំខកចិត្តនឹងបង` *knhom khok-jet neung bong*, *"I'm disappointed in you"*). In formal speech, you may also hear `នឹង` after `ខឹង` (*kheung*), `ធុញ` (*thoinh*), or `ពេញចិត្ត` (*pinh-jet*), though dropping it is standard in everyday conversation.
+- **Other emotion patterns:** For *"afraid to [do an action]"*, use [`អត់ហ៊ាន` (*ot-hean*)](/khmer-grammar-wiki/emotions-and-feelings/afraid-to-do-ot-hean/) instead of `ខ្លាច` (*khlaach*). For feeling happy or glad **that** an event happened, use [`បាន` (*baan*)](/khmer-grammar-wiki/emotions-and-feelings/happy-glad-that-dael-baan/). To say you feel happy **for** someone else, use [`ជំនួស` (*jom-nuah*)](/khmer-grammar-wiki/emotions-and-feelings/feelings-for-someone-jom-nuah/).

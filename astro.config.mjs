@@ -81,6 +81,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { label: 'Welcome!', link: '/' },
+            { label: 'Acknowledgments', slug: 'acknowledgments' },
             { label: 'How to Use This Wiki', slug: 'getting-started/how-to-use' },
             { label: 'Spoken Khmer & Register', slug: 'getting-started/spoken-khmer-register' },
             { label: 'Romanization Guide', slug: 'getting-started/romanization-guide' },

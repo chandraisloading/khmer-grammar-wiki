@@ -14,12 +14,14 @@ related:
 
 ## Meaning & Usage
 
-`ដើម្បី` (*dam-bei*) means **"in order to"** or **"so that"**. It introduces the **purpose or goal** behind an action.
+`ដើម្បី` (*dam-bei*) and `ឱ្យ` (*aoy*) both express the **purpose or goal** behind an action, equivalent to English **"in order to"** and **"so that"**.
 
-You can express purpose in two main ways:
+However, unlike in English, these are not interchangeable in Khmer. The difference in using **`ដើម្បី` (*dam-bei*)** and **`ឱ្យ` (*aoy*)** lies in **who (or what) does the second part**. Think of **`ដើម្បី` (*dam-bei*)** as pointing to **your own goal**, and **`ឱ្យ` (*aoy*)** (literally *"give / let"*) as **handing off an outcome to someone or something else**.
 
-- **With `ដើម្បី` (*dam-bei*) before a verb** (*"in order to [do something]"*) when the subject stays the same.
-- **With `ឱ្យ` (*aoy*) (or more formally `ដើម្បីឱ្យ` *dam-bei aoy*)** (*"so that [someone/something]..."*) when expressing a desired outcome or switching to a different subject.
+| Khmer | When to Use It | English Feel |
+| :--- | :--- | :--- |
+| **`ដើម្បី` (*dam-bei*)** | The goal is for the same subject | *"in order to / for [goal]"* |
+| **`ឱ្យ` (*aoy*)** (or formal `ដើម្បីឱ្យ` *dam-bei aoy*) | The goal is for someone/something else | *"so that [goal]..."* |
 
 ## Structure
 
@@ -32,17 +34,18 @@ You can express purpose in two main ways:
 ## Examples
 
 ### 1. In Order To (`ដើម្បី` *dam-bei* + Verb)
+In the following examples, notice how the "goal" points back to the original subject.
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | I'm learning Khmer in order to speak with my family. | ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *knhom rean phea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* | *nhom rean phea-saa khmae dam-bei ni-yeay jea-muoy kruo-saa.* |
 | He/she is saving money to buy a house. | គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy dam-bei tinh phteah.* | — |
-| I'm doing this in order to have good health. | ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។ | *knhom thveu nih dam-bei sok-pheap la-aw.* | *nhom thveu nih dam-bei sok-pheap la-aw.* |
+| I exercise in order to have good health. | ខ្ញុំហាត់ប្រាណដើម្បីសុខភាពល្អ។ | *knhom haat praan dam-bei sok-pheap la-aw.* | *nhom haat praan dam-bei sok-pheap la-aw.* |
 | In order to know Khmer, you have to practice speaking every day. | ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal thngai.* | *dam-bei jeh phea-saa khmae, trov hat ni-yeay roal ngai.* |
 
 ### 2. So That (`ឱ្យ` *aoy*)
 
-In everyday speech, just **`ឱ្យ` (*aoy*)** is used for *"so that"* (adding `ដើម្បី` *dam-bei* in front as `ដើម្បីឱ្យ` *dam-bei aoy* is more formal/verbose). Literally, `ឱ្យ` (*aoy*) is the word for **"give"**, and here it carries the sense of **"to allow"** (e.g., *"open the window to allow air to come in"*):
+In everyday speech, just **`ឱ្យ` (*aoy*)** is used for *"so that"* (adding `ដើម្បី` *dam-bei* in front as `ដើម្បីឱ្យ` *dam-bei aoy* is more formal/verbose). Literally, `ឱ្យ` (*aoy*) is the word for **"give"**, and here it carries the sense of **"to allow"** (e.g., *"open the window to allow air to come in"*). In these examples, notice how the "goal" points to a different target than the original subject.
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |

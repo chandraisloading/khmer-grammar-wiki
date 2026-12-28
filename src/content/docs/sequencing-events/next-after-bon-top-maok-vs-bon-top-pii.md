@@ -2,12 +2,13 @@
 title: "'Next / After That' vs. 'After [X]': បន្ទាប់មក (bon-top maok) & បន្ទាប់ពី (bon-top pii)"
 description: "How to sequence steps with បន្ទាប់មក (bon-top maok) and បន្ទាប់ពី (bon-top pii)."
 khmer: "បន្ទាប់មក / បន្ទាប់ពី"
-romanization: ["bon-top maok", "bon-top pii", "bon-toap maok", "bon-toap pii", "bon-top pii neng"]
-level: A2
+romanization: ["bon-top maok", "bon-top pii", "bon-top maok teat", "bon-toap maok", "bon-toap pii", "bon-top pii neng"]
+level: B1
 tags: ["conjunctions", "sequence", "time", "storytelling"]
 sidebar:
   order: 2
 related:
+  - sequencing-events/first-step-dom-boung
   - sequencing-events/later-on-kraoy-maok
   - sequencing-events/before-mun-pel
   - time-and-duration/later-after-kraoy
@@ -24,27 +25,27 @@ related:
 | **Next, ... / Then, ... / After that, ...** | `បន្ទាប់មក` | *bon-top maok* | **The next clause / step** |
 | **After [event / noun], ...** | `បន្ទាប់ពី` | *bon-top pii* | **The earlier event or noun** |
 
-In casual speech, `មក` (*maok*) often drops its final *-k* so `បន្ទាប់មក` (*bon-top maok*) sounds like **`bon-top mao`**.
-
 ## Structure
 
-> **Next step ("Next / After that, ..."):** `[Step 1]. បន្ទាប់មក (*bon-top maok*), [Step 2]`
+> **Next step ("Next / After that, ..."):** `[Step 1]. បន្ទាប់មក(ទៀត) (*bon-top maok (teat)*), [Step 2]`
 >
-> **Naming the earlier event ("After [X], ..."):** `បន្ទាប់ពី (*bon-top pii*) + [Event / Noun], [Main Clause]`
+> **Naming the earlier event ("After [X], ..."):** `បន្ទាប់ពី (*bon-top pii*) + [Event / Noun] (+ ហើយ *haeuy*), [Main Clause]`
+
+`បន្ទាប់ពី` (*bon-top pii*) is often paired with `ហើយ` (*haeuy*) at the end of the event clause to mark that the first event is finished before the next begins.
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | First, put cooking oil in the pan. Next, add the garlic. *(recipe / steps)* | ដំបូងដាក់ប្រេងឆាចូលខ្ទះ។ បន្ទាប់មក ដាក់ខ្ទឹមសចូល។ | *dom-boung dak preng chaa jol k'teah. bon-top maok, dak k'teum saw jol.* | *d'boung dak preng chaa jol k'teah. bon-top maok, dak k'teum saw jol.* |
-| After the water boils, put the noodles in. *(recipe / steps)* | បន្ទាប់ពីទឹកពុះ ដាក់មីចូល។ | *bon-top pii teuk puh, dak mii jol.* | — |
-| He/she graduated from university. After that, he/she moved to Phnom Penh for work. *(storytelling)* | គាត់រៀនចប់សាកលវិទ្យាល័យ។ បន្ទាប់មក គាត់ផ្លាស់ទៅធ្វើការនៅភ្នំពេញ។ | *kuot rean jop saa-kol-vit-yea-lai. bon-top maok, kuot phlah teuv thveu kaa neuv phnom pinh.* | — |
-| After graduating, he/she opened a coffee shop. *(storytelling)* | បន្ទាប់ពីរៀនចប់ គាត់បើកហាងកាហ្វេមួយ។ | *bon-top pii rean jop, kuot baek haang kaa-fe muoy.* | — |
+| After the water boils, put the noodles in. *(recipe / steps)* | បន្ទាប់ពីទឹកពុះហើយ ដាក់មីចូល។ | *bon-top pii teuk puh haeuy, dak mii jol.* | — |
+| He/she graduated from university. After that, he/she went to work in Phnom Penh. *(storytelling)* | គាត់រៀនចប់សាកលវិទ្យាល័យ។ បន្ទាប់មក គាត់ទៅធ្វើការនៅភ្នំពេញ។ | *kuot rean jop saa-kol-vit-yea-lai. bon-top maok, kuot teuv thveu kaa neuv phnom pinh.* | — |
+| After graduating, he/she opened a coffee shop. *(storytelling)* | បន្ទាប់ពីរៀនចប់ហើយ គាត់បើកហាងកាហ្វេមួយ។ | *bon-top pii rean jop haeuy, kuot baek haang kaa-fe muoy.* | — |
 | Turn right at the traffic light. After that, walk straight for about 5 minutes. *(directions)* | បត់ស្ដាំនៅភ្លើងស្តុប។ បន្ទាប់ពីហ្នឹង ដើរត្រង់ប្រហែលប្រាំនាទី។ | *bot s'dam neuv phleung stop. bon-top pii nung, daeu trong pro-hael pram nea-tii.* | *bot s'dam neuv phleung stop. bon-top pii nung, daeu trong p'hael pram nea-tii.* |
 
 ## Notes & Common Mistakes
 
-- **Don't put an event right after `បន្ទាប់មក` (*bon-top maok*):** To say *"after graduating"*, use **`បន្ទាប់ពីរៀនចប់`** (*bon-top pii rean jop*), not `បន្ទាប់មករៀនចប់`.
+- **Pairing `បន្ទាប់មក` (*bon-top maok*) with `ទៀត` (*teat*):** Speakers often add `ទៀត` (*teat*) to say **`បន្ទាប់មកទៀត`** (*bon-top maok teat*, *"continuing on / next after that"*) when moving further along in a multi-step set of instructions or a longer story.
 - **`បន្ទាប់មក` (*bon-top maok*) vs. [`ក្រោយមក` (*kraoy maok*)](/khmer-grammar-wiki/sequencing-events/later-on-kraoy-maok/):**
   - **`បន្ទាប់មក` (*bon-top maok*)** = **"next / right after that"**: step-by-step sequence (instructions, directions, immediate next events).
   - **`ក្រោយមក` (*kraoy maok*)** = **"later on / eventually"**: broader passage of time in storytelling (*"At first I didn't like coffee, but later on I did"*).

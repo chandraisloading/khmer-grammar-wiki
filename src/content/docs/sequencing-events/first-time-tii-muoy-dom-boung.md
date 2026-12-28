@@ -42,16 +42,15 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 | :--- | :--- | :--- | :--- |
 | This is the first time that I've visited Cambodia. | នេះជាលើកទីមួយដែលខ្ញុំមកស្រុកខ្មែរ។ | *nih jea leuk tii muoy dael knhom maok srok khmae.* | *nih jea leuk tii muoy dae nhom maok srok khmae.* |
 | That was the first time that we met. | នោះជាលើកដំបូងដែលយើងជួបគ្នា។ | *nuh jea leuk dom-boung dael yeung juop knea.* | *nuh jea leuk d'boung dae yeung juop knea.* |
-| This is the first time I've eaten prahok. | នេះជាលើកដំបូងដែលខ្ញុំញ៉ាំប្រហុក។ | *nih jea leuk dom-boung dael knhom nham pro-hok.* | *nih jea leuk d'boung dae nhom nham pro-hok.* |
-| He/she is the first person that I knew here. | គាត់ជាមនុស្សទីមួយដែលខ្ញុំស្គាល់នៅទីនេះ។ | *kuot jea m'nuh tii muoy dael knhom skoal neuv tii nih.* | *kuot jea m'nuh tii muoy dae nhom skoal neuv tii nih.* |
+| This is the first time I've eaten prahok. | នេះជាលើកដំបូងដែលខ្ញុំញ៉ាំប្រហុក។ | *nih jea leuk dom-boung dael knhom nham pro-hok.* | *nih jea leuk d'boung dae nhom nham pa'hok.* |
 
 ### 2. "When [Event] Happened for the First Time..." (`ពេល ... ដំបូង`)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | When I came to Cambodia for the first time, I didn't know how to speak Khmer. | ពេលខ្ញុំមកស្រុកខ្មែរដំបូង ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។ | *pel knhom maok srok khmae dom-boung, knhom ot jeh ni-yeay khmae te.* | *pel nhom maok srok khmae d'boung, nhom ot jeh ni-yeay khmae te.* |
-| When we first met, he/she was very shy! | ពេលយើងជួបគ្នាដំបូង គាត់ខ្មាសអៀនណាស់! | *pel yeung juop knea dom-boung, kuot khmah-ean nah!* | *pel yeung juop knea d'boung, kuot khmah-ean nah!* |
-| When I first started working, I was very nervous! | ពេលខ្ញុំចាប់ផ្ដើមធ្វើការដំបូង ខ្ញុំភ័យណាស់! | *pel knhom jap-phdaem thveu kaa dom-boung, knhom phey nah!* | *pel nhom jap-phdaem thveu kaa d'boung, nhom phey nah!* |
+| When we first met, he/she was very shy! | ពេលយើងជួបគ្នាដំបូង គាត់អៀនណាស់! | *pel yeung juop knea dom-boung, kuot ean nah!* | *pel yeung juop knea d'boung, kuot ean nah!* |
+| When I first saw you, the feeling stayed in my memory. *(opening line of ["Falling" by Jenna Norodom](https://www.youtube.com/watch?v=oalNSymXzrQ))* | ពេលបានឃើញដំបូង អារម្មណ៍ចងចាំ។ | *pel baan kheunh dom-boung, aa-rom jong-jam.* | *pel baan kheunh d'boung, aa-rom jong-jam.* |
 
 ## Notes & Common Mistakes
 
@@ -60,4 +59,3 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
   - Use **`ពេល [Event] ដំបូង` (*pel [event] dom-boung*)** at the **start of a sentence** to set the scene for what happened the first time (*"**When** I first came to Cambodia, ..."*).
 - **`លើក` (*leuk*) vs. `ដង` (*dong*):** Both mean *"time / occurrence,"* but when counting ordinals like **"the first time"**, **"the second time"**, etc., Khmer uses **`លើក` (*leuk*)** (`លើកទីមួយ` *leuk tii muoy*, `លើកទីពីរ` *leuk tii pii*) rather than [`ដង` (*dong*)](/khmer-grammar-wiki/time-and-duration/number-of-times-dong/), which is used for counting how many times (*"once, twice"*).
 - **Reduplicated `ដំបូងៗ` (*dom-boung dom-boung*) = *"originally / at first"*:** Doubling `ដំបូង` (*dom-boung*) shifts the meaning to *"originally / at first"*. See ['Originally / At First': ដំបូងៗ (dom-boung dom-boung)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/).
-- **Don't confuse with `សិន` (*sin*) / `មុន` (*mun*):** For *"do X first"* (before other tasks or before other people), see ['First': សិន (sin) vs. មុន (mun)](/khmer-grammar-wiki/sequencing-events/first-sin-vs-mun/).

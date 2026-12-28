@@ -14,9 +14,13 @@ related:
 
 ## Meaning & Usage
 
-`ករណី` (*ka-ra-ney*) literally means **"case / situation"**, and works as **"in case [something happens]"** when talking about preparing for a possibility.
+`ករណី` (*ka-ra-ney*) literally means **"case / situation"**, and works as **"in case [something happens]"** when talking about preparing for a possibility. It is slightly more neutral or formal (common in rules, notices, and workplace speech).
 
 In casual speech, `ករណី` (*ka-ra-ney*) compresses its middle syllable to **`ka-n'ney`**.
+
+:::tip[More Conversational Option: ខ្លាចថា (khlaach thaa)]
+In everyday spoken Khmer, when *"in case"* means you're preparing out of worry that something might happen, native speakers often reach for **`ខ្លាច` (*khlaach*) / `ខ្លាចថា` (*khlaach thaa*, "afraid that")** instead of `ករណី` (*ka-ra-ney*). See [Afraid That (A Situation Will Happen): ខ្លាចថា (khlaach thaa)](/khmer-grammar-wiki/emotions-and-feelings/afraid-that-khlaach-thaa/).
+:::
 
 ## Structure
 
@@ -24,25 +28,13 @@ In casual speech, `ករណី` (*ka-ra-ney*) compresses its middle syllable to
 
 ## Examples
 
-### 1. Using `ករណី` (*ka-ra-ney*)
-
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | Take an umbrella in case it rains. | យកឆ័ត្រទៅករណីភ្លៀង។ | *youk chat teuv ka-ra-ney phleang.* | *youk chat teuv ka-n'ney phleang.* |
 | Bring a jacket in case it gets cold tonight. | យកអាវរងាទៅករណីយប់នេះត្រជាក់។ | *youk aav ro-ngea teuv ka-ra-ney yup nih tro-jeak.* | *youk aav l'ngea teuv ka-n'ney yup nih t'jeak.* |
 | Bring some cash in case they don't take card. | យកលុយខ្លះទៅករណីគេអត់យកកាត។ | *youk luoy khlah teuv ka-ra-ney ke ot youk kaat.* | *youk luoy khlah teuv ka-n'ney ke ot youk kaat.* |
 
-### 2. More Conversational Alternative: Using `ខ្លាច` (*khlaach*, "Afraid")
-
-When *"in case"* means you're **worried** about something happening, everyday spoken Khmer often sounds even more natural using **`ខ្លាច` (*khlaach*, "afraid")** instead of `ករណី` (*ka-ra-ney*):
-
-| English | Khmer | Romanization |
-| :--- | :--- | :--- |
-| Bring some cash, in case they don't take card. *(lit. "...afraid they don't take card")* | យកលុយទៅ ខ្លាចគេអត់យកកាត។ | *youk luoy teuv, khlaach ke ot youk kaat.* |
-| Take an umbrella, in case it rains. *(lit. "...afraid it rains")* | យកឆ័ត្រទៅ ខ្លាចភ្លៀង។ | *youk chat teuv, khlaach phleang.* |
-
 ## Notes & Common Mistakes
 
-- **Register check (`ករណី` vs. `ខ្លាច`):** `ករណី` (*ka-ra-ney*, spoken *ka-n'ney*) is slightly more formal or neutral (also common in rules, notices, and workplace speech). In casual daily conversation, switching to [`ខ្លាច` (*khlaach*) / `ខ្លាចថា` (*khlaach thaa*)](/khmer-grammar-wiki/emotions-and-feelings/afraid-that-khlaach-thaa/) when you're preparing out of worry is often what native speakers reach for first.
 - **Notice `យក ... ទៅ` (*youk ... teuv*):** All three examples use directional [`ទៅ` (*teuv*)](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/) after the item (`យកឆ័ត្រទៅ` *youk chat teuv*, *"take an umbrella along [with you going out]"*).
 - **Compare with regular *"if"*:** For general conditional sentences, see ['If': បើ (ba) & បើសិនជា (ba-sen jea)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/if-ba-sen-jea/).

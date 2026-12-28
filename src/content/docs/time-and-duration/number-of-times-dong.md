@@ -5,6 +5,7 @@ khmer: "ដង / ម្ដង / ម្ដងទៀត / យូរៗម្ដង
 romanization: ["dong", "muoy dong", "m'dong", "pi dong", "pi bey dong", "roal-dong", "m'dong tiet", "yuu yuu m'dong", "bon-maan dong"]
 level: A2
 tags: ["verbs", "time", "frequency", "counting"]
+audioAllTables: true
 sidebar:
   order: 9
 related:

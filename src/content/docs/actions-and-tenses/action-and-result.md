@@ -8,7 +8,7 @@ tags: ["verbs", "negation", "resultative", "sentence-structure"]
 sidebar:
   order: 14
 related:
-  - actions-and-tenses/all-entirely-auh
+  - actions-and-tenses/all-gone-out-of-auh
   - actions-and-tenses/finished-already-ruoch-haeuy
   - ability-and-possibility/couldnt-cant-ot-baan
 ---

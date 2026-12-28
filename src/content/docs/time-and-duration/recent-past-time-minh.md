@@ -44,10 +44,6 @@ If you want to clearly refer to a part of **yesterday** instead of earlier today
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | Earlier this morning I drank a cup of coffee. | ព្រឹកមិញខ្ញុំផឹកកាហ្វេមួយកែវ។ | *preuk minh knhom pheuk kaa-fe muoy kaev.* | *preuk minh nhom pheuk kaa-fe muoy kaev.* |
-| What did you eat for lunch earlier? | ថ្ងៃត្រង់មិញបងញ៉ាំអី? | *thngai trong minh bong nham ey?* | *ngai trong minh bong nham ey?* |
-| Earlier this afternoon he/she went to meet a friend. | រសៀលមិញគាត់ទៅជួបមិត្តភក្តិ។ | *ro-seal minh kuot teuv juop mit-pheak.* | — |
-| Earlier this evening it rained really hard. | ល្ងាចមិញមេឃភ្លៀងខ្លាំងណាស់។ | *l'ngeach minh mek phleang khlang nah.* | — |
-| Last night I couldn't fall asleep. | យប់មិញខ្ញុំគេងអត់លក់ទេ។ | *yup minh knhom keng ot luok te.* | *yup minh nhom keng ot luok te.* |
 | Yesterday he/she didn't come to work. | ម្សិលមិញគាត់អត់បានមកធ្វើការទេ។ | *mi-sil-minh kuot ot baan maok thveu kaa te.* | *m'sil-minh kuot ot baan maok thveu kaa te.* |
 | Mom called me last night. | ម៉ាក់ខលមកខ្ញុំយប់មិញ។ | *mak call maok knhom yup minh.* | *mak call maok nhom yup minh.* |
 

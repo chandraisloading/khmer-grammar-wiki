@@ -33,6 +33,7 @@ In Khmer, the same pair of words describes both **speed** (*fast / slow*) and **
 | The flight is delayed / late by an hour. | យន្តហោះយឺតមួយម៉ោង។ | *yun-hauh yeut muoy maong.* | — |
 | We arrived ten minutes early. | យើងមកដល់លឿនដប់នាទី។ | *yeung maok dol leun dop nea-tii.* | *yeung ma'dol leun dop nea-tii.* |
 | Today I'm going home earlier than usual. | ថ្ងៃនេះខ្ញុំទៅផ្ទះលឿនជាងរាល់ដង។ | *thngai nih knhom teuv phteah leun jeang roal-dong.* | *thngai nih nhom teuv phteah leun jeang roal-dong.* |
+| Sorry I'm late! | សុំទោស ខ្ញុំមកយឺត! | *som-toh, knhom maok yeut!* | *som-toh, nhom maok yeut!* |
 
 ## Notes & Common Mistakes
 

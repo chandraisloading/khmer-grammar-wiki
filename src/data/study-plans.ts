@@ -185,7 +185,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'actions-and-tenses/still-neuv-ta',
         'actions-and-tenses/about-to-jet',
         'actions-and-tenses/have-ever-used-to-thloap',
-        'actions-and-tenses/all-entirely-auh',
+        'actions-and-tenses/all-gone-out-of-auh',
       ],
     },
     {
@@ -201,7 +201,6 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'time-and-duration/number-of-times-dong',
         'time-and-duration/whole-time-ro-hoat',
         'sequencing-events/before-mun-pel',
-        'sequencing-events/next-after-bon-top-maok-vs-bon-top-pii',
       ],
     },
     {
@@ -243,6 +242,8 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'sequencing-events/strict-sequence-haeuy-baan',
         'sequencing-events/first-time-tii-muoy-dom-boung',
         'sequencing-events/originally-at-first-dom-boung',
+        'sequencing-events/first-step-dom-boung',
+        'sequencing-events/next-after-bon-top-maok-vs-bon-top-pii',
         'sequencing-events/later-on-kraoy-maok',
         'direction-and-placement/follow-afterward-taam-kraoy',
       ],
@@ -303,7 +304,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
       slugs: [
         'emotions-and-feelings/how-you-felt-mean-aa-rom',
         'emotions-and-feelings/feelings-about-situation-reung',
-        'emotions-and-feelings/feelings-that-happening-baan',
+        'emotions-and-feelings/happy-glad-that-dael-baan',
         'emotions-and-feelings/afraid-that-khlaach-thaa',
         'tone-emphasis-and-reactions/just-merely-kroan-tae-te',
         'tone-emphasis-and-reactions/almost-close-call-bih',

@@ -8,9 +8,9 @@ tags: ["verbs", "time", "past", "sequence"]
 sidebar:
   order: 7
 related:
+  - sequencing-events/first-step-dom-boung
   - sequencing-events/first-time-tii-muoy-dom-boung
   - time-and-duration/before-in-the-past-pii-mun
-  - time-and-duration/when-in-the-past-neuv
   - sequencing-events/later-on-kraoy-maok
 ---
 
@@ -37,6 +37,6 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 
 ## Notes & Common Mistakes
 
-- **Reduplicating `ដំបូង` (*dom-boung*) gives the *"at first / in the beginning"* feel:** Saying `ដំបូងៗ` (*dom-boung dom-boung*) naturally conveys an early stage or initial impression (*"at first..."*), whereas a single `ដំបូង` (*dom-boung*) is more often used to mean **"the first time"**. See ['The First Time': ទីមួយ (tii muoy) / ដំបូង (dom-boung)](/khmer-grammar-wiki/sequencing-events/first-time-tii-muoy-dom-boung/).
+- **Reduplicating `ដំបូង` (*dom-boung*) gives the *"at first / in the beginning"* feel:** Saying `ដំបូងៗ` (*dom-boung dom-boung*) naturally conveys an early stage or initial impression (*"at first..."*), whereas a single `ដំបូង` (*dom-boung*) is used for **"first, ..." in steps and instructions** (see ['First, ...' (Steps & Instructions): ដំបូង (dom-boung)](/khmer-grammar-wiki/sequencing-events/first-step-dom-boung/)) or **"the first time"** (see ['The First Time': ទីមួយ (tii muoy) / ដំបូង (dom-boung)](/khmer-grammar-wiki/sequencing-events/first-time-tii-muoy-dom-boung/)).
 - **Comparing with `ពីមុន` (*pii mun*, "before / in the past"):** Use **`ដំបូងៗ` (*dom-boung dom-boung*)** for the *beginning stage* of something (*"at first / originally"*), and [`ពីមុន` (*pii mun*)](/khmer-grammar-wiki/time-and-duration/before-in-the-past-pii-mun/) for general past time (*"before / previously"*).
 - **Don't confuse with `សិន` (*sin*) / `មុន` (*mun*):** For *"do X first"* before another task or ahead of other people, see ['First': សិន (sin) vs. មុន (mun)](/khmer-grammar-wiki/sequencing-events/first-sin-vs-mun/).

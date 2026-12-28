@@ -5,6 +5,7 @@ khmer: "ថ្ងៃមុន / ប៉ុន្មានថ្ងៃមុន / 
 romanization: ["thngai mun", "bon-maan thngai mun", "kal pii ... mun", "kal pii dop chnam mun", "mun"]
 level: A2
 tags: ["verbs", "aspect", "past", "time"]
+audioAllTables: true
 sidebar:
   order: 7
 related:
@@ -18,11 +19,11 @@ related:
 
 Placed **after** a time word or duration, **`មុន` (*mun*, "before")** expresses **"the other day"** or **"[time] ago"**:
 
-| Meaning | Khmer | Romanization | Casual |
+| Meaning | Pattern | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | **the other day** *(a particular, unspecified day in the past)* | `ថ្ងៃមុន` | *thngai mun* | — |
 | **a few days ago** | `ប៉ុន្មានថ្ងៃមុន` | *pon-maan thngai mun* | *p'maan thngai mun* |
-| **[X] ago** *(e.g., `ពីរម៉ោងមុន` pii maong mun, "2 hours ago")* | `[Duration] + មុន` | *[Duration] + mun* | — |
+| **[X] ago** *(e.g., `ពីរម៉ោងមុន` pii maong mun, "2 hours ago")* | `[Duration]` + `មុន` | *[Duration] + mun* | — |
 
 ## Structure
 

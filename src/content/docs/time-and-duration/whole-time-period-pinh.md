@@ -5,12 +5,13 @@ khmer: "ពេញ"
 romanization: ["pinh", "penh", "m'ngai pinh", "m'yup pinh", "m'atet pinh", "m'kae pinh", "m'chnam pinh"]
 level: B1
 tags: ["verbs", "aspect", "time", "duration"]
+audioAllTables: true
 sidebar:
   order: 11
 related:
   - time-and-duration/whole-time-ro-hoat
   - time-and-duration/duration-for-how-long-baan-haeuy
-  - actions-and-tenses/all-entirely-auh
+  - actions-and-tenses/all-gone-out-of-auh
 ---
 
 ## Meaning & Usage

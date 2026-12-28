@@ -427,7 +427,7 @@
       "rate": "-15%"
     }
   },
-  "actions-and-tenses/all-entirely-auh": {
+  "actions-and-tenses/all-gone-out-of-auh": {
     "937c101b63b3": {
       "text": "ខ្ញុំញ៉ាំអស់ហើយ។",
       "careful": "careful/937c101b63b3-voice1.mp3",
@@ -444,6 +444,12 @@
       "text": "ខ្ញុំញ៉ាំអត់អស់ទេ។",
       "careful": "careful/edd08076aef5-voice1.mp3",
       "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "a30efff6b110": {
+      "text": "ខ្ញុំអស់លុយហើយ។",
+      "careful": "careful/a30efff6b110-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
   },
@@ -1618,27 +1624,15 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "91d4727f5091": {
-      "text": "ខ្ញុំសុំបាយឆាមួយ... ហើយ... កាហ្វេមួយ... ហើយទឹកសុទ្ធមួយ។",
-      "careful": "careful/91d4727f5091-voice2.mp3",
+    "eb22c3e2623f": {
+      "text": "ខ្ញុំសុំបាយឆាមួយ... ហើយ... គុយទាវមួយ... ហើយកាហ្វេមួយ។",
+      "careful": "careful/eb22c3e2623f-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "84e186e5978b": {
       "text": "បងខ្ញុំនិងមិត្តភក្តិទៅសៀមរាប។",
       "careful": "careful/84e186e5978b-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "3d051cb0ac1a": {
-      "text": "ខ្ញុំញ៉ាំបាយហើយទៅគេង។",
-      "careful": "careful/3d051cb0ac1a-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "74333401e9d3": {
-      "text": "ខ្ញុំចូលចិត្តកាហ្វេនិងតែ។",
-      "careful": "careful/74333401e9d3-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
@@ -1702,21 +1696,9 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "64a4cb3bf08d": {
-      "text": "គាត់អត់ទៅទេដោយសារគាត់ឈឺ។",
-      "careful": "careful/64a4cb3bf08d-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "089d1417b17c": {
-      "text": "ខ្ញុំនៅផ្ទះពីព្រោះភ្លៀង។",
-      "careful": "careful/089d1417b17c-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "6664a1bc02ad": {
-      "text": "គាត់មិនទៅទេព្រោះគាត់ឈឺ។",
-      "careful": "careful/6664a1bc02ad-voice1.mp3",
+    "b1d65b70475c": {
+      "text": "ខ្ញុំចូលចិត្តពាក់ឈុតប្រពៃណីខ្មែរពីព្រោះវាស្អាត។",
+      "careful": "careful/b1d65b70475c-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
@@ -1751,6 +1733,12 @@
       "careful": "careful/7b658d155ca1-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
+    },
+    "9b6d7926e985": {
+      "text": "ខ្ញុំហត់ តែខ្ញុំសប្បាយចិត្ត!",
+      "careful": "careful/9b6d7926e985-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
     }
   },
   "connecting-ideas-and-conjunctions/even-if-still-kaw-daeoy": {
@@ -1766,15 +1754,15 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "3531ec3b49df": {
-      "text": "រវល់ក៏ដោយ ក៏គាត់នៅតែខលមកសួរសុខទុក្ខ។",
-      "careful": "careful/3531ec3b49df-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
     "3a0a6a5b9888": {
       "text": "ថ្លៃប៉ុណ្ណាក៏ដោយ ក៏ខ្ញុំទិញដែរ។",
       "careful": "careful/3a0a6a5b9888-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "decf8683302c": {
+      "text": "អត់ចេះនិយាយខ្មែរក៏ដោយ ក៏ស្រុកខ្មែរនៅតែជាកន្លែងដើរលេងល្អ។",
+      "careful": "careful/decf8683302c-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
@@ -1841,18 +1829,6 @@
       "careful": "careful/dd7fd41a0c19-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
-    },
-    "3db8c532d368": {
-      "text": "យកលុយទៅ ខ្លាចគេអត់យកកាត។",
-      "careful": "careful/3db8c532d368-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "c1849ef61bfe": {
-      "text": "យកឆ័ត្រទៅ ខ្លាចភ្លៀង។",
-      "careful": "careful/c1849ef61bfe-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
     }
   },
   "connecting-ideas-and-conjunctions/in-order-to-dam-bei": {
@@ -1868,9 +1844,9 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "14220580d4db": {
-      "text": "ខ្ញុំធ្វើនេះដើម្បីសុខភាពល្អ។",
-      "careful": "careful/14220580d4db-voice1.mp3",
+    "39e13763d376": {
+      "text": "ខ្ញុំហាត់ប្រាណដើម្បីសុខភាពល្អ។",
+      "careful": "careful/39e13763d376-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
@@ -1944,15 +1920,15 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "305e504c2794": {
-      "text": "បងចង់ទៅថ្ងៃនេះ ឬក៏ថ្ងៃស្អែក?",
-      "careful": "careful/305e504c2794-voice2.mp3",
+    "4d36c40bd1c9": {
+      "text": "ខ្ញុំមកថ្ងៃនេះឬថ្ងៃស្អែកបាន។",
+      "careful": "careful/4d36c40bd1c9-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "8daf5796c7fb": {
-      "text": "បងទៅឬអត់?",
-      "careful": "careful/8daf5796c7fb-voice1.mp3",
+    "42f828fb789e": {
+      "text": "បងប្រើលុយឬក៏កាតបាន។",
+      "careful": "careful/42f828fb789e-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
@@ -2556,14 +2532,264 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
+    "3058ba6c3f9a": {
+      "text": "ខ្ញុំខ្លាចថាគាត់អត់ចូលចិត្តខ្ញុំ។",
+      "careful": "careful/3058ba6c3f9a-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
     "96bc3423a8d8": {
       "text": "ខ្ញុំខ្លាចថាខ្ញុំទៅយឺត។",
       "careful": "careful/96bc3423a8d8-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
+    },
+    "a203eb27d76d": {
+      "text": "ខ្ញុំខ្លាចថាគាត់ភ្លេច។",
+      "careful": "careful/a203eb27d76d-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
     }
   },
-  "emotions-and-feelings/feelings-that-happening-baan": {
+  "emotions-and-feelings/afraid-to-do-ot-hean": {
+    "38e761548200": {
+      "text": "ខ្ញុំហ៊ានសាកម្ហូបថ្មី។",
+      "careful": "careful/38e761548200-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "cc3135c8af14": {
+      "text": "អូនហ៊ាននៅផ្ទះម្នាក់ឯងអត់?",
+      "careful": "careful/cc3135c8af14-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "0dc1d849811a": {
+      "text": "ខ្ញុំអត់ហ៊ាននៅផ្ទះម្នាក់ឯង។",
+      "careful": "careful/0dc1d849811a-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "faf6ed1df1f2": {
+      "text": "ខ្ញុំអត់ហ៊ានបើកឡានលឿនពេលយប់។",
+      "careful": "careful/faf6ed1df1f2-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "bc766e82a9c1": {
+      "text": "ខ្ញុំអត់ហ៊ាននិយាយនៅមុខមនុស្សច្រើន។",
+      "careful": "careful/bc766e82a9c1-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "emotions-and-feelings/common-emotion-words": {
+    "2e81fe3563a1": {
+      "text": "សប្បាយចិត្ត",
+      "careful": "careful/2e81fe3563a1-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "bab556fa9e8d": {
+      "text": "រំភើប",
+      "careful": "careful/bab556fa9e8d-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "fe270b3baa6b": {
+      "text": "ពេញចិត្ត",
+      "careful": "careful/fe270b3baa6b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "504e2ba5c9b6": {
+      "text": "ធូរចិត្ត",
+      "careful": "careful/504e2ba5c9b6-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "2e91e5a95aeb": {
+      "text": "ពិបាកចិត្ត",
+      "careful": "careful/2e91e5a95aeb-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "4f2d32cd9916": {
+      "text": "ផ្អើល",
+      "careful": "careful/4f2d32cd9916-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "b298b2c39c2b": {
+      "text": "ភ្ញាក់ផ្អើល",
+      "careful": "careful/b298b2c39c2b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "723ebd43eef4": {
+      "text": "ភ្ញាក់",
+      "careful": "careful/723ebd43eef4-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "334ca571c8fa": {
+      "text": "អផ្សុក",
+      "careful": "careful/334ca571c8fa-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "b467b5a64770": {
+      "text": "បារម្ភ",
+      "careful": "careful/b467b5a64770-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "60586245f308": {
+      "text": "អន់ចិត្ត",
+      "careful": "careful/60586245f308-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "a6795385cec8": {
+      "text": "ខឹង",
+      "careful": "careful/a6795385cec8-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "7f016a46a1df": {
+      "text": "ស្ត្រេស",
+      "careful": "careful/7f016a46a1df-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "8b6da170a847": {
+      "text": "តឹងចិត្ត",
+      "careful": "careful/8b6da170a847-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "756ecf3f1c48": {
+      "text": "ធុញ",
+      "careful": "careful/756ecf3f1c48-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "2bb482bd25e6": {
+      "text": "មួម៉ៅ",
+      "careful": "careful/2bb482bd25e6-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "647e3de97e19": {
+      "text": "ខ្ញុំខឹងគាត់",
+      "careful": "careful/647e3de97e19-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "bf395c41d9f9": {
+      "text": "ខ្ញុំអត់ហ៊ានសួរ",
+      "careful": "careful/bf395c41d9f9-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "f9a91b5dc2a4": {
+      "text": "ខ្ញុំមានអារម្មណ៍ថាស្រួល",
+      "careful": "careful/f9a91b5dc2a4-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "968a6470e112": {
+      "text": "ខ្ញុំខ្លាចថាភ្លៀង",
+      "careful": "careful/968a6470e112-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "9e735d6bb667": {
+      "text": "ខ្ញុំពិបាកចិត្តរឿងការងារ",
+      "careful": "careful/9e735d6bb667-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "a819913eb7b4": {
+      "text": "ខ្ញុំសប្បាយចិត្តដែលបានជួបបង",
+      "careful": "careful/a819913eb7b4-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "d5879a10f431": {
+      "text": "ខ្ញុំសប្បាយចិត្តជំនួសបង",
+      "careful": "careful/d5879a10f431-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "emotions-and-feelings/emotional-states-with-objects": {
+    "b9b5c10b664a": {
+      "text": "ខ្ញុំខឹងគាត់។",
+      "careful": "careful/b9b5c10b664a-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "6ef037e2ba0e": {
+      "text": "ខ្ញុំខ្លាចងងឹត។",
+      "careful": "careful/6ef037e2ba0e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "f42937088143": {
+      "text": "ខ្ញុំពេញចិត្តការងារនេះណាស់។",
+      "careful": "careful/f42937088143-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "0ad0eb1b5335": {
+      "text": "ខ្ញុំធុញចាំណាស់។",
+      "careful": "careful/0ad0eb1b5335-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "emotions-and-feelings/feelings-about-situation-reung": {
+    "5413cc570119": {
+      "text": "ខ្ញុំពិបាកចិត្តរឿងយប់មិញ។",
+      "careful": "careful/5413cc570119-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "28ec7c2b4f7d": {
+      "text": "ខ្ញុំសប្បាយចិត្តរឿងដើរលេង។",
+      "careful": "careful/28ec7c2b4f7d-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "5421c7513295": {
+      "text": "ខ្ញុំតឹងចិត្តរឿងយន្តហោះយឺត។",
+      "careful": "careful/5421c7513295-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "emotions-and-feelings/feelings-for-someone-jom-nuah": {
+    "56db25434ad8": {
+      "text": "សប្បាយចិត្តជំនួស!",
+      "careful": "careful/56db25434ad8-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "ac59cd254b77": {
+      "text": "រំភើបជំនួស!",
+      "careful": "careful/ac59cd254b77-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "7723645b96dd": {
+      "text": "ខ្ញុំសប្បាយចិត្តជំនួសគាត់។",
+      "careful": "careful/7723645b96dd-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "emotions-and-feelings/happy-glad-that-dael-baan": {
     "35421bd7203a": {
       "text": "ខ្ញុំសប្បាយចិត្តបានរៀនខ្មែរ។",
       "careful": "careful/35421bd7203a-voice1.mp3",
@@ -2591,6 +2817,26 @@
     "75e21e2b312d": {
       "text": "ខ្ញុំសប្បាយចិត្តបានអាកាសធាតុល្អថ្ងៃនេះ។",
       "careful": "careful/75e21e2b312d-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "emotions-and-feelings/how-you-felt-mean-aa-rom": {
+    "dc665bcf5d48": {
+      "text": "ខ្ញុំមានអារម្មណ៍ថាភាសាខ្មែរកាន់តែស្រួល។",
+      "careful": "careful/dc665bcf5d48-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "932a6e2255df": {
+      "text": "ខ្ញុំមានអារម្មណ៍ថាគាត់ដូចជាខឹងខ្ញុំ។",
+      "careful": "careful/932a6e2255df-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "4c9741f04fe6": {
+      "text": "ពេលបងឮដំណឹងហ្នឹង បងមានអារម្មណ៍ម៉េចដែរ?",
+      "careful": "careful/4c9741f04fe6-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
@@ -3431,6 +3677,272 @@
       "rate": "-15%"
     }
   },
+  "sequencing-events/before-mun-pel": {
+    "eeea3932b988": {
+      "text": "មុនពេលទៅធ្វើការ ខ្ញុំផឹកកាហ្វេ។",
+      "careful": "careful/eeea3932b988-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "f6289f1842e6": {
+      "text": "មុនពេលញ៉ាំបាយ លាងដៃសិន។",
+      "careful": "careful/f6289f1842e6-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "6c72e4f5990f": {
+      "text": "មុនពេលគាត់មកដល់ យើងសម្អាតផ្ទះរួចហើយ។",
+      "careful": "careful/6c72e4f5990f-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "425fa3258daf": {
+      "text": "លាងដៃមុនញ៉ាំបាយ។",
+      "careful": "careful/425fa3258daf-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "bdab589e74a7": {
+      "text": "ខ្ញុំមកដល់មុនម៉ោងប្រាំ។",
+      "careful": "careful/bdab589e74a7-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "2bb50887b885": {
+      "text": "ខ្ញុំរៀននិយាយខ្មែរមុនរៀនអាន។",
+      "careful": "careful/2bb50887b885-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/first-sin-vs-mun": {
+    "ab400cf68db6": {
+      "text": "ខ្ញុំញ៉ាំសិន។",
+      "careful": "careful/ab400cf68db6-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "5bf60934fc73": {
+      "text": "ខ្ញុំញ៉ាំមុន។",
+      "careful": "careful/5bf60934fc73-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "03b465b39f36": {
+      "text": "ខ្ញុំងូតទឹកសិន ហើយទៅគេង។",
+      "careful": "careful/03b465b39f36-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "0a0314de0fad": {
+      "text": "ខ្ញុំងូតទឹកមុន ដោយសារបងងូតទឹកយូរពេក។",
+      "careful": "careful/0a0314de0fad-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/first-step-dom-boung": {
+    "8816ff491a9b": {
+      "text": "ដំបូងដាំទឹកឱ្យពុះ បន្ទាប់មកដាក់មីចូល។",
+      "careful": "careful/8816ff491a9b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "3f2d0fa40f79": {
+      "text": "ដំបូងលាងបន្លែឱ្យស្អាត ហើយចាំហាន់វា។",
+      "careful": "careful/3f2d0fa40f79-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "8456b6d6982a": {
+      "text": "ដំបូងបើកកម្មវិធី ហើយបញ្ចូលលេខទូរស័ព្ទ។",
+      "careful": "careful/8456b6d6982a-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/first-time-tii-muoy-dom-boung": {
+    "519c9c326ad0": {
+      "text": "នេះជាលើកទីមួយដែលខ្ញុំមកស្រុកខ្មែរ។",
+      "careful": "careful/519c9c326ad0-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "d29cfa24b61c": {
+      "text": "នោះជាលើកដំបូងដែលយើងជួបគ្នា។",
+      "careful": "careful/d29cfa24b61c-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "62897423591a": {
+      "text": "នេះជាលើកដំបូងដែលខ្ញុំញ៉ាំប្រហុក។",
+      "careful": "careful/62897423591a-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "17b7573299df": {
+      "text": "ពេលខ្ញុំមកស្រុកខ្មែរដំបូង ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។",
+      "careful": "careful/17b7573299df-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "c3192c3ae0ed": {
+      "text": "ពេលយើងជួបគ្នាដំបូង គាត់អៀនណាស់!",
+      "careful": "careful/c3192c3ae0ed-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "f222d581fb6f": {
+      "text": "ពេលបានឃើញដំបូង អារម្មណ៍ចងចាំ។",
+      "careful": "careful/f222d581fb6f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/later-on-kraoy-maok": {
+    "de54266995e2": {
+      "text": "ក្រោយមក គាត់បានរើផ្ទះ។",
+      "careful": "careful/de54266995e2-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "1b4e709b8631": {
+      "text": "ក្រោយមកទៀត យើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។",
+      "careful": "careful/1b4e709b8631-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "53c6cd99329c": {
+      "text": "ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។",
+      "careful": "careful/53c6cd99329c-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "779dbc920360": {
+      "text": "ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។",
+      "careful": "careful/779dbc920360-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/next-after-bon-top-maok-vs-bon-top-pii": {
+    "fd97a0e79a7a": {
+      "text": "ដំបូងដាក់ប្រេងឆាចូលខ្ទះ។ បន្ទាប់មក ដាក់ខ្ទឹមសចូល។",
+      "careful": "careful/fd97a0e79a7a-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "3975d7a57951": {
+      "text": "បន្ទាប់ពីទឹកពុះហើយ ដាក់មីចូល។",
+      "careful": "careful/3975d7a57951-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "8e1af70d9481": {
+      "text": "គាត់រៀនចប់សាកលវិទ្យាល័យ។ បន្ទាប់មក គាត់ទៅធ្វើការនៅភ្នំពេញ។",
+      "careful": "careful/8e1af70d9481-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "52215966eae1": {
+      "text": "បន្ទាប់ពីរៀនចប់ហើយ គាត់បើកហាងកាហ្វេមួយ។",
+      "careful": "careful/52215966eae1-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "0fa7ed40e328": {
+      "text": "បត់ស្ដាំនៅភ្លើងស្តុប។ បន្ទាប់ពីហ្នឹង ដើរត្រង់ប្រហែលប្រាំនាទី។",
+      "careful": "careful/0fa7ed40e328-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/originally-at-first-dom-boung": {
+    "c32859d7449a": {
+      "text": "ដំបូងៗខ្ញុំអត់ចូលចិត្តទេ តែឥឡូវចូលចិត្តហើយ។",
+      "careful": "careful/c32859d7449a-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "f4dca3184b9c": {
+      "text": "ដំបូងៗរៀនខ្មែរពិបាកណាស់!",
+      "careful": "careful/f4dca3184b9c-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "16663e7afa8c": {
+      "text": "ដំបូងៗខ្ញុំស្មានថាគាត់ជាគ្រូ។",
+      "careful": "careful/16663e7afa8c-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "779dbc920360": {
+      "text": "ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។",
+      "careful": "careful/779dbc920360-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/preferred-sequence-haeuy-jam": {
+    "b7d1219e222f": {
+      "text": "ញ៉ាំបាយសិនហើយចាំទៅ។",
+      "careful": "careful/b7d1219e222f-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "3da21571017f": {
+      "text": "សម្រាកសិនហើយចាំធ្វើការបន្ត។",
+      "careful": "careful/3da21571017f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "b74d5bfbed87": {
+      "text": "គិតឲ្យស្រួលបួលសិនហើយចាំសម្រេចចិត្ត។",
+      "careful": "careful/b74d5bfbed87-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/strict-sequence-haeuy-baan": {
+    "b0cd04f3aa4c": {
+      "text": "ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។",
+      "careful": "careful/b0cd04f3aa4c-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "a0bef9583dc8": {
+      "text": "ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។",
+      "careful": "careful/a0bef9583dc8-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "8d7204d4522b": {
+      "text": "គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។",
+      "careful": "careful/8d7204d4522b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "sequencing-events/then-when-twist-dol-ta-pel": {
+    "bf5a06486238": {
+      "text": "ដល់តែពេលចង់ទៅ ភ្លៀងធ្លាក់ហ្មង!",
+      "careful": "careful/bf5a06486238-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "069ee868810e": {
+      "text": "ស្មានថាស្រួល ដល់តែពេលសាកមើល ពិបាកណាស់!",
+      "careful": "careful/069ee868810e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "5a93557c5e50": {
+      "text": "គាត់ថាអត់ឃ្លាន ដល់តែពេលម្ហូបមក គាត់ញ៉ាំច្រើនជាងគេ!",
+      "careful": "careful/5a93557c5e50-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
   "suggestions-advice-and-requests/dont-kom": {
     "9141da2f85a7": {
       "text": "កុំធ្វើការច្រើនពេក។",
@@ -3447,10 +3959,122 @@
       "rate": "-15%"
     }
   },
+  "time-and-duration/a-moment-muoy-phlet": {
+    "38314576d40f": {
+      "text": "ចាំមួយភ្លែត!",
+      "careful": "careful/38314576d40f-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "825e5c06291e": {
+      "text": "ខ្ញុំសម្រាកមួយភ្លែតសិន។",
+      "careful": "careful/825e5c06291e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "434945ed73b6": {
+      "text": "សុំមើលមួយភ្លែតបានអត់?",
+      "careful": "careful/434945ed73b6-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "fe1b7f90a764": {
+      "text": "ខ្ញុំចេញទៅក្រៅមួយភ្លែត។",
+      "careful": "careful/fe1b7f90a764-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "time-and-duration/ago-the-other-day-mun": {
+    "8b437221fc83": {
+      "text": "ថ្ងៃមុន",
+      "careful": "careful/8b437221fc83-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "aaa8661d0642": {
+      "text": "ប៉ុន្មានថ្ងៃមុន",
+      "careful": "careful/aaa8661d0642-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "aff5c9490432": {
+      "text": "ពីរម៉ោងមុន",
+      "careful": "careful/aff5c9490432-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "2f751c308836": {
+      "text": "មុន",
+      "careful": "careful/2f751c308836-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "fbcaac71e455": {
+      "text": "ថ្ងៃមុន ខ្ញុំជួបគាត់នៅផ្សារ។",
+      "careful": "careful/fbcaac71e455-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "38cec2d03af0": {
+      "text": "ប៉ុន្មានថ្ងៃមុន មេឃភ្លៀងខ្លាំងណាស់!",
+      "careful": "careful/38cec2d03af0-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "dec95d4d115f": {
+      "text": "គាត់ចេញទៅពីរម៉ោងមុន។",
+      "careful": "careful/dec95d4d115f-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "6686ca50c295": {
+      "text": "កាលពីដប់ឆ្នាំមុន ខ្ញុំនៅរៀននៅឡើយ។",
+      "careful": "careful/6686ca50c295-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "1a44b8d1f5bb": {
+      "text": "កាលពីពីរឆ្នាំមុន ខ្ញុំធ្លាប់ទៅកម្ពុជា។",
+      "careful": "careful/1a44b8d1f5bb-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
   "time-and-duration/before-in-the-past-pii-mun": {
+    "29fd393567d0": {
+      "text": "ពីមុន ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។",
+      "careful": "careful/29fd393567d0-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
     "80e3dd23fb53": {
       "text": "ពីមុន ខ្ញុំធ្លាប់នៅភ្នំពេញ។",
       "careful": "careful/80e3dd23fb53-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "419cd9d29aea": {
+      "text": "ពីមុន គាត់អត់ចូលចិត្តផឹកកាហ្វេទេ ប៉ុន្តែឥឡូវគាត់ផឹករាល់ថ្ងៃ។",
+      "careful": "careful/419cd9d29aea-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "b725a761b7ef": {
+      "text": "ខ្ញុំធ្លាប់ជួបគាត់ពីមុន។",
+      "careful": "careful/b725a761b7ef-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "c05cfd469056": {
+      "text": "ខ្ញុំធ្លាប់នៅទីនោះពីមុន។",
+      "careful": "careful/c05cfd469056-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e1728b2dcffe": {
+      "text": "គាត់ជាគ្រូបង្រៀនពីមុន។",
+      "careful": "careful/e1728b2dcffe-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -3461,10 +4085,136 @@
       "rate": "-15%"
     }
   },
+  "time-and-duration/duration-for-how-long-baan-haeuy": {
+    "241a71335df8": {
+      "text": "ខ្ញុំរៀនខ្មែរបានបីខែហើយ។",
+      "careful": "careful/241a71335df8-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "69370000832a": {
+      "text": "ខ្ញុំគេងបានបីបួនម៉ោង។",
+      "careful": "careful/69370000832a-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "eb7fed0116c4": {
+      "text": "មុនគេង មើលទូរស័ព្ទបានសាមសិបនាទី។",
+      "careful": "careful/eb7fed0116c4-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e1b5865e6a41": {
+      "text": "គាត់រស់នៅភ្នំពេញបានប្រាំឆ្នាំហើយ។",
+      "careful": "careful/e1b5865e6a41-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "71f7f835677e": {
+      "text": "ខ្ញុំចាំគាត់បានកន្លះម៉ោងហើយ។",
+      "careful": "careful/71f7f835677e-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "ccd16504be38": {
+      "text": "បងធ្វើការនៅទីនេះបានប៉ុន្មានឆ្នាំហើយ?",
+      "careful": "careful/ccd16504be38-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
   "time-and-duration/early-and-late-leun-yeut": {
+    "ec7cf7174a34": {
+      "text": "ថ្ងៃនេះគាត់មកលឿន។",
+      "careful": "careful/ec7cf7174a34-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
     "af5dd28b69ac": {
       "text": "ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។",
       "careful": "careful/af5dd28b69ac-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "ad764d0726b3": {
+      "text": "យន្តហោះយឺតមួយម៉ោង។",
+      "careful": "careful/ad764d0726b3-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "f7e4d2a79574": {
+      "text": "យើងមកដល់លឿនដប់នាទី។",
+      "careful": "careful/f7e4d2a79574-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "4ec72df1bda9": {
+      "text": "ថ្ងៃនេះខ្ញុំទៅផ្ទះលឿនជាងរាល់ដង។",
+      "careful": "careful/4ec72df1bda9-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "80c6a472ce63": {
+      "text": "សុំទោស ខ្ញុំមកយឺត!",
+      "careful": "careful/80c6a472ce63-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "time-and-duration/havent-in-a-long-time-khaan-yuu": {
+    "a6d2fc2cb76b": {
+      "text": "ខានជួបគ្នាយូរ!",
+      "careful": "careful/a6d2fc2cb76b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e46cf495e4ff": {
+      "text": "ខ្ញុំខានញ៉ាំម្ហូបខ្មែរយូរហើយ។",
+      "careful": "careful/e46cf495e4ff-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "02d381567f60": {
+      "text": "ខ្ញុំខានទៅលេងស្រុកយូរហើយ។",
+      "careful": "careful/02d381567f60-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "c1c145c7b1f4": {
+      "text": "គាត់ខាននិយាយភាសាខ្មែរយូរ។",
+      "careful": "careful/c1c145c7b1f4-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "time-and-duration/later-after-kraoy": {
+    "a960cbdf3278": {
+      "text": "ដប់នាទីក្រោយ គាត់មកដល់។",
+      "careful": "careful/a960cbdf3278-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "c89917b8418e": {
+      "text": "ពីរថ្ងៃក្រោយ មេឃឈប់ភ្លៀង។",
+      "careful": "careful/c89917b8418e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "ec779d650deb": {
+      "text": "ប៉ុន្មានខែក្រោយ គេរៀបការ។",
+      "careful": "careful/ec779d650deb-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "2cca77290217": {
+      "text": "អាទិត្យក្រោយ ខ្ញុំទៅសៀមរាប។",
+      "careful": "careful/2cca77290217-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "f281c38964f7": {
+      "text": "ឆ្នាំក្រោយ បងរៀនចប់ហើយ។",
+      "careful": "careful/f281c38964f7-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
@@ -3476,17 +4226,77 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
+    "591f97df043b": {
+      "text": "ឥឡូវខ្ញុំរវល់ណាស់!",
+      "careful": "careful/591f97df043b-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
     "94aab17b5558": {
       "text": "ឥឡូវម៉ោងប៉ុន្មានហើយ?",
       "careful": "careful/94aab17b5558-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
+    },
+    "7fcaa4060bf4": {
+      "text": "ពីមុនខ្ញុំអត់ចេះនិយាយខ្មែរទេ តែឥឡូវចេះហើយ។",
+      "careful": "careful/7fcaa4060bf4-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
     }
   },
   "time-and-duration/number-of-times-dong": {
+    "14bb66070461": {
+      "text": "មួយដង",
+      "careful": "careful/14bb66070461-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "bdc9b584fee3": {
+      "text": "ម្ដង",
+      "careful": "careful/bdc9b584fee3-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "158cdf4e1839": {
+      "text": "ពីរដង",
+      "careful": "careful/158cdf4e1839-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "7b8ec2248f49": {
+      "text": "ពីរបីដង",
+      "careful": "careful/7b8ec2248f49-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "fb979d6ed49d": {
+      "text": "រាល់ដង",
+      "careful": "careful/fb979d6ed49d-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "919ebab91e1e": {
+      "text": "ម្ដងទៀត",
+      "careful": "careful/919ebab91e1e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "060a1ca6ac72": {
+      "text": "យូរៗម្ដង",
+      "careful": "careful/060a1ca6ac72-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
     "1f161028990f": {
       "text": "ខ្ញុំធ្លាប់ទៅកម្ពុជាពីរដង។",
       "careful": "careful/1f161028990f-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "361cd95124f1": {
+      "text": "ខ្ញុំមើលរឿងនេះពីរបីដងហើយ។",
+      "careful": "careful/361cd95124f1-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
@@ -3495,21 +4305,239 @@
       "careful": "careful/cb77672106d7-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
-    }
-  },
-  "time-and-duration/recent-past-time-minh": {
-    "ae4004dd123f": {
-      "text": "យប់មិញខ្ញុំគេងអត់លក់ទេ។",
-      "careful": "careful/ae4004dd123f-voice2.mp3",
+    },
+    "f7730d89fc64": {
+      "text": "យូរៗម្ដងខ្ញុំញ៉ាំកាហ្វេ។",
+      "careful": "careful/f7730d89fc64-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "f2f0ae7b082f": {
+      "text": "រាល់ដងគាត់មកយឺត។",
+      "careful": "careful/f2f0ae7b082f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "7c2a65081fd9": {
+      "text": "បងទៅទីនោះប៉ុន្មានដងហើយ?",
+      "careful": "careful/7c2a65081fd9-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "81668082882f": {
+      "text": "លេបមួយថ្ងៃពីរដង លេបបីថ្ងៃ ហើយផឹកទឹកឱ្យច្រើន!",
+      "careful": "careful/81668082882f-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
   },
+  "time-and-duration/recent-past-time-minh": {
+    "5d3b3cdf86a0": {
+      "text": "ព្រឹកមិញខ្ញុំផឹកកាហ្វេមួយកែវ។",
+      "careful": "careful/5d3b3cdf86a0-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "c1a160700f4c": {
+      "text": "ម្សិលមិញគាត់អត់បានមកធ្វើការទេ។",
+      "careful": "careful/c1a160700f4c-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "555c3458d860": {
+      "text": "ម៉ាក់ខលមកខ្ញុំយប់មិញ។",
+      "careful": "careful/555c3458d860-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "time-and-duration/since-tang-pii": {
+    "9b97ae0d2233": {
+      "text": "តាំងពីខ្ញុំនៅក្មេង ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើ។",
+      "careful": "careful/9b97ae0d2233-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "4ab2a1ae70aa": {
+      "text": "ខ្ញុំរស់នៅទីនេះតាំងពីឆ្នាំ២០១០។",
+      "careful": "careful/4ab2a1ae70aa-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "1e433344797f": {
+      "text": "គាត់ធ្វើការនៅទីនេះតាំងពីឆ្នាំមុន។",
+      "careful": "careful/1e433344797f-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e3822725a26f": {
+      "text": "តាំងពីព្រឹកមក ខ្ញុំអត់ទាន់ញ៉ាំអីទេ។",
+      "careful": "careful/e3822725a26f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "5cdf69185325": {
+      "text": "យើងស្គាល់គ្នាតាំងពីនៅរៀន។",
+      "careful": "careful/5cdf69185325-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "time-and-duration/times-of-day-pel": {
+    "c911073e8ed4": {
+      "text": "ពេលព្រឹកខ្ញុំចូលចិត្តផឹកកាហ្វេ។",
+      "careful": "careful/c911073e8ed4-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "d2a7bb335874": {
+      "text": "ថ្ងៃត្រង់បងញ៉ាំបាយនៅណា?",
+      "careful": "careful/d2a7bb335874-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "84be1e48d6ab": {
+      "text": "ពេលរសៀលមេឃក្តៅណាស់។",
+      "careful": "careful/84be1e48d6ab-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "aafc585bf029": {
+      "text": "ល្ងាចនេះយើងនឹងទៅមើលរឿងជាមួយគ្នា។",
+      "careful": "careful/aafc585bf029-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "3f07067cebe7": {
+      "text": "ពេលយប់ខ្ញុំរៀនភាសាខ្មែរ។",
+      "careful": "careful/3f07067cebe7-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "295e8df05e18": {
+      "text": "ព្រឹកស្អែកគាត់ទៅអង្គរវត្ត។",
+      "careful": "careful/295e8df05e18-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "time-and-duration/when-in-the-past-neuv": {
+    "c9a8aeb3f2e8": {
+      "text": "កាលខ្ញុំនៅក្មេង...",
+      "careful": "careful/c9a8aeb3f2e8-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "7be5c086ef5e": {
+      "text": "កាលខ្ញុំនៅរៀន...",
+      "careful": "careful/7be5c086ef5e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "9cd7c019b7c0": {
+      "text": "កាលគាត់នៅបង្រៀន...",
+      "careful": "careful/9cd7c019b7c0-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "9c9f479053ca": {
+      "text": "ពេលគាត់នៅឈឺ ខ្ញុំធ្វើបបរឱ្យគាត់។",
+      "careful": "careful/9c9f479053ca-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "6ccff04620ca": {
+      "text": "ពេលគាត់នៅធ្វើមេខ្ញុំ យើងអត់ជិតស្និទ្ធដូចឥឡូវ។",
+      "careful": "careful/6ccff04620ca-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "71d6bb3e14e5": {
+      "text": "កាលគាត់ពិបាកចិត្ត...",
+      "careful": "careful/71d6bb3e14e5-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "fe448e6741f5": {
+      "text": "ពេលគាត់ខឹង គាត់អត់និយាយជាមួយអ្នកណាទេ។",
+      "careful": "careful/fe448e6741f5-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "time-and-duration/whole-time-period-pinh": {
+    "894d8a576e2b": {
+      "text": "មួយថ្ងៃពេញ",
+      "careful": "careful/894d8a576e2b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "89881f7b01ce": {
+      "text": "មួយយប់ពេញ",
+      "careful": "careful/89881f7b01ce-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "c04055fecee0": {
+      "text": "មួយអាទិត្យពេញ",
+      "careful": "careful/c04055fecee0-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "a390119e0c6d": {
+      "text": "មួយខែពេញ",
+      "careful": "careful/a390119e0c6d-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "29c8fbc9e772": {
+      "text": "មួយឆ្នាំពេញ",
+      "careful": "careful/29c8fbc9e772-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "22fbfe89a45b": {
+      "text": "ខ្ញុំធ្វើការមួយថ្ងៃពេញ។",
+      "careful": "careful/22fbfe89a45b-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "b7e1bddd8e99": {
+      "text": "ភ្លៀងមួយអាទិត្យពេញ។",
+      "careful": "careful/b7e1bddd8e99-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "079e2d0a9b74": {
+      "text": "ខែមុនខ្ញុំឈឺមួយខែពេញ។",
+      "careful": "careful/079e2d0a9b74-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "33f1aaad3f83": {
+      "text": "ខ្ញុំរៀនភាសាខ្មែរមួយឆ្នាំពេញ។",
+      "careful": "careful/33f1aaad3f83-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
   "time-and-duration/whole-time-ro-hoat": {
+    "01cc9984c6d1": {
+      "text": "ថ្ងៃនេះភ្លៀងរហូត។",
+      "careful": "careful/01cc9984c6d1-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
     "2a1ba03ab810": {
       "text": "គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។",
       "careful": "careful/2a1ba03ab810-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "f0b90b0f6e45": {
+      "text": "គាត់មកយឺតរហូត។",
+      "careful": "careful/f0b90b0f6e45-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
   }

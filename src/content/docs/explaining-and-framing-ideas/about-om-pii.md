@@ -10,7 +10,7 @@ sidebar:
 related:
   - ability-and-possibility/about-probably-pro-hael
   - tone-emphasis-and-reactions/what-about-joh
-  - emotions-and-feelings/feelings-about-situation-reung
+  - explaining-and-framing-ideas/about-matter-situation-reung
   - actions-and-tenses/about-to-jet
 ---
 
@@ -26,7 +26,7 @@ In casual speech, `អំពី` (*om-pii*) is frequently shortened to **`ពី
 
 > **What media / content is about:** [Book / Movie / Video] + និយាយអំពី (*ni-yeay om-pii*) / ពី (*pii*) + [Topic]
 >
-> **Learning / reading / teaching about a subject:** [Subject] + [Verb: រៀន / អាន / បង្រៀន] + អំពី (*om-pii*) / ពី (*pii*) + [Topic]
+> **Learning / reading / teaching about a subject:** [Who / What] + [Action: រៀន / អាន / បង្រៀន] + អំពី (*om-pii*) / ពី (*pii*) + [Topic]
 
 ## Examples
 
@@ -44,9 +44,9 @@ In casual speech, `អំពី` (*om-pii*) is frequently shortened to **`ពី
   | :--- | :--- | :--- |
   | **Approximately / around** *(numbers, time, cost)* | **[`ប្រហែល` (*pro-hael*)](/khmer-grammar-wiki/ability-and-possibility/about-probably-pro-hael/)** | `ប្រហែលម៉ោងបី` (*pro-hael maong bey*, *"about 3 o'clock"*) |
   | **"About to [do]"** *(imminent action)* | **[`ជិត` (*jet*)](/khmer-grammar-wiki/actions-and-tenses/about-to-jet/)** | `ខ្ញុំជិតដល់ហើយ` (*knhom jet dol haeuy*, *"I'm about to arrive"*) |
-  | **Feelings about a situation / event** *(or personal matters)* | **[`រឿង` (*reung*)](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/)** | `ខ្ញុំពិបាកចិត្តរឿងយប់មិញ` (*knhom pi-baak-jet reung yup minh*, *"I feel sad about last night"*) |
+  | **Feelings, personal matters, or events** | **[`រឿង` (*reung*)](/khmer-grammar-wiki/explaining-and-framing-ideas/about-matter-situation-reung/)** | `ខ្ញុំពិបាកចិត្តរឿងយប់មិញ` (*knhom pi-baak-jet reung yup minh*, *"I feel sad about last night"*) |
   | **"What about / How about...?"** *(shifting topic)* | **[`ចុះ` (*joh*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/what-about-joh/)** | `ចុះបងវិញ?` (*joh, bong vinh?*, *"What about you?"*) |
 
-- **`អំពី` (*om-pii*) / `ពី` (*pii*) vs. `រឿង` (*reung*):** Use **`អំពី` (*om-pii*) / `ពី` (*pii*)** for **subjects, media, and topics** (*a book about history*, *a video about cooking*, *learning about culture*). For **personal matters, events, and feelings about a situation**, everyday speech prefers [`រឿង` (*reung*)](/khmer-grammar-wiki/explaining-and-framing-ideas/the-thing-that-reung-ro-boh-ey/) (`និយាយគ្នារឿងអី?` *ni-yeay knea reung ey?*, *"What are you guys talking about?"*).
+- **`អំពី` (*om-pii*) / `ពី` (*pii*) vs. `រឿង` (*reung*):** Use **`អំពី` (*om-pii*) / `ពី` (*pii*)** for **subjects, media, and topics** (*a book about history*, *a video about cooking*, *learning about culture*). For **personal matters, events, and feelings about a situation**, everyday speech prefers [`រឿង` (*reung*)](/khmer-grammar-wiki/explaining-and-framing-ideas/about-matter-situation-reung/) (`និយាយគ្នារឿងអី?` *ni-yeay knea reung ey?*, *"What are you guys talking about?"*).
 - **Media sentences often include `និយាយ` (*ni-yeay*, "talk/say"):** Where English says *"This book **is** about..."* or *"What **is** this movie about?"*, natural Khmer uses **`និយាយអំពី` (*ni-yeay om-pii*)** or **`និយាយពី` (*ni-yeay pii*)** (*lit. "talks about..."*).
 - **`ពី` (*pii*, "about") vs. `ពី` (*pii*, "from"):** The shortened `ពី` (*pii*) is spelled and pronounced the same as `ពី` (*pii*, "from", e.g., `មកពីភ្នំពេញ` *maok pii phnom pinh*, *"come from Phnom Penh"*). The verb in front makes the meaning immediately clear.

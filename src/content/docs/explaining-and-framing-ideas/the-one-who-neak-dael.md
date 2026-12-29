@@ -6,7 +6,7 @@ romanization: ["dael", "dae", "neak dael", "neak dae", "kon-laeng dael", "gon-la
 level: B1
 tags: ["clauses", "relative-clauses", "nouns", "sentence-structure"]
 sidebar:
-  order: 6
+  order: 7
 related:
   - explaining-and-framing-ideas/the-thing-that-reung-ro-boh-ey
   - explaining-and-framing-ideas/introducing-idea-keu
@@ -20,11 +20,11 @@ In English, you have to switch linking words depending on the noun (**"who"** fo
 
 When you do not name a specific noun (like `ម្ហូប` *ma-hop*, "food", or `សៀវភៅ` *seav-pheuv*, "book"), a general category noun plugs into the exact same slot: `អ្នកដែល` (*neak dael*, "the one who"), `កន្លែងដែល` (*kon-laeng dael*, "the place where"), `ពេលដែល` (*pel dael*, "the time when"), or `រឿង / របស់ / អី + ដែល` ("the thing that").
 
-In casual speech, `ដែល` (*dael*) drops its final *-l* to **`dae`**, and is often omitted altogether when the meaning is clear.
+In casual speech, `ដែល` (*dael*) drops its final *-l* to ***`dae`***, and is often omitted altogether when the meaning is clear.
 
 ## Structure
 
-> [Noun] + ដែល (*dael*) + [Describing Clause]
+> [Person / Item] + ដែល (*dael*) + [Description]
 
 ## Examples
 

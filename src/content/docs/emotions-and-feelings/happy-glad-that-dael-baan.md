@@ -6,9 +6,9 @@ romanization: ["baan", "dael baan"]
 level: B1
 tags: ["emotions", "clauses", "verbs"]
 sidebar:
-  order: 7
+  order: 6
 related:
-  - emotions-and-feelings/feelings-about-situation-reung
+  - explaining-and-framing-ideas/about-matter-situation-reung
   - emotions-and-feelings/emotional-states-with-objects
   - emotions-and-feelings/afraid-that-khlaach-thaa
 ---
@@ -21,7 +21,7 @@ When you break down **`ដែលបាន` (*dael baan*)**, **`ដែល` (*dael
 
 ## Structure
 
-> [Subject] + [Emotion] + (ដែល)បាន (*(dael) baan*) + [Event / Clause]
+> [Who / What] + [Emotion] + (ដែល)បាន (*(dael) baan*) + [Event / Idea]
 
 In daily conversation, `ដែល` (*dael*) is usually dropped, and the subject `ខ្ញុំ` (*knhom*, "I") is often dropped too when it's obvious from context.
 
@@ -38,10 +38,10 @@ In daily conversation, `ដែល` (*dael*) is usually dropped, and the subject 
 ## Notes & Common Mistakes
 
 - **Full form `ដែលបាន` (*dael baan*) vs. everyday `បាន` (*baan*):** Including `ដែល` (*dael*) gives the sentence a more polished, slightly formal tone. In daily conversation, people commonly drop `ដែល` (*dael*).
-- **Mostly for positive outcomes:** Because `បាន` (*baan*) carries the sense of *"got to / worked out that"*, `(ដែល)បាន` is mainly used with positive emotions like `សប្បាយចិត្ត` (*sab-baay-jet*, happy/glad) or `រំភើប` (*rum-pheup*, excited). For negative emotions about a missed chance, negate `បាន` as **`ដែលអត់បាន`** (*dael ot baan*, e.g., `ពិបាកចិត្តដែលអត់បានទៅ` *"sad that I didn't get to go"*); for general or negative issues, use [`រឿង` (*reung*)](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/).
+- **Mostly for positive outcomes:** Because `បាន` (*baan*) carries the sense of *"got to / worked out that"*, `(ដែល)បាន` is mainly used with positive emotions like `សប្បាយចិត្ត` (*sab-baay-jet*, happy/glad) or `រំភើប` (*rum-pheup*, excited). For negative emotions about a missed chance, negate `បាន` as **`ដែលអត់បាន`** (*dael ot baan*, e.g., `ពិបាកចិត្តដែលអត់បានទៅ` *"sad that I didn't get to go"*); for general or negative issues, use [`រឿង` (*reung*)](/khmer-grammar-wiki/explaining-and-framing-ideas/about-matter-situation-reung/).
 - **How `(ដែល)បាន` (*(dael) baan*) compares to other emotion connectors:**
   - **`[Emotion] + (ដែល)បាន` (*(dael) baan*) + `[Clause]`** → happy/glad **that** something happened or you got to do something (`សប្បាយចិត្តបានអ៊ំមកលេង` *sab-baay-jet baan om maok lang*).
-  - **[`[Emotion] + រឿង` (*reung*) + `[Situation / Topic]`](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/)** → any emotion (positive or negative) **about** a topic, matter, or situation (`ពិបាកចិត្តរឿងយប់មិញ` *pi-baak-jet reung yup minh*).
+  - **[`[Emotion] + រឿង` (*reung*) + `[Situation / Topic]`](/khmer-grammar-wiki/explaining-and-framing-ideas/about-matter-situation-reung/)** → any emotion (positive or negative) **about** a topic, matter, or situation (`ពិបាកចិត្តរឿងយប់មិញ` *pi-baak-jet reung yup minh*).
   - **[`[Emotion] + [Person / Thing]`](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/)** → feelings directed **at** someone or something (`ខឹងគាត់` *kheung kuot*).
   - **[`[Emotion] + ជំនួស` (*jom-nuah*)](/khmer-grammar-wiki/emotions-and-feelings/feelings-for-someone-jom-nuah/)** → feeling an emotion **for** someone else (`សប្បាយចិត្តជំនួស` *sab-baay-jet jom-nuah*).
   - **[`ខ្លាចថា` (*khlaach thaa*) + `[Clause]`](/khmer-grammar-wiki/emotions-and-feelings/afraid-that-khlaach-thaa/)** → **afraid that** something will happen or is true.

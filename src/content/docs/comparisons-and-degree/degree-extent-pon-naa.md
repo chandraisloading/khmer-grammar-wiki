@@ -23,13 +23,13 @@ This trio expresses **degree, size, or uncountable amount**, answering *"how [ad
 | **this much / this big** (often while showing with your hands) | `ប៉ុណ្ណេះ` | *pon-nih* |
 | **that much / about that much** | `ប៉ុណ្ណឹង` | *pon-nung* |
 
-In casual speech, `ប៉ុណ្ណា` (*pon-naa*), `ប៉ុណ្ណេះ` (*pon-nih*), and `ប៉ុណ្ណឹង` (*pon-nung*) often compress to **`p'naa`**, **`p'nih`**, and **`p'nung`**.
+In casual speech, `ប៉ុណ្ណា` (*pon-naa*), `ប៉ុណ្ណេះ` (*pon-nih*), and `ប៉ុណ្ណឹង` (*pon-nung*) often compress to ***`p'naa`***, ***`p'nih`***, and ***`p'nung`***.
 
 ## Structure
 
-> **Asking "How [adj]?":** [Adjective] + ប៉ុណ្ណា (*pon-naa*)?
+> **Asking "How [description]?":** [Description] + ប៉ុណ្ណា (*pon-naa*)?
 >
-> **Asking "How much [uncountable]?":** [Verb] + [Noun] + ប៉ុណ្ណា (*pon-naa*)?
+> **Asking "How much [uncountable]?":** [Action] + [Item] + ប៉ុណ្ណា (*pon-naa*)?
 
 ## Examples
 

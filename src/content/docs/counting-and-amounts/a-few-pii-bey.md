@@ -30,7 +30,7 @@ To say **"a few"** or **"a couple"** in Khmer, you would say literally "two or t
 
 > **With a time or frequency unit:** ពីរបី (*pii-bey*) + [Time Unit / Counter]
 >
-> **With a countable noun:** [Noun] + ពីរបី (*pii-bey*) + [Classifier]
+> **With countable items:** [Item] + ពីរបី (*pii-bey*) + [Classifier]
 
 ## Examples
 

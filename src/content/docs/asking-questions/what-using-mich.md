@@ -34,9 +34,9 @@ Swapping `ម៉េច` (*mich*) and `អី` (*ey*) on the exact same verb chan
 
 ## Structure
 
-> **Opinions / Speech / Actions:** [Subject] + [គិត kit / ថា thaa / ធ្វើ thveu] + ម៉េច (*mich*)?
+> **Opinions / Speech / Actions:** [Who / What] + [គិត kit / ថា thaa / ធ្វើ thveu] + ម៉េច (*mich*)?
 >
-> **Characteristics / Elaboration ("What is X like?"):** [Subject / Thing] + ម៉េចដែរ (*mich dae*)?
+> **Characteristics / Elaboration ("What is X like?"):** [Who / What] + ម៉េចដែរ (*mich dae*)?
 
 ## Examples
 

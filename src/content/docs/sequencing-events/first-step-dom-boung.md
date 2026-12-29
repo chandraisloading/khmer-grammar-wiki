@@ -20,11 +20,11 @@ Place a single **`ដំបូង` (*dom-boung*, "first")** at the beginning of 
 
 It works just like English **"First, ..."** and naturally sets up a follow-up step with [`បន្ទាប់មក` (*bon-top maok*, "next / after that")](/khmer-grammar-wiki/sequencing-events/next-after-bon-top-maok-vs-bon-top-pii/), [`ហើយចាំ` (*haeuy jam*, "and then")](/khmer-grammar-wiki/sequencing-events/preferred-sequence-haeuy-jam/), or [`ហើយ` (*haeuy*, "and then")](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/and-then-haeuy/).
 
-In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable to **`d'boung`**.
+In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable to ***`d'boung`***.
 
 ## Structure
 
-> **Introducing Step 1:** ដំបូង (*dom-boung*) + [Step 1] (+ បន្ទាប់មក / ហើយចាំ / ហើយ + [Step 2])
+> ដំបូង (*dom-boung*) + [Step 1] (+ បន្ទាប់មក / ហើយចាំ / ហើយ + [Step 2])
 
 ## Examples
 

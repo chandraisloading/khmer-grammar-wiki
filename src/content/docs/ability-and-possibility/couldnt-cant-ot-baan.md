@@ -23,7 +23,7 @@ Because Khmer verbs don't change for tense, `[Action] + អត់បាន` work
 
 ## Structure
 
-> **"Can't / Couldn't [do something]":** ([Time]) + [Subject] + [Action] + អត់បាន (*ot baan*) (+ ទេ *te*)
+> ([Time]) + [Who / What] + [Action] + អត់បាន (*ot baan*) (+ ទេ *te*)
 
 ## Examples
 

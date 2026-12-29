@@ -17,18 +17,13 @@ audioAllTables: true
 
 Placed before an **adjective** or **verb**, **`អត់សូវ` (*ot seuv*)** and **`មិនសូវ` (*min seuv*)** mean **"not really," "not very,"** or **"not that [adj / verb]."**
 
-They **soften** plain negation so your statement sounds polite and natural rather than blunt (for example, *"not very good"* instead of *"bad"*, or *"I don't really like rain"*).
-
-| Phrase | Romanization | Tone / Register |
-| :--- | :--- | :--- |
-| `អត់សូវ` | *ot seuv* | Everyday casual speech (most common in daily conversation) |
-| `មិនសូវ` | *min seuv* | Slightly more polite, neutral, or formal (also common in general statements/advice) |
+They soften plain negation so your statement sounds polite and natural rather than blunt (for example, *"not very good"* instead of *"bad"*, or *"I don't really like rain"*).
 
 ## Structure
 
-> **With an adjective ("not very / not that [adj]"):** [Subject] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Adjective] (+ ទេ *te*)
+> **With a description ("not very / not that..."):** [Who / What] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Description] (+ ទេ *te*)
 >
-> **With a verb ("don't really [verb]"):** [Subject] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Verb] (+ [Object]) (+ ទេ *te*)
+> **With an action ("don't really..."):** [Who / What] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Action] (+ [Details]) (+ ទេ *te*)
 
 ## Examples
 

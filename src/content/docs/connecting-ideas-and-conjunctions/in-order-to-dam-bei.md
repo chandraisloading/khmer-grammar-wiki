@@ -26,11 +26,11 @@ However, unlike in English, these are not interchangeable in Khmer. The differen
 
 ## Structure
 
-> **Same subject ("in order to"):** [Action] + ដើម្បី (*dam-bei*) + [Purpose / Verb]
+> **Same subject ("in order to"):** [Action] + ដើម្បី (*dam-bei*) + [Purpose / Action]
 >
-> **Fronted for emphasis:** ដើម្បី (*dam-bei*) + [Purpose / Verb], [Action]
+> **Fronted for emphasis:** ដើម្បី (*dam-bei*) + [Purpose / Action], [Action]
 >
-> **Different subject / outcome ("so that"):** [Action] + (ដើម្បី)ឱ្យ (*(dam-bei) aoy*) + [Subject] + [Result] *(in everyday speech, ដើម្បី (dam-bei) can be dropped, leaving just ឱ្យ (aoy))*
+> **Different subject / outcome ("so that"):** [Action] + (ដើម្បី)ឱ្យ (*(dam-bei) aoy*) + [Who / What] + [Result] *(in everyday speech, ដើម្បី (dam-bei) can be dropped, leaving just ឱ្យ (aoy))*
 
 ## Examples
 

@@ -15,11 +15,11 @@ related:
 
 **`មួយភ្លែត` (*muoy phlet*)** means **"a moment," "a second,"** or **"a quick bit of time."** It is one of the most common everyday time expressions in spoken Khmer. Place it right **after a verb** to show an action will only take a short moment (like *"wait a sec"*, *"talk for a moment"*, or *"rest for a bit"*).
 
-In casual speech, `មួយ` (*muoy*, "one") compresses to **`m'-`**, so `មួយភ្លែត` (*muoy phlet*) is almost always pronounced **`m'phlet`**.
+In casual speech, `មួយ` (*muoy*, "one") compresses to ***`m'-`***, so `មួយភ្លែត` (*muoy phlet*) is almost always pronounced ***`m'phlet`***.
 
 ## Structure
 
-> **Doing something for a moment:** ([Subject]) + [Verb] (+ [Object]) + មួយភ្លែត (*muoy phlet*) (+ សិន *sin* / បានអត់? *baan ot?*)
+> ([Who / What]) + [Action] (+ [Details]) + មួយភ្លែត (*muoy phlet*) (+ សិន *sin* / បានអត់? *baan ot?*)
 
 ## Examples
 
@@ -36,4 +36,4 @@ In casual speech, `មួយ` (*muoy*, "one") compresses to **`m'-`**, so `ម�
 - **Softening requests with `សិន` (*sin*) or `បានអត់?` (*baan ot?*):**
   - Add [`សិន` (*sin*, "first / for now")](/khmer-grammar-wiki/sequencing-events/first-sin-vs-mun/) to make *"wait a moment"* sound extra natural and polite: **`ចាំមួយភ្លែតសិន`** (*jam muoy phlet sin*, spoken *jam m'phlet sin*).
   - Add [`បានអត់?` (*baan ot?*, "can we / is it okay?")](/khmer-grammar-wiki/ability-and-possibility/can-you-baan-ot/) for polite requests: **`និយាយគ្នាមួយភ្លែតបានអត់?`** (*ni-yeay knea muoy phlet baan ot?*).
-- **`មួយ` (*muoy*) → `m'` contraction:** Whenever `មួយ` (*muoy*, "one") comes before a common time or counter word in spoken Khmer, it routinely shortens to `m'` (`មួយភ្លែត` → *m'phlet*, `មួយដង` → *m'dong*, `មួយថ្ងៃ` → *m'ngai*).
+- **`មួយ` (*muoy*) → *`m'`* contraction:** Whenever `មួយ` (*muoy*, "one") comes before a common time or counter word in spoken Khmer, it routinely shortens to *`m'`* (`មួយភ្លែត` → *m'phlet*, `មួយដង` → *m'dong*, `មួយថ្ងៃ` → *m'ngai*).

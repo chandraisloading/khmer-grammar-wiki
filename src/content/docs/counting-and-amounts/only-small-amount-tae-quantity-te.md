@@ -21,13 +21,13 @@ For **durations** or **achieved amounts** (like how long you slept or how long y
 
 > Looking for **"only [thing / activity]"** (like *"I only eat vegetables"*)? See ['Only': តែ ... ទេ (tae ... te)](/khmer-grammar-wiki/counting-and-amounts/only-tae-te/).
 
-In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, placing the stress on the number or amount.
+In casual speech, unstressed `តែ` (*tae*) lightens to ***`ta`***, placing the stress on the number or amount.
 
 ## Structure
 
-> **Small number / amount:** [Subject] + [Action] (+ [Noun]) + តែ (*tae*) + [Quantity] + ទេ (*te*)
+> **Small number / amount:** [Who / What] + [Action] (+ [Item]) + តែ (*tae*) + [Quantity] + ទេ (*te*)
 >
-> **Small duration / achieved amount:** [Subject] + [Action] + បាន (*baan*) + តែ (*tae*) + [Duration / Quantity] + ទេ (*te*)
+> **Small duration / achieved amount:** [Who / What] + [Action] + បាន (*baan*) + តែ (*tae*) + [Duration / Quantity] + ទេ (*te*)
 
 ## Examples
 

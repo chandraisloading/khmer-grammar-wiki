@@ -25,7 +25,7 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 
 ## Structure
 
-> [Subject] + [Adjective / Feeling Verb] + ណាស់ (*nah*) / មែនទែន (*men ten*)
+> [Who / What] + [Description / Feeling] + ណាស់ (*nah*) / មែនទែន (*men ten*)
 
 ## Examples
 

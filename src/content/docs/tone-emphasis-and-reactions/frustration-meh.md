@@ -17,11 +17,11 @@ related:
 
 `ម្ល៉េះ` (*meh*) is placed after an **adjective** to express **frustration, disbelief, or exasperation**, similar to English **"Why so [adjective]?!"** or **"So [adjective]!"** (e.g., when something is taking way too long or someone is being unbelievably lazy).
 
-While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `ម្ល៉េះ` is always pronounced **`meh`**.
+While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `ម្ល៉េះ` is always pronounced ***`meh`***.
 
 ## Structure
 
-> [Adjective] + ម្ល៉េះ (*meh*)!
+> [Description] + ម្ល៉េះ (*meh*)!
 
 ## Examples
 

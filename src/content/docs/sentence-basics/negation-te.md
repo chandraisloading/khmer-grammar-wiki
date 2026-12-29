@@ -22,7 +22,7 @@ Said on its own (or as `អត់ទេ` *ot te*), `ទេ` (*te*) means **"No"*
 
 ## Structure
 
-> [Subject] + អត់ (*ot*) / មិន (*min*) + [Verb / Adjective] (+ [Object]) + ទេ (*te*)
+> [Who / What] + អត់ (*ot*) / មិន (*min*) + [Action / Description] (+ [Details]) + ទេ (*te*)
 
 ## Examples
 

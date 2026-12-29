@@ -24,13 +24,13 @@ To talk about **the first time** an event happened, Khmer uses **`ទីមួ�
 
 > Looking for **"originally / at first"** (`ដំបូងៗ` *dom-boung dom-boung*)? See ['Originally / At First': ដំបូងៗ (dom-boung dom-boung)](/khmer-grammar-wiki/sequencing-events/originally-at-first-dom-boung/).
 
-In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable to **`d'boung`** (e.g., `លើកដំបូងដែល` → **`leuk d'boung dae`**).
+In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable to ***`d'boung`*** (e.g., `លើកដំបូងដែល` → ***`leuk d'boung dae`***).
 
 ## Structure
 
 > **"The first time that..." (often mid-sentence):** ... (លើក)ទីមួយដែល (*(leuk) tii muoy dael*) / (លើក)ដំបូងដែល (*(leuk) dom-boung dael*) + [Event]
 >
-> **"When [event] happened for the first time..." (usually starts a sentence):** ពេល (*pel*) + [Event] + ដំបូង (*dom-boung*), + [Main Clause]
+> **"When [event] happened for the first time..." (usually starts a sentence):** ពេល (*pel*) + [Event] + ដំបូង (*dom-boung*), + [Main Idea]
 
 ## Examples
 

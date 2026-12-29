@@ -18,11 +18,11 @@ related:
 
 It often carries a warm **reassuring** tone, or hints that **the speaker wasn't expecting to agree** (pleasant surprise or realization): *"Does it taste good?"* → **`ឆ្ងាញ់តើ!` (*chnganh ta!*)** (*"It actually does!"*).
 
-While its careful/textbook pronunciation is *taeu*, in this sentence-final role `តើ` is always pronounced **`ta`**.
+While its careful/textbook pronunciation is *taeu*, in this sentence-final role `តើ` is always pronounced ***`ta`***.
 
 ## Structure
 
-> [Adjective / Statement] + តើ (*ta*)!
+> [Description / Statement] + តើ (*ta*)!
 
 ## Examples
 

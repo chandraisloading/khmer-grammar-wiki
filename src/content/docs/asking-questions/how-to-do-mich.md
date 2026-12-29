@@ -17,11 +17,11 @@ related:
 
 `ម៉េច` (*mich*) placed **after a verb** asks **how something is literally done, made, or said** (equivalent to English *"how do you [verb]?"*).
 
-In casual speech, formal `យ៉ាងម៉េច` (*yaang mech*) / `ដូចម្តេច` (*doich mdech*) is almost always shortened to **`ម៉េច` (*mich*)**.
+In casual speech, its more complete form `យ៉ាងម៉េច` (*yaang mech*) is almost always shortened to **`ម៉េច` (*mich*)**.
 
 ## Structure
 
-> [Verb] + ម៉េច (*mich*)?
+> **Asking "How to...":** [Action] + ម៉េច (*mich*)?
 >
 > **How to say a word in Khmer:** [Word] + ខ្មែរថាម៉េច (*khmae thaa mich*)?
 

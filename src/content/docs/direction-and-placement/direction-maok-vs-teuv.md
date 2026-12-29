@@ -23,13 +23,13 @@ Khmer frequently pairs **`មក` (*maok*, "come")** and **`ទៅ` (*teuv*, "go
 | The action moves **toward** where the speaker is (coming here, arriving here, calling me) | `មក` | *maok* → **`mao`** / **`ma`** | **Toward the speaker (here)** |
 | The action moves **away** from where the speaker is (going there, arriving there, calling out to someone) | `ទៅ` | **`teuv`** | **Away from the speaker (there)** |
 
-In casual speech, `មក` (*maok*) drops its final *-k* to **`mao`**, and both `មក` and `ទៅ` (*teuv*) fuse directly into common verbs (`មកដល់` → **`ma'dol`**, `មកលេង` → **`ma-lang`**, `ទៅដល់` → **`te'dol`**, `ទៅលេង` → **`te-lang`**).
+In casual speech, `មក` (*maok*) drops its final *-k* to ***`mao`***, and both `មក` (*maok*) and `ទៅ` (*teuv*) fuse directly into common verbs (`មកដល់` → ***`ma'dol`***, `មកលេង` → ***`ma-lang`***, `ទៅដល់` → ***`te'dol`***, `ទៅលេង` → ***`te-lang`***).
 
 ## Structure
 
-> **Moving to do an action (before the verb):** មក (*maok*) / ទៅ (*teuv*) + [Verb]
+> **Moving to do an action (before the verb):** មក (*maok*) / ទៅ (*teuv*) + [Action]
 >
-> **Action directed toward or away (after the verb):** [Verb] + មក (*maok*) / ទៅ (*teuv*)
+> **Action directed toward or away (after the verb):** [Action] + មក (*maok*) / ទៅ (*teuv*)
 
 ## Examples
 
@@ -39,7 +39,7 @@ In casual speech, `មក` (*maok*) drops its final *-k* to **`mao`**, and both 
 | :--- | :--- | :--- |
 | to hang out / visit **here** vs. to hang out / visit **there** | `មកលេង` (*maok lang*) | `ទៅលេង` (*teuv lang*) |
 | to arrive **here** vs. to arrive **there** | `មកដល់` (*maok dol*) | `ទៅដល់` (*teuv dol*) |
-| to **receive a call** (call comes here) vs. to **call someone** (call goes out) | `ខលមក` / `តេមក` (*call maok* / *te maok*) | `ខលទៅ` / `តេទៅ` (*call teuv* / *te teuv*) |
+| to **receive a call** (call comes here) vs. to **call someone** (call goes out) | `ខលមក` (*call maok*) / `តេមក` (*te maok*) | `ខលទៅ` (*call teuv*) / `តេទៅ` (*te teuv*) |
 | to **bring** (here) vs. to **take** (there) | `យកមក` (*youk maok*) | `យកទៅ` (*youk teuv*) |
 
 ### 2. Full Sentences
@@ -56,5 +56,5 @@ In casual speech, `មក` (*maok*) drops its final *-k* to **`mao`**, and both 
 ## Notes & Common Mistakes
 
 - **Always think about the speaker's perspective:** Even for verbs where English doesn't specify direction (like *"arrive"* or *"call"*), Khmer naturally adds `មក` (*maok*) if the action comes **toward you** and `ទៅ` (*teuv*) if it goes **away from you**.
-- **Don't over-pronounce `មក` (*maok*) or `ទៅ` (*teuv*):** Putting heavy stress on `មក` (*maok*) or `ទៅ` (*teuv*) before another verb sounds robotic. Keep them quick and light (**`ma'dol`**, **`te'dol`**, **`ma-lang`**, **`te-lang`**) and put the stress on the main verb.
-- **`ខល` (*call*) vs. `តេ` (*te*):** In modern spoken Khmer, you'll hear both **`ខលមក / ខលទៅ`** (*call maok / call teuv*, borrowed from English) and **`តេមក / តេទៅ`** (*te maok / te teuv*, from French *téléphoner*) for phone calls.
+- **Don't over-pronounce `មក` (*maok*) or `ទៅ` (*teuv*):** Putting heavy stress on `មក` (*maok*) or `ទៅ` (*teuv*) before another verb sounds robotic. Keep them quick and light (***`ma'dol`***, ***`te'dol`***, ***`ma-lang`***, ***`te-lang`***) and put the stress on the main verb.
+- **`ខល` (*call*) vs. `តេ` (*te*):** In modern spoken Khmer, you'll hear both **`ខលមក` (*call maok*) / `ខលទៅ` (*call teuv*)** (borrowed from English) and **`តេមក` (*te maok*) / `តេទៅ` (*te teuv*)** (from French *téléphoner*) for phone calls.

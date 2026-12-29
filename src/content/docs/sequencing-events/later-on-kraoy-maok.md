@@ -22,7 +22,7 @@ It combines [`ក្រោយ` (*kraoy*, "after / behind")](/khmer-grammar-wiki/
 
 ## Structure
 
-> **Advancing a story ("Later on, ..."):** ក្រោយមក (*kraoy maok*), [Next Event / Clause]
+> **Advancing a story ("Later on, ..."):** ក្រោយមក (*kraoy maok*), [Next Event / Idea]
 >
 > **Classic storytelling arc ("At first ..., later on ..."):** ដំបូងៗ (*dom-boung dom-boung*) [Earlier Event], (តែ *tae*) ក្រោយមក (*kraoy maok*) [Later Event]
 

@@ -27,13 +27,13 @@ A quick way to feel the difference:
 
 ## Structure
 
-> **Doing something alone / solo (no one else):** [Subject] + [Verb] (+ [Object]) + ម្នាក់ឯង (*m'neak aeng*)
+> **Doing something alone / solo (no one else):** [Who / What] + [Action] (+ [Details]) + ម្នាក់ឯង (*m'neak aeng*)
 >
-> **Doing something by oneself / without help:** [Subject] + [Verb] (+ [Object]) + (ដោយ) ខ្លួនឯង (*(daoy) khluon aeng*)
+> **Doing something by oneself / without help:** [Who / What] + [Action] (+ [Details]) + (ដោយ) ខ្លួនឯង (*(daoy) khluon aeng*)
 >
-> **Reflexive ("myself / yourself / themselves"):** [Subject] + [Verb] + ខ្លួនឯង (*khluon aeng*)
+> **Reflexive ("myself / yourself / themselves"):** [Who / What] + [Action] + ខ្លួនឯង (*khluon aeng*)
 >
-> **"One's own [Noun]":** [Noun] + (របស់) ខ្លួនឯង (*(ro-boh) khluon aeng*)
+> **"One's own [item]":** [Item] + (របស់) ខ្លួនឯង (*(ro-boh) khluon aeng*)
 
 ## Examples
 

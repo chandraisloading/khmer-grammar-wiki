@@ -16,13 +16,13 @@ related:
 
 **`ឥឡូវ` (*ey-leuv*)** means **"now"** in a broad sense. It covers both the **immediate present** (*"now / right now"*) and a **broader current timeframe** (*"nowadays / these days / at this point in life"*).
 
-In everyday casual speech, `ឥឡូវ` (*ey-leuv*) is commonly pronounced **`a-leuv`**.
+In everyday casual speech, `ឥឡូវ` (*ey-leuv*) is commonly pronounced ***`a-leuv`***.
 
 ## Structure
 
-> **At the beginning (most common: broad "now / these days" frame):** ឥឡូវ (*ey-leuv*) + [Subject] + [Verb / State]
+> **At the beginning (most common: broad "now / these days" frame):** ឥឡូវ (*ey-leuv*) + [Who / What] + [Action / State]
 >
-> **At the end (often for immediate "right now" actions):** [Subject] + [Verb] (+ [Object]) + ឥឡូវ (*ey-leuv*)
+> **At the end (often for immediate "right now" actions):** [Who / What] + [Action] (+ [Details]) + ឥឡូវ (*ey-leuv*)
 
 ## Examples
 

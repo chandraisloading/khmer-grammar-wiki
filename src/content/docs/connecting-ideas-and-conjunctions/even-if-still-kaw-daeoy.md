@@ -20,11 +20,11 @@ To say **"Even if [condition], [action] still happens"**, Khmer places **`ក៏
 
 You don't need a separate word for *"even if"* at the start of the sentence. `ក៏ដោយ` (*kaw daeoy*) after the condition already carries that meaning.
 
-In casual speech, `នៅតែ` (*neuv tae*, "still") lightens to **`neuv ta`**.
+In casual speech, `នៅតែ` (*neuv tae*, "still") lightens to ***`neuv ta`***.
 
 ## Structure
 
-> [Condition] + ក៏ដោយ (*kaw daeoy*), ក៏ (*kaw*) + [Subject] (+ នៅតែ *neuv tae*) + [Action]
+> [Condition] + ក៏ដោយ (*kaw daeoy*), ក៏ (*kaw*) + [Who / What] (+ នៅតែ *neuv tae*) + [Action]
 
 ## Examples
 

@@ -16,11 +16,11 @@ related:
 
 `ប៉ុន្តែ` (*pon-tae*) is the standard Khmer word for **"but"** (or **"however"**), placed between two contrasting ideas or clauses. It works naturally in both casual conversation and formal/professional speech.
 
-In everyday spoken Khmer, speakers also frequently shorten `ប៉ុន្តែ` (*pon-tae*) to standalone **`តែ` (*tae*)** (which can lighten to **`ta`** in fast speech).
+In everyday spoken Khmer, speakers also frequently shorten `ប៉ុន្តែ` (*pon-tae*) to standalone **`តែ` (*tae*)** (which can lighten to ***`ta`*** in fast speech).
 
 ## Structure
 
-> [Clause A], ប៉ុន្តែ (*pon-tae*) / តែ (*tae*) + [Clause B]
+> [Idea 1], ប៉ុន្តែ (*pon-tae*) / តែ (*tae*) + [Idea 2]
 
 ## Examples
 

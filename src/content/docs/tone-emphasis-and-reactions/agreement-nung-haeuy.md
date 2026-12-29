@@ -17,7 +17,7 @@ related:
 
 `ហ្នឹងហើយ` (*nung haeuy*, literally *"that's it already"*) is one of the most common conversational expressions for agreeing with someone, equivalent to English **"That's right"**, **"Exactly"**, or **"Yeah, totally"**.
 
-In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into **`nung-ey`** as `ហើយ` (*haeuy*) gets cut short.
+In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into ***`nung-ey`*** as `ហើយ` (*haeuy*) gets cut short.
 
 ## Structure
 
@@ -34,7 +34,7 @@ In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into **`nung-e
 | Right, I like it too. | ហ្នឹងហើយ ខ្ញុំចូលចិត្តដែរ។ | *nung haeuy, knhom jol-jet dae.* | *nung-ey, nhom jol-jet dae.* |
 
 :::tip[Bonus: Rapid Repetition for Emphatic Agreement]
-Native speakers very often repeat **`nung-ey`** quickly in succession (**`ហ្នឹងហើយ ហ្នឹងហើយ`**, *nung-ey nung-ey!*) to express enthusiastic or emphatic agreement, much like English *"Yeah, yeah!"*, *"Totally!"*, or *"Right, right!"*.
+Native speakers very often repeat ***`nung-ey`*** quickly in succession (**`ហ្នឹងហើយ ហ្នឹងហើយ`**, *nung-ey nung-ey!*) to express enthusiastic or emphatic agreement, much like English *"Yeah, yeah!"*, *"Totally!"*, or *"Right, right!"*.
 :::
 
 ## Notes & Common Mistakes

@@ -107,6 +107,59 @@ function hasAudioAllTablesFrontmatter(content) {
   return /^audioAllTables:\s*true\s*$/m.test(match[1]);
 }
 
+function extractStructureKhmerRows(filePath, content) {
+  const pageSlug = path
+    .relative(DOCS_DIR, filePath)
+    .replace(/\\/g, '/')
+    .replace(/\.(md|mdx)$/, '');
+  const lines = content.split(/\r?\n/);
+  const rows = [];
+  let inStructure = false;
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (line.startsWith('## ')) {
+      inStructure = line.trim().toLowerCase() === '## structure';
+      continue;
+    }
+    if (!inStructure || !line.startsWith('>')) continue;
+
+    let body = line.slice(1).trim();
+    if (!body) continue;
+
+    // Strip leading `**Label:** ` prefix
+    body = body.replace(/^\*\*(?:(?!\*\*).)+?:\*\*\s*/, '');
+    // Strip trailing gloss `*(...)*`
+    body = body.replace(/\s+\*\([^)]+\)\*\s*$/, '');
+    // Strip placeholder slots `[...]` so Khmer examples inside slots aren't synthesized
+    body = body.replace(/\[[^\]]*\]/g, ' ');
+    // Strip parenthesized romanization `(*...*)` or `(latin)` (not containing Khmer)
+    body = body.replace(/\([^()\u1780-\u17FF]*\)/g, ' ');
+
+    // Extract Khmer phrases (excluding Khmer period ។ U+17D4, preserving inline optional parens)
+    const matches = body.matchAll(
+      /(?:\([\u1780-\u17D3\u17D5-\u17FF]+\)\s?)?[\u1780-\u17D3\u17D5-\u17FF]+(?:[\u1780-\u17D3\u17D5-\u17FF\s()]*[\u1780-\u17D3\u17D5-\u17FF])?[?!]?/g
+    );
+    for (const match of matches) {
+      const rawKhmer = match[0].trim();
+      if (!/[\u1780-\u17FF]/.test(rawKhmer)) continue;
+      const normalized = normalizeKhmerForKey(rawKhmer.replace(/[()]/g, ''));
+      if (normalized) {
+        rows.push({
+          file: path.relative(ROOT, filePath),
+          pageSlug,
+          line: i + 1,
+          rawKhmer,
+          normalized,
+          hash: hashKhmerText(normalized),
+        });
+      }
+    }
+  }
+
+  return rows;
+}
+
 function extractExampleRows(filePath) {
   const content = fs.readFileSync(filePath, 'utf8');
   const includeAllTables = hasAudioAllTablesFrontmatter(content);
@@ -197,6 +250,9 @@ function extractExampleRows(filePath) {
       i = j - 1;
     }
   }
+
+  const structureRows = extractStructureKhmerRows(filePath, content);
+  rows.push(...structureRows);
 
   return { rows, tableCount };
 }

@@ -30,15 +30,15 @@ This same **`[Time Unit] + ណា?` (*naa?*)** pattern also lets you ask about s
 
 > Looking to ask **"When *did*...?"** specifically about a past event? Use [`ពីអង្កាល់` (*pii ang-kal*) / `ពីពេលណា` (*pii pel naa*)](/khmer-grammar-wiki/asking-questions/when-ang-kal-pel-naa/).
 
-In casual speech, `ថ្ងៃណា` (*thngai naa*) often drops the opening *t-* and sounds like **`ngai naa`**.
+In casual speech, `ថ្ងៃណា` (*thngai naa*) often drops the opening *t-* and sounds like ***`ngai naa`***.
 
 ## Structure
 
-> **Basic "When?" (start or end of question):** ពេលណា (*pel naa*) / កាលណា (*kal naa*) + [Subject] + [Verb]... ?
-> *or*
-> [Subject] + [Verb] + ពេលណា? (*pel naa?*) / កាលណា? (*kal naa?*)
+> **At the start ("When..."):** ពេលណា (*pel naa*) / កាលណា (*kal naa*) + [Who / What] + [Action]?
 >
-> **Specific time unit ("What day / month / year?"):** [Subject] + [Verb] + [Time Unit: ថ្ងៃ / ខែ / ឆ្នាំ] + ណា? (*naa?*)
+> **At the end ("...when?"):** [Who / What] + [Action] + ពេលណា? (*pel naa?*) / កាលណា? (*kal naa?*)
+>
+> **Specific time unit ("What day / month / year?"):** [Who / What] + [Action] + [Time Unit: ថ្ងៃ / ខែ / ឆ្នាំ] + ណា? (*naa?*)
 
 ## Examples
 

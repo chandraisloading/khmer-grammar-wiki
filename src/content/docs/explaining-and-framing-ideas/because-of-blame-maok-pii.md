@@ -10,7 +10,7 @@ sidebar:
 related:
   - connecting-ideas-and-conjunctions/because-pii-proah
   - explaining-and-framing-ideas/thats-why-an-jung-baan
-  - asking-questions/why-mitt-baan-haet-ey
+  - asking-questions/why-mich-baan-haet-ey
 audioAllTables: true
 ---
 
@@ -25,11 +25,11 @@ Compare it with neutral [`ដោយសារ` (*daoy-saa*)](/khmer-grammar-wiki/
 | Neutral explanation: *"I didn't go to the market because it was raining."* | `ខ្ញុំអត់បានទៅផ្សារដោយសារភ្លៀង។` | *knhom ot baan teuv phsaa daoy-saa phleang.* | *nhom ot baan teuv phsaa d'saa phleang.* | Calm, matter-of-fact |
 | Mom asks why you didn't go, and you defend yourself: *"It's because of the rain!"* | `មកពីភ្លៀង!` | *maok pii phleang!* | *mao-pii phleang!* | Pointed, defensive, stressing the cause |
 
-In casual speech, `មក` (*maok*) drops its final *-k* so `មកពី` (*maok pii*) is pronounced **`mao-pii`**.
+In casual speech, `មក` (*maok*) drops its final *-k* so `មកពី` (*maok pii*) is pronounced ***`mao-pii`***.
 
 ## Structure
 
-> **Standalone blame / defense:** មកពី (*maok pii*) + [Person / Cause / Clause]!
+> **Standalone blame / defense:** មកពី (*maok pii*) + [Person / Cause / Idea]!
 >
 > **Full sentence:** មកពី (*maok pii*) + [Cause], (បានជា *baan jea*) + [Result]
 
@@ -37,9 +37,9 @@ In casual speech, `មក` (*maok*) drops its final *-k* so `មកពី` (*mao
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** Why didn't you go to the market?<br>**B:** Because of the rain! | **A:** ម៉េចបានអត់ទៅផ្សារ?<br>**B:** មកពីភ្លៀង! | **A:** *mich baan ot teuv phsaa?*<br>**B:** *maok pii phleang!* | **A:** *mitt baan ot teuv phsaa?*<br>**B:** *mao-pii phleang!* |
-| **A:** Why didn't you come?<br>**B:** It's because you forgot to tell me! | **A:** ម៉េចបានអត់មក?<br>**B:** មកពីបងភ្លេចប្រាប់ខ្ញុំ! | **A:** *mich baan ot maok?*<br>**B:** *maok pii bong phlech prap knhom!* | **A:** *mitt baan ot maok?*<br>**B:** *mao-pii bong phlech prap nhom!* |
-| **A:** Why did you arrive late?<br>**B:** It's because of traffic that it took me a whole hour! | **A:** ម៉េចបានមកយឺត?<br>**B:** មកពីស្ទះផ្លូវ បានជាខ្ញុំអស់មួយម៉ោងពេញ! | **A:** *mich baan maok yeut?*<br>**B:** *maok pii steah phleuv, baan jea knhom auh muoy maong pinh!* | **A:** *mitt baan maok yeut?*<br>**B:** *mao-pii steah phleuv, baan jea nhom auh muoy maong pinh!* |
+| **A:** Why didn't you go to the market?<br>**B:** Because of the rain! | **A:** ម៉េចបានអត់ទៅផ្សារ?<br>**B:** មកពីភ្លៀង! | **A:** *mich baan ot teuv phsaa?*<br>**B:** *maok pii phleang!* | **A:** *mich baan ot teuv phsaa?*<br>**B:** *mao-pii phleang!* |
+| **A:** Why didn't you come?<br>**B:** It's because you forgot to tell me! | **A:** ម៉េចបានអត់មក?<br>**B:** មកពីបងភ្លេចប្រាប់ខ្ញុំ! | **A:** *mich baan ot maok?*<br>**B:** *maok pii bong phlech prap knhom!* | **A:** *mich baan ot maok?*<br>**B:** *mao-pii bong phlech prap nhom!* |
+| **A:** Why did you arrive late?<br>**B:** It's because of traffic that it took me a whole hour! | **A:** ម៉េចបានមកយឺត?<br>**B:** មកពីស្ទះផ្លូវ បានជាខ្ញុំអស់មួយម៉ោងពេញ! | **A:** *mich baan maok yeut?*<br>**B:** *maok pii steah phleuv, baan jea knhom auh muoy maong pinh!* | **A:** *mich baan maok yeut?*<br>**B:** *mao-pii steah phleuv, baan jea nhom auh muoy maong pinh!* |
 
 ## Notes & Common Mistakes
 

@@ -20,7 +20,7 @@ related:
 
 ## Structure
 
-> [Subject] + ជិត (*jet*) + [Verb] (+ [Object]) (+ ហើយ *haeuy*)
+> [Who / What] + ជិត (*jet*) + [Action] (+ [Details]) (+ ហើយ *haeuy*)
 
 ## Examples
 

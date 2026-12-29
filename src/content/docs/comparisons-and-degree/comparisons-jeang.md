@@ -28,11 +28,11 @@ Khmer adjectives never change form (no *-er* or *-est* endings). Instead, `ជ�
 
 ## Structure
 
-> **Comparing A & B:** [A] + [Adjective] + ជាង (*jeang*) + [B]
+> **Comparing two items:** [Item 1] + [Description] + ជាង (*jeang*) + [Item 2]
 >
-> **More than before:** [A] + [Adjective] + ជាងមុន (*jeang mun*)
+> **More than before:** [Who / What] + [Description] + ជាងមុន (*jeang mun*)
 >
-> **The most (Superlative):** [A] + [Adjective / Verb] + ជាងគេ (*jeang ke*)
+> **The most (Superlative):** [Who / What] + [Description / Action] + ជាងគេ (*jeang ke*)
 
 ## Examples
 

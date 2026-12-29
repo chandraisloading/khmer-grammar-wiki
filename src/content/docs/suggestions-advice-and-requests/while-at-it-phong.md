@@ -23,7 +23,7 @@ It is one of the most natural ways to ask someone for a small favor, especially 
 
 > **Request / Favor:** [Action / Request] + ផង (*phong*)!
 >
-> **Asking someone to get/do something for you:** [Verb] + ឲ្យ (*aoy*) + ផង (*phong*)
+> **Asking someone to get/do something for you:** [Action] + ឲ្យ (*aoy*) + ផង (*phong*)
 
 ## Examples
 

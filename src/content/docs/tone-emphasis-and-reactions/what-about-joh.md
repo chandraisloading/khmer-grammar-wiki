@@ -18,7 +18,7 @@ related:
 
 ## Structure
 
-> **Shifting to another person, thing, or option ("What about / How about [X]?"):** ចុះ (*joh*) + [Person / Thing / Option]?
+> **Shifting to another person, thing, or option ("What about / How about [X]?"):** ចុះ (*joh*) + [Person / Item / Option]?
 >
 > **Follow-up question / "What if...?":** ចុះ (*joh*) + [Question / បើ (*ba*) + Condition]?
 

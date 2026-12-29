@@ -6,10 +6,10 @@ romanization: ["trong naa", "trong", "trorng naa"]
 level: B2
 tags: ["sentence-structure", "questions", "reasons"]
 sidebar:
-  order: 10
+  order: 11
 related:
   - asking-questions/what-using-mich
-  - asking-questions/why-mitt-baan-haet-ey
+  - asking-questions/why-mich-baan-haet-ey
   - connecting-ideas-and-conjunctions/because-pii-proah
 ---
 
@@ -30,7 +30,7 @@ It is especially common when talking about:
 
 > **Question:** [Statement / Feeling] + ត្រង់ណា (*trong naa*)?
 >
-> **Answer:** ([Subject / Statement] +) ត្រង់ (*trong*) + [Reason]
+> **Answer:** ([Who / Statement] +) ត្រង់ (*trong*) + [Reason]
 
 In conversation, you don't need to repeat the whole question in your reply. You can answer with just `ត្រង់` (*trong*) + `[Reason]` (e.g., `ត្រង់ម្ហូបឆ្ងាញ់` *trong ma-hop chnganh*, "the delicious food").
 

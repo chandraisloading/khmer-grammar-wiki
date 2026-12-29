@@ -18,7 +18,7 @@ audioAllTables: true
 
 Khmer divides the day into five main time periods. Place **`ពេល` (*pel*, *"time"*)** before a time of day to talk about **general habits or routines** (*"in the morning"*, *"at night"*).
 
-In casual speech, `ថ្ងៃ` (*thngai*) drops its opening *th-* to **`ngai`** (`ថ្ងៃត្រង់` *ngai trong*).
+In casual speech, `ថ្ងៃ` (*thngai*) drops its opening *th-* to ***`ngai`*** (`ថ្ងៃត្រង់` *ngai trong*).
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
@@ -30,7 +30,7 @@ In casual speech, `ថ្ងៃ` (*thngai*) drops its opening *th-* to **`ngai`*
 
 ## Structure
 
-> **General / routine ("in the morning", "at night"):** ពេល (*pel*) + [Time of Day], [Subject] + [Verb]
+> **General / routine ("in the morning", "at night"):** ពេល (*pel*) + [Time of Day], [Who / What] + [Action]
 >
 > **Specific time ("this evening", "tomorrow morning", "earlier"):** [Time of Day] + នេះ (*nih*) / ស្អែក (*s'aek*) / មិញ (*minh*)
 
@@ -41,7 +41,7 @@ In casual speech, `ថ្ងៃ` (*thngai*) drops its opening *th-* to **`ngai`*
 | In the morning I like to drink coffee. | ពេលព្រឹកខ្ញុំចូលចិត្តផឹកកាហ្វេ។ | *pel preuk knhom jol-jet pheuk kaa-fe.* | *pel preuk nhom jol-jet pheuk kaa-fe.* |
 | Where do you eat lunch at noon? | ថ្ងៃត្រង់បងញ៉ាំបាយនៅណា? | *thngai trong bong nham baay neuv naa?* | *ngai trong bong nham baay neuv naa?* |
 | In the afternoon it is very hot. | ពេលរសៀលមេឃក្តៅណាស់។ | *pel ro-seal mek kdav nah.* | — |
-| This evening we will go watch a movie together. | ល្ងាចនេះយើងនឹងទៅមើលរឿងជាមួយគ្នា។ | *l'ngeach nih yeung neung teuv meul reung jea muoy knea.* | — |
+| This evening we will go watch a movie together. | ល្ងាចនេះយើងនឹងទៅមើលរឿងជាមួយគ្នា។ | *l'ngeach nih yeung neung teuv meul reung jea-muoy knea.* | — |
 | At night I study Khmer. | ពេលយប់ខ្ញុំរៀនភាសាខ្មែរ។ | *pel yup knhom rean phea-saa khmae.* | *pel yup nhom rean phea-saa khmae.* |
 | Tomorrow morning he/she is going to Angkor Wat. | ព្រឹកស្អែកគាត់ទៅអង្គរវត្ត។ | *preuk s'aek kuot teuv ang-kaw wat.* | — |
 

@@ -21,7 +21,7 @@ Even if no one else said the same thing first, pairing `ក៏` (*kaw*) with `�
 
 ## Structure
 
-> [Subject] + ក៏ (*kaw*) + [Clause A] (+ ដែរ *dae*), ប៉ុន្តែ (*pon-tae*) + [Clause B]
+> [Who / What] + ក៏ (*kaw*) + [Idea 1] (+ ដែរ *dae*), ប៉ុន្តែ (*pon-tae*) + [Idea 2]
 
 ## Examples
 

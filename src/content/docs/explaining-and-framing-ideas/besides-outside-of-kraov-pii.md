@@ -6,7 +6,7 @@ romanization: ["kraov pii", "kraow pii", "kraow pi", "kraow pii neng"]
 level: B1
 tags: ["sentence-structure", "prepositions", "basics"]
 sidebar:
-  order: 9
+  order: 10
 related:
   - counting-and-amounts/including-teang
   - counting-and-amounts/only-tae-te
@@ -22,9 +22,9 @@ A very common everyday phrase is **`ក្រៅពីហ្នឹង` (*kraov p
 
 ## Structure
 
-> **"Besides / outside of [X], ...":** ក្រៅពី (*kraov pii*) + [Noun / Verb Phrase], [Main Clause]
+> **"Besides / outside of [X], ...":** ក្រៅពី (*kraov pii*) + [Topic / Action], [Main Idea]
 >
-> **"Besides that / other than that":** ក្រៅពីហ្នឹង (*kraov pii nung*), [Main Clause]
+> **"Besides that / other than that":** ក្រៅពីហ្នឹង (*kraov pii nung*), [Main Idea]
 
 ## Examples
 

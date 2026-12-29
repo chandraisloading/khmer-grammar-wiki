@@ -17,11 +17,11 @@ related:
 
 `កំពុង` (*kom-pong*) is placed before a verb to indicate an action currently in progress (similar to English *"is/am/are -ing"*).
 
-In casual speech, `កំពុង` (*kom-pong*) often compresses to **`k'pong`** (or **`pong`**).
+In casual speech, `កំពុង` (*kom-pong*) often compresses to ***`k'pong`*** (or ***`pong`***).
 
 ## Structure
 
-> [Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])
+> [Who / What] + កំពុង (*kom-pong*) + [Action] (+ [Details])
 
 ## Examples
 

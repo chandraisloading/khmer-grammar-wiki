@@ -18,11 +18,11 @@ related:
 
 `រួចហើយ` (*ruoch haeuy*) combines **`រួច` (*ruoch*, "finished / done")** with **`ហើយ` (*haeuy*, "already")**. Placed after a verb phrase, it expresses **having completely finished an action already**. It is stronger and more definitive than using `ហើយ` (*haeuy*) on its own.
 
-In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to **`ruoch haey`** or blends into **`ruoch-ey`**.
+In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to ***`ruoch haey`*** or blends into ***`ruoch-ey`***.
 
 ## Structure
 
-> [Subject] + [Verb] (+ [Object]) + រួចហើយ (*ruoch haeuy*)
+> [Who / What] + [Action] (+ [Details]) + រួចហើយ (*ruoch haeuy*)
 
 ## Examples
 

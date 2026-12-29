@@ -17,7 +17,7 @@ related:
 
 ## Structure
 
-> **Direct equivalence (`A = B`):** [Noun A] + គឺជា (*keu jea*) / ជា (*jea*) + [Noun B]
+> [Who / What] + គឺជា (*keu jea*) / ជា (*jea*) + [Identity / Role]
 
 ## Examples
 

@@ -21,14 +21,14 @@ related:
 Use it as a standalone time expression to talk about a **past state, habit, or situation**, especially when contrasting how things *used to be* with how they are now (*"Before, I didn't know how to speak Khmer [but now I do]"*).
 
 :::tip[Adding កាល (kal): កាលពីមុន (kal pii mun), "Back in the Past"]
-You will often hear **`កាលពីមុន` (*kal pii mun*)** at the start of a sentence. Adding `កាល` (*kal*, "back when") gives a slightly stronger *"back then / back in the past"* feel, similar to [`ពេល / កាល ... នៅ` (*pel / kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/). To say *how long ago* (e.g., *"10 years ago"*), insert the duration inside it: [`កាលពី ... មុន` (*kal pii ... mun*)](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/).
+You will often hear **`កាលពីមុន` (*kal pii mun*)** at the start of a sentence. Adding `កាល` (*kal*, "back when") gives a slightly stronger *"back then / back in the past"* feel, similar to [`ពេល ... នៅ` (*pel ... neuv*) / `កាល ... នៅ` (*kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/). To say *how long ago* (e.g., *"10 years ago"*), insert the duration inside it: [`កាលពី ... មុន` (*kal pii ... mun*)](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/).
 :::
 
 ## Structure
 
-> **At the beginning (most common: positive & negative statements, contrasts):** ពីមុន (*pii mun*) + [Subject] + [Verb / State]
+> **At the beginning (most common: positive & negative statements, contrasts):** ពីមុន (*pii mun*) + [Who / What] + [Action / State]
 >
-> **At the end (positive statements & questions only):** [Subject] + [Verb / State] + ពីមុន (*pii mun*)
+> **At the end (positive statements & questions only):** [Who / What] + [Action / State] + ពីមុន (*pii mun*)
 
 ## Examples
 

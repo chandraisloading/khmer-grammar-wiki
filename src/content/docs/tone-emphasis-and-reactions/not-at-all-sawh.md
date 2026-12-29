@@ -23,11 +23,11 @@ related:
 
 ## Structure
 
-> **Nothing at all:** [Subject] + អត់ (*ot*) / មិន (*min*) + [Verb] + អី (*ey*) + សោះ (*sawh*)
+> **Nothing at all:** [Who / What] + អត់ (*ot*) / មិន (*min*) + [Action] + អី (*ey*) + សោះ (*sawh*)
 >
-> **Not ... at all:** [Subject] + អត់ (*ot*) / មិន (*min*) + [Verb / Adjective] + សោះ (*sawh*)
+> **Not ... at all:** [Who / What] + អត់ (*ot*) / មិន (*min*) + [Action / Description] + សោះ (*sawh*)
 >
-> **No [Noun] at all:** ([Subject]) + អត់មាន (*ot mean*) + [Noun] + សោះ (*sawh*)
+> **No [item] at all:** ([Who / What]) + អត់មាន (*ot mean*) + [Item] + សោះ (*sawh*)
 
 ## Examples
 

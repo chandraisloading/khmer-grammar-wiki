@@ -26,9 +26,9 @@ audioAllTables: true
 
 ## Structure
 
-> **With a noun:** [Noun] + ច្រើន (*jreun*)
+> **With an item:** [Item] + ច្រើន (*jreun*)
 >
-> **With a verb:** [Subject] + [Verb] (+ [Object]) + ច្រើន (*jreun*)
+> **With an action:** [Who / What] + [Action] (+ [Details]) + ច្រើន (*jreun*)
 
 ## Examples
 

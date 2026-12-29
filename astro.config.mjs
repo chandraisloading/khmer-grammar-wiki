@@ -5,6 +5,7 @@ import { rehypeAudioLinks } from './src/plugins/rehype-audio-links.mjs';
 import { rehypeCasualPronunciation } from './src/plugins/rehype-casual-pronunciation.mjs';
 import { rehypeExampleAudio } from './src/plugins/rehype-example-audio.mjs';
 import { rehypeExternalLinks } from './src/plugins/rehype-external-links.mjs';
+import { rehypeInlineKhmer } from './src/plugins/rehype-inline-khmer.mjs';
 import { rehypeResponsiveTables } from './src/plugins/rehype-responsive-tables.mjs';
 import { rehypeStructureBlocks } from './src/plugins/rehype-structure-blocks.mjs';
 
@@ -23,14 +24,17 @@ export default defineConfig({
     '/grammar-index/b1': `${base}/learning-progression/b1/`,
     '/grammar-index/b2': `${base}/learning-progression/b2/`,
     '/learning-progression': `${base}/learning-progression/a1/`,
+    '/emotions-and-feelings/feelings-about-situation-reung': `${base}/explaining-and-framing-ideas/about-matter-situation-reung/`,
+    '/asking-questions/why-mitt-baan-haet-ey': `${base}/asking-questions/why-mich-baan-haet-ey/`,
   },
   markdown: {
     rehypePlugins: [
       [rehypeAudioLinks, { base }],
       [rehypeCasualPronunciation, { base }],
+      rehypeStructureBlocks,
       [rehypeExampleAudio, { audioBaseUrl }],
       [rehypeExternalLinks, { site, base }],
-      rehypeStructureBlocks,
+      rehypeInlineKhmer,
       rehypeResponsiveTables,
     ],
   },

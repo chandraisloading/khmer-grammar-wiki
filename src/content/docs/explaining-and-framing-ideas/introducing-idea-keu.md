@@ -6,7 +6,7 @@ romanization: ["keu", "geu", "ey dael ... geu"]
 level: B2
 tags: ["sentence-structure", "clauses", "emphasis"]
 sidebar:
-  order: 8
+  order: 9
 related:
   - sentence-basics/to-be-keu-jea
   - explaining-and-framing-ideas/the-one-who-neak-dael
@@ -33,7 +33,7 @@ Instead, **`គឺ` (*keu*)** is used to **introduce an idea, topic, explanation
 
 ## Notes & Common Mistakes
 
-- **`គឺ` (*keu*) vs. `គឺជា` / `ជា` (*keu jea* / *jea*):**
-  - Use **[`គឺជា` / `ជា` (*keu jea* / *jea*)](/khmer-grammar-wiki/sentence-basics/to-be-keu-jea/)** for direct **A = B** equivalence between nouns (`គាត់ជាគ្រូបង្រៀន` *kuot jea kruu bong-rean*, *"He is a teacher"*).
+- **`គឺ` (*keu*) vs. `គឺជា` (*keu jea*) / `ជា` (*jea*):**
+  - Use **[`គឺជា` (*keu jea*) / `ជា` (*jea*)](/khmer-grammar-wiki/sentence-basics/to-be-keu-jea/)** for direct **A = B** equivalence between nouns (`គាត់ជាគ្រូបង្រៀន` *kuot jea kruu bong-rean*, *"He is a teacher"*).
   - Use standalone **`គឺ` (*keu*)** to **spotlight or reveal** an explanation, full clause, or answer after a descriptive setup (`អីដែលពិបាកគឺ...` *ey dael pi-baak keu...*).
 - **Works before full clauses too:** Unlike `គឺជា` (*keu jea*), which connects two nouns, **`គឺ` (*keu*)** can introduce an **entire clause or sentence** as the answer or explanation (e.g., `...គឺខ្ញុំចង់និយាយជាមួយគ្រួសារ` *...keu knhom jong ni-yeay jea-muoy kruo-saa*).

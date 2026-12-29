@@ -25,9 +25,9 @@ Literally *"follow behind / follow after"*, it is most often paired with a movem
 
 ## Structure
 
-> **Following / joining someone later:** [Subject] + ទៅ (*teuv*) / មក (*maok*) + តាមក្រោយ (*taam kraoy*)
+> **Following / joining someone later:** [Who / What] + ទៅ (*teuv*) / មក (*maok*) + តាមក្រោយ (*taam kraoy*)
 >
-> **Classic pairing ("Go first, I'll join later"):** ទៅមុនបាន (*teuv mun baan*), [Subject] + ទៅតាមក្រោយ (*teuv taam kraoy*)
+> **Classic pairing ("Go first, I'll join later"):** ទៅមុនបាន (*teuv mun baan*), [Who / What] + ទៅតាមក្រោយ (*teuv taam kraoy*)
 
 ## Examples
 

@@ -32,6 +32,7 @@ khmer-grammar-wiki/
     │   ├── rehype-casual-pronunciation.mjs # Converts optional `Casual` table column into Careful / Casual toggle
     │   ├── rehype-example-audio.mjs   # Auto-injects inline speaker buttons for hashed Careful-mode audio clips
     │   ├── rehype-external-links.mjs  # Opens external HTTP(S) links in a new tab with an external-link icon
+    │   ├── rehype-inline-khmer.mjs    # Converts inline `<code>` terms into soft-tinted learner chips
     │   ├── rehype-structure-blocks.mjs # Transforms `## Structure` blockquotes into styled Formula Cards
     │   └── rehype-responsive-tables.mjs # Wraps Markdown tables for mobile horizontal scrolling
     ├── utils/
@@ -86,6 +87,16 @@ Every grammar note in `src/content/docs/<category-slug>/` is validated at build 
 
 - **One grammatical structure per page:** Focus each page on a single distinct structure or meaning. When the same Khmer word has another grammatical use (e.g., `អាច` *aach* for *"can do"* vs. *"might / forecasting"*), split it into its own page and cross-link via `related`.
 - **Always pair Khmer script with romanization:** Every occurrence of Khmer script—in `title`, `description`, structure formulas, example tables, and inline notes—must include romanization.
+- **Format `## Structure` as a learner-friendly Textbook Formula:** Write `## Structure` formulas inside a plain Markdown blockquote (`>`) with **no backticks** and **no outer bold wrapper**, pairing every Khmer word with italicized romanization in parentheses (`ត្រង់ណា (*trong naa*)`).
+  - **Single vs. multi-pattern headings:** Omit any `**Label:**` heading when a page has only **one** structure (single-structure cards render centered without a header). When a page has **2+ distinct structures**, prefix each row with a concise `**Label:**` (e.g., `**Question:**`, `**Answer:**`, `**Positive:**`, `**Negative:**`) separated by a blank `>` line so they render in a clean 2-column layout on desktop and stack on mobile.
+  - **Use plain-English placeholder slots instead of linguistic jargon:** Avoid `Subject`, `Verb`, `Noun`, `Object`, `Adjective`, `Clause`, or vague `Thing` inside `[...]` slots. Use concrete, learner-friendly words:
+    - **`[Who / What]`** (or **`[Person]`** / **`[Someone]`** when always human) instead of `[Subject]`
+    - **`[Action]`** instead of `[Verb]`
+    - **`[Description]`** instead of `[Adjective]`
+    - **`[Idea]`**, **`[Idea 1]`** / **`[Idea 2]`**, **`[Main Idea]`**, **`[Statement]`**, or **`[Event]`** instead of `[Clause]`
+    - **`[Item]`** (counting, possession, pointing, physical objects), **`[Topic]`** (referring back, asking about), or **`[Identity]`** (`គឺជា`, *"is a..."*) instead of `[Noun]`
+    - **`(+ [Details])`** (or **`[Item]`** for physical placement) instead of `(+ [Object])`
+  - **Optional elements & alternatives:** Wrap optional pieces in parentheses (`([Who / What])`, `(+ [Details])`, `(+ ទេ *te*)`). At build time, `rehype-structure-blocks.mjs` hides slot brackets, renders `/` between alternate Khmer phrases as `or` (while keeping `/` inside placeholders like `Who / What`), aligns Khmer script on the same reading baseline as English slots with italic romanization underneath, and renders optional elements in italics with an explicit `Optional` prefix.
 - **Keep `## Examples` tight (3 examples by default):** Limit `## Examples` to **3 examples** when a page covers one main grammar point. If a page illustrates multiple distinct sub-patterns (for example, positive, negative, and question forms, or contrasting variants), include only the minimum number of examples needed to illustrate each unique point once rather than repeating the same structure.
 - **Avoid using `អ្នក` (*neak*) for "you" in examples:** In natural spoken Khmer, `អ្នក` (*neak*) is rarely used to address someone directly. When constructing example sentences, omit the subject when clear from context (e.g., `ញ៉ាំបាយហើយឬនៅ?` *nham baay haeuy reu neuv?*), or use natural relationship titles like `បង` (*bong*) or `អូន` (*oun*).
 - **Avoid stacking back-to-back `ទេ` (*te*) in multi-clause examples:** When an example has two consecutive clauses that would both end in `ទេ` (*te*) (such as a `តែ ... ទេ` clause followed by an `អត់` / `អត់សូវ` clause), drop the trailing `ទេ` (*te*) on the second clause (e.g., `ខ្ញុំចូលចិត្តតែច្រៀងទេ អត់សូវចូលចិត្តរាំ។` *knhom jol-jet tae jreang te, ot seuv jol-jet roam.*) or simplify to a single clause so it sounds natural and stays focused on the target pattern.
@@ -95,7 +106,7 @@ Every grammar note in `src/content/docs/<category-slug>/` is validated at build 
 
 ### Naming `title`, `description`, Slugs, and Categories
 
-- **`title` format:** `"<English Meaning>: <Khmer> (<romanization>)"`. Wrap direct English word/phrase glosses in single quotes (e.g., `"'Must / Have To': ត្រូវ(តែ) (trov(-tae))"`); use plain title case for structural topics (e.g., `"Progressive Aspect: កំពុង (kom-pong)"`). Add a short qualifier like `(Skill)` or `(Past)` only when needed to disambiguate.
+- **`title` format:** `"<English Meaning>: <Khmer> (<romanization>)"`. Wrap direct English word/phrase glosses in single quotes (e.g., `"'Must / Have To': ត្រូវតែ (trov-tae) / ត្រូវ (trov)"`); use plain title case for structural topics (e.g., `"Progressive Aspect: កំពុង (kom-pong)"`). Add a short qualifier like `(Skill)` or `(Past)` only when needed to disambiguate.
 - **`description` format (≤ 100 characters):** Start with `"How to ..."`, include the Khmer term with romanization in parentheses (e.g., `using កំពុង (kom-pong)`), avoid parenthetical side notes, and don't repeat `"in Khmer"`.
 - **File slug format:** `<english-topic>-<canonical-romanization>.md` (e.g., `progressive-kom-pong.md`, `not-yet-ot-tuoan.md`).
 - **Choosing a category (`src/content/docs/<category-slug>/`):** Pick the single category that best matches how a learner thinks of its function:
@@ -136,11 +147,11 @@ related:
 
 ## Meaning & Usage
 
-`កំពុង` (*kom-pong*) is placed before a verb to indicate an action currently in progress (similar to English *"is/am/are -ing"*). In casual speech, `កំពុង` (*kom-pong*) often compresses to **`k'pong`** (or **`pong`**).
+`កំពុង` (*kom-pong*) is placed before a verb to indicate an action currently in progress (similar to English *"is/am/are -ing"*). In casual speech, `កំពុង` (*kom-pong*) often compresses to ***`k'pong`*** (or ***`pong`***).
 
 ## Structure
 
-> [Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])
+> [Who / What] + កំពុង (*kom-pong*) + [Action] (+ [Details])
 
 ## Examples
 
@@ -157,8 +168,9 @@ related:
 
 ### Optional Features Supported Automatically
 
-- **Structure Formula Cards:** Write `## Structure` patterns as clean Markdown blockquotes without backticks or outer bold wrappers (e.g., `> [Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])`, or with a bold label prefix like `> **Question:** [Statement] + ត្រង់ណា (*trong naa*)?`). At build time, `src/plugins/rehype-structure-blocks.mjs` transforms them into accessible Formula Cards with neutral slot pills, stacked Khmer + romanization accent chips, dashed optional pills, and a legend when optional parts are present.
+- **Structure Formula Cards:** Write `## Structure` patterns as clean Markdown blockquotes without backticks or outer bold wrappers, using plain-English slots (`[Who / What]`, `[Action]`, `[Description]`, `[Item]`/`[Topic]`/`[Identity]`, `(+ [Details])`) and omitting `**Label:**` headings on single-structure pages. At build time, `src/plugins/rehype-structure-blocks.mjs` transforms them into borderless, monochrome Textbook Formula Cards with Khmer aligned on the reading baseline and italic romanization underneath, hidden slot brackets, explicit italic `Optional` prefixes, a 2-column desktop layout for multi-pattern labeled cards (stacking on mobile), and a centered layout for single-pattern cards.
 - **Casual Pronunciation Toggle:** Add a `Casual` column next to `Romanization` in any `## Examples` table whenever sentences shorten or blend in natural speech (leave individual rows blank or `—` when they don't change). `src/plugins/rehype-casual-pronunciation.mjs` merges it into the `Romanization` column at build time and adds a **Careful | Casual** toggle above the table.
 - **Inline Audio Clips:** Add an `Audio` column to the example table with plain Markdown links like `[Play](/audio/<page-slug>/ex1.mp3)`. `src/plugins/rehype-audio-links.mjs` converts them into play buttons at build time and prepends the site `base` path automatically.
 - **Related Grammar Notes:** Do not add a manual `## Related` section in Markdown—`src/components/Footer.astro` reads the frontmatter `related` array and renders linked cards automatically.
+- **Inline Learner Chips:** Write inline Khmer words, romanization callouts, and slot patterns using standard Markdown backticks (e.g., `` `ជាមួយ` ``, `` `k'pong` ``, `` `[Verb] + [Object]` ``). At build time, `src/plugins/rehype-inline-khmer.mjs` converts inline `<code>` spans (outside fenced code blocks and audio-enabled buttons) into soft-tinted `.kgw-km-chip` spans with `Noto Sans Khmer` and `lang="km"` for pure Khmer, and sans-serif styling for mixed or Latin terms.
 - **External Links:** Write external links in Markdown using standard `[Label](https://...)` syntax. At build time, `src/plugins/rehype-external-links.mjs` automatically adds `target="_blank"`, `rel="noopener noreferrer"`, the `kgw-external-link` class, and an inline external-link icon to every external `http://` or `https://` link. When adding external links directly inside `.astro` components (such as `Footer.astro`), manually include `class="kgw-external-link"`, `target="_blank"`, `rel="noopener noreferrer"`, and the `.kgw-external-link__icon` SVG so they match Markdown links.

@@ -26,15 +26,15 @@ Both `បន្តិច` (*bon-tik*, spoken *n'tik*) and `តិចៗ` (*tik t
 | Acts like an adverb: makes an adjective **a little more/less** (*"a little early"*, *"a little spicy"*) or softens/shortens a **verb** (*"wait a bit"*, *"rest a little"*) | `បន្តិច` | *bon-tik* → **`n'tik`** | **Adjectives & Verbs** |
 | Refers to a **small amount of something** (*"a little bit of sugar"*, *"a small amount of chili"*) | `តិចៗ` | **`tik tik`** | **Nouns / Things** |
 
-In casual speech, `បន្តិច` (*bon-tik*) drops its opening *b-* and is pronounced **`n'tik`**.
+In casual speech, `បន្តិច` (*bon-tik*) drops its opening *b-* and is pronounced ***`n'tik`***.
 
 ## Structure
 
-> **Modifying an adjective:** [Adjective] + បន្តិច (*bon-tik*)
+> **With a description:** [Description] + បន្តិច (*bon-tik*)
 >
-> **Modifying a verb (briefly / a bit):** [Verb] (+ [Object]) + បន្តិច (*bon-tik*)
+> **With an action (briefly / a bit):** [Action] (+ [Details]) + បន្តិច (*bon-tik*)
 >
-> **Small amount of a thing:** [Verb] + [Noun] + តិចៗ (*tik tik*)
+> **Small amount of an item:** [Action] + [Item] + តិចៗ (*tik tik*)
 
 ## Examples
 

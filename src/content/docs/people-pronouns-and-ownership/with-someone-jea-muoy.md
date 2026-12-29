@@ -17,13 +17,11 @@ To express doing an action **with** or **to** another person (such as *talking t
 
 Where English sometimes switches between *"to"* (*"talk **to** my teacher"*) and *"with"* (*"play **with** my kids"*), Khmer consistently uses **`ជាមួយ` (*jea-muoy*)** for both.
 
-In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just **`muoy`** (e.g., `លេងជាមួយកូន` → *lang muoy koun*).
+In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just ***`muoy`*** (e.g., `លេងជាមួយកូន` → *lang muoy koun*).
 
 ## Structure
 
-> **Basic pattern:** [Subject] + [Verb] + ជាមួយ (*jea-muoy*) + [Person]
->
-> **With a direct object:** [Subject] + [Verb] + [Object] + ជាមួយ (*jea-muoy*) + [Person]
+> [Who / What] + [Action] + ជាមួយ (*jea-muoy*) + [Person]
 
 ## Examples
 
@@ -37,5 +35,5 @@ In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just **`m
 ## Notes & Common Mistakes
 
 - **Direct object goes before `ជាមួយ` (*jea-muoy*):** When the verb takes an object (like *"speak **Khmer**"* or *"eat **rice**"*), keep `[Verb] + [Object]` together first, then add `ជាមួយ + [Person]` (`និយាយខ្មែរជាមួយអ្នកលក់` *ni-yeay khmae jea-muoy neak luok*).
-- **Casual shortcut (`muoy`):** Don't be surprised if native speakers drop the `ជា` (*jea*) at fast speed and say `និយាយមួយគាត់` (*ni-yeay muoy kuot*, "talk with him/her"). It's just a relaxed shortening of `ជាមួយ` (*jea-muoy*).
+- **Casual shortcut (*`muoy`*):** Don't be surprised if native speakers drop the `ជា` (*jea*) at fast speed and say `និយាយមួយគាត់` (*ni-yeay muoy kuot*, "talk with him/her"). It's just a relaxed shortening of `ជាមួយ` (*jea-muoy*).
 - **`ជាមួយ` (*jea-muoy*) vs. `ជាមួយគ្នា` (*jea-muoy knea*):** Use **`ជាមួយ` (*jea-muoy*) + `[Person]`** when naming who you're doing the action with. Use [`ជាមួយគ្នា` (*jea-muoy knea*)](/khmer-grammar-wiki/people-pronouns-and-ownership/each-other-together-knea/) to mean **"together / with each other"** without naming a specific person afterward.

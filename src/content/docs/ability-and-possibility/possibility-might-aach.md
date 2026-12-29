@@ -20,7 +20,7 @@ While everyday *"can [do]"* (ability, availability, permission) usually drops `�
 
 ## Structure
 
-> **Possibility / prediction / forecasting:** [Subject / Time] + អាច (*aach*) + [Adjective / Verb]
+> [Who / Time] + អាច (*aach*) + [Description / Action]
 
 ## Examples
 
@@ -33,8 +33,8 @@ While everyday *"can [do]"* (ability, availability, permission) usually drops `�
 
 ## Notes & Common Mistakes
 
-- **No `បាន` (*baan*) at the end:** Unlike ability or permission ([`(អាច) ... បាន` (*(aach) ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/)), possibility/forecasting sentences use **`អាច` (*aach*) alone**. Don't add `បាន` (*baan*) at the end of `ពេលយប់អាចត្រជាក់` (*pel yup aach tro-jeak*).
+- **No `បាន` (*baan*) at the end:** Unlike ability or permission ([`អាច ... បាន` (*aach ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/)), possibility/forecasting sentences use **`អាច` (*aach*) alone**. Don't add `បាន` (*baan*) at the end of `ពេលយប់អាចត្រជាក់` (*pel yup aach tro-jeak*).
 - **Pairing with `ប្រហែល` (*pro-hael*, "probably / maybe"):** For guessing or estimating (*"probably / around"*), see ['About / Probably / Maybe': ប្រហែល (pro-hael)](/khmer-grammar-wiki/ability-and-possibility/about-probably-pro-hael/).
-- **Comparing with [`(អាច) ... បាន` (*(aach) ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/):**
+- **Comparing with [`អាច ... បាន` (*aach ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/):**
   - **Ability / permission ("can do"):** drop `អាច`, keep `បាន` (`ស្អែកខ្ញុំទៅបាន` *s'aek knhom teuv baan*, *"I can go tomorrow"*).
   - **Possibility / forecasting ("might / can get"):** keep `អាច`, no `បាន` (`ស្អែកអាចភ្លៀង` *s'aek aach phleang*, *"It might rain tomorrow"*).

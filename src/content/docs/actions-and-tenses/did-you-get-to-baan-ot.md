@@ -21,7 +21,7 @@ It carries the natural nuance of *"Did you end up / manage to / get the chance t
 
 ## Structure
 
-> ([Subject]) + បាន (*baan*) + [Action] + អត់ (*ot*)?
+> ([Who / What]) + បាន (*baan*) + [Action] + អត់ (*ot*)?
 
 ## Examples
 

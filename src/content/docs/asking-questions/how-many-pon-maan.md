@@ -16,13 +16,15 @@ related:
 
 `ប៉ុន្មាន` (*pon-maan*) means **"how many"** or **"how much"** and is used to ask about any number or quantity, including **money/prices, age, days, time, and countable items**.
 
-In casual speech, `ប៉ុន្មាន` (*pon-maan*) often compresses to **`p'maan`**.
+In casual speech, `ប៉ុន្មាន` (*pon-maan*) often compresses to ***`p'maan`***.
 
 ## Structure
 
-Just like a regular number, `ប៉ុន្មាន` (*pon-maan*) sits in the **exact slot where the number goes** (right before the classifier or unit of time):
+Just like a regular number, `ប៉ុន្មាន` (*pon-maan*) sits in the **exact slot where the number goes** (right before the classifier or unit). To answer, swap `ប៉ុន្មាន` (*pon-maan*) for the number:
 
-> [Noun / Topic] + ប៉ុន្មាន (*pon-maan*) + ([Classifier / Unit])?
+> **Question:** [Item / Topic] + ប៉ុន្មាន (*pon-maan*) + ([Classifier / Unit])?
+>
+> **Answer:** [Item / Topic] + [Number] + ([Classifier / Unit])
 
 ## Examples
 

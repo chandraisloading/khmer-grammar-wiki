@@ -19,7 +19,7 @@ Khmer does not have separate possessive pronouns like *"my"*, *"your"*, or *"his
 
 ## Structure
 
-> **Standard possessive structure:** [Noun] + [Owner]
+> [Item] (+ របស់ *ro-boh*) + [Owner]
 
 ## Examples
 
@@ -38,13 +38,13 @@ Because of this literal meaning, many Khmer textbooks and references place `រ�
 
 The main time you **do** keep `របស់` (*ro-boh*) in everyday speech is when there is no noun in front, literally saying **"my thing!" → "It's mine!"** (`របស់ខ្ញុំ!` *ro-boh knhom!*), **"That's his/hers!"**, or asking **"Whose is it?"** (`របស់អ្នកណា?` *ro-boh neak naa?*).
 
-In casual speech, `របស់` (*ro-boh*) shifts its initial *r-* to *l-* (**`lo-boh`**, especially when meaning *"thing"*) or compresses to **`boh`** / **`r'bah`** as a possessive marker.
+In casual speech, `របស់` (*ro-boh*) shifts its initial *r-* to *l-* (***`lo-boh`***, especially when meaning *"thing"*) or compresses to ***`boh`*** / ***`r'bah`*** as a possessive marker.
 
 ### Structure & Examples with `របស់` (*ro-boh*)
 
-> **Standalone ("It's mine! / It's theirs!"):** `របស់ (*ro-boh*) + [Owner]!`
+> **Standalone ("It's mine! / It's theirs!"):** របស់ (*ro-boh*) + [Owner]!
 >
-> **Textbook / formal form:** `[Noun] + របស់ (*ro-boh*) + [Owner]`
+> **Textbook / formal form:** [Noun] + របស់ (*ro-boh*) + [Owner]
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |

@@ -35,7 +35,7 @@ English actually uses the same logic when we say *"the days **following**"*.
 
 ## Structure
 
-> **"[Time amount] later":** [Time Amount] + ក្រោយ (*kraoy*), [Clause]
+> **"[Time amount] later":** [Time Amount] + ក្រោយ (*kraoy*), [Idea]
 >
 > **"Next [week / month / year]":** [Time Unit] + ក្រោយ (*kraoy*)
 

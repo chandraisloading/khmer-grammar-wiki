@@ -23,7 +23,7 @@ This is different from [`បាន + [Action] + អត់?` (*baan ... ot?*)](/k
 
 ## Structure
 
-> **"Can [subject] do [action]?":** ([Subject]) + [Action] + បានអត់ (*baan ot*)?
+> ([Who / What]) + [Action] + បានអត់ (*baan ot*)?
 
 ## Examples
 

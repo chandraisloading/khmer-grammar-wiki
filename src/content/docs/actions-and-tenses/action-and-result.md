@@ -38,11 +38,11 @@ Putting **`អត់` (*ot*)** in the **middle** (between the action and the res
 
 ## Structure
 
-> **Result achieved:** [Subject] + [Action] (+ [Object]) + [Result]
+> **Result achieved:** [Who / What] + [Action] (+ [Details]) + [Result]
 >
-> **Result NOT achieved:** [Subject] + [Action] (+ [Object]) + អត់ (*ot*) + [Result] (+ ទេ *te*)
+> **Result NOT achieved:** [Who / What] + [Action] (+ [Details]) + អត់ (*ot*) + [Result] (+ ទេ *te*)
 >
-> **Asking if achieved:** [Action] (+ [Object]) + [Result] + អត់? (*ot?*)
+> **Asking if achieved:** [Action] (+ [Details]) + [Result] + អត់? (*ot?*)
 
 ## Examples
 

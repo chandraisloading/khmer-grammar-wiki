@@ -20,7 +20,7 @@ Unlike English *"easy"*, everyday spoken Khmer does **not** use `ងាយ` (*ng
 
 ## Structure
 
-> [Subject / Thing] + ងាយ (*ngeay*) + [Verb / State] (+ ណាស់ *nah*)
+> [Who / What] + ងាយ (*ngeay*) + [Action / State] (+ ណាស់ *nah*)
 
 ## Examples
 
@@ -32,7 +32,5 @@ Unlike English *"easy"*, everyday spoken Khmer does **not** use `ងាយ` (*ng
 
 ## Notes & Common Mistakes
 
-- **Don't use `ងាយ` (*ngeay*) for *"easy to do"* (use `ស្រួល` *sruol*):**
-  - Use **`ងាយ` (*ngeay*)** for **"prone to / tends to happen easily"** (`ងាយបាត់` *ngeay bat*, `ងាយប្រឡាក់` *ngeay pro-lak*, `ងាយបែក` *ngeay baek*, `ងាយឈឺ` *ngeay cheu*).
-  - Use **`ស្រួល` (*sruol*)** for **"easy / convenient to do"** (`ស្រួលរក` *sruol rok* "easy to find", `ស្រួលយល់` *sruol yol* "easy to understand", `ស្រួលធ្វើ` *sruol thveu* "easy to do").
+- **Don't use `ងាយ` (*ngeay*) for *"easy to do"* (use `ស្រួល` *sruol*):** Use **`ងាយ` (*ngeay*)** for **"prone to / tends to happen easily"**. Use **`ស្រួល` (*sruol*)** for **"easy / convenient to do"** (`ស្រួលរក` *sruol rok* "easy to find", `ស្រួលយល់` *sruol yol* "easy to understand", `ស្រួលធ្វើ` *sruol thveu* "easy to do").
 - **Commonly paired with `ណាស់` (*nah*):** Adding [`ណាស់` (*nah*, "very")](/khmer-grammar-wiki/comparisons-and-degree/very-nah-men-ten/) at the end sounds very natural in everyday speech (`ងាយប្រឡាក់ណាស់` *ngeay pro-lak nah*).

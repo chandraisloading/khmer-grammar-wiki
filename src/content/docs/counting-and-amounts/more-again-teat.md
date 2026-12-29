@@ -30,7 +30,7 @@ It shows up constantly in a handful of everyday expressions:
 
 ## Structure
 
-> [Verb / Amount / Phrase] + ទៀត (*teat*)
+> [Action / Amount / Phrase] + ទៀត (*teat*)
 
 ## Examples
 

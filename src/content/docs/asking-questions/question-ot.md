@@ -24,9 +24,9 @@ In modern spoken Khmer, turning a statement into a **yes/no question** depends o
 
 ## Structure
 
-> **Verbs / Adjectives:** [Subject] + [Verb / Adjective] (+ [Object]) + អត់ (*ot*)?
+> **Actions / Descriptions:** [Who / What] + [Action / Description] (+ [Details]) + អត់ (*ot*)?
 >
-> **Asking if X IS Y (Nouns):** [Subject] (+ ជា *jea*) + [Noun] + មែន (*men*)?
+> **Asking if X is Y (Identity):** [Who / What] (+ ជា *jea*) + [Identity] + មែន (*men*)?
 
 ## Examples
 

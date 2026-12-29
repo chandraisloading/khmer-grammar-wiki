@@ -20,7 +20,7 @@ audioAllTables: true
 
 ## Structure
 
-> [Subject] + ខ្លាចថា (*khlaach thaa*) + [Situation / Clause]
+> [Who / What] + ខ្លាចថា (*khlaach thaa*) + [Situation / Idea]
 
 ## Examples
 

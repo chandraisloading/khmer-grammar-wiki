@@ -29,9 +29,9 @@ For example:
 
 ## Structure
 
-> [Subject] + [Verb] (+ [Object]) + សិន (*sin*) *(first before other actions)*
+> **Before other actions (`សិន` *sin*):** [Who / What] + [Action] (+ [Details]) + សិន (*sin*)
 >
-> [Subject] + [Verb] (+ [Object]) + មុន (*mun*) *(first ahead of other people)*
+> **Ahead of other people (`មុន` *mun*):** [Who / What] + [Action] (+ [Details]) + មុន (*mun*)
 
 ## Examples
 

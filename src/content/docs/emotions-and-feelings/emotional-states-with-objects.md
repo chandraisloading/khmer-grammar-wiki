@@ -8,7 +8,7 @@ tags: ["sentence-structure", "emotions", "verbs"]
 sidebar:
   order: 2
 related:
-  - emotions-and-feelings/feelings-about-situation-reung
+  - explaining-and-framing-ideas/about-matter-situation-reung
   - emotions-and-feelings/feelings-for-someone-jom-nuah
   - emotions-and-feelings/happy-glad-that-dael-baan
   - emotions-and-feelings/common-emotion-words
@@ -18,15 +18,15 @@ related:
 
 In English, emotional states require *"to be"* plus a preposition (*"angry **with**"*, *"pleased **with**"*, *"scared **of**"*, *"tired **of**"*). In everyday Khmer, most emotion words work directly like transitive verbs: place the **person, thing, or action** right after the emotion word with no *"to be"* and no preposition.
 
-In casual speech, `ងងឹត` (*ngo-ngeut*) often shifts to **`l'ngeut`**.
+In casual speech, `ងងឹត` (*ngo-ngeut*) often shifts to ***`l'ngeut`***.
 
 :::tip[Direct Target vs. រឿង (reung)]
-Use this direct pattern for the person, thing, or immediate action your feeling is aimed **at** (`ខ្ញុំខឹងគាត់` *knhom kheung kuot*, *"I'm angry at him"*). When reacting to a **situation, topic, or event**, add [`រឿង` (*reung*, "about")](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/) instead (`ខ្ញុំខឹងរឿងយប់មិញ` *knhom kheung reung yup minh*, *"I'm angry about last night"*).
+Use this direct pattern for the person, thing, or immediate action your feeling is aimed **at** (`ខ្ញុំខឹងគាត់` *knhom kheung kuot*, *"I'm angry at him"*). When reacting to a **situation, topic, or event**, add [`រឿង` (*reung*, "about")](/khmer-grammar-wiki/explaining-and-framing-ideas/about-matter-situation-reung/) instead (`ខ្ញុំខឹងរឿងយប់មិញ` *knhom kheung reung yup minh*, *"I'm angry about last night"*).
 :::
 
 ## Structure
 
-> [Subject] + [Emotion] + [Person / Thing / Action]
+> [Who / What] + [Emotion] + [Person / Topic / Action]
 
 ## Examples
 

@@ -24,13 +24,13 @@ Khmer expresses **"the same"**, **"similar"**, and **"different"** as a clean tr
 | **similar** | `ស្រដៀងគ្នា` | *sro-deang knea* | *"similar to each other"* |
 | **different** | `ខុសគ្នា` | *khoh knea* | *"different from each other"* |
 
-In casual speech, `ស្រដៀងគ្នា` (*sro-deang knea*) compresses its opening syllable to **`s'deang knea`**.
+In casual speech, `ស្រដៀងគ្នា` (*sro-deang knea*) compresses its opening syllable to ***`s'deang knea`***.
 
 ## Structure
 
-> **Comparing two things together:** [A] ហើយនឹង (*haeuy neung*) / នឹង (*neung*) [B] + ដូចគ្នា (*doech knea*) / ស្រដៀងគ្នា (*sro-deang knea*) / ខុសគ្នា (*khoh knea*)
+> **Comparing two items together:** [Item 1] + ហើយនឹង (*haeuy neung*) / នឹង (*neung*) + [Item 2] + ដូចគ្នា (*doech knea*) / ស្រដៀងគ្នា (*sro-deang knea*) / ខុសគ្នា (*khoh knea*)
 >
-> **Referring to "these two" / "them":** [Subject] + ដូចគ្នា (*doech knea*) / ស្រដៀងគ្នា (*sro-deang knea*) / ខុសគ្នា (*khoh knea*)
+> **Referring to "these two" / "them":** [Who / What] + ដូចគ្នា (*doech knea*) / ស្រដៀងគ្នា (*sro-deang knea*) / ខុសគ្នា (*khoh knea*)
 
 ## Examples
 

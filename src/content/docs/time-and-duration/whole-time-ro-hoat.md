@@ -16,11 +16,11 @@ related:
 
 `រហូត` (*ro-hoat*) means **"always"**, **"all the time"**, or **"continuously"**. Use it when something happens repeatedly or keeps going without stopping.
 
-In casual speech, the initial *r-* in `រហូត` (*ro-hoat*) shifts to *l-*, pronounced **`lo'hoat`**.
+In casual speech, the initial *r-* in `រហូត` (*ro-hoat*) shifts to *l-*, pronounced ***`lo'hoat`***.
 
 ## Structure
 
-> [Subject] + [Action] + រហូត (*ro-hoat*)
+> [Who / What] + [Action] + រហូត (*ro-hoat*)
 
 ## Examples
 

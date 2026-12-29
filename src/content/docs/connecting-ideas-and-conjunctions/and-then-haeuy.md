@@ -18,11 +18,11 @@ related:
 
 When placed **between** two verb phrases or clauses, `ហើយ` (*haeuy*) acts as a conjunction meaning **"and"** or **"and then"**, linking one action to the next in sequence.
 
-In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`heuy`**.
+In casual speech, `ហើយ` (*haeuy*) is often lightened to ***`haey`*** or ***`heuy`***.
 
 ## Structure
 
-> [Action 1 / Clause 1] + ហើយ (*haeuy*) + [Action 2 / Clause 2]
+> [Action / Idea 1] + ហើយ (*haeuy*) + [Action / Idea 2]
 
 ## Examples
 

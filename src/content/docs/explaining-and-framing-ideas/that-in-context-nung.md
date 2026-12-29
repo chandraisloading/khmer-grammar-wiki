@@ -31,9 +31,9 @@ audioAllTables: true
 
 ## Structure
 
-> **Referring back to a known noun:** [Noun / Time / Place] + ហ្នឹង (*nung*)
+> **Referring back to a known topic:** [Topic / Time / Place] + ហ្នឹង (*nung*)
 >
-> **Referring back to an object (casual):** អាហ្នឹង (*a-nung*)
+> **Referring back to an item (casual):** អាហ្នឹង (*a-nung*)
 >
 > **"That's all!":** មានប៉ុណ្ណឹង! (*mean pon-nung!*)
 

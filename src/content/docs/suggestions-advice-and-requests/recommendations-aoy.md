@@ -20,7 +20,7 @@ While `ឱ្យ` (*aoy*) literally means **"to give"** or **"so that"**, placin
 
 ## Structure
 
-> [Verb] (+ [Object]) + ឱ្យ (*aoy*) + [Adjective / Manner]!
+> [Action] (+ [Details]) + ឱ្យ (*aoy*) + [Description / Manner]!
 
 ## Examples
 

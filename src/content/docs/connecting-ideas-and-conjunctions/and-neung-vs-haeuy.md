@@ -28,7 +28,7 @@ audioAllTables: true
 
 ## Structure
 
-> **Joining nouns / items cleanly ("A and B"):** [Noun A] + និង (*neung*) + [Noun B]
+> **Joining items cleanly ("A and B"):** [Item 1] + និង (*neung*) + [Item 2]
 >
 > **Adding items on the fly ("A, and... B, and... C"):** [Item 1], ហើយ (*haeuy*) ... [Item 2], ហើយ (*haeuy*) ... [Item 3]
 

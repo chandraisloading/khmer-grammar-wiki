@@ -1,7 +1,7 @@
 ---
-title: "'Can Do': (អាច) ... បាន ((aach) ... baan)"
+title: "'Can Do': អាច ... បាន (aach ... baan)"
 description: "How to say 'can' for ability, availability, or permission using អាច ... បាន (aach ... baan)."
-khmer: "(អាច) ... បាន"
+khmer: "អាច ... បាន"
 romanization: ["aach ... baan", "aach baan", "baan"]
 level: A1
 tags: ["verbs", "ability", "basics", "conversation"]
@@ -24,9 +24,9 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 
 ## Structure
 
-> **Everyday spoken ("can [do]"):** [Subject] + [Action] + បាន (*baan*)
+> **Everyday spoken ("can [do]"):** [Who / What] + [Action] + បាន (*baan*)
 >
-> **Full / more formal:** [Subject] + អាច (*aach*) + [Action] + បាន (*baan*)
+> **Full / more formal:** [Who / What] + អាច (*aach*) + [Action] + បាន (*baan*)
 
 ## Examples
 

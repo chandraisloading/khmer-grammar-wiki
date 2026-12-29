@@ -1,6 +1,6 @@
 ---
 title: "Saying 'Yes': ចាស (jaa) & បាទ (baat)"
-description: "How to say 'yes' and agree using ចាស (jaa) for women and បាទ (baat) for men."
+description: "How to say 'yes' using ចាស (jaa) for women and បាទ (baat) for men."
 khmer: "ចាស / បាទ"
 romanization: ["jaa", "jaah", "chas", "baat", "baht"]
 level: A1
@@ -17,20 +17,18 @@ related:
 
 ## Meaning & Usage
 
-Both **`ចាស` (*jaa*)** and **`បាទ` (*baat*)** are the standard way to say **"yes"** or show **agreement / acknowledgment** (*"okay"*, *"got it"*, *"understood"*). They have the exact same meaning. The only difference is the **gender of the person speaking**:
+Both **`ចាស` (*jaa*)** and **`បាទ` (*baat*)** are the standard way to say **"yes"** or show **agreement / acknowledgment** (*"okay"*, *"got it"*, *"understood"*). They have the exact same meaning. The only difference is the **gender identity of the person speaking**:
 
-| Meaning | Khmer | Romanization | Who Uses It |
-| :--- | :--- | :--- | :--- |
-| *"Yes / okay / agreed"* | `ចាស` | *jaa* | **Women** |
-| *"Yes / okay / agreed"* | `បាទ` | *baat* | **Men** |
-
-In addition to answering *"yes"* on their own, both words are frequently tacked onto the **beginning or end** of a sentence to make it sound polite and respectful.
+| Speaker's Gender | Khmer | Romanization
+| :--- | :--- | :--- |
+| Women | `ចាស` | *jaa* |
+| Men | `បាទ` | *baat* |
 
 ## Structure
 
-> **Standalone "Yes / Okay":** ចាស (*jaa*) *(woman)* / បាទ (*baat*) *(man)*
+> **Standalone "Yes / Okay":** ចាស (*jaa*) *(woman)* *or* បាទ (*baat*) *(man)*
 >
-> **Polite softener (start or end of sentence):** ចាស (*jaa*) / បាទ (*baat*), [Sentence] *or* [Sentence], ចាស (*jaa*) / បាទ (*baat*)
+> **Emphasizing "yes" in an answer:** ចាស (*jaa*) *or* បាទ (*baat*), [Answer]
 
 ## Examples
 
@@ -44,5 +42,5 @@ In addition to answering *"yes"* on their own, both words are frequently tacked 
 ## Notes & Common Mistakes
 
 - **Based on the *speaker*, not the listener:** A woman always says **`ចាស` (*jaa*)** whether speaking to a man or a woman, and a man always says **`បាទ` (*baat*)** whether speaking to a man or a woman.
+- **Acknowledging when someone is calling you:** Replying with **`ចាស` (*jaa*)** or **`បាទ` (*baat*)** is also a polite way to acknowledge when someone is calling for you.
 - **Agreeing with someone's statement:** To say *"That's right / Exactly"* in conversation, you can also use [`ហ្នឹងហើយ` (*nung haeuy*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/agreement-nung-haeuy/) (which is gender-neutral), or combine them: `ចាស ហ្នឹងហើយ` (*jaa, nung haeuy*) / `បាទ ហ្នឹងហើយ` (*baat, nung haeuy*).
-- **Softening a "no" answer:** Both words are also placed before `ទេ` (*te*) or `អត់ទេ` (*ot te*) to say *"no"* politely (for example, `ចាស អត់ទេ` *jaa, ot te* or `បាទ អត់ទេ` *baat, ot te*). See [Saying 'No': ទេ (te) & អត់ទេ (ot te)](/khmer-grammar-wiki/sentence-basics/saying-no-te-ot-te/).

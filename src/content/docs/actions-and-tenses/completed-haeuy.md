@@ -18,11 +18,11 @@ related:
 
 `ហើយ` (*haeuy*) is placed at the end of a verb phrase or sentence to mark that an action has been completed (similar to English *"already"* or a completed past action).
 
-In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`heuy`**.
+In casual speech, `ហើយ` (*haeuy*) is often lightened to ***`haey`*** or ***`heuy`***.
 
 ## Structure
 
-> [Subject] + [Verb] (+ [Object]) + ហើយ (*haeuy*)
+> [Who / What] + [Action] (+ [Details]) + ហើយ (*haeuy*)
 
 ## Examples
 

@@ -22,11 +22,11 @@ audioAllTables: true
 
 Because English *"for"* covers many unrelated meanings, learners often overuse `សម្រាប់` (*som-rap*). See **[When NOT to Use `សម្រាប់` (*som-rap*)](#when-not-to-use-សម្រាប់-som-rap)** below for the major cases where Khmer uses a different word (or no word at all).
 
-In casual speech, the first syllable of `សម្រាប់` (*som-rap*) can compress slightly toward **`s'rap`**.
+In casual speech, the first syllable of `សម្រាប់` (*som-rap*) can compress slightly toward ***`s'rap`***.
 
 ## Structure
 
-> **Intended for someone / something:** [Noun / Thing] + សម្រាប់ (*som-rap*) + [Person / Use]
+> **Intended for someone / something:** [Item / Topic] + សម្រាប់ (*som-rap*) + [Person / Use]
 >
 > **Perspective ("For me, ..."):** សម្រាប់ (*som-rap*) + [Person], [Statement]
 

@@ -22,7 +22,7 @@ Because `តោះ` (*tawh*) works as a complete phrase on its own (`តោះ!`
 
 > **Standalone ("Let's go! / Come on!"):** តោះ! (*tawh!*) or តោះយើង! (*tawh yeung!*)
 >
-> **Suggesting an action ("Let's [do X]"):** តោះ (*tawh*) (+ យើង *yeung*) + [Verb] (+ [Object])
+> **Suggesting an action ("Let's [do X]"):** តោះ (*tawh*) (+ យើង *yeung*) + [Action] (+ [Details])
 
 ## Examples
 

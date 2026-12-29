@@ -39,9 +39,9 @@ A quick reference of everyday Khmer **emotion and feeling words**. Notice that m
 
 Like other adjectives and state verbs in Khmer, these words work directly after a subject with **no *"to be"* verb needed** (`ខ្ញុំសប្បាយចិត្ត` *knhom sab-baay-jet*, *"I am happy"*).
 
-> **Basic feeling statement:** [Subject] + [Emotion] (+ ណាស់ *nah*)
+> **Basic feeling statement:** [Who / What] + [Emotion] (+ ណាស់ *nah*)
 >
-> **Negating a feeling:** [Subject] + អត់ (*ot*) + [Emotion] + ទេ (*te*)
+> **Negating a feeling:** [Who / What] + អត់ (*ot*) + [Emotion] + ទេ (*te*)
 
 ## Using Emotion Words in Sentences
 
@@ -51,7 +51,7 @@ Once you know the emotion words above, plug them into these patterns to express 
 | :--- | :--- | :--- | :--- |
 | **Feel something toward a person or thing** (*angry with, pleased with, scared of*) | `[Subject] + [Emotion] + [Object]` | `ខ្ញុំខឹងគាត់` (*knhom kheung kuot*, *"I'm angry with him/her"*) | [Emotions Toward Someone or Something](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/) |
 | **Say *"I feel that..."* or ask how someone feels** | **មានអារម្មណ៍ថា** (*mean aa-rom thaa*) / **មានអារម្មណ៍ម៉េចដែរ?** (*mean aa-rom mich-dae?*) | `ខ្ញុំមានអារម្មណ៍ថាស្រួល` (*knhom mean aa-rom thaa sruol*, *"I feel that it's easy"*) | ['To Feel That' / How You Feel: មានអារម្មណ៍ថា (mean aa-rom thaa)](/khmer-grammar-wiki/emotions-and-feelings/how-you-felt-mean-aa-rom/) |
-| **Feelings about a situation, topic, or event** | `[Emotion]` + **រឿង** (*reung*) + `[Topic / Event]` | `ខ្ញុំពិបាកចិត្តរឿងការងារ` (*knhom pi-baak-jet reung kaa-ngea*, *"I'm sad about work"*) | [Feelings About a Situation or Event: រឿង (reung)](/khmer-grammar-wiki/emotions-and-feelings/feelings-about-situation-reung/) |
+| **Feelings about a situation, topic, or event** | `[Emotion]` + **រឿង** (*reung*) + `[Topic / Event]` | `ខ្ញុំពិបាកចិត្តរឿងការងារ` (*knhom pi-baak-jet reung kaa-ngea*, *"I'm sad about work"*) | ['About' (Matters, Events & Feelings): រឿង (reung)](/khmer-grammar-wiki/explaining-and-framing-ideas/about-matter-situation-reung/) |
 | **Happy or glad *that* something happened** | `[Emotion]` + **(ដែល)បាន** (*(dael) baan*) + `[Event]` | `ខ្ញុំសប្បាយចិត្តដែលបានជួបបង` (*knhom sab-baay-jet dael baan juop bong*, *"I'm happy to meet you"*) | [Happy / Glad That Something Happened: (ដែល)បាន (dael baan / baan)](/khmer-grammar-wiki/emotions-and-feelings/happy-glad-that-dael-baan/) |
 | **Feel happy or excited *for* someone else** | `[Emotion]` + **ជំនួស** (*jom-nuah*) + `[Person]` | `ខ្ញុំសប្បាយចិត្តជំនួសបង` (*knhom sab-baay-jet jom-nuah bong*, *"I'm happy for you"*) | [Feeling Something for Someone Else: ជំនួស (jom-nuah)](/khmer-grammar-wiki/emotions-and-feelings/feelings-for-someone-jom-nuah/) |
 

@@ -21,7 +21,7 @@ Said on its own as an exclamation, **`ប៊ិះ!` (*bih!*)** means **"That wa
 
 > **Exclamation ("That was close!"):** ប៊ិះ! (*bih!*)
 >
-> **Almost did something:** ([Subject]) + ប៊ិះ (*bih*) + [Verb]
+> **Almost did something:** ([Who / What]) + ប៊ិះ (*bih*) + [Action]
 
 ## Examples
 

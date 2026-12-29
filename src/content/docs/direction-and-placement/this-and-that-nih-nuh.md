@@ -36,11 +36,11 @@ When you want to point to an object on its own without repeating the noun (*"thi
 
 ## Structure
 
-> **Modifying a noun:** [Noun] + នេះ (*nih*) / នោះ (*nuh*)
+> **Pointing to an item:** [Item] + នេះ (*nih*) / នោះ (*nuh*)
 >
-> **Standalone object ("this one / that one", casual):** អានេះ (*aa-nih*) / អានោះ (*aa-nuh*)
+> **Standalone item ("this one / that one", casual):** អានេះ (*aa-nih*) / អានោះ (*aa-nuh*)
 >
-> **Places ("here / there"):** ទីនេះ (*tii nih*) / ទីនោះ (*tii nuh*) or កន្លែងនេះ / នោះ (*kon-laeng nih / nuh*)
+> **Places ("here / there"):** ទីនេះ (*tii nih*) / ទីនោះ (*tii nuh*) or កន្លែងនេះ (*kon-laeng nih*) / កន្លែងនោះ (*kon-laeng nuh*)
 
 ## Examples
 

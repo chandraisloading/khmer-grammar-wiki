@@ -85,11 +85,11 @@ Final `ល` (*-l*) softens or disappears in everyday speech on a few very common
 
 ## 7. Lightening Unstressed `តែ` (*tae* → *ta*)
 
-When standalone `តែ` (*tae*, "only / just / still") sits unstressed inside a sentence, its vowel relaxes to **`ta`**:
+When standalone `តែ` (*tae*, "only / just / still") sits unstressed inside a sentence, its vowel relaxes to ***`ta`***:
 
 | Meaning | Khmer | Careful | Casual |
 | :--- | :--- | :--- | :--- |
 | still | `នៅតែ` | *neuv tae* | **`neuv ta`** |
 | just / merely | `គ្រាន់តែ` | *kroan tae* | **`kroan ta`** |
 
-*(Note: `ប៉ុន្តែ` *pon-tae*, "but", keeps its stressed final syllable and stays **`pon-tae`**.)*
+*(Note: `ប៉ុន្តែ` *pon-tae*, "but", keeps its stressed final syllable and stays ***`pon-tae`***.)*

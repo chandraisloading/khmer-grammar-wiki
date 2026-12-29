@@ -20,11 +20,11 @@ To say **"originally"** or **"at first"** (especially when setting up how someth
 
 It usually sits at the **beginning of a sentence** to frame the initial state, feeling, or plan before introducing a change (often paired with [`តែ` (*tae*) / `ប៉ុន្តែ` (*pon-tae*, "but")](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/but-pon-tae/)).
 
-In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable to **`d'boung`** (`ដំបូងៗ` → **`d'boung d'boung`**).
+In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable to ***`d'boung`*** (`ដំបូងៗ` → ***`d'boung d'boung`***).
 
 ## Structure
 
-> **Framing how something started:** ដំបូងៗ (*dom-boung dom-boung*) + [Initial Situation / Thought] (+ តែ / ប៉ុន្តែ + [How It Changed])
+> ដំបូងៗ (*dom-boung dom-boung*) + [Initial Situation / Thought] (+ តែ / ប៉ុន្តែ + [How It Changed])
 
 ## Examples
 

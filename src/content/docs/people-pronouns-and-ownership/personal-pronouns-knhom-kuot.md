@@ -28,7 +28,7 @@ While spoken Khmer prefers using [age-based and family titles](/khmer-grammar-wi
 | It *(also "they" for things/animals)* | `វា` | *vea* | Used for **objects, situations, and animals** (and affectionately or casually for babies and young children). **Avoid** using it for adults, as it sounds blunt or disrespectful. |
 | She *(dictionary / literary)* | `នាង` | *neang* | This is **rarely used in daily conversation**. Use **`គាត់` (*kuot*)** instead. |
 
-In casual speech, plural prefixes in `ពួកយើង` / `ពួកគាត់` / `ពួកគេ` sound de-emphasized like **`pu-yeung`** (or just **`yeung`**), **`pu-kuot`**, and **`pu-ke`** (or just **`ke`**).
+In casual speech, plural prefixes in `ពួកយើង` / `ពួកគាត់` / `ពួកគេ` sound de-emphasized like ***`pu-yeung`*** (or just ***`yeung`***), ***`pu-kuot`***, and ***`pu-ke`*** (or just ***`ke`***).
 
 ## Examples
 

@@ -24,7 +24,7 @@ Saying **`A សិន ហើយចាំ B`** (*A sin haeuy jam B*) implies that
 
 ## Structure
 
-> [Action A] + សិន (*sin*) + ហើយចាំ (*haeuy jam*) + [Action B]
+> [Action 1] + សិន (*sin*) + ហើយចាំ (*haeuy jam*) + [Action 2]
 
 ## Examples
 

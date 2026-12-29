@@ -6,7 +6,7 @@ romanization: ["jom-nuah", "jom-nuahh", "chom-nuos", "jom-nuos"]
 level: B2
 tags: ["sentence-structure", "emotions", "prepositions"]
 sidebar:
-  order: 8
+  order: 7
 related:
   - emotions-and-feelings/emotional-states-with-objects
   - people-pronouns-and-ownership/for-som-rap
@@ -22,7 +22,7 @@ In one-on-one conversation, it is very natural to **drop both the subject (*"I"*
 
 > **One-on-one ("I'm [emotion] for you!"):** (ខ្ញុំ *knhom*) + [Emotion] + ជំនួស (*jom-nuah*)!
 >
-> **Naming the person ("for [someone]"):** [Subject] + [Emotion] + ជំនួស (*jom-nuah*) + [Person]
+> **Naming the person ("for [someone]"):** [Who / What] + [Emotion] + ជំនួស (*jom-nuah*) + [Person]
 
 ## Examples
 

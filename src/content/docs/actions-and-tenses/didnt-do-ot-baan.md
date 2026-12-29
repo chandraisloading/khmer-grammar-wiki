@@ -22,7 +22,7 @@ Placing **`អត់បាន` (*ot baan*)** **before** an action means **"didn'
 
 ## Structure
 
-> **"Didn't [do something]":** ([Time]) + [Subject] + អត់បាន (*ot baan*) + [Action] (+ ទេ *te*)
+> ([Time]) + [Who / What] + អត់បាន (*ot baan*) + [Action] (+ ទេ *te*)
 
 ## Examples
 

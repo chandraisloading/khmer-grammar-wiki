@@ -20,7 +20,7 @@ related:
 
 > **Standalone amount:** យ៉ាងតិច (*yang tik*) + [Amount]
 >
-> **Counting a noun:** [Noun] + យ៉ាងតិច (*yang tik*) + [Number / Amount]
+> **Counting items:** [Item] + យ៉ាងតិច (*yang tik*) + [Number / Amount]
 
 ## Examples
 

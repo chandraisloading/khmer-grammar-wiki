@@ -23,11 +23,11 @@ related:
 
 ## Structure
 
-> **All / completely:** [Subject] + [Verb] (+ [Object]) + អស់ (*auh*) (+ ហើយ *haeuy*)
+> **All / completely:** [Who / What] + [Action] (+ [Details]) + អស់ (*auh*) (+ ហើយ *haeuy*)
 >
-> **Couldn't finish it all:** [Subject] + [Verb] (+ [Object]) + អត់អស់ (*ot auh*) + ទេ (*te*)
+> **Couldn't finish it all:** [Who / What] + [Action] (+ [Details]) + អត់អស់ (*ot auh*) + ទេ (*te*)
 >
-> **All gone / out of [X]:** ([Subject] +) អស់ (*auh*) (+ [Noun]) (+ ហើយ *haeuy*)
+> **All gone / out of [X]:** ([Who / What] +) អស់ (*auh*) (+ [Item]) (+ ហើយ *haeuy*)
 
 ## Examples
 

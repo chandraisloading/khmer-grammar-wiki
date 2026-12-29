@@ -23,13 +23,13 @@ audioAllTables: true
 | **about / approximately / around** | **Number, time, price, or quantity** | `ប្រហែលម៉ោងបី` (*pro-hael maong bey*, *"about 3 o'clock"*) |
 | **maybe / probably** | **Clause or verb** | `គាត់ប្រហែលអត់មកទេ` (*kuot pro-hael ot maok te*, *"he/she probably isn't coming"*) |
 
-In casual speech, `ប្រហែល` (*pro-hael*) compresses to **`p'hael`**.
+In casual speech, `ប្រហែល` (*pro-hael*) compresses to ***`p'hael`***.
 
 ## Structure
 
 > **"About / approximately [number / time]":** ប្រហែល (*pro-hael*) + [Number / Time / Quantity]
 >
-> **"Maybe / probably [statement]":** ប្រហែល (*pro-hael*) + [Subject] + [Verb] *or* [Subject] + ប្រហែល (*pro-hael*) + [Verb]
+> **"Maybe / probably [statement]":** ប្រហែល (*pro-hael*) + [Who / What] + [Action] *or* [Who / What] + ប្រហែល (*pro-hael*) + [Action]
 
 ## Examples
 

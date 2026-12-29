@@ -20,13 +20,13 @@ Khmer uses a clean pair of words to describe **how** something is done or **the 
 - **`អញ្ចេះ` (*an-jeh*):** **"like this"**, referring to the **current** situation, or something you are showing or about to explain right now.
 - **`អញ្ចឹង` (*an-jung*):** **"like that"**, referring to **another** situation, or something that was already mentioned.
 
-In casual speech, both words drop their opening *a-*, sounding like **`n'jeh`** / **`jeh`** and **`n'jung`** / **`jung`**.
+In casual speech, both words drop their opening *a-*, sounding like ***`n'jeh`*** / ***`jeh`*** and ***`n'jung`*** / ***`jung`***.
 
 ## Structure
 
-> **"Like this" (current situation):** [Verb / Clause] + អញ្ចេះ (*an-jeh*)
+> **"Like this" (current situation):** [Action / Idea] + អញ្ចេះ (*an-jeh*)
 >
-> **"Like that" (other / mentioned situation):** [Verb / Clause] + អញ្ចឹង (*an-jung*)
+> **"Like that" (other / mentioned situation):** [Action / Idea] + អញ្ចឹង (*an-jung*)
 
 ## Examples
 

@@ -27,9 +27,9 @@ audioAllTables: true
 
 ## Structure
 
-> **Comparing similarity:** [Subject / Action] + ដូច (*doech*) + [Noun / Clause]
+> **Comparing similarity:** [Who / Action] + ដូច (*doech*) + [Item / Idea]
 >
-> **"The same / alike":** [A] + ដូចគ្នា (*doech knea*)
+> **"The same / alike":** [Who / What] + ដូចគ្នា (*doech knea*)
 >
 > **"Like this / like usual":** [Action] + ដូចអញ្ចេះ (*doech an-jeh*) / ដូចរាល់ដង (*doech roal-dong*)
 

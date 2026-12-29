@@ -18,7 +18,7 @@ In everyday spoken Khmer, **`ដល់តែពេល` (*dol-tae pel*)** combine
 
 It is a favorite storytelling phrase for introducing a **turning point, contrast, or unexpected twist**, signaling that what actually happened was surprising or different from what you expected.
 
-In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to **`dol-ta pel`** and often shortens `ដល់` completely down to **`ta pel`**.
+In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to ***`dol-ta pel`*** and often shortens `ដល់` completely down to ***`ta pel`***.
 
 ## Structure
 

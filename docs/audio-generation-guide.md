@@ -1,6 +1,6 @@
 # Audio Generation Guide (Azure AI Speech)
 
-This wiki uses Microsoft Azure AI Speech (**`km-KH-PisethNeural`** and **`km-KH-SreymomNeural`**) to pre-generate **Careful-mode** Khmer audio for example sentences in `## Examples` tables.
+This wiki uses Microsoft Azure AI Speech (**`km-KH-PisethNeural`** and **`km-KH-SreymomNeural`**) to pre-generate **Careful-mode** Khmer audio for example sentences in `## Examples` tables and target Khmer tokens in `## Structure` Formula Cards.
 
 MP3s are content-hashed (`sha256(normalizedKhmer).slice(0, 12)`), stored in `public/audio/careful/` with voice tags (`<hash>-voice1.mp3`, `<hash>-voice2.mp3`, `<hash>-dialogue.mp3`), and indexed in [`src/data/audio-manifest.json`](../src/data/audio-manifest.json). At build time, [`src/plugins/rehype-example-audio.mjs`](../src/plugins/rehype-example-audio.mjs) automatically wraps each matching Khmer phrase and an inline speaker icon in a single clickable, dotted-underlined button (and strips `<code>` pill styling from audio-enabled Khmer spans)—no manual Markdown audio links are needed.
 
@@ -115,6 +115,7 @@ node scripts/generate-audio.mjs --file src/content/docs/<category>/<page>.md --f
   - Audio-enabled Khmer phrases use `Noto Sans Khmer` with a subtle **dotted underline** (`text-underline-offset: 0.35em` so it clears Khmer subscripts/*coeng*) that turns **solid accent** with a soft background tint on hover and while playing (`[aria-pressed='true']`).
   - **Automatic `<code>` unwrapping:** Any Khmer `<code>` span that matches an audio manifest entry (in `Khmer` columns or inline Khmer `<code>` on pages with `audioAllTables: true` in frontmatter) has its `<code>` tag unwrapped at build time so it renders cleanly without a monospace code pill. Non-audio `<code>` remains untouched.
   - **Edge cases:** If a Khmer cell contains a nested link (`<a>`), the plugin falls back to appending a standalone icon-only button (`audio-play-btn--inline`) to avoid invalid nested interactive HTML. In [`public/scripts/audio-player.js`](../public/scripts/audio-player.js), dragging to select text inside a button suppresses playback so learners can still copy Khmer text.
+- **Structure Formula Card audio:** Because `rehypeStructureBlocks` runs before `rehypeExampleAudio` in `astro.config.mjs`, any `.kgw-token__km` span inside `.kgw-structure-card` whose normalized Khmer text (with inline optional parentheses `(` `)` stripped) matches an entry in `audio-manifest.json` is automatically wrapped in a clickable `.audio-play-btn--structure` button. In `custom.css`, `.kgw-token__rom` applies `padding-inline-end: 1.35rem` when its token has audio so the romanization stays centered directly beneath the Khmer letters.
 - **Careful vs. Casual mode:**
   - Tables with a **Careful / Casual** toggle automatically disable `data-careful-only` buttons when switched to **Casual** mode (and stop playback if a clip is playing). The Khmer text stays at full opacity with the dotted underline removed, while **only the speaker icon dims**.
   - Tables without a `Casual` column are treated as Careful-only and keep their audio enabled.

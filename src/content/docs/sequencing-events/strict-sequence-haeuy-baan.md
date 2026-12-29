@@ -24,7 +24,7 @@ Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy ba
 
 ## Structure
 
-> [Action A] + សិន (*sin*) + ហើយបាន (*haeuy baan*) + [Action B]
+> [Action 1] + សិន (*sin*) + ហើយបាន (*haeuy baan*) + [Action 2]
 
 ## Examples
 

@@ -18,11 +18,11 @@ related:
 
 `នៅតែ` (*neuv tae*) combines `នៅ` (*neuv*, "still / remain") and `តែ` (*tae*, "just / only") to mean **"still"**, showing that a state, habit, or action continues even now, or continues despite an obstacle.
 
-In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `នៅតែ` (*neuv tae*) is pronounced **`neuv ta`**.
+In casual speech, unstressed `តែ` (*tae*) lightens to ***`ta`***, so `នៅតែ` (*neuv tae*) is pronounced ***`neuv ta`***.
 
 ## Structure
 
-> [Subject] + នៅតែ (*neuv tae*) + [Verb / Adjective]
+> [Who / What] + នៅតែ (*neuv tae*) + [Action / Description]
 
 ## Examples
 

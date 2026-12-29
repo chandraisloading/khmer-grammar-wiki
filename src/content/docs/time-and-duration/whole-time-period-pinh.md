@@ -28,7 +28,7 @@ related:
 
 ## Structure
 
-> [Subject] + [Action] + មួយ (*muoy*) + [Time Unit] + ពេញ (*pinh*)
+> [Who / What] + [Action] + មួយ (*muoy*) + [Time Unit] + ពេញ (*pinh*)
 
 ## Examples
 

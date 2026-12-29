@@ -22,11 +22,11 @@ To say **"only [thing / activity]"** in Khmer, wrap the restricted item inside t
 
 > Looking to emphasize a **small number, amount, or duration** (like *"only 2 napkins"* or *"only 3 hours"*)? See ['Only [Small Amount / Quantity]': តែ [Quantity] ទេ (tae ... te)](/khmer-grammar-wiki/counting-and-amounts/only-small-amount-tae-quantity-te/).
 
-In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`** (e.g., `ញ៉ាំតែបន្លែទេ` → **`nham ta bon-lae te`**).
+In casual speech, unstressed `តែ` (*tae*) lightens to ***`ta`*** (e.g., `ញ៉ាំតែបន្លែទេ` → ***`nham ta bon-lae te`***).
 
 ## Structure
 
-> **"Only [thing / activity]":** [Subject] + [Verb] + តែ (*tae*) + [The Only Thing] + ទេ (*te*)
+> [Who / What] + [Action] + តែ (*tae*) + [The Only Item] + ទេ (*te*)
 
 ## Examples
 

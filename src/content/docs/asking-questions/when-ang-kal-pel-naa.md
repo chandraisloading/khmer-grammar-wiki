@@ -22,11 +22,11 @@ This pattern is specifically for **past-tense "When did...?"** questions, asking
 
 For **basic "When?" questions** that are not specifically marked as past tense (e.g., asking *"When...?"* in general, about the future, or *"What day/year?"*), drop `ពី` (*pii*) and see [Asking 'When?' & 'What Day/Year?': ពេលណា (pel naa) / កាលណា (kal naa)](/khmer-grammar-wiki/asking-questions/when-pel-naa-kal-naa/).
 
-In casual speech, `ពីអង្កាល់` (*pii ang-kal*) often drops *ang-* and compresses to **`pii-kal`**.
+In casual speech, `ពីអង្កាល់` (*pii ang-kal*) often drops *ang-* and compresses to ***`pii-kal`***.
 
 ## Structure
 
-> **Asking when a past event happened:** [Subject] + [Event / Verb] + ពី (*pii*) + អង្កាល់? (*ang-kal?*) / ពេលណា? (*pel naa?*)
+> [Who / What] + [Event / Action] + ពី (*pii*) + អង្កាល់? (*ang-kal?*) / ពេលណា? (*pel naa?*)
 
 ## Examples
 
@@ -41,4 +41,4 @@ In casual speech, `ពីអង្កាល់` (*pii ang-kal*) often drops *ang
 
 - **`ពី` (*pii*) is what makes it past tense:** Including **`ពី` (*pii*)** before `អង្កាល់` (*ang-kal*) or `ពេលណា` (*pel naa*) tells the listener you are asking **"When *did*...?"** about a past event. For basic *"When?"* questions without `ពី` (*pii*), see [`ពេលណា` (*pel naa*) / `កាលណា` (*kal naa*)](/khmer-grammar-wiki/asking-questions/when-pel-naa-kal-naa/).
 - **Goes at the end of the sentence:** Just like [`នៅណា` (*neuv naa*, "where")](/khmer-grammar-wiki/asking-questions/where-neuv-naa/) and [`អី` (*ey*, "what")](/khmer-grammar-wiki/asking-questions/what-ey-vs-mich/), `ពីអង្កាល់` (*pii ang-kal*) / `ពីពេលណា` (*pii pel naa*) stays at the **end** of normal statement word order. Don't flip the sentence like English (*"You arrived **when**?"*).
-- **Both `អង្កាល់` (*ang-kal*) and `ពេលណា` (*pel naa*) work:** `ពីអង្កាល់` (*pii ang-kal*) is slightly more common in daily conversation (especially shortened to **`pii-kal`**), while `ពីពេលណា` (*pii pel naa*) is also completely natural.
+- **Both `អង្កាល់` (*ang-kal*) and `ពេលណា` (*pel naa*) work:** `ពីអង្កាល់` (*pii ang-kal*) is slightly more common in daily conversation (especially shortened to ***`pii-kal`***), while `ពីពេលណា` (*pii pel naa*) is also completely natural.

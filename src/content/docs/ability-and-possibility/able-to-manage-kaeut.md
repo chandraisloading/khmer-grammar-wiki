@@ -23,11 +23,11 @@ Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manage
 
 ## Structure
 
-> **Asking ("Are you able to...?"):** ([Subject]) + [Action] + កើតអត់ (*kaeut ot*)?
+> **Asking ("Are you able to...?"):** ([Who / What]) + [Action] + កើតអត់ (*kaeut ot*)?
 >
-> **Negative ("Can't manage / not doable"):** [Subject] + [Action] + អត់កើត (*ot kaeut*) (+ ទេ *te*)
+> **Negative ("Can't manage / not doable"):** [Who / What] + [Action] + អត់កើត (*ot kaeut*) (+ ទេ *te*)
 >
-> **Positive ("Able to / doable"):** [Subject] + [Action] + កើត (*kaeut*)
+> **Positive ("Able to / doable"):** [Who / What] + [Action] + កើត (*kaeut*)
 
 ## Examples
 
@@ -39,6 +39,6 @@ Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manage
 
 ## Notes & Common Mistakes
 
-- **`កើត` (*kaeut*) vs. `បាន` (*baan*):** Use [`បាន` / `អត់បាន` (*baan* / *ot baan*)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/) for general ability or permission. Switch to **`កើត` (*kaeut*)** when you want to acknowledge **difficult conditions**, such as pain, illness, a packed schedule, or whether something is even viable.
+- **`កើត` (*kaeut*) vs. `បាន` (*baan*):** Use [`បាន` (*baan*) / `អត់បាន` (*ot baan*)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/) for general ability or permission. Switch to **`កើត` (*kaeut*)** when you want to acknowledge **difficult conditions**, such as pain, illness, a packed schedule, or whether something is even viable.
 - **With food (`ញ៉ាំកើតអត់?` *nham kaeut ot?*):** Pairing `ញ៉ាំ` (*nham*, *"eat"*) with `កើត` (*kaeut*) carries the sense of **"edible"**. Asking `ញ៉ាំកើតអត់?` (*nham kaeut ot?*) means *"Is this edible?"*, and `ម្ហូបនេះញ៉ាំអត់កើតទេ` (*ma-hop nih nham ot kaeut te*) means *"This food isn't edible / can't be eaten."*
 - **How to answer `កើតអត់?` (*kaeut ot?*):** Reply with **`កើត` (*kaeut*)** (*"Yes, I can manage"*) or **`អត់កើតទេ` (*ot kaeut te*)** (*"No, I can't"*).

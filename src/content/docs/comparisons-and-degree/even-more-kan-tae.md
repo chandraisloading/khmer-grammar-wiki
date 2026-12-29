@@ -18,13 +18,13 @@ Placed directly **before an adjective** (or state verb), **`កាន់តែ` 
 
 When repeated across two clauses (**`កាន់តែ ... កាន់តែ ...`** *kan tae ... kan tae ...*), it also expresses **"the more ..., the more ..."** (e.g., *"the more you study, the more you understand"*).
 
-In casual speech, unstressed `តែ` (*tae*) often lightens to **`ta`**, so `កាន់តែ` (*kan tae*) sounds like **`kan ta`**.
+In casual speech, unstressed `តែ` (*tae*) often lightens to ***`ta`***, so `កាន់តែ` (*kan tae*) sounds like ***`kan ta`***.
 
 ## Structure
 
-> **"Even more / increasingly [Adj]":** [Subject] + កាន់តែ (*kan tae*) + [Adjective] (+ ទៅៗ *teuv-teuv* / ជាងមុន *jeang mun*)
+> **"Even more / increasingly [Adj]":** [Who / What] + កាន់តែ (*kan tae*) + [Description] (+ ទៅៗ *teuv-teuv* / ជាងមុន *jeang mun*)
 >
-> **"The more ..., the more ...":** កាន់តែ (*kan tae*) + [Verb / Adj], កាន់តែ (*kan tae*) + [Adj / Verb]
+> **"The more ..., the more ...":** កាន់តែ (*kan tae*) + [Action / Description], កាន់តែ (*kan tae*) + [Description / Action]
 
 ## Examples
 

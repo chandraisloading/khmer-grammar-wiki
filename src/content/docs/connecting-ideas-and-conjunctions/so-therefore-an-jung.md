@@ -20,7 +20,7 @@ related:
 
 It is one of the most commonly used connectors in spoken Khmer.
 
-In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and shortens to **`n'jung`** or **`jung`**.
+In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and shortens to ***`n'jung`*** or ***`jung`***.
 
 ## Structure
 

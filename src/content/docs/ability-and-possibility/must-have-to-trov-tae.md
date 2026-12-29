@@ -1,5 +1,5 @@
 ---
-title: "'Must / Have To': ត្រូវ(តែ) (trov(-tae))"
+title: "'Must / Have To': ត្រូវតែ (trov-tae) / ត្រូវ (trov)"
 description: "How to use ត្រូវតែ (trov-tae) to say you 'must' or 'have to'."
 khmer: "ត្រូវតែ / ត្រូវ"
 romanization: ["trov-tae", "treuv tae", "trov", "treuv"]
@@ -24,13 +24,13 @@ audioAllTables: true
 
 Adding `តែ` (*tae*) intensifies `ត្រូវ` (*trov*) from a routine *"have to"* into an emphatic *"must / really have to"*.
 
-In casual speech, `ត្រូវតែ` (*trov-tae*) lightens to **`trov-ta`** (or drops `តែ` altogether to just **`trov`**).
+In casual speech, `ត្រូវតែ` (*trov-tae*) lightens to ***`trov-ta`*** (or drops `តែ` altogether to just ***`trov`***).
 
 ## Structure
 
-> **"Must / really have to [do]" (strong):** [Subject] + ត្រូវតែ (*trov-tae*) + [Action]
+> **"Must / really have to [do]" (strong):** [Who / What] + ត្រូវតែ (*trov-tae*) + [Action]
 >
-> **"Have to / need to [do]" (neutral):** [Subject] + ត្រូវ (*trov*) + [Action]
+> **"Have to / need to [do]" (neutral):** [Who / What] + ត្រូវ (*trov*) + [Action]
 
 ## Examples
 
@@ -42,5 +42,5 @@ In casual speech, `ត្រូវតែ` (*trov-tae*) lightens to **`trov-ta`**
 
 ## Notes & Common Mistakes
 
-- **Never put a bare noun after `ត្រូវ(តែ)` (*trov(-tae)*):** Both `ត្រូវតែ` (*trov-tae*) and `ត្រូវ` (*trov*) require a **verb**. You cannot say `*ខ្ញុំត្រូវតែលុយ*` or `*ខ្ញុំត្រូវលុយ*` for *"I need money"*. Either switch to [`ត្រូវការ` (*trov-kaa*)](/khmer-grammar-wiki/ability-and-possibility/need-trov-kaa/) (`ខ្ញុំត្រូវការលុយ` *knhom trov-kaa luoy*, *"I need money"*) or add a verb (`ខ្ញុំត្រូវតែរកលុយ` *knhom trov-tae rok luoy*, *"I must earn money"*).
+- **Never put a bare noun after `ត្រូវតែ` (*trov-tae*) / `ត្រូវ` (*trov*):** Both `ត្រូវតែ` (*trov-tae*) and `ត្រូវ` (*trov*) require a **verb**. You cannot say `*ខ្ញុំត្រូវតែលុយ*` or `*ខ្ញុំត្រូវលុយ*` for *"I need money"*. Either switch to [`ត្រូវការ` (*trov-kaa*)](/khmer-grammar-wiki/ability-and-possibility/need-trov-kaa/) (`ខ្ញុំត្រូវការលុយ` *knhom trov-kaa luoy*, *"I need money"*) or add a verb (`ខ្ញុំត្រូវតែរកលុយ` *knhom trov-tae rok luoy*, *"I must earn money"*).
 - **Saying *"don't have to"* (`អត់បាច់ ... ទេ` *ot bach ... te*):** To negate obligation in Khmer, speakers normally use **[`អត់បាច់ ... ទេ` (*ot bach ... te*)](/khmer-grammar-wiki/ability-and-possibility/dont-need-to-ot-bach-min-bach/)** rather than `អត់ត្រូវតែ`: e.g., `បងអត់បាច់ទៅទេ` (*bong ot bach teuv te*, *"You don't have to go"*).

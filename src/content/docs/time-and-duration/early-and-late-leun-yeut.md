@@ -21,9 +21,9 @@ In Khmer, the same pair of words describes both **speed** (*fast / slow*) and **
 
 ## Structure
 
-> **Arriving / happening early or late:** [Subject] + [Action] + លឿន (*leun*) / យឺត (*yeut*)
+> **Arriving / happening early or late:** [Who / What] + [Action] + លឿន (*leun*) / យឺត (*yeut*)
 >
-> **By a specific amount of time:** [Subject] + ([Action]) + លឿន (*leun*) / យឺត (*yeut*) + [Duration]
+> **By a specific amount of time:** [Who / What] + ([Action]) + លឿន (*leun*) / យឺត (*yeut*) + [Duration]
 
 ## Examples
 

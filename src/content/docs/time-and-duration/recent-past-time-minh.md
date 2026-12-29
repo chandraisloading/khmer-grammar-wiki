@@ -20,9 +20,9 @@ Placed **after** a part of the day, **`មិញ` (*minh*)** marks a **very rece
 
 ## Structure
 
-> **At the beginning (most common: sets the past time frame):** [Time Period] + មិញ (*minh*), [Subject] + [Verb] (+ [Object])
+> **At the beginning (most common: sets the past time frame):** [Time Period] + មិញ (*minh*), [Who / What] + [Action] (+ [Details])
 >
-> **At the end (also natural in statements and questions):** [Subject] + [Verb] (+ [Object]) + [Time Period] + មិញ (*minh*)
+> **At the end (also natural in statements and questions):** [Who / What] + [Action] (+ [Details]) + [Time Period] + មិញ (*minh*)
 
 ## Earlier Today vs. Yesterday
 

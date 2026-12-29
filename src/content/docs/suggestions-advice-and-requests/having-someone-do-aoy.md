@@ -26,14 +26,15 @@ To say that you **want, make, tell, or ask someone to do something**, Khmer uses
 | **tell** someone to do something | `ប្រាប់` + `[Someone]` + `ឱ្យ` + `[Action]` *(preferred)*<br/>or `ប្រាប់ឱ្យ` + `[Someone]` + `[Action]` | *prap + [Someone] + aoy + [Action]*<br/>or *prap aoy + [Someone] + [Action]* |
 | **ask** someone to do something | `សុំ` + `[Someone]` + `ឱ្យ` + `[Action]` *(preferred)*<br/>or `សុំឱ្យ` + `[Someone]` + `[Action]` | *som + [Someone] + aoy + [Action]*<br/>or *som aoy + [Someone] + [Action]* |
 
-In casual speech, unstressed `ឱ្យ` (*aoy*) often reduces to a quick **`a`** (e.g., `ធ្វើឱ្យ` *thveu aoy* → **`ter a`**).
+In casual speech, unstressed `ឱ្យ` (*aoy*) often reduces to a quick ***`a`*** (e.g., `ធ្វើឱ្យ` *thveu aoy* → ***`ter a`***).
 
 ## Structure
 
-> **With `ចង់` (*jong*, want) & `ធ្វើ` (*thveu*, make):** [Subject] + ចង់ឱ្យ (*jong aoy*) / ធ្វើឱ្យ (*thveu aoy*) + [Someone] + [Action]
+> **With `ចង់` (*jong*, want) & `ធ្វើ` (*thveu*, make):** [Who / What] + ចង់ឱ្យ (*jong aoy*) / ធ្វើឱ្យ (*thveu aoy*) + [Someone] + [Action]
 >
-> **With `ប្រាប់` (*prap*, tell) & `សុំ` (*som*, ask):** [Subject] + ប្រាប់ (*prap*) / សុំ (*som*) + [Someone] + ឱ្យ (*aoy*) + [Action] *(usually preferred)*
-> or [Subject] + ប្រាប់ឱ្យ (*prap aoy*) / សុំឱ្យ (*som aoy*) + [Someone] + [Action]
+> **With `ប្រាប់` (*prap*, tell) & `សុំ` (*som*, ask):** [Who / What] + ប្រាប់ (*prap*) / សុំ (*som*) + [Someone] + ឱ្យ (*aoy*) + [Action] *(usually preferred)*
+>
+> **Shorter alternate with `ប្រាប់` / `សុំ`:** [Who / What] + ប្រាប់ឱ្យ (*prap aoy*) / សុំឱ្យ (*som aoy*) + [Someone] + [Action]
 
 ## Examples
 

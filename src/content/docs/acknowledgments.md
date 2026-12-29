@@ -5,11 +5,11 @@ tableOfContents: false
 pagefind: false
 ---
 
-Khmer Grammar Wiki is a free, community-driven learning resource for everyday spoken Khmer, created by [Half Sweet Studio](https://www.instagram.com/halfsweetstudio/).
+Khmer Grammar Wiki is a free, community-built learning resource for everyday spoken Khmer, created by [Half Sweet Studio](https://www.instagram.com/halfsweetstudio/).
 
-As a Khmer-American heritage speaker and learner, I noticed how limited practical, online resources were for conversational Khmer as I was starting to learn. This project was originally a way to keep track of my own notes from my Khmer lessons. Since then, I've continued expanding on this site to share what I've learned with other learners like me. 
+As a Khmer-American heritage speaker and learner, I noticed how limited practical, online resources were for conversational Khmer as I was starting to learn. This project was originally a way to keep track of my own lesson notes. Since then, I've continued expanding on this site to share what I've learned with other learners like me. 
 
-This site would not be possible without the support of others. Thank you for supporting this project, sharing feedback, and helping to make these notes clearer and more accurate.
+This project would not be possible without the support of others. Thank you for sharing feedback and helping to make these notes clearer and more accurate.
 
 ## Special Thanks
 

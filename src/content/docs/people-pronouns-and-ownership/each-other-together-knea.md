@@ -27,11 +27,11 @@ related:
 
 ## Structure
 
-> **Reciprocal / joint action ("together / each other"):** [Verb] + គ្នា (*knea*)
+> **Reciprocal / joint action ("together / each other"):** [Action] + គ្នា (*knea*)
 >
 > **"Everyone":** [Phrase] + ទាំងអស់គ្នា (*teang auh knea*)
 >
-> **Having company ("with others"):** មានគ្នា (*mean knea*) + [Verb]
+> **Having company ("with others"):** មានគ្នា (*mean knea*) + [Action]
 
 ## Examples
 

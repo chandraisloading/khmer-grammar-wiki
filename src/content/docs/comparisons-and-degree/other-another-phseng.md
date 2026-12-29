@@ -27,9 +27,9 @@ In daily speech, `ផ្សេង` (*phseng*) frequently appears in two core pat
 
 ## Structure
 
-> **"Another / a different [noun]":** [Noun] + ផ្សេង (*phseng*)
+> **"Another / a different [item]":** [Item] + ផ្សេង (*phseng*)
 >
-> **"Various / different kinds of [noun]":** [Noun] + ផ្សេងៗ (*phseng-phseng*)
+> **"Various / different kinds of [item]":** [Item] + ផ្សេងៗ (*phseng-phseng*)
 
 ## Examples
 

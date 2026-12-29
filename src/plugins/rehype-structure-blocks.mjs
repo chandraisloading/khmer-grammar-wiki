@@ -260,24 +260,24 @@ function cleanRomanization(raw) {
   return trimmed.replace(/\*/g, '').trim();
 }
 
-function makeSrOnly(text) {
+function makeOptionalPrefix() {
   return {
     type: 'element',
     tagName: 'span',
-    properties: { className: ['sr-only'] },
-    children: [{ type: 'text', value: text }],
+    properties: { className: ['kgw-token__opt-prefix'] },
+    children: [{ type: 'text', value: 'Optional ' }],
   };
 }
 
 function makeOpToken(opText) {
+  const isOr = opText === '/' || opText.toLowerCase() === 'or';
   const classes = ['kgw-token__op'];
-  if (opText === '/') classes.push('kgw-token__op--slash');
-  else if (opText.toLowerCase() === 'or') classes.push('kgw-token__op--or');
+  if (isOr) classes.push('kgw-token__op--or');
   return {
     type: 'element',
     tagName: 'span',
     properties: { className: classes },
-    children: [{ type: 'text', value: opText }],
+    children: [{ type: 'text', value: isOr ? 'or' : opText }],
   };
 }
 
@@ -300,7 +300,7 @@ function makeSlotToken(slotLabel, isOptional = false) {
   const classes = ['kgw-token', 'kgw-token--slot'];
   if (isOptional) classes.push('kgw-token--optional');
   const children = [];
-  if (isOptional) children.push(makeSrOnly('optional: '));
+  if (isOptional) children.push(makeOptionalPrefix());
   children.push(...textWithKhmerSpans(slotLabel.trim()));
   return {
     type: 'element',
@@ -313,27 +313,46 @@ function makeSlotToken(slotLabel, isOptional = false) {
 function makeKhmerToken(khmerText, romText, isOptional = false) {
   const classes = ['kgw-token', 'kgw-token--khmer'];
   if (isOptional) classes.push('kgw-token--optional');
-  const children = [];
-  if (isOptional) children.push(makeSrOnly('optional: '));
-  children.push({
-    type: 'element',
-    tagName: 'span',
-    properties: { className: ['kgw-token__km'], lang: 'km' },
-    children: [{ type: 'text', value: khmerText.trim() }],
-  });
+
+  const stackChildren = [
+    {
+      type: 'element',
+      tagName: 'span',
+      properties: { className: ['kgw-token__km'], lang: 'km' },
+      children: [{ type: 'text', value: khmerText.trim() }],
+    },
+  ];
   if (romText && romText.trim()) {
-    children.push({
+    stackChildren.push({
       type: 'element',
       tagName: 'span',
       properties: { className: ['kgw-token__rom'] },
       children: [{ type: 'text', value: romText.trim() }],
     });
   }
+
+  if (isOptional) {
+    return {
+      type: 'element',
+      tagName: 'span',
+      properties: { className: classes },
+      children: [
+        makeOptionalPrefix(),
+        {
+          type: 'element',
+          tagName: 'span',
+          properties: { className: ['kgw-token__km-stack'] },
+          children: stackChildren,
+        },
+      ],
+    };
+  }
+
   return {
     type: 'element',
     tagName: 'span',
     properties: { className: classes },
-    children,
+    children: stackChildren,
   };
 }
 
@@ -556,7 +575,7 @@ function tokenizeFormula(str, state, isInsideOptional = false) {
               type: 'element',
               tagName: 'span',
               properties: { className: ['kgw-token-group', 'kgw-token--optional'] },
-              children: [makeSrOnly('optional: '), ...innerTokens],
+              children: [makeOptionalPrefix(), ...innerTokens],
             });
           }
         }
@@ -601,7 +620,14 @@ function tokenizeFormula(str, state, isInsideOptional = false) {
       }
     }
 
-    // 4. Khmer phrase + optional romanization
+    // 4. Punctuation `។` (Khmer period U+17D4 is inside \u1780-\u17FF, so handle before Khmer phrase)
+    if (str[i] === '។') {
+      nodes.push(makePunctToken('។'));
+      i++;
+      continue;
+    }
+
+    // 5. Khmer phrase + optional romanization
     if (KHMER_CHAR_RE.test(str[i])) {
       const matched = matchKhmerPhrase(str, i);
       if (matched) {
@@ -715,7 +741,7 @@ function buildStructureCard(blockquoteNode) {
     const tokens = tokenizeFormula(formula, state, false);
 
     const rowChildren = [];
-    if (labelNodes && labelNodes.length > 0) {
+    if (logicalRows.length > 1 && labelNodes && labelNodes.length > 0) {
       rowChildren.push({
         type: 'element',
         tagName: 'div',
@@ -762,31 +788,11 @@ function buildStructureCard(blockquoteNode) {
     cardChildren.push(rowElements[0]);
   }
 
-  if (state.hasOptional) {
-    cardChildren.push({
-      type: 'element',
-      tagName: 'div',
-      properties: { className: ['kgw-structure__legend'] },
-      children: [
-        {
-          type: 'element',
-          tagName: 'span',
-          properties: {
-            className: ['kgw-structure__legend-swatch'],
-            'aria-hidden': 'true',
-          },
-          children: [],
-        },
-        { type: 'text', value: 'Dashed = optional' },
-      ],
-    });
-  }
-
   return {
     type: 'element',
     tagName: 'div',
     properties: {
-      className: ['kgw-structure-card'],
+      className: ['kgw-structure-card', 'not-content'],
       role: 'region',
       'aria-label': 'Grammar structure',
     },

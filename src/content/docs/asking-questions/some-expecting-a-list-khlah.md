@@ -22,7 +22,7 @@ When placed **at the end of a question**, **`ខ្លះ` (*khlah*, literally "
 
 ## Structure
 
-> **Question expecting a list:** [Question with អី ey / អ្នកណា neak naa / ណា naa] + ខ្លះ (*khlah*)?
+> [Question with អី ey / អ្នកណា neak naa / ណា naa] + ខ្លះ (*khlah*)?
 
 ## Examples
 

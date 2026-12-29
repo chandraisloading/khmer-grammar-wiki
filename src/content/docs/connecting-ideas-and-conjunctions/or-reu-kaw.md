@@ -26,11 +26,11 @@ audioAllTables: true
 
 ## Structure
 
-> **Between nouns / options:** [Option A] + ឬ / ឬក៏ (*reu / reu-kaw*) + [Option B]
+> **Between items / options:** [Option 1] + ឬ (*reu*) / ឬក៏ (*reu-kaw*) + [Option 2]
 >
-> **Between actions / clauses:** [Clause A], ឬ / ឬក៏ (*reu / reu-kaw*) + [Clause B]
+> **Between actions / ideas:** [Idea 1], ឬ (*reu*) / ឬក៏ (*reu-kaw*) + [Idea 2]
 >
-> **Common "already or not yet?" question:** [Subject] + [Verb] (+ [Object]) + ហើយឬនៅ (*haeuy reu neuv*)?
+> **Common "already or not yet?" question:** [Who / What] + [Action] (+ [Details]) + ហើយឬនៅ (*haeuy reu neuv*)?
 
 ## Examples
 

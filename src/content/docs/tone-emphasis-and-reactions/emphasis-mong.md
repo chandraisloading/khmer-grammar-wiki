@@ -24,9 +24,9 @@ related:
 
 ## Structure
 
-> **Strong emphasis:** [Adjective] + ហ្មង (*mong*)!
+> **Strong emphasis:** [Description] + ហ្មង (*mong*)!
 >
-> **Directness ("straightaway"):** [Subject] + [Action] + ហ្មង (*mong*)
+> **Directness ("straightaway"):** [Who / What] + [Action] + ហ្មង (*mong*)
 
 ## Examples
 

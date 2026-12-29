@@ -22,9 +22,9 @@ related:
 
 ## Structure
 
-> **At the beginning ("Since [time / event], ..."):** តាំងពី (*tang pii*) + [Time / Past Event] (+ មក *maok*), [Clause]
+> **At the beginning ("Since [time / event], ..."):** តាំងពី (*tang pii*) + [Time / Past Event] (+ មក *maok*), [Idea]
 >
-> **At the end ("... since [time / event]"):** [Clause] + តាំងពី (*tang pii*) + [Time / Past Event]
+> **At the end ("... since [time / event]"):** [Idea] + តាំងពី (*tang pii*) + [Time / Past Event]
 
 ## Examples
 
@@ -38,6 +38,6 @@ related:
 
 ## Notes & Common Mistakes
 
-- **Pair with `នៅ` (*neuv*) for past life stages:** Just like [`ពេល / កាល ... នៅ` (*pel / kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/), include `នៅ` (*neuv*) when referring to a past stage of life: `តាំងពីខ្ញុំនៅក្មេង` (*tang pii knhom neuv kmeng*, *"since I was a kid"*), `តាំងពីនៅរៀន` (*tang pii neuv rean*, *"since school days"*).
+- **Pair with `នៅ` (*neuv*) for past life stages:** Just like [`ពេល ... នៅ` (*pel ... neuv*) / `កាល ... នៅ` (*kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/), include `នៅ` (*neuv*) when referring to a past stage of life: `តាំងពីខ្ញុំនៅក្មេង` (*tang pii knhom neuv kmeng*, *"since I was a kid"*), `តាំងពីនៅរៀន` (*tang pii neuv rean*, *"since school days"*).
 - **Optional `មក` (*maok*, "up to now"):** Adding `មក` (*maok*) after the time phrase (`តាំងពីព្រឹកមក` *tang pii preuk maok*) highlights continuity from that point all the way up to the present.
 - **Time *"since"* only (not *"since = because"*):** `តាំងពី` (*tang pii*) only expresses **time**. When English *"since"* means *"because"*, use [`ពីព្រោះ` (*pii proah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/) instead.

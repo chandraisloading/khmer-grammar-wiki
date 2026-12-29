@@ -14,9 +14,9 @@ related:
 
 ## Meaning & Usage
 
-`ឱ្យតែ` (*aoy-tae*, spoken **`aoy-ta`**) means **"as long as"** (or **"provided that"**). Its sentence order works just like English: you can put `ឱ្យតែ` (*aoy-tae*) either at the **beginning** or in the **middle** of a sentence.
+`ឱ្យតែ` (*aoy-tae*, spoken ***`aoy-ta`***) means **"as long as"** (or **"provided that"**). Its sentence order works just like English: you can put `ឱ្យតែ` (*aoy-tae*) either at the **beginning** or in the **middle** of a sentence.
 
-In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `ឱ្យតែ` (*aoy-tae*) is pronounced **`aoy-ta`**.
+In casual speech, unstressed `តែ` (*tae*) lightens to ***`ta`***, so `ឱ្យតែ` (*aoy-tae*) is pronounced ***`aoy-ta`***.
 
 ## Structure
 

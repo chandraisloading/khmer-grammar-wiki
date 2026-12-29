@@ -1,6 +1,7 @@
 ---
 import { getCategoryMeta, isGrammarNoteId } from '../utils/categories';
 import { CATEGORY_ICON_PATHS } from '../utils/category-icons';
+import { tokenizeGrammarTitle } from '../utils/format-page-title';
 
 const entry = Astro.locals.starlightRoute.entry;
 const title = entry.data.title;
@@ -25,6 +26,9 @@ const { categoryId, categoryLabel } = showCategory
 const categoryIconPaths = isGrammarNote
   ? (CATEGORY_ICON_PATHS[categoryId] ?? '')
   : '';
+const titleSegments = isGrammarNote
+  ? tokenizeGrammarTitle(title)
+  : [{ type: 'text' as const, text: title }];
 ---
 
 {
@@ -75,7 +79,13 @@ const categoryIconPaths = isGrammarNote
       </>
     ) : (
       <>
-        {title}
+        {titleSegments.map((seg) =>
+          seg.type === 'paired' ? (
+            <span class="kgw-km-chip kgw-km-chip--paired kgw-page-title__chip"><span class:list={['kgw-km-chip__km', { 'kgw-km-chip__km--mixed': seg.isMixed }]} lang={seg.isMixed ? undefined : 'km'}>{seg.khmer}</span>{' '}<span class="kgw-km-chip__rom">{seg.rom}</span></span>
+          ) : (
+            seg.text
+          ),
+        )}
         {level && (
           <a
             class="kgw-page-title__level kgw-level-badge"

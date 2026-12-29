@@ -6,7 +6,7 @@ romanization: ["ot som-khan te ... som-khan", "ot sum-kan te", "ot sam-kan te", 
 level: B2
 tags: ["conjunctions", "clauses", "concession", "contrast"]
 sidebar:
-  order: 11
+  order: 12
 related:
   - connecting-ideas-and-conjunctions/no-matter-kaw
   - connecting-ideas-and-conjunctions/even-if-still-kaw-daeoy

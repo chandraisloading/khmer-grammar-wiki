@@ -21,7 +21,7 @@ Placed **after a noun**, **`ខ្លះ` (*khlah*)** means **"some [noun]"**, r
 
 ## Structure
 
-> **"Some [Noun]":** [Noun] + ខ្លះ (*khlah*)
+> [Item] + ខ្លះ (*khlah*)
 
 ## Examples
 
@@ -37,5 +37,5 @@ Placed **after a noun**, **`ខ្លះ` (*khlah*)** means **"some [noun]"**, r
 - **Put `ខ្លះ` (*khlah*) *after* the noun:** Unlike English (*"some money"*), Khmer places `ខ្លះ` (*khlah*) directly after the noun (`លុយខ្លះ` *luoy khlah*, not `ខ្លះលុយ`).
 - **`អ្នកខ្លះ` (*neak khlah*) vs. `មនុស្សខ្លះ` (*m'nuh khlah*, *"some people"*):** In everyday speech, `អ្នកខ្លះ` (*neak khlah*) is the most natural way to say *"some people"* (especially for preferences, habits, or a subset of a group). `មនុស្សខ្លះ` (*m'nuh khlah*, lit. *"some humans"*) is also grammatical, especially for broader generalizations or slightly more formal phrasing.
 - **Everyday time phrase (`ពេលខ្លះ` *pel khlah*, *"sometimes"*):** Combining `ពេល` (*pel*, *"time"*) + `ខ្លះ` (*khlah*, *"some"*) is the standard way to say *"sometimes."*
-- **`ខ្លះ` (*khlah*, "some") vs. [`តិច` / `បន្តិច` (*tik / bon-tik*, "a little")](/khmer-grammar-wiki/counting-and-amounts/a-little-bon-tik-vs-tik-tik/):** `ខ្លះ` (*khlah*) means *"some / a subset of"* (without emphasizing smallness), whereas `តិច` / `បន្តិច` (*tik / bon-tik*) specifically emphasizes a **small amount**.
+- **`ខ្លះ` (*khlah*, "some") vs. [`តិច` (*tik*) / `បន្តិច` (*bon-tik*)](/khmer-grammar-wiki/counting-and-amounts/a-little-bon-tik-vs-tik-tik/) ("a little"):** `ខ្លះ` (*khlah*) means *"some / a subset of"* (without emphasizing smallness), whereas `តិច` (*tik*) / `បន្តិច` (*bon-tik*) specifically emphasizes a **small amount**.
 - **At the end of questions:** When `ខ្លះ` (*khlah*) appears at the end of a question (`អីខ្លះ?` *ey khlah?*), it signals that you expect a list of multiple things. See [Expecting a List in Questions: ខ្លះ (khlah)](/khmer-grammar-wiki/asking-questions/some-expecting-a-list-khlah/).

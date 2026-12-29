@@ -18,7 +18,7 @@ related:
 
 ## Structure
 
-> ([Subject]) + ខាន (*khaan*) + [Action] + យូរ (*yuu*) (+ ហើយ *haeuy*)
+> ([Who / What]) + ខាន (*khaan*) + [Action] + យូរ (*yuu*) (+ ហើយ *haeuy*)
 
 ## Examples
 

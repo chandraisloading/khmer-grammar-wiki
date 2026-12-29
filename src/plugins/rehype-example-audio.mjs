@@ -288,9 +288,38 @@ function injectAudioIntoTable(table, manifest, audioBaseUrl, { includeAllColumns
   }
 }
 
+function normalizeStructureKhmerForKey(rawText) {
+  const withoutParens = String(rawText || '').replace(/[()]/g, '');
+  return normalizeKhmerForKey(withoutParens);
+}
+
+function injectAudioIntoStructureCard(node, manifest, audioBaseUrl) {
+  if (!node || !Array.isArray(node.children)) return;
+  for (const child of node.children) {
+    if (!child || child.type !== 'element') continue;
+    if (child.tagName === 'span' && hasClass(child, 'kgw-token__km')) {
+      const rawText = getTextWithBreaks(child);
+      if (/[\u1780-\u17FF]/.test(rawText) && !containsInteractive(child.children)) {
+        const normalized = normalizeStructureKhmerForKey(rawText);
+        const entry = normalized ? manifest[hashKhmerText(normalized)] : null;
+        if (entry?.careful) {
+          const btn = makeInlinePlayButton(entry, audioBaseUrl, child.children || []);
+          btn.properties.className.push('audio-play-btn--structure');
+          child.children = [btn];
+        }
+      }
+      continue;
+    }
+    if (child.tagName !== 'button') {
+      injectAudioIntoStructureCard(child, manifest, audioBaseUrl);
+    }
+  }
+}
+
 /**
  * Rehype plugin that automatically injects inline play buttons into the Khmer
- * column of `## Examples` tables whenever a matching entry exists in
+ * column of `## Examples` tables (and `.kgw-token__km` spans inside
+ * `## Structure` Formula Cards) whenever a matching entry exists in
  * `src/data/audio-manifest.json`.
  */
 export function rehypeExampleAudio(options = {}) {
@@ -347,6 +376,11 @@ export function rehypeExampleAudio(options = {}) {
           inExamples = inH2Examples || getTextWithBreaks(h3).toLowerCase().includes('example');
           continue;
         }
+      }
+
+      if (child.tagName === 'div' && hasClass(child, 'kgw-structure-card')) {
+        injectAudioIntoStructureCard(child, manifest, audioBaseUrl);
+        continue;
       }
 
       if (!inExamples) continue;

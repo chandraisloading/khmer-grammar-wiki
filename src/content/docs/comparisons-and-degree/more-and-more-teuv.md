@@ -1,7 +1,7 @@
 ---
-title: "'More and More' (Gradual Change): [Adj] ទៅ [Adj] ទៅ ([adj] teuv, [adj] teuv)"
+title: "'More and More' (Gradual Change): ទៅ ... ទៅ (teuv ... teuv)"
 description: "How to describe gradual 'more and more' change by repeating an adjective with ទៅ (teuv)."
-khmer: "[Adj] ទៅ [Adj] ទៅ"
+khmer: "ទៅ ... ទៅ"
 romanization: ["teuv ... teuv", "teuw ... teuw", "kdav teuw kdav teuw", "thlai teuw thlai teuw", "kan tae"]
 level: B1
 tags: ["adjectives", "degree", "comparison", "verbs"]
@@ -22,7 +22,7 @@ Here, `ទៅ` (*teuv*, "to go / onward") signals ongoing progression forward in
 
 ## Structure
 
-> [Subject] + [Adjective] + ទៅ (*teuv*), [Adjective] + ទៅ (*teuv*)
+> [Who / What] + [Description] + ទៅ (*teuv*), [Description] + ទៅ (*teuv*)
 
 ## Examples
 

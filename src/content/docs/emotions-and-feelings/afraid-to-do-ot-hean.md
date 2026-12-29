@@ -24,9 +24,9 @@ audioAllTables: true
 
 ## Structure
 
-> **Not afraid / Dare to do something:** [Subject] + ហ៊ាន (*hean*) + [Verb]
+> **Not afraid / Dare to do something:** [Who / What] + ហ៊ាន (*hean*) + [Action]
 >
-> **Afraid to do something:** [Subject] + អត់ហ៊ាន (*ot-hean*) + [Verb] (+ ទេ *te*)
+> **Afraid to do something:** [Who / What] + អត់ហ៊ាន (*ot-hean*) + [Action] (+ ទេ *te*)
 
 ## Examples
 

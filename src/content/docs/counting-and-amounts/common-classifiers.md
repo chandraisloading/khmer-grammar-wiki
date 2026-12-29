@@ -22,11 +22,11 @@ When counting nouns in Khmer, a **classifier** (measure word) typically follows 
 | `គ្រាប់` | *kroap* | Small, round things like tablets, balls, dice, eggs, and seeds (also the word for *"seed"*) |
 | `គ្រឿង` | *kroeung* | Electronics, machines, and transport like bikes (same word as *"ingredients"*) |
 
-In casual speech, the final *-l* in `ក្បាល` (*kbaal*) often drops to **`kbaa`**, and `មួយ` (*muoy*, "one") compresses to **`m'-`** before classifiers (e.g., `មួយដើម` → **`m'daeum`**, `មួយគ្រាប់` → **`m'kroap`**).
+In casual speech, the final *-l* in `ក្បាល` (*kbaal*) often drops to ***`kbaa`***, and `មួយ` (*muoy*, "one") compresses to ***`m'-`*** before classifiers (e.g., `មួយដើម` → ***`m'daeum`***, `មួយគ្រាប់` → ***`m'kroap`***).
 
 ## Structure
 
-> [Noun] + [Number] + [Classifier]
+> [Item] + [Number] + [Classifier]
 
 ## Examples
 

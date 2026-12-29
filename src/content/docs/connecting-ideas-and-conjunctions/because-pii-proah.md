@@ -11,7 +11,7 @@ related:
   - explaining-and-framing-ideas/because-of-blame-maok-pii
   - connecting-ideas-and-conjunctions/so-therefore-an-jung
   - explaining-and-framing-ideas/thats-why-an-jung-baan
-  - asking-questions/why-mitt-baan-haet-ey
+  - asking-questions/why-mich-baan-haet-ey
 ---
 
 ## Meaning & Usage
@@ -20,13 +20,13 @@ Both `ដោយសារ` (*daoy-saa*) and `ពីព្រោះ` (*pii proah*)
 
 In modern everyday conversation, **`ដោយសារ` (*daoy-saa* / *d'saa*) is actually more commonly used** than `ព្រោះ` (*proah*) or `ពីព្រោះ` (*pii proah*).
 
-In casual speech, `ដោយសារ` (*daoy-saa*) compresses to **`d'saa`**, and `ពីព្រោះ` (*pii proah*) is usually shortened to **`ព្រោះ` (*proah*)**.
+In casual speech, `ដោយសារ` (*daoy-saa*) compresses to ***`d'saa`***, and `ពីព្រោះ` (*pii proah*) is usually shortened to **`ព្រោះ` (*proah*)**.
 
 ## Structure
 
-> [Result] + ដោយសារ (*daoy-saa*) / ពីព្រោះ (*pii proah*) + [Reason]
+> **In the middle ("...because..."):** [Result] + ដោយសារ (*daoy-saa*) / ពីព្រោះ (*pii proah*) + [Reason]
 >
-> ដោយសារ (*daoy-saa*) + [Noun / Clause], [Result] *(can also come at the start of a sentence)*
+> **At the start ("Because..., ..."):** ដោយសារ (*daoy-saa*) + [Reason / Idea], [Result]
 
 ## Examples
 

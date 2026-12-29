@@ -32,9 +32,9 @@ Most position words have a **casual (short)** form and a **complete** form (addi
 
 ## Structure
 
-> **Describing location:** [Object A] + នៅ (*neuv*) + [Position] + [Object B]
+> **Describing location:** [Item 1] + នៅ (*neuv*) + [Position] + [Item 2]
 >
-> **With an action verb:** [Subject] + [Verb] + នៅ (*neuv*) + [Position] + [Object]
+> **With an action:** [Who / What] + [Action] + នៅ (*neuv*) + [Position] + [Item]
 
 ## Examples
 

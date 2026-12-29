@@ -24,13 +24,13 @@ Compared with plain [`តែ ... ទេ` (*tae ... te*, "only")](/khmer-grammar-
 | `តែ ... ទេ` | *ta ... te* | **Factual "only":** limits to one thing or a small amount | Usually **after the verb**, right before the limited noun/number |
 | `គ្រាន់តែ ... ទេ` | *kroan ta ... te* | **Downplaying "just / merely":** softens intent or reassures the listener | Usually **before the verb** to downplay the whole action or clause |
 
-In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `គ្រាន់តែ ... ទេ` (*kroan tae ... te*) is pronounced **`kroan ta ... te`**.
+In casual speech, unstressed `តែ` (*tae*) lightens to ***`ta`***, so `គ្រាន់តែ ... ទេ` (*kroan tae ... te*) is pronounced ***`kroan ta ... te`***.
 
 ## Structure
 
-> **Downplaying an action or intent ("just [verb]..."):** [Subject] + គ្រាន់តែ (*kroan tae*) + [Verb Phrase] + ទេ (*te*)
+> **Downplaying an action ("just..."):** [Who / What] + គ្រាន់តែ (*kroan tae*) + [Action] + ទេ (*te*)
 >
-> **Downplaying a thing / identity ("just [noun]"):** [Subject] + គ្រាន់តែជា (*kroan tae jea*) + [Noun] + ទេ (*te*)
+> **Downplaying an identity ("just a..."):** [Who / What] + គ្រាន់តែជា (*kroan tae jea*) + [Identity] + ទេ (*te*)
 
 ## Examples
 

@@ -18,11 +18,11 @@ related:
 
 When **`ឱ្យ` (*aoy*)** is used directly as the main verb before `[Someone] + [Action]` (with no verb like `ចង់` *jong*, *"want"*, or `ប្រាប់` *prap*, *"tell"*, in front of it), it means **"to let"** or **"to allow"** someone to do something. Literally, `ឱ្យ` (*aoy*) means *"to give"*, carrying the sense of *"giving permission for someone to..."*.
 
-It negates like any regular verb with `អត់ ... ទេ` (*ot ... te*) to mean **"not let / not allow"** (`អត់ឱ្យ ... ទេ` *ot aoy ... te*). In casual fast speech, unstressed `ឱ្យ` (*aoy*) can occasionally soften toward **`a`**, though it is usually pronounced clearly as **`aoy`** when it serves as the main verb.
+It negates like any regular verb with `អត់ ... ទេ` (*ot ... te*) to mean **"not let / not allow"** (`អត់ឱ្យ ... ទេ` *ot aoy ... te*). In casual fast speech, unstressed `ឱ្យ` (*aoy*) can occasionally soften toward ***`a`***, though it is usually pronounced clearly as ***`aoy`*** when it serves as the main verb.
 
 ## Structure
 
-> [Subject] + ឱ្យ (*aoy*) + [Someone] + [Action]
+> [Who / What] + ឱ្យ (*aoy*) + [Someone] + [Action]
 
 ## Examples
 

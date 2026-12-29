@@ -20,7 +20,7 @@ related:
 
 When someone explains something to you and it suddenly clicks, you can also say **`អញ្ចឹងបានអញ្ចឹង!` (*an-jung baan an-jung!*)**, meaning **"Ah, so that's why!"**
 
-In casual speech, `អញ្ចឹងបាន` (*an-jung baan*) drops its opening vowel and shortens to **`n'jung baan`** or **`jung baan`**.
+In casual speech, `អញ្ចឹងបាន` (*an-jung baan*) drops its opening vowel and shortens to ***`n'jung baan`*** or ***`jung baan`***.
 
 ## Structure
 

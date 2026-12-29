@@ -16,7 +16,7 @@ related:
 
 `ករណី` (*ka-ra-ney*) literally means **"case / situation"**, and works as **"in case [something happens]"** when talking about preparing for a possibility. It is slightly more neutral or formal (common in rules, notices, and workplace speech).
 
-In casual speech, `ករណី` (*ka-ra-ney*) compresses its middle syllable to **`ka-n'ney`**.
+In casual speech, `ករណី` (*ka-ra-ney*) compresses its middle syllable to ***`ka-n'ney`***.
 
 :::tip[More Conversational Option: ខ្លាចថា (khlaach thaa)]
 In everyday spoken Khmer, when *"in case"* means you're preparing out of worry that something might happen, native speakers often reach for **`ខ្លាច` (*khlaach*) / `ខ្លាចថា` (*khlaach thaa*, "afraid that")** instead of `ករណី` (*ka-ra-ney*). See [Afraid That (A Situation Will Happen): ខ្លាចថា (khlaach thaa)](/khmer-grammar-wiki/emotions-and-feelings/afraid-that-khlaach-thaa/).

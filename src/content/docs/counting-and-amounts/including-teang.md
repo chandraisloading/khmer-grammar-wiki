@@ -27,7 +27,7 @@ When counting people, days, or objects, Khmer uses **`ទាំង` (*teang*)** 
 
 ## Structure
 
-> ទាំង (*teang*) + [Included Object / Person / Time] + [Counting Phrase / Total]
+> ទាំង (*teang*) + [Included Details / Person / Time] + [Counting Phrase / Total]
 
 ## Examples
 

@@ -21,11 +21,11 @@ Unlike regular negative statements (`អត់ ... ទេ` *ot ... te*), `កុ
 
 ## Structure
 
-> **Basic ("Don't [do X]"):** ([Subject]) + កុំ (*kom*) + [Verb / Adjective] (+ [Object])
+> **Basic ("Don't [do X]"):** ([Who / What]) + កុំ (*kom*) + [Action / Description] (+ [Details])
 >
-> **Polite ("Please don't [do X]"):** សុំកុំ (*som kom*) + [Verb] (+ [Object]) (+ អី *ey*)
+> **Polite ("Please don't [do X]"):** សុំកុំ (*som kom*) + [Action] (+ [Details]) (+ អី *ey*)
 >
-> **Gentle / reassuring ("Don't [worry / bother]..."):** កុំ (*kom*) + [Verb / Adjective] + អី (*ey*)
+> **Gentle / reassuring ("Don't [worry / bother]..."):** កុំ (*kom*) + [Action / Description] + អី (*ey*)
 
 ## Examples
 

@@ -16,12 +16,10 @@ related:
 
 ## Meaning & Usage
 
-In everyday Khmer, you rarely use a generic word for **"you."** Instead, you address people (even strangers, shopkeepers, and new acquaintances) using **age-based and family titles**.
-
-Many Khmer textbooks and dictionaries translate **`អ្នក` (*neak*)** as *"you."* While technically true in formal writing or translations, **almost nobody uses `អ្នក` (*neak*) to mean "you" in daily conversation** because it sounds stiff and unnatural. Instead, **`បង` (*bong*)** and **`អូន` (*oun*)** (along with family titles for older generations) are fundamental to everyday speech.
+In everyday Khmer, you rarely use a generic word for **"you."** This often confuses learners, because existing Khmer language resources frequently guide learners to use **`អ្នក` (*neak*)** to say *"you."* While true in formal writing or translations, **almost nobody uses `អ្នក` (*neak*) in actual, daily conversation** because it sounds stiff and unnatural. Instead, **age-based and family titles** such as **`បង` (*bong*)** and **`អូន` (*oun*)** are used to addreses people, including strangers. Understanding how to use these titles is fundamental to everyday speech.
 
 :::note
-For this reason, **example sentences throughout this guide will never use `អ្នក` (*neak*) to mean "you."** They use natural everyday titles like `បង` (*bong*), `អូន` (*oun*), `ពូ` (*puu*), or `មីង` (*ming*) instead.
+Because this guide follows a more conversational register of Khmer, you'll notice how **example sentences throughout will never use `អ្នក` (*neak*)** for this reason.
 :::
 
 ## Everyday Titles: `បង` (*bong*) & `អូន` (*oun*)
@@ -61,12 +59,13 @@ These grandparent titles come from **Teochew Chinese** and are used specifically
 | :--- | :--- | :--- | :--- |
 | Have you eaten yet? *(to someone older)* | បងញ៉ាំបាយហើយឬនៅ? | *bong nham baay haeuy reu neuv?* | — |
 | Where are you going? *(to someone younger)* | អូនទៅណា? | *oun teuv naa?* | — |
+| I'll order a latte. *(to someone younger, using bong for "I")* | បងកុម្ម៉ង់កាហ្វេឡាតេមួយ អូន។ | *bong kom-mong kaa-fe laa-te muoy, oun.* | — |
 | Uncle, how much is this? *(to an older man/vendor)* | ពូ អានេះថ្លៃប៉ុន្មាន? | *puu, aa nih thlai pon-maan?* | *puu, aa nih thlai p'maan?* |
 | Ma'am / Auntie, could I get a cup of coffee? *(politely to a female server)* | អ៊ី សុំកាហ្វេមួយកែវ។ | *ee, som kaa-fe muoy kaev.* | — |
 | Auntie, how are you doing? | មីងសុខសប្បាយអត់? | *ming sok sab-baay ot?* | — |
 
 ## Notes & Common Mistakes
 
-- **Skip `អ្នក` (*neak*) in daily speech:** Even though textbooks translate `អ្នក` (*neak*) as *"you,"* using it with friends, coworkers, or people you meet sounds robotic and overly formal. Pick the fitting title (`បង` *bong*, `អូន` *oun*, `ពូ` *puu*, `មីង` *ming*, etc.) instead.
-- **When unsure of someone's age, default to the younger title:** Because Khmer titles depend on relative age, choosing one with strangers is often a guessing game. `បង` (*bong*) is for someone older who is still in your general peer range, not someone clearly a generation older (where you'd switch to `ពូ` *puu*, `មីង` *ming*, `អ៊ំ` *om*, `តា` *taa*, or `យាយ` *yeay*). If you're genuinely on the fence (for example, between `មីង` *ming* and `បង` *bong*, or between `អ៊ំ` *om* and `ពូ` *puu* / `មីង` *ming*), **default to the younger version of the title**. It's safer and more flattering.
+- **Using titles instead of `ខ្ញុំ` (*knhom*, "I"):** In polite, warm conversation, you can refer to yourself with your own title relative to the listener instead of using `ខ្ញុំ` (*knhom*) (refer to Example #3).
 - **Used even with strangers:** Calling someone `បង` (*bong*), `អូន` (*oun*), `ពូ` (*puu*), or `មីង` (*ming*) does **not** mean you are related or close. It is simply normal, polite everyday Khmer.
+- **When unsure of someone's age, default to the younger title:** Because Khmer titles depend on relative age, choosing one with strangers is often a guessing game. `បង` (*bong*) is for someone older who is still in your general peer range, not someone clearly a generation older (where you'd switch to `ពូ` *puu*, `មីង` *ming*, `អ៊ំ` *om*, `តា` *taa*, or `យាយ` *yeay*). If you're genuinely on the fence (for example, between `មីង` *ming* and `បង` *bong*, or between `អ៊ំ` *om* and `ពូ` *puu* / `មីង` *ming*), **default to the younger version of the title**. It's safer and more flattering.

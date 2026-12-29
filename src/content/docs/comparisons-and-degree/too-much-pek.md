@@ -19,7 +19,7 @@ related:
 
 ## Structure
 
-> [Subject] + [Adjective] + ពេក (*pek*) (+ ហើយ *haeuy*)
+> [Who / What] + [Description] + ពេក (*pek*) (+ ហើយ *haeuy*)
 
 ## Examples
 

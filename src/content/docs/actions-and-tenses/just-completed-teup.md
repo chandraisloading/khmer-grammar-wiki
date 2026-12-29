@@ -18,11 +18,11 @@ related:
 
 **`ទើប` (*teup*)** (very often expanded to **`ទើបតែ` (*teup tae*)**) is placed right **before a verb** to express that an action has **just** happened or was **just completed** moments ago (equivalent to English **"just [verb]ed"** or **"have just [verb]ed"**).
 
-In casual speech, `ទើប` (*teup*) is almost always pronounced **`tum`** (final *-p* softening to *-m*), and `ទើបតែ` (*teup tae*) flows as **`tum ta`** (or simply **`tum`**).
+In casual speech, `ទើប` (*teup*) is almost always pronounced ***`tum`*** (final *-p* softening to *-m*), and `ទើបតែ` (*teup tae*) flows as ***`tum ta`*** (or simply ***`tum`***).
 
 ## Structure
 
-> [Subject] + ទើប(តែ) (*teup (tae)*) + [Verb] (+ [Object])
+> [Who / What] + ទើប(តែ) (*teup (tae)*) + [Action] (+ [Details])
 
 ## Examples
 

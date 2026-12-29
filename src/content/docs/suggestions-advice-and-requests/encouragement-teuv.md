@@ -17,11 +17,11 @@ related:
 
 Placed at the **end of a verb**, **`ទៅ` (*teuv*)** acts as a conversational particle of **encouragement**, meaning **"go on!"**, **"go ahead!"**, or **"do it!"**. It turns a bare verb into a warm invitation or nudge to take action.
 
-In casual speech, sentence-final `ទៅ` (*teuv*) drops its initial *t-* and fuses directly onto the preceding verb as **`-euv`** (e.g., `មើលទៅ!` → **`meul'euv!`**, `ផឹកទៅ!` → **`pheuk-euv!`**, `ញ៉ាំទៅ!` → **`nham-euv!`**).
+In casual speech, sentence-final `ទៅ` (*teuv*) drops its initial *t-* and fuses directly onto the preceding verb as ***`-euv`*** (e.g., `មើលទៅ!` → ***`meul'euv!`***, `ផឹកទៅ!` → ***`pheuk-euv!`***, `ញ៉ាំទៅ!` → ***`nham-euv!`***).
 
 ## Structure
 
-> [Verb] (+ [Object]) + ទៅ! (*teuv!* / spoken *-euv!*)
+> [Action] (+ [Details]) + ទៅ! (*teuv!* / spoken *-euv!*)
 
 ## Examples
 

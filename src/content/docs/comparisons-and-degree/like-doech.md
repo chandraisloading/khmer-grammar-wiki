@@ -11,6 +11,7 @@ related:
   - comparisons-and-degree/same-similar-different-knea
   - explaining-and-framing-ideas/like-this-like-that-an-jeh-an-jung
   - comparisons-and-degree/comparisons-jeang
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -19,18 +20,18 @@ related:
 
 | Meaning | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| like [something / someone] | `ដូច + [Noun]` | *doech + [Noun]* | — |
+| like [something / someone] | `ដូច` + `[Noun]` | *doech + [Noun]* | — |
 | the same / alike *(also "same here!")* | `ដូចគ្នា` | *doech knea* | — |
 | like this | `ដូចអញ្ចេះ` | *doech an-jeh* | *doech n'jeh* |
 | like usual / as usual | `ដូចរាល់ដង` | *doech roal-dong* | — |
 
 ## Structure
 
-> **Comparing similarity:** `[Subject / Action] + ដូច (*doech*) + [Noun / Clause]`
+> **Comparing similarity:** [Subject / Action] + ដូច (*doech*) + [Noun / Clause]
 >
-> **"The same / alike":** `[A] + ដូចគ្នា (*doech knea*)`
+> **"The same / alike":** [A] + ដូចគ្នា (*doech knea*)
 >
-> **"Like this / like usual":** `[Action] + ដូចអញ្ចេះ (*doech an-jeh*)` / `ដូចរាល់ដង (*doech roal-dong*)`
+> **"Like this / like usual":** [Action] + ដូចអញ្ចេះ (*doech an-jeh*) / ដូចរាល់ដង (*doech roal-dong*)
 
 ## Examples
 

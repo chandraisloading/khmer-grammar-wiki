@@ -12,6 +12,7 @@ related:
   - asking-questions/which-naa
   - explaining-and-framing-ideas/like-this-like-that-an-jeh-an-jung
   - sentence-basics/word-order
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -25,7 +26,7 @@ When you want to point to an object on its own without repeating the noun (*"thi
 
 | Pattern | Close to You ("this") | Over There ("that") |
 | :--- | :--- | :--- |
-| **After a noun** | `[Noun] + នេះ` (*nih*) | `[Noun] + នោះ` (*nuh*) |
+| **After a noun** | `[Noun]` + `នេះ` (*nih*) | `[Noun]` + `នោះ` (*nuh*) |
 | **Standalone object (casual)** | `អានេះ` (*aa-nih*, "this one") | `អានោះ` (*aa-nuh*, "that one") |
 | **Places ("here / there")** | `ទីនេះ` (*tii nih*) / `កន្លែងនេះ` (*kon-laeng nih*) | `ទីនោះ` (*tii nuh*) / `កន្លែងនោះ` (*kon-laeng nuh*) |
 
@@ -35,11 +36,11 @@ When you want to point to an object on its own without repeating the noun (*"thi
 
 ## Structure
 
-> **Modifying a noun:** `[Noun] + នេះ (*nih*) / នោះ (*nuh*)`
+> **Modifying a noun:** [Noun] + នេះ (*nih*) / នោះ (*nuh*)
 >
-> **Standalone object ("this one / that one", casual):** `អានេះ (*aa-nih*) / អានោះ (*aa-nuh*)`
+> **Standalone object ("this one / that one", casual):** អានេះ (*aa-nih*) / អានោះ (*aa-nuh*)
 >
-> **Places ("here / there"):** `ទីនេះ (*tii nih*) / ទីនោះ (*tii nuh*)` or `កន្លែងនេះ / នោះ (*kon-laeng nih / nuh*)`
+> **Places ("here / there"):** ទីនេះ (*tii nih*) / ទីនោះ (*tii nuh*) or កន្លែងនេះ / នោះ (*kon-laeng nih / nuh*)
 
 ## Examples
 

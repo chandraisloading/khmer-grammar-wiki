@@ -188,7 +188,19 @@ function makeInlinePlayButton(entry, audioBaseUrl, contentChildren = null) {
   };
 }
 
-function injectInlineCodeAudio(node, manifest, audioBaseUrl) {
+function hasKhmerCodeDescendant(node) {
+  if (!node || !Array.isArray(node.children)) return false;
+  for (const child of node.children) {
+    if (!child || child.type !== 'element') continue;
+    if (child.tagName === 'code' && /[\u1780-\u17FF]/.test(getTextWithBreaks(child))) {
+      return true;
+    }
+    if (hasKhmerCodeDescendant(child)) return true;
+  }
+  return false;
+}
+
+function injectInlineCodeAudio(node, manifest, audioBaseUrl, { allowLinkSiblingButton = false } = {}) {
   if (!node || !Array.isArray(node.children)) return;
   const nextChildren = [];
   for (const child of node.children) {
@@ -203,8 +215,21 @@ function injectInlineCodeAudio(node, manifest, audioBaseUrl) {
         }
       }
       nextChildren.push(child);
+    } else if (child && child.type === 'element' && child.tagName === 'a') {
+      nextChildren.push(child);
+      if (allowLinkSiblingButton) {
+        const rawText = getTextWithBreaks(child);
+        if (/[\u1780-\u17FF]/.test(rawText)) {
+          const normalized = normalizeKhmerForKey(rawText);
+          const entry = normalized ? manifest[hashKhmerText(normalized)] : null;
+          if (entry?.careful) {
+            nextChildren.push({ type: 'text', value: ' ' });
+            nextChildren.push(makeInlinePlayButton(entry, audioBaseUrl));
+          }
+        }
+      }
     } else if (child && child.type === 'element' && child.tagName !== 'button') {
-      injectInlineCodeAudio(child, manifest, audioBaseUrl);
+      injectInlineCodeAudio(child, manifest, audioBaseUrl, { allowLinkSiblingButton });
       nextChildren.push(child);
     } else {
       nextChildren.push(child);
@@ -233,15 +258,8 @@ function injectAudioIntoTable(table, manifest, audioBaseUrl, { includeAllColumns
     for (let colIdx = 0; colIdx < cells.length; colIdx++) {
       const td = cells[colIdx];
       if (colIdx === khIdx) {
-        const khCodeChildren = (td.children || []).filter(
-          (child) =>
-            child &&
-            child.type === 'element' &&
-            child.tagName === 'code' &&
-            /[\u1780-\u17FF]/.test(getTextWithBreaks(child))
-        );
-        if (khCodeChildren.length > 1) {
-          injectInlineCodeAudio(td, manifest, audioBaseUrl);
+        if (hasKhmerCodeDescendant(td)) {
+          injectInlineCodeAudio(td, manifest, audioBaseUrl, { allowLinkSiblingButton: true });
         } else {
           const normalized = normalizeKhmerForKey(getTextWithBreaks(td));
           if (normalized) {

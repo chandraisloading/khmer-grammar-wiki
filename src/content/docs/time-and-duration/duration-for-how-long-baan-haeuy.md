@@ -23,9 +23,9 @@ Placing **`បាន` (*baan*, literally "got / reached")** before a length of t
 
 ## Structure
 
-> **Ongoing up to now ("have been [doing] for [duration]"):** `[Subject] + [Action] + បាន (*baan*) + [Duration] + ហើយ (*haeuy*)`
+> **Ongoing up to now ("have been [doing] for [duration]"):** [Subject] + [Action] + បាន (*baan*) + [Duration] + ហើយ (*haeuy*)
 >
-> **Completed past duration ("[did] for [duration]"):** `[Subject] + [Action] + បាន (*baan*) + [Duration]`
+> **Completed past duration ("[did] for [duration]"):** [Subject] + [Action] + បាន (*baan*) + [Duration]
 
 ## Examples
 

@@ -21,16 +21,14 @@ Even if no one else said the same thing first, pairing `ក៏` (*kaw*) with `�
 
 ## Structure
 
-> **[Subject] + ក៏ (*kaw*) + [Clause A] + (ដែរ *dae*), ប៉ុន្តែ (*pon-tae*) + [Clause B]**
+> [Subject] + ក៏ (*kaw*) + [Clause A] (+ ដែរ *dae*), ប៉ុន្តែ (*pon-tae*) + [Clause B]
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I want to go too, but... | ខ្ញុំក៏ចង់ទៅដែរ ប៉ុន្តែ... | *knhom kaw jong teuv dae, pon-tae...* | *nhom kaw jong teuv dae, pon-tae...* |
-| I like cats too, but I'm allergic to cats. | ខ្ញុំក៏ចូលចិត្តឆ្មាដែរ ប៉ុន្តែខ្ញុំអាលែកហ្ស៊ីជាមួយឆ្មា។ | *knhom kaw jol-jet chmaa dae, pon-tae knhom a-leak-zee jea-muoy chmaa.* | *nhom kaw jol-jet chmaa dae, pon-tae nhom a-leak-zee jea-muoy chmaa.* |
-| I want to help too, but I'm really busy today! | ខ្ញុំក៏ចង់ជួយដែរ ប៉ុន្តែថ្ងៃនេះខ្ញុំរវល់ណាស់! | *knhom kaw jong juoy dae, pon-tae thngai nih knhom ro-vuol nah!* | *nhom kaw jong juoy dae, pon-tae thngai nih nhom l'vuul nah!* |
-| This shirt is nice, but it's too expensive. | អាវនេះក៏ស្អាត ប៉ុន្តែថ្លៃពេក។ | *aav nih kaw s'aat, pon-tae thlai pek.* | — |
+| I want to go too, but I don't have time. | ខ្ញុំក៏ចង់ទៅដែរ ប៉ុន្តែខ្ញុំអត់មានពេលទេ។ | *knhom kaw jong teuv dae, pon-tae knhom ot mean pel te.* | *nhom kaw jong teuv dae, pon-tae nhom ot mean pel te.* |
+| I want to help too, but I'm really busy today! | ខ្ញុំក៏ចង់ជួយដែរ ប៉ុន្តែថ្ងៃនេះខ្ញុំរវល់ណាស់! | *knhom kaw jong juoy dae, pon-tae thngai nih knhom ro-vuol nah!* | *nhom kaw jong juoy dae, pon-tae ngai nih nhom l'vuul nah!* |
 | This food is delicious, but it's a little spicy. | ម្ហូបនេះក៏ឆ្ងាញ់ ប៉ុន្តែហឹរបន្តិច។ | *ma-hop nih kaw chnganh, pon-tae heul bon-tik.* | *ma-hop nih kaw chnganh, pon-tae heul n'tik.* |
 
 ## Notes & Common Mistakes

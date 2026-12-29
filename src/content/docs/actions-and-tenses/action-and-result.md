@@ -11,6 +11,7 @@ related:
   - actions-and-tenses/all-gone-out-of-auh
   - actions-and-tenses/finished-already-ruoch-haeuy
   - ability-and-possibility/couldnt-cant-ot-baan
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -37,11 +38,11 @@ Putting **`អត់` (*ot*)** in the **middle** (between the action and the res
 
 ## Structure
 
-> **Result achieved:** `[Subject] + [Action] (+ [Object]) + [Result]`
+> **Result achieved:** [Subject] + [Action] (+ [Object]) + [Result]
 >
-> **Result NOT achieved:** `[Subject] + [Action] (+ [Object]) + អត់ (*ot*) + [Result] (+ ទេ *te*)`
+> **Result NOT achieved:** [Subject] + [Action] (+ [Object]) + អត់ (*ot*) + [Result] (+ ទេ *te*)
 >
-> **Asking if achieved:** `[Action] (+ [Object]) + [Result] + អត់? (*ot?*)`
+> **Asking if achieved:** [Action] (+ [Object]) + [Result] + អត់? (*ot?*)
 
 ## Examples
 

@@ -11,6 +11,7 @@ related:
   - explaining-and-framing-ideas/about-om-pii
   - actions-and-tenses/about-to-jet
   - ability-and-possibility/possibility-might-aach
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -26,9 +27,9 @@ In casual speech, `ប្រហែល` (*pro-hael*) compresses to **`p'hael`**.
 
 ## Structure
 
-> **"About / approximately [number / time]":** `ប្រហែល (*pro-hael*) + [Number / Time / Quantity]`
+> **"About / approximately [number / time]":** ប្រហែល (*pro-hael*) + [Number / Time / Quantity]
 >
-> **"Maybe / probably [statement]":** `ប្រហែល (*pro-hael*) + [Subject] + [Verb]` *or* `[Subject] + ប្រហែល (*pro-hael*) + [Verb]`
+> **"Maybe / probably [statement]":** ប្រហែល (*pro-hael*) + [Subject] + [Verb] *or* [Subject] + ប្រហែល (*pro-hael*) + [Verb]
 
 ## Examples
 

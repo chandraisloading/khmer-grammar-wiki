@@ -99,9 +99,10 @@ node scripts/generate-audio.mjs --file src/content/docs/<category>/<page>.md --f
 > **Bare `ឬ` (*reu*, "or") Word Boundaries:** Without explicit word boundaries, Azure TTS can swallow or blur bare `ឬ` (U+17AC) between adjacent words (for example, reading `កាហ្វេឬតែ?` almost like *kaa-fe tae?*). Keep standard `ឬ` spelling in the Markdown tables and wrap `ឬ` with zero-width spaces (`\u200Bឬ\u200B`) in a `"text"` override in [`src/data/audio-overrides.json`](../src/data/audio-overrides.json) rather than adding an SSML `<break>`, which introduces an unnatural pause.
 
 ### Built-in SSML Rules
-- **Khmer clause spaces:** Spaces within a Khmer sentence (not already following `។`, `?`, `!`, or `…`) automatically insert a `250ms` pause (`<break time="250ms"/>`), matching how Khmer uses spaces as clause/comma breaks.
+- **Khmer sentence pauses (same speaker):** Spaces following sentence-ending punctuation (`។`, `?`, `!`, or `…`) within the same speaker voice automatically insert a `300ms` pause (`<break time="300ms"/>`) so Azure TTS does not rush across sentence boundaries.
+- **Khmer clause spaces:** Spaces within a Khmer sentence (not following `។`, `?`, `!`, or `…`) automatically insert a `250ms` pause (`<break time="250ms"/>`), matching how Khmer uses spaces as clause/comma breaks.
 - **`ពីរបី` (*pii-bey*) word boundaries:** `ពីរបី` automatically receives zero-width space boundaries (`\u200Bពីរ\u200Bបី\u200B`) in SSML so Azure TTS does not mis-segment it as `ពី` + `របី` (*pii ri-bey*).
-- **Dialogue turns (`<br>`):** Multi-line cells using `<br>` automatically emit separate `<voice>` blocks for `A` and `B` with `0ms` extra break (relying on Azure's natural pause between voice blocks).
+- **Dialogue turns (`<br>`):** Multi-line cells using `<br>` automatically emit separate `<voice>` blocks for `A` and `B` with `<mstts:silence type="Tailing-exact" value="200ms"/>` on non-final turns and `<mstts:silence type="Leading-exact" value="0ms"/>` on subsequent turns (a brief `200ms` pause between speakers, overriding Azure's longer default voice-switch silence).
 - **Speaker labels (`A:`, `B:`):** Leading `A: ` / `B: ` prefixes are stripped from SSML so they aren't spoken aloud while staying visible in the table.
 - **Default rate:** Configured in [`src/utils/audio-text.mjs`](../src/utils/audio-text.mjs) (`-15%`).
 

@@ -28,9 +28,9 @@ In addition to answering *"yes"* on their own, both words are frequently tacked 
 
 ## Structure
 
-> **Standalone "Yes / Okay":** `ចាស (*jaa*)` *(woman)* / `បាទ (*baat*)` *(man)*
+> **Standalone "Yes / Okay":** ចាស (*jaa*) *(woman)* / បាទ (*baat*) *(man)*
 >
-> **Polite softener (start or end of sentence):** `ចាស (*jaa*) / បាទ (*baat*), [Sentence]` *or* `[Sentence], ចាស (*jaa*) / បាទ (*baat*)`
+> **Polite softener (start or end of sentence):** ចាស (*jaa*) / បាទ (*baat*), [Sentence] *or* [Sentence], ចាស (*jaa*) / បាទ (*baat*)
 
 ## Examples
 

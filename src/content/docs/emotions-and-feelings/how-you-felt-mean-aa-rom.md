@@ -28,9 +28,9 @@ To ask **"How do / did you feel?"**, pair `មានអារម្មណ៍` (*
 
 ## Structure
 
-> **Describing a feeling or impression ("feel that..."):** `[Subject] + មានអារម្មណ៍ថា (*mean aa-rom thaa*) + [Feeling / Clause]`
+> **Describing a feeling or impression ("feel that..."):** [Subject] + មានអារម្មណ៍ថា (*mean aa-rom thaa*) + [Feeling / Clause]
 >
-> **Asking how someone feels / felt:** `([ពេល pel + Event]) + [Subject] + មានអារម្មណ៍ម៉េចដែរ? (*mean aa-rom mich-dae?*)`
+> **Asking how someone feels / felt:** ([ពេល pel + Event]) + [Subject] + មានអារម្មណ៍ម៉េចដែរ? (*mean aa-rom mich-dae?*)
 
 ## Examples
 

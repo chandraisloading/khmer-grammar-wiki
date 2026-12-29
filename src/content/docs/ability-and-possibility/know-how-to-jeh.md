@@ -21,11 +21,11 @@ Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-
 
 ## Structure
 
-> **Positive ("know how to"):** `[Subject] + ចេះ (*jeh*) + [Action / Skill]`
+> **Positive ("know how to"):** [Subject] + ចេះ (*jeh*) + [Action / Skill]
 >
-> **Negative ("don't know how to"):** `[Subject] + អត់ចេះ (*ot jeh*) + [Action / Skill] + (ទេ *te*)`
+> **Negative ("don't know how to"):** [Subject] + អត់ចេះ (*ot jeh*) + [Action / Skill] (+ ទេ *te*)
 >
-> **Question ("do you know how to...?"):** `([Subject]) + ចេះ (*jeh*) + [Action / Skill] + អត់ (*ot*)?`
+> **Question ("do you know how to...?"):** ([Subject]) + ចេះ (*jeh*) + [Action / Skill] + អត់ (*ot*)?
 
 ## Examples
 

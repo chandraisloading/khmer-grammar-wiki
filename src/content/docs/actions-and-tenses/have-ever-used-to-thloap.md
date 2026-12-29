@@ -10,6 +10,7 @@ sidebar:
 related:
   - time-and-duration/before-in-the-past-pii-mun
   - actions-and-tenses/not-yet-ot-tuoan
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -26,11 +27,11 @@ To say someone has **never** done something before, negate it with **`អត់�
 
 ## Structure
 
-> **Positive ("have done before / used to"):** `[Subject] + ធ្លាប់ (*thloap*) + [Action]`
+> **Positive ("have done before / used to"):** [Subject] + ធ្លាប់ (*thloap*) + [Action]
 >
-> **Negative ("have never done before"):** `[Subject] + អត់ធ្លាប់ (*ot thloap*) + [Action] + (ទេ *te*)`
+> **Negative ("have never done before"):** [Subject] + អត់ធ្លាប់ (*ot thloap*) + [Action] (+ ទេ *te*)
 >
-> **Question ("have you ever...?"):** `([Subject]) + ធ្លាប់ (*thloap*) + [Action] + អត់ (*ot*)?`
+> **Question ("have you ever...?"):** ([Subject]) + ធ្លាប់ (*thloap*) + [Action] + អត់ (*ot*)?
 
 ## Examples
 

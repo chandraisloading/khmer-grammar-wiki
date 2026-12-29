@@ -22,9 +22,9 @@ In casual speech, formal `អ្វី` (*a-vey*) shortens to **`អី` (*ey*)*
 
 Unlike English, Khmer keeps **`អី` (*ey*)** in the **same spot where the answer goes** (usually at the end of the sentence):
 
-> **[Subject] + [Verb] + អី (*ey*)?**
+> [Subject] + [Verb] + អី (*ey*)?
 >
-> **[Thing] + អីគេ (*ey ke*)?** *(What is [this/that]?)*
+> [Thing] + អីគេ (*ey ke*)? *(What is [this/that]?)*
 
 ## Examples
 

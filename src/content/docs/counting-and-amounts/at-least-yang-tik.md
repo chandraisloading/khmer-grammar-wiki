@@ -18,9 +18,9 @@ related:
 
 ## Structure
 
-> **Standalone amount:** `យ៉ាងតិច (*yang tik*) + [Amount]`
+> **Standalone amount:** យ៉ាងតិច (*yang tik*) + [Amount]
 >
-> **Counting a noun:** `[Noun] + យ៉ាងតិច (*yang tik*) + [Number / Amount]`
+> **Counting a noun:** [Noun] + យ៉ាងតិច (*yang tik*) + [Number / Amount]
 
 ## Examples
 

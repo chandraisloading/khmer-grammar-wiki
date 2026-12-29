@@ -21,7 +21,7 @@ When you break down **`ដែលបាន` (*dael baan*)**, **`ដែល` (*dael
 
 ## Structure
 
-> **[Subject] + [Emotion] + (ដែល)បាន (*(dael) baan*) + [Event / Clause]**
+> [Subject] + [Emotion] + (ដែល)បាន (*(dael) baan*) + [Event / Clause]
 
 In daily conversation, `ដែល` (*dael*) is usually dropped, and the subject `ខ្ញុំ` (*knhom*, "I") is often dropped too when it's obvious from context.
 

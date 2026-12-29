@@ -9,6 +9,7 @@ sidebar:
   order: 1
 related:
   - connecting-ideas-and-conjunctions/and-then-haeuy
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -27,9 +28,9 @@ related:
 
 ## Structure
 
-> **Joining nouns / items cleanly ("A and B"):** `[Noun A] + និង (*neung*) + [Noun B]`
+> **Joining nouns / items cleanly ("A and B"):** [Noun A] + និង (*neung*) + [Noun B]
 >
-> **Adding items on the fly ("A, and... B, and... C"):** `[Item 1], ហើយ (*haeuy*) ... [Item 2], ហើយ (*haeuy*) ... [Item 3]`
+> **Adding items on the fly ("A, and... B, and... C"):** [Item 1], ហើយ (*haeuy*) ... [Item 2], ហើយ (*haeuy*) ... [Item 3]
 
 ## Examples
 

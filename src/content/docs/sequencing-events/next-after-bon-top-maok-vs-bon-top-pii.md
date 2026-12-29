@@ -12,6 +12,7 @@ related:
   - sequencing-events/later-on-kraoy-maok
   - sequencing-events/before-mun-pel
   - time-and-duration/later-after-kraoy
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -27,9 +28,9 @@ related:
 
 ## Structure
 
-> **Next step ("Next / After that, ..."):** `[Step 1]. បន្ទាប់មក(ទៀត) (*bon-top maok (teat)*), [Step 2]`
+> **Next step ("Next / After that, ..."):** [Step 1]. បន្ទាប់មក(ទៀត) (*bon-top maok (teat)*), [Step 2]
 >
-> **Naming the earlier event ("After [X], ..."):** `បន្ទាប់ពី (*bon-top pii*) + [Event / Noun] (+ ហើយ *haeuy*), [Main Clause]`
+> **Naming the earlier event ("After [X], ..."):** បន្ទាប់ពី (*bon-top pii*) + [Event / Noun] (+ ហើយ *haeuy*), [Main Clause]
 
 `បន្ទាប់ពី` (*bon-top pii*) is often paired with `ហើយ` (*haeuy*) at the end of the event clause to mark that the first event is finished before the next begins.
 

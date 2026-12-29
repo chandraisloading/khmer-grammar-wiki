@@ -26,7 +26,7 @@ Use this direct pattern for the person, thing, or immediate action your feeling 
 
 ## Structure
 
-> **[Subject] + [Emotion] + [Person / Thing / Action]**
+> [Subject] + [Emotion] + [Person / Thing / Action]
 
 ## Examples
 

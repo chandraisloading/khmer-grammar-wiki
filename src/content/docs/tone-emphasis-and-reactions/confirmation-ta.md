@@ -22,14 +22,13 @@ While its careful/textbook pronunciation is *taeu*, in this sentence-final role 
 
 ## Structure
 
-> **[Adjective / Statement] + តើ (*ta*)!**
+> [Adjective / Statement] + តើ (*ta*)!
 
 ## Examples
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
 | Does it taste good?<br>It does! | ឆ្ងាញ់អត់?<br>ឆ្ងាញ់តើ! | *chnganh ot?*<br>*chnganh ta!* |
-| It's actually pretty / nice! | ស្អាតតើ! | *s'aat ta!* |
 | It's actually easy! *(reassuring someone)* | ស្រួលតើ! | *sruol ta!* |
 | Oh, that's true! / Yeah, right! *(sudden agreement)* | មែនតើ! | *men ta!* |
 

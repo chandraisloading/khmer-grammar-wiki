@@ -20,9 +20,9 @@ In one-on-one conversation, it is very natural to **drop both the subject (*"I"*
 
 ## Structure
 
-> **One-on-one ("I'm [emotion] for you!"):** `(ខ្ញុំ knhom) + [Emotion] + ជំនួស (*jom-nuah*)!`
+> **One-on-one ("I'm [emotion] for you!"):** (ខ្ញុំ *knhom*) + [Emotion] + ជំនួស (*jom-nuah*)!
 >
-> **Naming the person ("for [someone]"):** `[Subject] + [Emotion] + ជំនួស (*jom-nuah*) + [Person]`
+> **Naming the person ("for [someone]"):** [Subject] + [Emotion] + ជំនួស (*jom-nuah*) + [Person]
 
 ## Examples
 

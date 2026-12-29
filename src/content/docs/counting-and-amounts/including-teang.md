@@ -10,6 +10,7 @@ sidebar:
 related:
   - explaining-and-framing-ideas/besides-outside-of-kraov-pii
   - counting-and-amounts/some-khlah
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -18,15 +19,15 @@ When counting people, days, or objects, Khmer uses **`ទាំង` (*teang*)** 
 
 | Meaning | Phrase | Romanization |
 | :--- | :--- | :--- |
-| **including me...** | `ទាំងខ្ញុំ...` | *teang knhom...* |
-| **including today...** | `ទាំងថ្ងៃនេះ...` | *teang thngai nih...* |
-| **including all / altogether...** | `ទាំងអស់...` | *teang auh...* |
+| **including me...** | `ទាំងខ្ញុំ`... | *teang knhom...* |
+| **including today...** | `ទាំងថ្ងៃនេះ`... | *teang thngai nih...* |
+| **including all / altogether...** | `ទាំងអស់`... | *teang auh...* |
 | **both (all two)** | `ទាំងពីរ` | *teang pii* |
-| **including [X]...** | `ទាំង [Object/Person]...` | *teang [Object/Person]...* |
+| **including [X]...** | `ទាំង` `[Object/Person]`... | *teang [Object/Person]...* |
 
 ## Structure
 
-> **ទាំង (*teang*) + [Included Object / Person / Time] + [Counting Phrase / Total]**
+> ទាំង (*teang*) + [Included Object / Person / Time] + [Counting Phrase / Total]
 
 ## Examples
 

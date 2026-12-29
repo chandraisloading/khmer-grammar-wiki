@@ -22,7 +22,7 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `នៅ�
 
 ## Structure
 
-> **[Subject] + នៅតែ (*neuv tae*) + [Verb / Adjective]**
+> [Subject] + នៅតែ (*neuv tae*) + [Verb / Adjective]
 
 ## Examples
 

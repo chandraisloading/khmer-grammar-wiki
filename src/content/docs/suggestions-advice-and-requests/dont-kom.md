@@ -21,22 +21,19 @@ Unlike regular negative statements (`អត់ ... ទេ` *ot ... te*), `កុ
 
 ## Structure
 
-> **Basic ("Don't [do X]"):** `([Subject]) + កុំ (*kom*) + [Verb / Adjective] (+ [Object])`
+> **Basic ("Don't [do X]"):** ([Subject]) + កុំ (*kom*) + [Verb / Adjective] (+ [Object])
 >
-> **Polite ("Please don't [do X]"):** `សុំកុំ (*som kom*) + [Verb] (+ [Object]) (+ អី *ey*)`
+> **Polite ("Please don't [do X]"):** សុំកុំ (*som kom*) + [Verb] (+ [Object]) (+ អី *ey*)
 >
-> **Gentle / reassuring ("Don't [worry / bother]..."):** `កុំ (*kom*) + [Verb / Adjective] + អី (*ey*)`
+> **Gentle / reassuring ("Don't [worry / bother]..."):** កុំ (*kom*) + [Verb / Adjective] + អី (*ey*)
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Don't go! | កុំទៅ! | *kom teuv!* | — |
-| Don't forget, okay! | កុំភ្លេចណា! | *kom phlech naa!* | — |
 | Don't worry about it. | កុំបារម្ភអី។ | *kom baa-rom ey.* | — |
 | Don't do that! | កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* |
 | Don't work too much. | កុំធ្វើការច្រើនពេក។ | *kom thveu-kaa jreun pek.* | — |
-| Don't forget to drink water, okay. | បងកុំភ្លេចផឹកទឹកណា។ | *bong kom phlech pheuk teuk naa.* | — |
 
 ## Notes & Common Mistakes
 

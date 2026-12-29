@@ -29,12 +29,30 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
       editUrl && (
         <a
           href={editUrl}
-          class="kgw-footer__edit"
+          class="kgw-footer__edit kgw-external-link"
           target="_blank"
           rel="noopener noreferrer"
         >
           <Icon name="pencil" size="1.05em" />
           <span>Edit this page</span>
+          <svg
+            class="kgw-external-link__icon"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            width="13"
+            height="13"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M15 3h6v6" />
+            <path d="M10 14 21 3" />
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+          </svg>
+          <span class="sr-only"> (opens in a new tab)</span>
         </a>
       )
     }
@@ -43,8 +61,26 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
       <a href={contributingUrl}>Contribution &amp; Feedback</a> or{' '}
       <a
         href="https://github.com/chandraisloading/khmer-grammar-wiki/issues/new"
+        class="kgw-external-link"
         target="_blank"
-        rel="noopener noreferrer">open an issue</a>.
+        rel="noopener noreferrer"
+      >open an issue<svg
+          class="kgw-external-link__icon"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          width="13"
+          height="13"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M15 3h6v6" />
+          <path d="M10 14 21 3" />
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        </svg><span class="sr-only"> (opens in a new tab)</span></a>.
     </p>
   </div>
 
@@ -54,20 +90,50 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
     licensed under{' '}
     <a
       href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      class="kgw-external-link"
       target="_blank"
       rel="noopener noreferrer"
-    >
-      CC BY-NC-SA 4.0
-    </a>{' '}
+    >CC BY-NC-SA 4.0<svg
+        class="kgw-external-link__icon"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        width="13"
+        height="13"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M15 3h6v6" />
+        <path d="M10 14 21 3" />
+        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+      </svg><span class="sr-only"> (opens in a new tab)</span></a>{' '}
     (free to share &amp; adapt for non-commercial use with attribution). Source
     code is{' '}
     <a
       href="https://github.com/chandraisloading/khmer-grammar-wiki/blob/main/LICENSE"
+      class="kgw-external-link"
       target="_blank"
       rel="noopener noreferrer"
-    >
-      MIT
-    </a>{' '}
+    >MIT<svg
+        class="kgw-external-link__icon"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        width="13"
+        height="13"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M15 3h6v6" />
+        <path d="M10 14 21 3" />
+        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+      </svg><span class="sr-only"> (opens in a new tab)</span></a>{' '}
     licensed.
   </p>
 </footer>

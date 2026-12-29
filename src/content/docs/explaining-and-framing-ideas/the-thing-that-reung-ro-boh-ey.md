@@ -11,6 +11,7 @@ related:
   - explaining-and-framing-ideas/the-one-who-neak-dael
   - emotions-and-feelings/feelings-about-situation-reung
   - people-pronouns-and-ownership/possession-ro-boh
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -23,20 +24,17 @@ English uses the single word **"thing"** for almost anything: a topic, an object
 | **Physical Object / Item** | `របស់` | *ro-boh* | A **tangible, physical item** you can hold, buy, or lose |
 | **General / Abstract "What"** | `អី` | *ey* | An **abstract or unspecified thing** (an action, behavior, feeling, or general *"what..."*) |
 
-Just like in ['The One Who / Place Where / Time When': ដែល (dael)](/khmer-grammar-wiki/explaining-and-framing-ideas/the-one-who-neak-dael/), you can point directly to the thing with **`អានេះ` (*a-nih*, "this one / this")** or **`អាហ្នឹង` (*a-nung*, "that one / that")** right before `រឿង`, `របស់`, or `អី`.
+These nouns plug into the same `[Noun] + ដែល` (*dael*) pattern covered in [Describing Nouns ('That / Who / Which'): ដែល (dael)](/khmer-grammar-wiki/explaining-and-framing-ideas/the-one-who-neak-dael/). You can also point directly to the thing with **`អានេះ` (*a-nih*, "this one / this")** or **`អាហ្នឹង` (*a-nung*, "that one / that")** right before `រឿង`, `របស់`, or `អី`.
 
 In casual speech, `របស់` (*ro-boh*) shifts its initial *r-* to *l-* (**`lo-boh`**), and `ដែល` (*dael*) softens to **`dae`** (or is dropped completely).
 
 ## Structure
 
-> **General ("the thing that..."):**
-> `រឿង (*reung*) / របស់ (*ro-boh*) / អី (*ey*) + ដែល (*dael*) + [Describing Clause]`
+> **General ("the thing that..."):** រឿង (*reung*) / របស់ (*ro-boh*) / អី (*ey*) + ដែល (*dael*) + [Describing Clause]
 >
-> **Pointing it out ("This / that is the thing that..."):**
-> `អានេះ (*a-nih*) / អាហ្នឹង (*a-nung*) + រឿង / របស់ / អី + ដែល (*dael*) + [Describing Clause]`
+> **Pointing it out ("This / that is the thing that..."):** អានេះ (*a-nih*) / អាហ្នឹង (*a-nung*) + រឿង / របស់ / អី + ដែល (*dael*) + [Describing Clause]
 >
-> **Talking / thinking / hearing *about* something:**
-> `[Verb: និយាយ / គិត / ឮ] + រឿង (*reung*) + [Topic / អី (ey)]`
+> **Talking / thinking / hearing *about* something:** [Verb: និយាយ / គិត / ឮ] + រឿង (*reung*) + [Topic / អី (*ey*)]
 
 ## Examples
 
@@ -56,6 +54,7 @@ Use `របស់` (*ro-boh*) when the "thing" is a **physical item**:
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | She found the thing that she lost yesterday. | គាត់រកឃើញរបស់គាត់បាត់ម្សិលមិញ។ | *kuot rok kheunh ro-boh kuot bat mi-sil-minh.* | *kuot rok kheunh lo-boh kuot bat m'sil-minh.* |
+| This is the thing that I bought from the market. | អានេះរបស់ដែលខ្ញុំទិញពីផ្សារ។ | *a-nih ro-boh dael knhom tinh pii phsaa.* | *a-nih lo-boh dae nhom tinh pii phsaa.* |
 
 ### 3. General / Abstract "Thing / What": `អី` (*ey*)
 
@@ -64,6 +63,7 @@ Use `អី` (*ey*) for an **abstract or general "thing / what"** (such as a beh
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | That's the thing that annoys me most. | អាហ្នឹងអីដែលធ្វើឲ្យខ្ញុំធុញជាងគេ។ | *a-nung ey dael thveu aoy knhom thoinh jeang ke.* | *a-nung ey dae thveu aoy nhom thoinh jeang ke.* |
+| I don't understand what he/she said. | ខ្ញុំអត់យល់អីដែលគាត់និយាយទេ។ | *knhom ot yul ey dael kuot ni-yeay te.* | *nhom ot yul ey dae kuot ni-yeay te.* |
 
 ## Notes & Common Mistakes
 

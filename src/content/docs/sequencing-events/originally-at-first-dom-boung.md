@@ -24,7 +24,7 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 
 ## Structure
 
-> **Framing how something started:** `ដំបូងៗ (*dom-boung dom-boung*) + [Initial Situation / Thought] (+ តែ / ប៉ុន្តែ + [How It Changed])`
+> **Framing how something started:** ដំបូងៗ (*dom-boung dom-boung*) + [Initial Situation / Thought] (+ តែ / ប៉ុន្តែ + [How It Changed])
 
 ## Examples
 

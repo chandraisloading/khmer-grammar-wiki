@@ -19,7 +19,7 @@ In casual speech, `មួយ` (*muoy*, "one") compresses to **`m'-`**, so `ម�
 
 ## Structure
 
-> **Doing something for a moment:** `([Subject]) + [Verb] (+ [Object]) + មួយភ្លែត (*muoy phlet*) (+ សិន sin / បានអត់? baan ot?)`
+> **Doing something for a moment:** ([Subject]) + [Verb] (+ [Object]) + មួយភ្លែត (*muoy phlet*) (+ សិន *sin* / បានអត់? *baan ot?*)
 
 ## Examples
 

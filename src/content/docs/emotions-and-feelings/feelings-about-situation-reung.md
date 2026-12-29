@@ -20,7 +20,7 @@ related:
 
 ## Structure
 
-> **[Subject] + [Emotion] + រឿង (*reung*) + [Situation / Event]**
+> [Subject] + [Emotion] + រឿង (*reung*) + [Situation / Event]
 
 ## Examples
 

@@ -20,9 +20,9 @@ In everyday casual speech, `ឥឡូវ` (*ey-leuv*) is commonly pronounced **`
 
 ## Structure
 
-> **At the beginning (most common: broad "now / these days" frame):** `ឥឡូវ (*ey-leuv*) + [Subject] + [Verb / State]`
+> **At the beginning (most common: broad "now / these days" frame):** ឥឡូវ (*ey-leuv*) + [Subject] + [Verb / State]
 >
-> **At the end (often for immediate "right now" actions):** `[Subject] + [Verb] (+ [Object]) + ឥឡូវ (*ey-leuv*)`
+> **At the end (often for immediate "right now" actions):** [Subject] + [Verb] (+ [Object]) + ឥឡូវ (*ey-leuv*)
 
 ## Examples
 

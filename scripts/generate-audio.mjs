@@ -159,7 +159,7 @@ function extractExampleRows(filePath) {
             const codeMatches = [...cell.matchAll(/`([^`]+)`/g)]
               .map((m) => m[1])
               .filter((text) => /[\u1780-\u17FF]/.test(text));
-            const items = codeMatches.length > 1 ? codeMatches : [cell];
+            const items = codeMatches.length > 0 ? codeMatches : [cell];
             for (const item of items) {
               const normalized = normalizeKhmerForKey(item);
               if (normalized) {
@@ -174,7 +174,8 @@ function extractExampleRows(filePath) {
               }
             }
           } else if (includeAllTables) {
-            for (const match of cell.matchAll(/`([^`]+)`/g)) {
+            const cellWithoutLinks = cell.replace(/\[[^\]]*\]\([^)]+\)/g, '');
+            for (const match of cellWithoutLinks.matchAll(/`([^`]+)`/g)) {
               const rawKhmer = match[1];
               if (!/[\u1780-\u17FF]/.test(rawKhmer)) continue;
               const normalized = normalizeKhmerForKey(rawKhmer);

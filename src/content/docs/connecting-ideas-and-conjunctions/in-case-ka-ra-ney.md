@@ -24,7 +24,7 @@ In everyday spoken Khmer, when *"in case"* means you're preparing out of worry t
 
 ## Structure
 
-> **[Action / Preparation] + ករណី (*ka-ra-ney*) + [Possible Event]**
+> [Action / Preparation] + ករណី (*ka-ra-ney*) + [Possible Event]
 
 ## Examples
 

@@ -21,7 +21,7 @@ In casual speech, `កំពុង` (*kom-pong*) often compresses to **`k'pong`*
 
 ## Structure
 
-> **[Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])**
+> [Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])
 
 ## Examples
 

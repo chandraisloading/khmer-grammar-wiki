@@ -24,7 +24,7 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 
 ## Structure
 
-> **Introducing Step 1:** `ដំបូង (*dom-boung*) + [Step 1] (+ បន្ទាប់មក / ហើយចាំ / ហើយ + [Step 2])`
+> **Introducing Step 1:** ដំបូង (*dom-boung*) + [Step 1] (+ បន្ទាប់មក / ហើយចាំ / ហើយ + [Step 2])
 
 ## Examples
 

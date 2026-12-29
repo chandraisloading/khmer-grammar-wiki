@@ -19,7 +19,7 @@ Khmer does not have separate possessive pronouns like *"my"*, *"your"*, or *"his
 
 ## Structure
 
-> **Standard possessive structure:** `[Noun] + [Owner]`
+> **Standard possessive structure:** [Noun] + [Owner]
 
 ## Examples
 

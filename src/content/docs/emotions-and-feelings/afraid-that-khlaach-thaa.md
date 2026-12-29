@@ -11,6 +11,7 @@ related:
   - emotions-and-feelings/afraid-to-do-ot-hean
   - connecting-ideas-and-conjunctions/in-case-ka-ra-ney
   - emotions-and-feelings/happy-glad-that-dael-baan
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -19,7 +20,7 @@ related:
 
 ## Structure
 
-> **[Subject] + ខ្លាចថា (*khlaach thaa*) + [Situation / Clause]**
+> [Subject] + ខ្លាចថា (*khlaach thaa*) + [Situation / Clause]
 
 ## Examples
 
@@ -36,9 +37,9 @@ related:
 
 | Pattern | Romanization | Use When... | Example |
 | :--- | :--- | :--- | :--- |
-| `ខ្លាច + [Noun]` | *khlaach + [Noun]* | Scared **of** a thing or person | `ខ្លាចងងឹត` (*khlaach ngo-ngeut*, scared of the dark); see [Emotions Toward Someone or Something](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/) |
-| `អត់ហ៊ាន + [Verb]` | *ot-hean + [Verb]* | Afraid **to do** an action | `អត់ហ៊ានសាកម្ហូបថ្មី` (*ot-hean saak ma-hop thmey*, afraid to try new food); see [Afraid to Do Something](/khmer-grammar-wiki/emotions-and-feelings/afraid-to-do-ot-hean/) |
-| `ខ្លាចថា + [Clause]` | *khlaach thaa + [Clause]* | Afraid **that** a situation will happen / is true | `ខ្លាចថាភ្លៀងស្អែក` (*khlaach thaa phleang s'aek*, afraid that it will rain tomorrow) |
+| `ខ្លាច` + `[Noun]` | *khlaach + [Noun]* | Scared **of** a thing or person | `ខ្លាចងងឹត` (*khlaach ngo-ngeut*, scared of the dark); see [Emotions Toward Someone or Something](/khmer-grammar-wiki/emotions-and-feelings/emotional-states-with-objects/) |
+| `អត់ហ៊ាន` + `[Verb]` | *ot-hean + [Verb]* | Afraid **to do** an action | `អត់ហ៊ានសាកម្ហូបថ្មី` (*ot-hean saak ma-hop thmey*, afraid to try new food); see [Afraid to Do Something](/khmer-grammar-wiki/emotions-and-feelings/afraid-to-do-ot-hean/) |
+| `ខ្លាចថា` + `[Clause]` | *khlaach thaa + [Clause]* | Afraid **that** a situation will happen / is true | `ខ្លាចថាភ្លៀងស្អែក` (*khlaach thaa phleang s'aek*, afraid that it will rain tomorrow) |
 
 - **What `ថា` (*thaa*) does:** `ថា` (*thaa*) is Khmer's general *"that"* connector for thoughts, speech, and worries (just like `គិតថា` *kit thaa* "think that" or `ដឹងថា` *deng thaa* "know that").
 - **No future marker needed:** Just like in `ខ្ញុំខ្លាចថាភ្លៀងស្អែក` (*Knhom khlaach thaa phleang s'aek*), a time word like `ស្អែក` (*s'aek*, "tomorrow") already makes the future meaning clear without needing a separate word for *"will"*.

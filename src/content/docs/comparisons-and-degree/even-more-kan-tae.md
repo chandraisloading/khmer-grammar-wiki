@@ -22,9 +22,9 @@ In casual speech, unstressed `តែ` (*tae*) often lightens to **`ta`**, so `�
 
 ## Structure
 
-> **"Even more / increasingly [Adj]":** `[Subject] + កាន់តែ (*kan tae*) + [Adjective] (+ ទៅៗ *teuv-teuv* / ជាងមុន *jeang mun*)`
+> **"Even more / increasingly [Adj]":** [Subject] + កាន់តែ (*kan tae*) + [Adjective] (+ ទៅៗ *teuv-teuv* / ជាងមុន *jeang mun*)
 >
-> **"The more ..., the more ...":** `កាន់តែ (*kan tae*) + [Verb / Adj], កាន់តែ (*kan tae*) + [Adj / Verb]`
+> **"The more ..., the more ...":** កាន់តែ (*kan tae*) + [Verb / Adj], កាន់តែ (*kan tae*) + [Adj / Verb]
 
 ## Examples
 

@@ -10,6 +10,7 @@ sidebar:
 related:
   - asking-questions/how-many-pon-maan
   - explaining-and-framing-ideas/that-in-context-nung
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -26,9 +27,9 @@ In casual speech, `ប៉ុណ្ណា` (*pon-naa*), `ប៉ុណ្ណេះ
 
 ## Structure
 
-> **Asking "How [adj]?":** `[Adjective] + ប៉ុណ្ណា (pon-naa)?`
+> **Asking "How [adj]?":** [Adjective] + ប៉ុណ្ណា (*pon-naa*)?
 >
-> **Asking "How much [uncountable]?":** `[Verb] + [Noun] + ប៉ុណ្ណា (pon-naa)?`
+> **Asking "How much [uncountable]?":** [Verb] + [Noun] + ប៉ុណ្ណា (*pon-naa*)?
 
 ## Examples
 

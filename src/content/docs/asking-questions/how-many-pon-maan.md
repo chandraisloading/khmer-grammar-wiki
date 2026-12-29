@@ -22,7 +22,7 @@ In casual speech, `ប៉ុន្មាន` (*pon-maan*) often compresses to **
 
 Just like a regular number, `ប៉ុន្មាន` (*pon-maan*) sits in the **exact slot where the number goes** (right before the classifier or unit of time):
 
-> **[Noun / Topic] + ប៉ុន្មាន (*pon-maan*) + ([Classifier / Unit])?**
+> [Noun / Topic] + ប៉ុន្មាន (*pon-maan*) + ([Classifier / Unit])?
 
 ## Examples
 

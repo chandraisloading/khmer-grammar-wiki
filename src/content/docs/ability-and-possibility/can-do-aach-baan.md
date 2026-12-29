@@ -24,9 +24,9 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 
 ## Structure
 
-> **Everyday spoken ("can [do]"):** `[Subject] + [Action] + បាន (*baan*)`
+> **Everyday spoken ("can [do]"):** [Subject] + [Action] + បាន (*baan*)
 >
-> **Full / more formal:** `[Subject] + អាច (*aach*) + [Action] + បាន (*baan*)`
+> **Full / more formal:** [Subject] + អាច (*aach*) + [Action] + បាន (*baan*)
 
 ## Examples
 

@@ -21,9 +21,9 @@ In casual speech, formal `យ៉ាងម៉េច` (*yaang mech*) / `ដូច�
 
 ## Structure
 
-> **[Verb] + ម៉េច (*mich*)?**
+> [Verb] + ម៉េច (*mich*)?
 >
-> **How to say a word in Khmer:** `[Word] + ខ្មែរថាម៉េច (khmae thaa mich)?`
+> **How to say a word in Khmer:** [Word] + ខ្មែរថាម៉េច (*khmae thaa mich*)?
 
 ## Examples
 

@@ -23,9 +23,9 @@ When talking about a **past stage of life, role, or ongoing state** (*"when I wa
 
 ## Structure
 
-> **Past stage / role / state:** `ពេល (*pel*) / កាល (*kal*) + [Subject] + នៅ (*neuv*) + [State / Verb]`
+> **Past stage / role / state:** ពេល (*pel*) / កាល (*kal*) + [Subject] + នៅ (*neuv*) + [State / Verb]
 >
-> **Past feeling / emotion (no `នៅ`):** `ពេល (*pel*) / កាល (*kal*) + [Subject] + [Emotion]`
+> **Past feeling / emotion (no `នៅ`):** ពេល (*pel*) / កាល (*kal*) + [Subject] + [Emotion]
 
 ## Examples
 

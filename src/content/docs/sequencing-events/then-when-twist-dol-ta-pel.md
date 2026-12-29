@@ -22,7 +22,7 @@ In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to **`dol-
 
 ## Structure
 
-> **([Setup / Expectation],) ដល់តែពេល (*dol-tae pel*) / តែពេល (*tae pel*) + [What Happened], [Unexpected Result / Twist]**
+> ([Setup / Expectation],) ដល់តែពេល (*dol-tae pel*) / តែពេល (*tae pel*) + [What Happened], [Unexpected Result / Twist]
 
 ## Examples
 

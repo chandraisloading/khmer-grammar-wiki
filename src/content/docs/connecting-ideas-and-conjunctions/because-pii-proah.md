@@ -24,9 +24,9 @@ In casual speech, `ដោយសារ` (*daoy-saa*) compresses to **`d'saa`**, a
 
 ## Structure
 
-> **[Result] + ដោយសារ (*daoy-saa*) / ពីព្រោះ (*pii proah*) + [Reason]**
+> [Result] + ដោយសារ (*daoy-saa*) / ពីព្រោះ (*pii proah*) + [Reason]
 >
-> **ដោយសារ (*daoy-saa*) + [Noun / Clause], [Result]** *(can also come at the start of a sentence)*
+> ដោយសារ (*daoy-saa*) + [Noun / Clause], [Result] *(can also come at the start of a sentence)*
 
 ## Examples
 

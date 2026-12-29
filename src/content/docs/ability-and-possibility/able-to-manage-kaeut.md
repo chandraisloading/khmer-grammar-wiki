@@ -23,11 +23,11 @@ Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manage
 
 ## Structure
 
-> **Asking ("Are you able to...?"):** `([Subject]) + [Action] + កើតអត់ (*kaeut ot*)?`
+> **Asking ("Are you able to...?"):** ([Subject]) + [Action] + កើតអត់ (*kaeut ot*)?
 >
-> **Negative ("Can't manage / not doable"):** `[Subject] + [Action] + អត់កើត (*ot kaeut*) + (ទេ *te*)`
+> **Negative ("Can't manage / not doable"):** [Subject] + [Action] + អត់កើត (*ot kaeut*) (+ ទេ *te*)
 >
-> **Positive ("Able to / doable"):** `[Subject] + [Action] + កើត (*kaeut*)`
+> **Positive ("Able to / doable"):** [Subject] + [Action] + កើត (*kaeut*)
 
 ## Examples
 

@@ -22,7 +22,7 @@ In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to **`ruoch
 
 ## Structure
 
-> **[Subject] + [Verb] (+ [Object]) + រួចហើយ (*ruoch haeuy*)**
+> [Subject] + [Verb] (+ [Object]) + រួចហើយ (*ruoch haeuy*)
 
 ## Examples
 

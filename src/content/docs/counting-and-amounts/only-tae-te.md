@@ -26,7 +26,7 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`** (e.g., `ញ�
 
 ## Structure
 
-> **"Only [thing / activity]":** `[Subject] + [Verb] + តែ (*tae*) + [The Only Thing] + ទេ (*te*)`
+> **"Only [thing / activity]":** [Subject] + [Verb] + តែ (*tae*) + [The Only Thing] + ទេ (*te*)
 
 ## Examples
 

@@ -12,6 +12,7 @@ related:
   - comparisons-and-degree/too-much-pek
   - comparisons-and-degree/very-nah-men-ten
   - counting-and-amounts/some-khlah
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -20,14 +21,14 @@ related:
 
 | Pattern | Meaning | Example | Romanization |
 | :--- | :--- | :--- | :--- |
-| `[Noun] + ច្រើន` | **many / much / a lot of** | `មនុស្សច្រើន` / `ការងារច្រើន` | *m'nuh jreun* / *kaa-ngea jreun* |
-| `[Verb] (+ [Object]) + ច្រើន` | **do [something] a lot** | `និយាយច្រើន` / `ផឹកទឹកច្រើន` | *ni-yeay jreun* / *pheuk teuk jreun* |
+| `[Noun]` + `ច្រើន` | **many / much / a lot of** | `មនុស្សច្រើន` / `ការងារច្រើន` | *m'nuh jreun* / *kaa-ngea jreun* |
+| `[Verb] (+ [Object])` + `ច្រើន` | **do [something] a lot** | `និយាយច្រើន` / `ផឹកទឹកច្រើន` | *ni-yeay jreun* / *pheuk teuk jreun* |
 
 ## Structure
 
-> **With a noun:** `[Noun] + ច្រើន (*jreun*)`
+> **With a noun:** [Noun] + ច្រើន (*jreun*)
 >
-> **With a verb:** `[Subject] + [Verb] (+ [Object]) + ច្រើន (*jreun*)`
+> **With a verb:** [Subject] + [Verb] (+ [Object]) + ច្រើន (*jreun*)
 
 ## Examples
 

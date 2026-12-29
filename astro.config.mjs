@@ -4,13 +4,16 @@ import starlightThemeNova from 'starlight-theme-nova';
 import { rehypeAudioLinks } from './src/plugins/rehype-audio-links.mjs';
 import { rehypeCasualPronunciation } from './src/plugins/rehype-casual-pronunciation.mjs';
 import { rehypeExampleAudio } from './src/plugins/rehype-example-audio.mjs';
+import { rehypeExternalLinks } from './src/plugins/rehype-external-links.mjs';
 import { rehypeResponsiveTables } from './src/plugins/rehype-responsive-tables.mjs';
+import { rehypeStructureBlocks } from './src/plugins/rehype-structure-blocks.mjs';
 
+const site = 'https://chandraisloading.github.io';
 const base = '/khmer-grammar-wiki';
 const audioBaseUrl = process.env.AUDIO_BASE_URL || `${base}/audio`;
 
 export default defineConfig({
-  site: 'https://chandraisloading.github.io',
+  site,
   base,
   redirects: {
     '/getting-started/grammar-index': `${base}/learning-progression/a1/`,
@@ -26,6 +29,8 @@ export default defineConfig({
       [rehypeAudioLinks, { base }],
       [rehypeCasualPronunciation, { base }],
       [rehypeExampleAudio, { audioBaseUrl }],
+      [rehypeExternalLinks, { site, base }],
+      rehypeStructureBlocks,
       rehypeResponsiveTables,
     ],
   },

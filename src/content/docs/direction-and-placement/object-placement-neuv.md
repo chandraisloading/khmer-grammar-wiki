@@ -9,6 +9,7 @@ sidebar:
   order: 1
 related:
   - asking-questions/where-neuv-naa
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -31,9 +32,9 @@ Most position words have a **casual (short)** form and a **complete** form (addi
 
 ## Structure
 
-> **Describing location:** `[Object A] + នៅ (*neuv*) + [Position] + [Object B]`
+> **Describing location:** [Object A] + នៅ (*neuv*) + [Position] + [Object B]
 >
-> **With an action verb:** `[Subject] + [Verb] + នៅ (*neuv*) + [Position] + [Object]`
+> **With an action verb:** [Subject] + [Verb] + នៅ (*neuv*) + [Position] + [Object]
 
 ## Examples
 

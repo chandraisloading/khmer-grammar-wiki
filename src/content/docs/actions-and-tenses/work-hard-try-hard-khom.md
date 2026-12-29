@@ -21,7 +21,7 @@ It is most commonly used for **studying**, **working**, and **practicing skills*
 
 ## Structure
 
-> **Putting effort into an action:** `[Subject] + ខំ (*khom*) + [Verb] (+ [Object])`
+> **Putting effort into an action:** [Subject] + ខំ (*khom*) + [Verb] (+ [Object])
 
 ## Examples
 

@@ -11,6 +11,7 @@ related:
   - connecting-ideas-and-conjunctions/because-pii-proah
   - explaining-and-framing-ideas/thats-why-an-jung-baan
   - asking-questions/why-mitt-baan-haet-ey
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -28,19 +29,17 @@ In casual speech, `មក` (*maok*) drops its final *-k* so `មកពី` (*mao
 
 ## Structure
 
-> **Standalone blame / defense:** `មកពី (*maok pii*) + [Person / Cause / Clause]!`
+> **Standalone blame / defense:** មកពី (*maok pii*) + [Person / Cause / Clause]!
 >
-> **Full sentence:** `មកពី (*maok pii*) + [Cause], (បានជា *baan jea*) + [Result]`
+> **Full sentence:** មកពី (*maok pii*) + [Cause], (បានជា *baan jea*) + [Result]
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Because of the rain! | មកពីភ្លៀង! | *maok pii phleang!* | *mao-pii phleang!* |
-| It's because of them / him / her! | មកពីគាត់ហ្នឹង! | *maok pii kuot nung!* | *mao-pii kuot nung!* |
-| It's your fault! / Because of you! *(casual)* | មកពីឯងហ្នឹង! | *maok pii aeng nung!* | *mao-pii aeng nung!* |
-| It's because you forgot to tell me! | មកពីបងភ្លេចប្រាប់ខ្ញុំ! | *maok pii bong phlech prap knhom!* | *mao-pii bong phlech prap nhom!* |
-| It's because of traffic that I arrived late! | មកពីស្ទះផ្លូវ បានជាខ្ញុំមកយឺត! | *maok pii steah phleuv, baan jea knhom maok yeut!* | *mao-pii steah phleuv, baan jea nhom maok yeut!* |
+| **A:** Why didn't you go to the market?<br>**B:** Because of the rain! | **A:** ម៉េចបានអត់ទៅផ្សារ?<br>**B:** មកពីភ្លៀង! | **A:** *mich baan ot teuv phsaa?*<br>**B:** *maok pii phleang!* | **A:** *mitt baan ot teuv phsaa?*<br>**B:** *mao-pii phleang!* |
+| **A:** Why didn't you come?<br>**B:** It's because you forgot to tell me! | **A:** ម៉េចបានអត់មក?<br>**B:** មកពីបងភ្លេចប្រាប់ខ្ញុំ! | **A:** *mich baan ot maok?*<br>**B:** *maok pii bong phlech prap knhom!* | **A:** *mitt baan ot maok?*<br>**B:** *mao-pii bong phlech prap nhom!* |
+| **A:** Why did you arrive late?<br>**B:** It's because of traffic that it took me a whole hour! | **A:** ម៉េចបានមកយឺត?<br>**B:** មកពីស្ទះផ្លូវ បានជាខ្ញុំអស់មួយម៉ោងពេញ! | **A:** *mich baan maok yeut?*<br>**B:** *maok pii steah phleuv, baan jea knhom auh muoy maong pinh!* | **A:** *mitt baan maok yeut?*<br>**B:** *mao-pii steah phleuv, baan jea nhom auh muoy maong pinh!* |
 
 ## Notes & Common Mistakes
 

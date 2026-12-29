@@ -13,9 +13,9 @@ Like English, Khmer uses **Subject–Verb–Object (SVO)** word order for standa
 
 ## Structure
 
-> **[Subject] + [Verb] + [Object]**
+> [Subject] + [Verb] + [Object]
 >
-> **[Noun] + [Adjective]**
+> [Noun] + [Adjective]
 
 ## Examples
 

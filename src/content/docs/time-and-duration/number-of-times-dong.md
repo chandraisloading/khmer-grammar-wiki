@@ -30,9 +30,9 @@ In casual speech, `មួយដង` (*muoy dong*, "one time") compresses to **`m
 
 ## Structure
 
-> **Counting times:** `[Subject] + [Verb] (+ [Object]) + [Number] + ដង (*dong*)`
+> **Counting times:** [Subject] + [Verb] (+ [Object]) + [Number] + ដង (*dong*)
 >
-> **Frequency at start or end:** `យូរៗម្ដង (*yuu yuu m'dong*) / រាល់ដង (*roal-dong*) + [Clause]`
+> **Frequency at start or end:** យូរៗម្ដង (*yuu yuu m'dong*) / រាល់ដង (*roal-dong*) + [Clause]
 
 ## Examples
 

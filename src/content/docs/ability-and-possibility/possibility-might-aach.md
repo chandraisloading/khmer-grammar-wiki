@@ -20,7 +20,7 @@ While everyday *"can [do]"* (ability, availability, permission) usually drops `�
 
 ## Structure
 
-> **Possibility / prediction / forecasting:** `[Subject / Time] + អាច (*aach*) + [Adjective / Verb]`
+> **Possibility / prediction / forecasting:** [Subject / Time] + អាច (*aach*) + [Adjective / Verb]
 
 ## Examples
 

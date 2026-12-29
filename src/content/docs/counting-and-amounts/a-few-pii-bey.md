@@ -12,6 +12,7 @@ related:
   - counting-and-amounts/some-khlah
   - counting-and-amounts/a-little-bon-tik-vs-tik-tik
   - time-and-duration/number-of-times-dong
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -27,9 +28,9 @@ To say **"a few"** or **"a couple"** in Khmer, you would say literally "two or t
 
 ## Structure
 
-> **With a time or frequency unit:** `ពីរបី (*pii-bey*) + [Time Unit / Counter]`
+> **With a time or frequency unit:** ពីរបី (*pii-bey*) + [Time Unit / Counter]
 >
-> **With a countable noun:** `[Noun] + ពីរបី (*pii-bey*) + [Classifier]`
+> **With a countable noun:** [Noun] + ពីរបី (*pii-bey*) + [Classifier]
 
 ## Examples
 

@@ -27,7 +27,7 @@ Placed **after** a time word or duration, **`មុន` (*mun*, "before")** expr
 
 ## Structure
 
-> **[Time Word / Duration] + មុន (*mun*), [Clause]**
+> [Time Word / Duration] + មុន (*mun*), [Clause]
 
 ## Examples
 

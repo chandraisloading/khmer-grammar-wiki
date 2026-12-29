@@ -21,9 +21,9 @@ In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just **`m
 
 ## Structure
 
-> **Basic pattern:** `[Subject] + [Verb] + ជាមួយ (*jea-muoy*) + [Person]`
+> **Basic pattern:** [Subject] + [Verb] + ជាមួយ (*jea-muoy*) + [Person]
 >
-> **With a direct object:** `[Subject] + [Verb] + [Object] + ជាមួយ (*jea-muoy*) + [Person]`
+> **With a direct object:** [Subject] + [Verb] + [Object] + ជាមួយ (*jea-muoy*) + [Person]
 
 ## Examples
 

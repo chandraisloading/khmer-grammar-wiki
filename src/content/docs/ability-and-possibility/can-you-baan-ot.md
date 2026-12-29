@@ -12,6 +12,7 @@ related:
   - ability-and-possibility/can-do-aach-baan
   - ability-and-possibility/couldnt-cant-ot-baan
   - ability-and-possibility/able-to-manage-kaeut
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -22,7 +23,7 @@ This is different from [`បាន + [Action] + អត់?` (*baan ... ot?*)](/k
 
 ## Structure
 
-> **"Can [subject] do [action]?":** `([Subject]) + [Action] + បានអត់ (*baan ot*)?`
+> **"Can [subject] do [action]?":** ([Subject]) + [Action] + បានអត់ (*baan ot*)?
 
 ## Examples
 

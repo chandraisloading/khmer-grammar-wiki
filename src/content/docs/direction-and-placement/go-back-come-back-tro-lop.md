@@ -9,6 +9,7 @@ sidebar:
   order: 4
 related:
   - direction-and-placement/direction-maok-vs-teuv
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -26,11 +27,11 @@ In casual speech, `ត្រឡប់` (*tro-lop*) often compresses to **`t'lop`
 
 ## Structure
 
-> **Go back (away from speaker):** `[Subject] + ត្រឡប់ទៅ (*tro-lop teuv*) (+ [Place]) (+ វិញ *vinh*)`
+> **Go back (away from speaker):** [Subject] + ត្រឡប់ទៅ (*tro-lop teuv*) (+ [Place]) (+ វិញ *vinh*)
 >
-> **Come back (toward speaker):** `[Subject] + ត្រឡប់មក (*tro-lop maok*) (+ [Place]) (+ វិញ *vinh*)`
+> **Come back (toward speaker):** [Subject] + ត្រឡប់មក (*tro-lop maok*) (+ [Place]) (+ វិញ *vinh*)
 >
-> **Casual shortcut (dropping `ត្រឡប់` *tro-lop*):** `[Subject] + ទៅ (*teuv*) / មក (*maok*) (+ [Place]) + វិញ (*vinh*)`
+> **Casual shortcut (dropping `ត្រឡប់` *tro-lop*):** [Subject] + ទៅ (*teuv*) / មក (*maok*) (+ [Place]) + វិញ (*vinh*)
 
 ## Examples
 

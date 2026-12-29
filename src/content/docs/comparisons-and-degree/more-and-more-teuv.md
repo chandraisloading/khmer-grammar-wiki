@@ -22,7 +22,7 @@ Here, `ទៅ` (*teuv*, "to go / onward") signals ongoing progression forward in
 
 ## Structure
 
-> **[Subject] + [Adjective] + ទៅ (*teuv*), [Adjective] + ទៅ (*teuv*)**
+> [Subject] + [Adjective] + ទៅ (*teuv*), [Adjective] + ទៅ (*teuv*)
 
 ## Examples
 

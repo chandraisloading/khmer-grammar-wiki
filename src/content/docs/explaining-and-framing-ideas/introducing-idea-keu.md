@@ -20,16 +20,15 @@ Instead, **`គឺ` (*keu*)** is used to **introduce an idea, topic, explanation
 
 ## Structure
 
-> **[Longer Descriptive Introduction Phrase] + គឺ (*keu*) + [Elaboration / Answer / Reveal]**
+> [Longer Descriptive Introduction Phrase] + គឺ (*keu*) + [Elaboration / Answer / Reveal]
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| What I want to say is... | អីដែលខ្ញុំចង់និយាយគឺ... | *ey dael knhom jong ni-yeay keu...* | *ey dae nhom jong ni-yeay keu...* |
-| The thing that is hard is... | អីដែលពិបាកគឺ... | *ey dael pi-baak keu...* | *ey dae p'baak keu...* |
-| The thing I like the most is Khmer food. | អីដែលខ្ញុំចូលចិត្តជាងគេគឺម្ហូបខ្មែរ។ | *ey dael knhom jol-jet jeang ke keu ma-hop khmae.* | *ey dae nhom jol-jet jeang ke keu ma-hop khmae.* |
 | The most important thing is health. | រឿងសំខាន់ជាងគេគឺសុខភាព។ | *reung som-khan jeang ke keu sok-pheap.* | — |
+| What I want to say is that I miss my family a lot. | អីដែលខ្ញុំចង់និយាយគឺខ្ញុំនឹកគ្រួសារណាស់។ | *ey dael knhom jong ni-yeay keu knhom neuk kruo-saa nah.* | *ey dae nhom jong ni-yeay keu nhom neuk kruo-saa nah.* |
+| The person that you met yesterday is my boyfriend. | អ្នកដែលបងជួបម្សិលមិញគឺសង្សារខ្ញុំ។ | *neak dael bong juop mi-sil-minh keu song-saa knhom.* | *neak dae bong juop m'sil-minh keu song-saa nhom.* |
 | The reason I'm learning Khmer is that I want to talk with my family. | មូលហេតុដែលខ្ញុំរៀនខ្មែរគឺខ្ញុំចង់និយាយជាមួយគ្រួសារ។ | *muol-haet dael knhom rean khmae keu knhom jong ni-yeay jea-muoy kruo-saa.* | *muol-haet dae nhom rean khmae keu nhom jong ni-yeay jea-muoy kruo-saa.* |
 
 ## Notes & Common Mistakes

@@ -20,7 +20,7 @@ Unlike English *"easy"*, everyday spoken Khmer does **not** use `ងាយ` (*ng
 
 ## Structure
 
-> **[Subject / Thing] + ងាយ (*ngeay*) + [Verb / State] (+ ណាស់ *nah*)**
+> [Subject / Thing] + ងាយ (*ngeay*) + [Verb / State] (+ ណាស់ *nah*)
 
 ## Examples
 

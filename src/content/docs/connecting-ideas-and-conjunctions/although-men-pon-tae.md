@@ -21,7 +21,7 @@ To say **"Although [A], [B]"** for **real facts or things that already happened*
 
 ## Structure
 
-> **[Clause A] + មែន (*men*), ប៉ុន្តែ (*pon-tae*) + [Clause B]**
+> [Clause A] + មែន (*men*), ប៉ុន្តែ (*pon-tae*) + [Clause B]
 
 ## Examples
 

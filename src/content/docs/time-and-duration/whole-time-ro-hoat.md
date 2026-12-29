@@ -20,7 +20,7 @@ In casual speech, the initial *r-* in `រហូត` (*ro-hoat*) shifts to *l-*,
 
 ## Structure
 
-> **`[Subject] + [Action] + រហូត (*ro-hoat*)`**
+> [Subject] + [Action] + រហូត (*ro-hoat*)
 
 ## Examples
 

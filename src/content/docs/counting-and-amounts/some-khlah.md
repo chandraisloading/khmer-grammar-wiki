@@ -21,7 +21,7 @@ Placed **after a noun**, **`ខ្លះ` (*khlah*)** means **"some [noun]"**, r
 
 ## Structure
 
-> **"Some [Noun]":** `[Noun] + ខ្លះ (*khlah*)`
+> **"Some [Noun]":** [Noun] + ខ្លះ (*khlah*)
 
 ## Examples
 

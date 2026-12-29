@@ -19,19 +19,17 @@ Said on its own as an exclamation, **`ប៊ិះ!` (*bih!*)** means **"That wa
 
 ## Structure
 
-> **Exclamation ("That was close!"):** `ប៊ិះ! (*bih!*)`
+> **Exclamation ("That was close!"):** ប៊ិះ! (*bih!*)
 >
-> **Almost did something:** `([Subject]) + ប៊ិះ (*bih*) + [Verb]`
+> **Almost did something:** ([Subject]) + ប៊ិះ (*bih*) + [Verb]
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | That was close! | ប៊ិះ! | *bih!* | — |
-| Almost saw them shoot each other! | ប៊ិះឃើញគេបាញ់គ្នា! | *bih kheunh ke banh knea!* | — |
 | I almost forgot. | ខ្ញុំប៊ិះភ្លេច។ | *knhom bih phlech.* | *nhom bih phlech.* |
 | I almost fell. | ខ្ញុំប៊ិះដួល។ | *knhom bih duol.* | *nhom bih duol.* |
-| I was almost late. | ខ្ញុំប៊ិះទៅយឺត។ | *knhom bih teuv yeut.* | *nhom bih teuv yeut.* |
 
 ## Notes & Common Mistakes
 

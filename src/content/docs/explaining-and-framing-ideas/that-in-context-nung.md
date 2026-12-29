@@ -11,6 +11,7 @@ related:
   - direction-and-placement/this-and-that-nih-nuh
   - tone-emphasis-and-reactions/agreement-nung-haeuy
   - comparisons-and-degree/degree-extent-pon-naa
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -30,11 +31,11 @@ related:
 
 ## Structure
 
-> **Referring back to a known noun:** `[Noun / Time / Place] + ហ្នឹង (*nung*)`
+> **Referring back to a known noun:** [Noun / Time / Place] + ហ្នឹង (*nung*)
 >
-> **Referring back to an object (casual):** `អាហ្នឹង (*a-nung*)`
+> **Referring back to an object (casual):** អាហ្នឹង (*a-nung*)
 >
-> **"That's all!":** `មានប៉ុណ្ណឹង! (*mean pon-nung!*)`
+> **"That's all!":** មានប៉ុណ្ណឹង! (*mean pon-nung!*)
 
 ## Examples
 
@@ -44,7 +45,6 @@ Each example below sets up the context first, then refers back to it with **`ហ
 | :--- | :--- | :--- | :--- |
 | Have you seen my phone? That one is brand new! | បងឃើញទូរស័ព្ទខ្ញុំអត់? អាហ្នឹងថ្មីណាស់! | *bong kheunh tuu-ro-sop knhom ot? a-nung thmey nah!* | *bong kheunh tuu-r'sop nhom ot? a-nung thmey nah!* |
 | Yesterday I went to a new café. That place is really nice! | ម្សិលមិញខ្ញុំទៅហាងកាហ្វេថ្មី។ កន្លែងហ្នឹងស្អាតណាស់! | *mi-sil-minh knhom teuv haang kaa-fe thmey. kon-laeng nung s'aat nah!* | *m'sil-minh nhom teuv haang kaa-fe thmey. k'laeng nung s'aat nah!* |
-| Last night it rained heavily! At that time I was outside. | យប់មិញភ្លៀងខ្លាំងណាស់! ពេលហ្នឹងខ្ញុំនៅខាងក្រៅ។ | *yup minh phleang khlang nah! pel-nung knhom neuv khaang kraov.* | *yup minh phleang khlang nah! pel-nung nhom neuv khaang kraov.* |
 | Last year I went to Siem Reap. Back then the weather was great! | ឆ្នាំមុនខ្ញុំទៅសៀមរាប។ កាលហ្នឹងអាកាសធាតុល្អណាស់! | *chnam mun knhom teuv seam reap. kal-nung aa-kaah-theat la-aw nah!* | *chnam mun nhom teuv seam reap. kal-nung aa-kaah-theat la-aw nah!* |
 | Is there anything else?<br>No, that's all! | មានអីទៀតអត់?<br>អត់ទេ មានប៉ុណ្ណឹង! | *mean ey teat ot?*<br>*ot te, mean pon-nung!* | — |
 

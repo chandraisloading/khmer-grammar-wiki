@@ -10,6 +10,7 @@ sidebar:
 related:
   - asking-questions/confirmation-men
   - sentence-basics/negation-te
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -23,9 +24,9 @@ In modern spoken Khmer, turning a statement into a **yes/no question** depends o
 
 ## Structure
 
-> **Verbs / Adjectives:** `[Subject] + [Verb / Adjective] (+ [Object]) + អត់ (ot)?`
+> **Verbs / Adjectives:** [Subject] + [Verb / Adjective] (+ [Object]) + អត់ (*ot*)?
 >
-> **Asking if X IS Y (Nouns):** `[Subject] + (ជា jea) + [Noun] + មែន (men)?`
+> **Asking if X IS Y (Nouns):** [Subject] (+ ជា *jea*) + [Noun] + មែន (*men*)?
 
 ## Examples
 

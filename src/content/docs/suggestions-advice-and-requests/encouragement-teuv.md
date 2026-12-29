@@ -21,18 +21,15 @@ In casual speech, sentence-final `ទៅ` (*teuv*) drops its initial *t-* and fu
 
 ## Structure
 
-> **[Verb] (+ [Object]) + ទៅ! (*teuv!* / spoken *-euv!*)**
+> [Verb] (+ [Object]) + ទៅ! (*teuv!* / spoken *-euv!*)
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | Go watch it! / Go ahead and watch it! | មើលទៅ! | *meul teuv!* | *meul'euv!* |
-| Drink it! / Go ahead and drink it! | ផឹកទៅ! | *pheuk teuv!* | *pheuk-euv!* |
 | Go ahead and eat! | ញ៉ាំទៅ! | *nham teuv!* | *nham-euv!* |
-| Go ahead and try it! | សាកទៅ! | *saak teuv!* | *saak-euv!* |
-| Go ahead and buy it! | ទិញទៅ! | *tinh teuv!* | *tinh-euv!* |
-| Go ahead and rest first! | សម្រាកសិនទៅ! | *som-raak sin teuv!* | *som-raak sin-euv!* |
+| Go ahead and take one! | យកមួយទៅ! | *yok muoy teuv!* | *yok muoy-euv!* |
 
 ## Notes & Common Mistakes
 

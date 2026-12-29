@@ -7,6 +7,7 @@ level: A2
 tags: ["sentence-structure", "time", "adjectives"]
 sidebar:
   order: 3
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -20,9 +21,9 @@ In Khmer, the same pair of words describes both **speed** (*fast / slow*) and **
 
 ## Structure
 
-> **Arriving / happening early or late:** `[Subject] + [Action] + លឿន (*leun*) / យឺត (*yeut*)`
+> **Arriving / happening early or late:** [Subject] + [Action] + លឿន (*leun*) / យឺត (*yeut*)
 >
-> **By a specific amount of time:** `[Subject] + ([Action]) + លឿន (*leun*) / យឺត (*yeut*) + [Duration]`
+> **By a specific amount of time:** [Subject] + ([Action]) + លឿន (*leun*) / យឺត (*yeut*) + [Duration]
 
 ## Examples
 

@@ -21,9 +21,9 @@ In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into **`nung-e
 
 ## Structure
 
-> **Standalone agreement:** `ហ្នឹងហើយ (*nung haeuy* / spoken *nung-ey*)`
+> **Standalone agreement:** ហ្នឹងហើយ (*nung haeuy* / spoken *nung-ey*)
 >
-> **Agreement + follow-up:** `ហ្នឹងហើយ (*nung haeuy*), [Statement]`
+> **Agreement + follow-up:** ហ្នឹងហើយ (*nung haeuy*), [Statement]
 
 ## Examples
 

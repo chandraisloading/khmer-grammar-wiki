@@ -22,21 +22,17 @@ Speakers add it to **suggestions, reminders, invitations, and gentle requests** 
 
 ## Structure
 
-> **Warm suggestion / reminder:** `[Suggestion / Command / Reminder] + ណា (*naa*)!`
+> **Warm suggestion / reminder:** [Suggestion / Command / Reminder] + ណា (*naa*)!
 >
-> **Softening a "don't" (`កុំ` *kom*):** `កុំ (*kom*) + [Verb] (+ [Object]) + ណា (*naa*)!`
+> **Softening a "don't" (`កុំ` *kom*):** កុំ (*kom*) + [Verb] (+ [Object]) + ណា (*naa*)!
 >
-> **Stacking with `ផង` (*phong*) for a gentle favor:** `[Request] + ផងណា (*phong naa*)`
+> **Stacking with `ផង` (*phong*) for a gentle favor:** [Request] + ផងណា (*phong naa*)
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | Don't forget, okay! | កុំភ្លេចណា! | *kom phlech naa!* | — |
-| Drive carefully, okay! | បើកឡានប្រយ័ត្នណា! | *baek laan pro-yat naa!* | — |
-| Make sure to drink plenty of water, okay. | ផឹកទឹកឱ្យច្រើនណា។ | *pheuk teuk aoy jreun naa.* | — |
-| Get plenty of rest, okay. | សម្រាកឱ្យច្រើនណា។ | *som-raak aoy jreun naa.* | — |
-| Eat first, okay. | ញ៉ាំបាយសិនណា។ | *nham baay sin naa.* | — |
 | Come visit my house, okay! | មកលេងផ្ទះខ្ញុំណា! | *maok lang phteah knhom naa!* | *ma-lang phteah nhom naa!* |
 | Let me know when you get home, okay. | ដល់ផ្ទះប្រាប់ខ្ញុំផងណា។ | *dol phteah prap knhom phong naa.* | *dol phteah prap nhom phong naa.* |
 

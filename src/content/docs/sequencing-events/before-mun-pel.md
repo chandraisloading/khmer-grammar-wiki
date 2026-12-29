@@ -20,9 +20,9 @@ To express **"before"** when connecting two events, Khmer uses **`មុន` (*m
 
 ## Structure
 
-> **At the beginning ("Before B, A"):** `មុនពេល (*mun pel*) + [Later Event], [Earlier Event]`
+> **At the beginning ("Before B, A"):** មុនពេល (*mun pel*) + [Later Event], [Earlier Event]
 >
-> **In the middle ("A before B"):** `[Earlier Event] + មុន (*mun*) + [Later Event]`
+> **In the middle ("A before B"):** [Earlier Event] + មុន (*mun*) + [Later Event]
 
 ## Examples
 

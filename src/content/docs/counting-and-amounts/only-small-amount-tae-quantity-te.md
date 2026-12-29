@@ -25,9 +25,9 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, placing the 
 
 ## Structure
 
-> **Small number / amount:** `[Subject] + [Action] (+ [Noun]) + តែ (*tae*) + [Quantity] + ទេ (*te*)`
+> **Small number / amount:** [Subject] + [Action] (+ [Noun]) + តែ (*tae*) + [Quantity] + ទេ (*te*)
 >
-> **Small duration / achieved amount:** `[Subject] + [Action] + បាន (*baan*) + តែ (*tae*) + [Duration / Quantity] + ទេ (*te*)`
+> **Small duration / achieved amount:** [Subject] + [Action] + បាន (*baan*) + តែ (*tae*) + [Duration / Quantity] + ទេ (*te*)
 
 ## Examples
 

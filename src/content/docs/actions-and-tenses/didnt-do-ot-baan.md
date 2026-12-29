@@ -11,6 +11,7 @@ related:
   - ability-and-possibility/couldnt-cant-ot-baan
   - actions-and-tenses/did-you-get-to-baan-ot
   - actions-and-tenses/not-yet-ot-tuoan
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -21,7 +22,7 @@ Placing **`អត់បាន` (*ot baan*)** **before** an action means **"didn'
 
 ## Structure
 
-> **"Didn't [do something]":** `([Time]) + [Subject] + អត់បាន (*ot baan*) + [Action] + (ទេ *te*)`
+> **"Didn't [do something]":** ([Time]) + [Subject] + អត់បាន (*ot baan*) + [Action] (+ ទេ *te*)
 
 ## Examples
 

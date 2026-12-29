@@ -1,10 +1,10 @@
 ---
-title: "'The One Who / Place Where / Time When': ដែល (dael)"
-description: "How to say 'the one who', 'the place where', and 'the time when' using ដែល (dael)."
-khmer: "អ្នកដែល / កន្លែងដែល / ពេលដែល / ម្នាក់នេះ / ម្នាក់នោះ"
-romanization: ["dael", "dae", "neak dael", "neak dae", "m'neak nih", "m'neak nuh", "m'neak neng", "gon-laeng dael", "pel dael"]
+title: "Describing Nouns ('That / Who / Which'): ដែល (dael)"
+description: "How to describe or specify a noun with 'that / who / which' using ដែល (dael)."
+khmer: "ដែល"
+romanization: ["dael", "dae", "neak dael", "neak dae", "kon-laeng dael", "gon-laeng dael", "pel dael"]
 level: B1
-tags: ["pronouns", "people", "clauses", "relative-clauses"]
+tags: ["clauses", "relative-clauses", "nouns", "sentence-structure"]
 sidebar:
   order: 6
 related:
@@ -14,66 +14,28 @@ related:
 
 ## Meaning & Usage
 
-English switches linking words depending on what you're talking about (**"who"** for people, **"where"** for places, **"when"** for times, **"that / which"** for things). Khmer doesn't. It uses **one single word, `ដែល` (*dael*), which acts just like a universal `"that"`** in all of these sentence structures.
+Use **`ដែល` (*dael*)** whenever you want to describe or specify *which* person, thing, place, or time you are talking about, such as *"the food **that** Mom made"*, *"the friend **who** lives in Phnom Penh"*, *"the place **where** we met"*, or *"the time **when** we hung out."*
 
-To build **"the one who..."**, **"the place where..."**, **"the time when..."**, or **"the thing that..."**, simply put the **category noun** in front of **`ដែល` (*dael*, "that")**, followed by the describing clause:
+In English, you have to switch linking words depending on the noun (**"who"** for people, **"which / that"** for things, **"where"** for places, **"when"** for times). Khmer is much simpler: it uses **one single word, `ដែល` (*dael*)**, right after **any noun** to introduce the describing clause.
 
-| Natural English | Category | Pattern | Romanization | Literal |
-| :--- | :--- | :--- | :--- | :--- |
-| **the one / person who...** | **People** | `អ្នកដែល + [Clause]` | *neak dael...* | person **that**... |
-| **the place where...** | **Places** | `កន្លែងដែល + [Clause]` | *kon-laeng dael...* | place **that**... |
-| **the time(s) when...** | **Times** | `ពេលដែល + [Clause]` | *pel dael...* | time **that**... |
-| **the thing that...** *(see ['The Thing That...'](/khmer-grammar-wiki/explaining-and-framing-ideas/the-thing-that-reung-ro-boh-ey/))* | **Things** | `រឿង / របស់ / អី + ដែល` | *reung / ro-boh / ey dael...* | thing **that**... |
+When you do not name a specific noun (like `ម្ហូប` *ma-hop*, "food", or `សៀវភៅ` *seav-pheuv*, "book"), a general category noun plugs into the exact same slot: `អ្នកដែល` (*neak dael*, "the one who"), `កន្លែងដែល` (*kon-laeng dael*, "the place where"), `ពេលដែល` (*pel dael*, "the time when"), or `រឿង / របស់ / អី + ដែល` ("the thing that").
 
-### Pointing Out "This / That Is the [Person / Place / Time] That..."
-
-To say **"This/that is the [person / place / time] that..."**, Khmer points to the referent with **`នេះ` (*nih*, "this")**, **`នោះ` (*nuh*, "that, over there")**, or **`ហ្នឹង` (*nung*, "that, the one we're talking about")**, and then repeats the category noun before the clause:
-
-| Category | Pointing Phrase | Romanization | Example Opening |
-| :--- | :--- | :--- | :--- |
-| **People (unfamiliar)** | `ម្នាក់នេះ` / `ម្នាក់នោះ` / `ម្នាក់ហ្នឹង` | *m'neak nih / nuh / nung* | `ម្នាក់នេះ អ្នកដែល...` *(this is the person who...)* |
-| **People (familiar/known)** | `គាត់ហ្នឹង` | *kuot nung* | `គាត់ហ្នឹង អ្នកដែល...` *(they're the one who...)* |
-| **Places** | `កន្លែងនេះ` / `កន្លែងនោះ` | *kon-laeng nih / nuh* | `កន្លែងនេះ កន្លែងដែល...` *(this is the place where...)* |
-| **Times** | `ពេលហ្នឹង` / `ពេលនោះ` | *pel nung / nuh* | `ពេលហ្នឹង ពេលដែល...` *(that was the time when...)* |
-
-In casual speech, `ដែល` (*dael*) drops its final *-l* to **`dae`** (e.g., `អ្នកដែល` → **`neak dae`**), and it is often omitted completely after `កន្លែង` (*kon-laeng*, "place") and `ពេល` (*pel*, "time").
+In casual speech, `ដែល` (*dael*) drops its final *-l* to **`dae`**, and is often omitted altogether when the meaning is clear.
 
 ## Structure
 
-> **General relative clause ("the [person / place / time] that..."):**
-> `[Category Noun] + ដែល (*dael*, "that") + [Describing Clause]`
->
-> **Pointing it out ("This / that is the [person / place / time] that..."):**
-> `[Referent + នេះ/នោះ/ហ្នឹង] + [Category Noun] + ដែល (*dael*, "that") + [Describing Clause]`
+> [Noun] + ដែល (*dael*) + [Describing Clause]
 
 ## Examples
 
-### 1. People: "The one who..." (`អ្នកដែល` *neak dael*)
-
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| The one who finishes the task first is the winner. | អ្នកដែលធ្វើការងារចប់មុនជាអ្នកឈ្នះ។ | *neak dael thveu kaa-ngea jop mun jea neak chneah.* | *neak dae thveu kaa-ngea jop mun jea neak chneah.* |
-| They are the one that helped me yesterday. | គាត់ហ្នឹងអ្នកដែលជួយខ្ញុំម្សិលមិញ។ | *kuot nung neak dael juoy knhom mi-sil-minh.* | *kuot nung neak dae juoy nhom m'sil-minh.* |
-| This is the person that I told you (about). | ម្នាក់នេះអ្នកដែលខ្ញុំប្រាប់បង។ | *m'neak nih neak dael knhom prap bong.* | *m'neak nih neak dae nhom prap bong.* |
-| Anyone / the one who wants to go can let me know. | អ្នកដែលចង់ទៅអាចប្រាប់ខ្ញុំបាន។ | *neak dael jong teuv aach prap knhom baan.* | *neak dae jong teuv aach prap nhom baan.* |
-
-### 2. Places: "The place where..." (`កន្លែងដែល` *kon-laeng dael*)
-
-| English | Khmer | Romanization | Casual |
-| :--- | :--- | :--- | :--- |
-| This is the place where we first met. | កន្លែងនេះកន្លែងដែលយើងជួបគ្នាដំបូង។ | *kon-laeng nih kon-laeng dael yeung juop knea dom-boung.* | *k'laeng nih k'laeng dae yeung juop knea d'boung.* |
-| That's the place where I used to study. | កន្លែងនោះកន្លែងដែលខ្ញុំធ្លាប់រៀន។ | *kon-laeng nuh kon-laeng dael knhom thloap rean.* | *k'laeng nuh k'laeng dae nhom thloap rean.* |
-
-### 3. Times: "The time when..." (`ពេលដែល` *pel dael*)
-
-| English | Khmer | Romanization | Casual |
-| :--- | :--- | :--- | :--- |
-| That was the time when I felt happiest. | ពេលហ្នឹងពេលដែលខ្ញុំសប្បាយចិត្តជាងគេ។ | *pel nung pel dael knhom sab-baay-jet jeang ke.* | *pel nung pel dae nhom sab-baay-jet jeang ke.* |
+| The food that Mom made is really delicious! | ម្ហូបដែលម៉ាក់ធ្វើឆ្ងាញ់ណាស់! | *ma-hop dael mak thveu chnganh nah!* | *ma-hop dae mak thveu chnganh nah!* |
+| Anyone who wants to go can let me know. | អ្នកដែលចង់ទៅអាចប្រាប់ខ្ញុំបាន។ | *neak dael jong teuv aach prap knhom baan.* | *neak dae jong teuv aach prap nhom baan.* |
 | I miss the times when we used to hang out. | ខ្ញុំនឹកពេលដែលយើងធ្លាប់ដើរលេង។ | *knhom neuk pel dael yeung thloap daeu lang.* | *nhom neuk pel dae yeung thloap daeu lang.* |
 
 ## Notes & Common Mistakes
 
-- **Think of `ដែល` (*dael*) as `"that"`, not a question word:** Because English uses *who*, *where*, and *when* to link clauses, learners often mistakenly reach for Khmer question words (`អ្នកណា`, `នៅណា`, `ពេលណា`). Instead, think of every pattern here as *"[noun] **that**..."*. `ដែល` (*dael*) does the same job as **"that"** in *"the person **that** helped me"*, *"the place **that** we met"*, and *"the time **that** we hung out"*.
-- **When `ដែល` (*dael*) can be dropped:** After `កន្លែង` (*kon-laeng*, "place") and `ពេល` (*pel*, "time"), `ដែល` (*dael*) is very often omitted in casual speech (`ពេលយើងធ្លាប់ដើរលេង` *pel yeung thloap daeu lang*), much like dropping **"that"** in English (*"the place we met"*, *"the time we hung out"*). With **people** (`អ្នកដែល` *neak dael*), keep `ដែល` (*dael*), because standalone `អ្នក` (*neak*) sounds like *"you"*.
-- **Why the noun repeats (`កន្លែងនេះ កន្លែង...`, `ពេលហ្នឹង ពេល...`):** In English, we say *"This is **the place** where..."* with a bare *"this"*. Khmer usually attaches `នេះ` / `នោះ` / `ហ្នឹង` to the noun itself first (`កន្លែងនេះ` *"this place"*, `ពេលហ្នឹង` *"that time"*, `ម្នាក់នេះ` *"this person"*), then introduces the relative clause with the category noun again, often dropping `ជា` (*jea*) / `គឺជា` (*keu jea*) in between (see ['Is / Are': គឺជា (keu jea) & ជា (jea)](/khmer-grammar-wiki/sentence-basics/to-be-keu-jea/)).
-- **When to use `ម្នាក់នេះ` / `ម្នាក់នោះ` (*m'neak nih / nuh*):** Best for **unfamiliar or unnamed people** (e.g., pointing someone out in a photo or across the room). For someone you know or want to address respectfully, use `គាត់` (*kuot*, "he/she/they") or a kinship pronoun like `បង` (*bong*) instead (e.g., `គាត់ហ្នឹងអ្នកដែល...`).
+- **Think of `ដែល` (*dael*) as universal *"that"*, not a question word:** Because English uses *who*, *where*, and *when* to link clauses, learners often mistakenly reach for Khmer question words (`អ្នកណា`, `នៅណា`, `ពេលណា`). Use `[Noun] + ដែល` (*dael*) for all of them instead.
+- **When `ដែល` (*dael*) can be dropped:** In casual speech, `ដែល` (*dael*) is frequently omitted after everyday nouns, `កន្លែង` (*kon-laeng*, "place"), and `ពេល` (*pel*, "time") (e.g., `ម្ហូបម៉ាក់ធ្វើ` *ma-hop mak thveu*, *"the food Mom made"*), just like dropping *"that"* in English. Keep `ដែល` (*dael*) in `អ្នកដែល` (*neak dael*), because standalone `អ្នក` (*neak*) sounds like *"you"*.
+- **Choosing the right word for *"the thing that..."*:** Khmer distinguishes `រឿង` (*reung*, topic/matter), `របស់` (*ro-boh*, physical object), and `អី` (*ey*, abstract/general thing) before `ដែល` (*dael*). See ['The Thing That...': រឿង (reung), របស់ (ro-boh), & អី (ey)](/khmer-grammar-wiki/explaining-and-framing-ideas/the-thing-that-reung-ro-boh-ey/).

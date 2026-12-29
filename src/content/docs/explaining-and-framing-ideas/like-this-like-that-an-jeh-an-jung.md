@@ -24,16 +24,16 @@ In casual speech, both words drop their opening *a-*, sounding like **`n'jeh`** 
 
 ## Structure
 
-> **"Like this" (current situation):** `[Verb / Clause] + អញ្ចេះ (*an-jeh*)`
+> **"Like this" (current situation):** [Verb / Clause] + អញ្ចេះ (*an-jeh*)
 >
-> **"Like that" (other / mentioned situation):** `[Verb / Clause] + អញ្ចឹង (*an-jung*)`
+> **"Like that" (other / mentioned situation):** [Verb / Clause] + អញ្ចឹង (*an-jung*)
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | Do it like this. *(showing how / current situation)* | ធ្វើអញ្ចេះ។ | *thveu an-jeh.* | *thveu n'jeh.* |
-| Dance like this! | រាំអញ្ចេះ! | *rom an-jeh!* | *rom n'jeh!* |
+| Dance like this! *(chorus of the popular [Rom An-Jeh song](https://www.youtube.com/watch?v=AXK5P7Wab-4))* | រាំអញ្ចេះ! | *rom an-jeh!* | *rom n'jeh!* |
 | Saying it like this is fine too. | និយាយអញ្ចេះក៏បានដែរ។ | *ni-yeay an-jeh kaw baan dae.* | *ni-yeay n'jeh kaw baan dae.* |
 | I didn't think that way. | ខ្ញុំអត់បានគិតអញ្ចឹងទេ។ | *knhom ot baan kit an-jung te.* | *nhom ot baan kit n'jung te.* |
 | Don't do that! / Don't act like that! | កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* |

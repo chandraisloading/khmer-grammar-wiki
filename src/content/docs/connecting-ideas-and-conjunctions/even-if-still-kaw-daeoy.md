@@ -24,7 +24,7 @@ In casual speech, `នៅតែ` (*neuv tae*, "still") lightens to **`neuv ta`**
 
 ## Structure
 
-> **[Condition] + ក៏ដោយ (*kaw daeoy*), ក៏ (*kaw*) + [Subject] + (នៅតែ *neuv tae*) + [Action]**
+> [Condition] + ក៏ដោយ (*kaw daeoy*), ក៏ (*kaw*) + [Subject] (+ នៅតែ *neuv tae*) + [Action]
 
 ## Examples
 

@@ -11,6 +11,7 @@ related:
   - direction-and-placement/go-back-come-back-tro-lop
   - direction-and-placement/follow-afterward-taam-kraoy
   - suggestions-advice-and-requests/encouragement-teuv
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -26,9 +27,9 @@ In casual speech, `មក` (*maok*) drops its final *-k* to **`mao`**, and both 
 
 ## Structure
 
-> **Moving to do an action (before the verb):** `មក (*maok*) / ទៅ (*teuv*) + [Verb]`
+> **Moving to do an action (before the verb):** មក (*maok*) / ទៅ (*teuv*) + [Verb]
 >
-> **Action directed toward or away (after the verb):** `[Verb] + មក (*maok*) / ទៅ (*teuv*)`
+> **Action directed toward or away (after the verb):** [Verb] + មក (*maok*) / ទៅ (*teuv*)
 
 ## Examples
 

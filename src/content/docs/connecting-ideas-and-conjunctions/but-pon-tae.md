@@ -20,7 +20,7 @@ In everyday spoken Khmer, speakers also frequently shorten `ប៉ុន្ត�
 
 ## Structure
 
-> **[Clause A], ប៉ុន្តែ (*pon-tae*) / តែ (*tae*) + [Clause B]**
+> [Clause A], ប៉ុន្តែ (*pon-tae*) / តែ (*tae*) + [Clause B]
 
 ## Examples
 

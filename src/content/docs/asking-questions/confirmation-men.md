@@ -20,7 +20,7 @@ Unlike a neutral yes/no question, ending with `មែន?` (*men?*) implies that
 
 ## Structure
 
-> **[Statement] + មែន (*men*)?**
+> [Statement] + មែន (*men*)?
 
 ## Examples
 

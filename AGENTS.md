@@ -16,6 +16,11 @@ Before planning or making changes on **every prompt**, review the project docume
 - **Exception to preserve:**
   - Keep standalone `| — |` cells in the `Casual` column of example tables (used by `src/plugins/rehype-casual-pronunciation.mjs` to mark rows with no casual pronunciation shift).
 
+## External Links
+
+- **Markdown content (`.md` / `.mdx`):** Write external links using standard Markdown `[Label](https://...)` syntax. `src/plugins/rehype-external-links.mjs` automatically adds `target="_blank"`, `rel="noopener noreferrer"`, class `kgw-external-link`, and an inline external-link icon at build time.
+- **Astro components (`.astro`):** Any external link written in an `.astro` template must explicitly include `target="_blank"`, `rel="noopener noreferrer"`, class `kgw-external-link`, and the `.kgw-external-link__icon` SVG so it opens in a new tab with the external-link icon.
+
 ## Audio Generation
 
 - **Default to page-only generation:** Never run or suggest full-wiki audio generation (`npm run audio:generate`, `node scripts/generate-audio.mjs`, or `node scripts/generate-audio.mjs --prune`) unless the user explicitly asks to generate audio for the entire wiki. Default to single-page generation with `--file <path>` (e.g., `node scripts/generate-audio.mjs --file src/content/docs/<category>/<page>.md`). Note that `--prune` runs full-wiki generation before pruning orphans.

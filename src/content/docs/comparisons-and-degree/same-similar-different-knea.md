@@ -11,6 +11,7 @@ related:
   - comparisons-and-degree/like-doech
   - comparisons-and-degree/other-another-phseng
   - people-pronouns-and-ownership/each-other-together-knea
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -27,9 +28,9 @@ In casual speech, `ស្រដៀងគ្នា` (*sro-deang knea*) compresses
 
 ## Structure
 
-> **Comparing two things together:** `[A] ហើយនឹង (haeuy neung) / នឹង (neung) [B] + ដូចគ្នា (doech knea) / ស្រដៀងគ្នា (sro-deang knea) / ខុសគ្នា (khoh knea)`
+> **Comparing two things together:** [A] ហើយនឹង (*haeuy neung*) / នឹង (*neung*) [B] + ដូចគ្នា (*doech knea*) / ស្រដៀងគ្នា (*sro-deang knea*) / ខុសគ្នា (*khoh knea*)
 >
-> **Referring to "these two" / "them":** `[Subject] + ដូចគ្នា (doech knea) / ស្រដៀងគ្នា (sro-deang knea) / ខុសគ្នា (khoh knea)`
+> **Referring to "these two" / "them":** [Subject] + ដូចគ្នា (*doech knea*) / ស្រដៀងគ្នា (*sro-deang knea*) / ខុសគ្នា (*khoh knea*)
 
 ## Examples
 

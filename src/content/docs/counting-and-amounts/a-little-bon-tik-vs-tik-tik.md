@@ -12,6 +12,7 @@ related:
   - counting-and-amounts/some-khlah
   - time-and-duration/a-moment-muoy-phlet
   - counting-and-amounts/only-small-amount-tae-quantity-te
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -29,11 +30,11 @@ In casual speech, `បន្តិច` (*bon-tik*) drops its opening *b-* and is
 
 ## Structure
 
-> **Modifying an adjective:** `[Adjective] + បន្តិច (*bon-tik*)`
+> **Modifying an adjective:** [Adjective] + បន្តិច (*bon-tik*)
 >
-> **Modifying a verb (briefly / a bit):** `[Verb] (+ [Object]) + បន្តិច (*bon-tik*)`
+> **Modifying a verb (briefly / a bit):** [Verb] (+ [Object]) + បន្តិច (*bon-tik*)
 >
-> **Small amount of a thing:** `[Verb] + [Noun] + តិចៗ (*tik tik*)`
+> **Small amount of a thing:** [Verb] + [Noun] + តិចៗ (*tik tik*)
 
 ## Examples
 

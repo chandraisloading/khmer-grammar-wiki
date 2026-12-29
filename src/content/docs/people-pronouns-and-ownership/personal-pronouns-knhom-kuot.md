@@ -28,20 +28,18 @@ While spoken Khmer prefers using [age-based and family titles](/khmer-grammar-wi
 | It *(also "they" for things/animals)* | `វា` | *vea* | Used for **objects, situations, and animals** (and affectionately or casually for babies and young children). **Avoid** using it for adults, as it sounds blunt or disrespectful. |
 | She *(dictionary / literary)* | `នាង` | *neang* | This is **rarely used in daily conversation**. Use **`គាត់` (*kuot*)** instead. |
 
-In casual speech, `ខ្ញុំ` (*knhom*) drops its opening *k-* to **`nhom`**, and plural prefixes in `ពួកយើង` / `ពួកគាត់` / `ពួកគេ` blend into **`pu-yeung`** (or just **`yeung`**), **`pu-kuot`**, and **`pu-ke`** (or just **`ke`**).
+In casual speech, plural prefixes in `ពួកយើង` / `ពួកគាត់` / `ពួកគេ` sound de-emphasized like **`pu-yeung`** (or just **`yeung`**), **`pu-kuot`**, and **`pu-ke`** (or just **`ke`**).
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I don't know. | ខ្ញុំអត់ដឹងទេ។ | *knhom ot deung te.* | *nhom ot deung te.* |
-| We're going to the market together. | យើងទៅផ្សារជាមួយគ្នា។ | *yeung teuv phsaa jea-muoy knea.* | — |
-| We are friends. | ពួកយើងជាមិត្តភក្ដិ។ | *puok yeung jea mit-pheak.* | *pu-yeung jea mit-pheak.* |
-| He/she is my friend. | គាត់ជាមិត្តភក្ដិខ្ញុំ។ | *kuot jea mit-pheak knhom.* | *kuot jea mit-pheak nhom.* |
-| He/she already went home. | គាត់ទៅផ្ទះហើយ។ | *kuot teuv phteah haeuy.* | — |
-| They are at home. *(respectful, e.g., parents, elders, partner, or grandparent)* | ពួកគាត់នៅផ្ទះ។ | *puok kuot neuv phteah.* | *pu-kuot neuv phteah.* |
-| They went to eat already. | ពួកគេទៅញ៉ាំបាយហើយ។ | *puok ke teuv nham baay haeuy.* | *pu-ke teuv nham baay haeuy.* |
-| They say it's really delicious! | គេនិយាយថាឆ្ងាញ់ណាស់! | *ke ni-yeay thaa chnganh nah!* | — |
+| My name is Chandra. | ខ្ញុំឈ្មោះចន្ត្រា។ | *knhom chmuoh jan-traa.* | *nhom chmuoh jan-traa.* |
+| We are from America. | យើងមកពីអាមេរិក។ | *yeung maok pii aa-me-rik.* | *yeung mao-pii aa-me-rik.* |
+| He/she is my sibling. | គាត់ជាបងប្អូនខ្ញុំ។ | *kuot jea bong p'oun knhom.* | *kuot jea bong p'oun nhom.* |
+| He/she is 26 years old. | គាត់អាយុម្ភៃប្រាំមួយឆ្នាំ។ | *kuot aa-yu m'phey pram-muoy chnam.* | — |
+| They are my parents. *(respectful, for parents and elders)* | ពួកគាត់ជាប៉ាម៉ាក់ខ្ញុំ។ | *puok kuot jea paa mak knhom.* | *pu-kuot jea paa mak nhom.* |
+| They are Khmer. | ពួកគេជាជនជាតិខ្មែរ។ | *puok ke jea jon-jeat khmae.* | *pu-ke jea jon-jeat khmae.* |
 | This is my dog, it's really smart! | នេះជាឆ្កែខ្ញុំ វាឆ្លាតណាស់! | *nih jea chkae knhom, vea chlaat nah!* | *nih jea chkae nhom, vea chlaat nah!* |
 
 ## Notes & Common Mistakes

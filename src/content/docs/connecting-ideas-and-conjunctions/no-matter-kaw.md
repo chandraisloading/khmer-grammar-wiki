@@ -24,9 +24,9 @@ It is one of the most useful everyday connectors in Khmer and works in two main 
 
 ## Structure
 
-> **General ("No matter A, B"):** `[Clause A], ក៏ (*kaw*) + [Clause B]`
+> **General ("No matter A, B"):** [Clause A], ក៏ (*kaw*) + [Clause B]
 >
-> **With a question word ("No matter where / what / how..."):** `[... + Question Word], ក៏ (*kaw*) + [Clause B]`
+> **With a question word ("No matter where / what / how..."):** [... + Question Word], ក៏ (*kaw*) + [Clause B]
 
 ## Examples
 

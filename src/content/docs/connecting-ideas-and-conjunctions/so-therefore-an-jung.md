@@ -24,7 +24,7 @@ In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and s
 
 ## Structure
 
-> **`[Situation / Cause], អញ្ចឹង (*an-jung*) + [Result / Decision]`**
+> [Situation / Cause], អញ្ចឹង (*an-jung*) + [Result / Decision]
 
 ## Examples
 

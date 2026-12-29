@@ -19,9 +19,9 @@ Just like other Khmer question words, `នៅណា?` (*neuv naa?*) stays **at t
 
 ## Structure
 
-> **Where is [something / someone]?:** `[Subject / Thing] + នៅណា? (*neuv naa?*)`
+> **Where is [something / someone]?:** [Subject / Thing] + នៅណា? (*neuv naa?*)
 >
-> **Where do you [verb]?:** `[Subject] + [Verb] + នៅណា? (*neuv naa?*)`
+> **Where do you [verb]?:** [Subject] + [Verb] + នៅណា? (*neuv naa?*)
 
 ## Examples
 

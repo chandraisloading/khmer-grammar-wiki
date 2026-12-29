@@ -21,16 +21,15 @@ While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `�
 
 ## Structure
 
-> **[Adjective] + ម្ល៉េះ (*meh*)!**
+> [Adjective] + ម្ល៉េះ (*meh*)!
 
 ## Examples
 
-| English | Khmer | Romanization |
-| :--- | :--- | :--- |
-| Why is it taking so long! / So slow! | យូរម្ល៉េះ! | *yuu meh!* |
-| Why so lazy! / So lazy! | ខ្ជិលម្ល៉េះ! | *k'jel meh!* |
-
-*TODO: Add more examples.*
+| English | Khmer | Romanization | Casual |
+| :--- | :--- | :--- | :--- |
+| Why is it taking so long! / So slow! | យូរម្ល៉េះ! | *yuu meh!* | — |
+| Why so lazy! / So lazy! | ខ្ជិលម្ល៉េះ! | *k'jel meh!* | — |
+| Why is it so hot today?! | ថ្ងៃនេះក្តៅម្ល៉េះ! | *thngai nih kdav meh!* | *ngai nih kdav meh!* |
 
 ## Notes & Common Mistakes
 

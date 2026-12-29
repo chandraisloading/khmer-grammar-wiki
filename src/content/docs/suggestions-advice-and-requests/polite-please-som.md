@@ -10,6 +10,7 @@ sidebar:
 related:
   - suggestions-advice-and-requests/while-at-it-phong
   - sentence-basics/polite-yes-jaa-baat
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -23,22 +24,19 @@ related:
 
 ## Structure
 
-> **Polite request ("Please [do X]"):** `សុំ (*som*) + [Verb Phrase] (+ បានអត់? *baan ot?* / ផង *phong*)`
+> **Polite request ("Please [do X]"):** សុំ (*som*) + [Verb Phrase] (+ បានអត់? *baan ot?* / ផង *phong*)
 >
-> **Ordering / asking for something ("May I have [X]?"):** `(ខ្ញុំ *knhom*) + សុំ (*som*) + [Item]`
+> **Ordering / asking for something ("May I have [X]?"):** (ខ្ញុំ *knhom*) + សុំ (*som*) + [Item]
 >
-> **Asking permission ("May I [do X]?"):** `(ខ្ញុំ *knhom*) + សុំ (*som*) + [Action] (+ បានអត់? *baan ot?*)`
+> **Asking permission ("May I [do X]?"):** (ខ្ញុំ *knhom*) + សុំ (*som*) + [Action] (+ បានអត់? *baan ot?*)
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Please say that one more time. | សុំនិយាយម្ដងទៀត។ | *som ni-yeay m'dong teat.* | — |
-| Could you please speak a little slower? | សុំនិយាយយឺតៗបន្តិចបានអត់? | *som ni-yeay yeut-yeut bon-tik baan ot?* | *som ni-yeay yeut-yeut n'tik baan ot?* |
+| Please help me out for a bit. | សុំជួយខ្ញុំបន្តិចផង។ | *som juoy knhom bon-tik phong.* | *som juoy nhom n'tik phong.* |
 | One iced milk coffee, please. | សុំកាហ្វេទឹកដោះគោមួយ។ | *som kaa-fe teuk-doh-ko muoy.* | — |
 | May I take a quick look? | សុំមើលមួយភ្លែតបានអត់? | *som meul muoy phlet baan ot?* | *som meul m'phlet baan ot?* |
-| Please help me out for a bit. | សុំជួយខ្ញុំបន្តិចផង។ | *som juoy knhom bon-tik phong.* | *som juoy nhom n'tik phong.* |
-| Excuse me! / Sorry! *(lit. "ask for pardon")* | សុំទោស! | *som-toh!* | — |
 
 ## Notes & Common Mistakes
 

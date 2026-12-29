@@ -11,6 +11,7 @@ related:
   - time-and-duration/times-of-day-pel
   - time-and-duration/ago-the-other-day-mun
   - time-and-duration/before-in-the-past-pii-mun
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -19,9 +20,9 @@ Placed **after** a part of the day, **`មិញ` (*minh*)** marks a **very rece
 
 ## Structure
 
-> **At the beginning (most common: sets the past time frame):** `[Time Period] + មិញ (*minh*), [Subject] + [Verb] (+ [Object])`
+> **At the beginning (most common: sets the past time frame):** [Time Period] + មិញ (*minh*), [Subject] + [Verb] (+ [Object])
 >
-> **At the end (also natural in statements and questions):** `[Subject] + [Verb] (+ [Object]) + [Time Period] + មិញ (*minh*)`
+> **At the end (also natural in statements and questions):** [Subject] + [Verb] (+ [Object]) + [Time Period] + មិញ (*minh*)
 
 ## Earlier Today vs. Yesterday
 

@@ -30,6 +30,9 @@ khmer-grammar-wiki/
     ├── plugins/
     │   ├── rehype-audio-links.mjs     # Converts .mp3/.m4a/.ogg/.wav links into inline play buttons
     │   ├── rehype-casual-pronunciation.mjs # Converts optional `Casual` table column into Careful / Casual toggle
+    │   ├── rehype-example-audio.mjs   # Auto-injects inline speaker buttons for hashed Careful-mode audio clips
+    │   ├── rehype-external-links.mjs  # Opens external HTTP(S) links in a new tab with an external-link icon
+    │   ├── rehype-structure-blocks.mjs # Transforms `## Structure` blockquotes into styled Formula Cards
     │   └── rehype-responsive-tables.mjs # Wraps Markdown tables for mobile horizontal scrolling
     ├── utils/
     │   ├── categories.ts              # Category metadata, ordering, and labels
@@ -137,7 +140,7 @@ related:
 
 ## Structure
 
-> **[Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])**
+> [Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])
 
 ## Examples
 
@@ -154,6 +157,8 @@ related:
 
 ### Optional Features Supported Automatically
 
+- **Structure Formula Cards:** Write `## Structure` patterns as clean Markdown blockquotes without backticks or outer bold wrappers (e.g., `> [Subject] + កំពុង (*kom-pong*) + [Verb] (+ [Object])`, or with a bold label prefix like `> **Question:** [Statement] + ត្រង់ណា (*trong naa*)?`). At build time, `src/plugins/rehype-structure-blocks.mjs` transforms them into accessible Formula Cards with neutral slot pills, stacked Khmer + romanization accent chips, dashed optional pills, and a legend when optional parts are present.
 - **Casual Pronunciation Toggle:** Add a `Casual` column next to `Romanization` in any `## Examples` table whenever sentences shorten or blend in natural speech (leave individual rows blank or `—` when they don't change). `src/plugins/rehype-casual-pronunciation.mjs` merges it into the `Romanization` column at build time and adds a **Careful | Casual** toggle above the table.
 - **Inline Audio Clips:** Add an `Audio` column to the example table with plain Markdown links like `[Play](/audio/<page-slug>/ex1.mp3)`. `src/plugins/rehype-audio-links.mjs` converts them into play buttons at build time and prepends the site `base` path automatically.
 - **Related Grammar Notes:** Do not add a manual `## Related` section in Markdown—`src/components/Footer.astro` reads the frontmatter `related` array and renders linked cards automatically.
+- **External Links:** Write external links in Markdown using standard `[Label](https://...)` syntax. At build time, `src/plugins/rehype-external-links.mjs` automatically adds `target="_blank"`, `rel="noopener noreferrer"`, the `kgw-external-link` class, and an inline external-link icon to every external `http://` or `https://` link. When adding external links directly inside `.astro` components (such as `Footer.astro`), manually include `class="kgw-external-link"`, `target="_blank"`, `rel="noopener noreferrer"`, and the `.kgw-external-link__icon` SVG so they match Markdown links.

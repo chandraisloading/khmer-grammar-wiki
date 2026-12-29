@@ -20,18 +20,15 @@ While `ឱ្យ` (*aoy*) literally means **"to give"** or **"so that"**, placin
 
 ## Structure
 
-> **[Verb] (+ [Object]) + ឱ្យ (*aoy*) + [Adjective / Manner]!**
+> [Verb] (+ [Object]) + ឱ្យ (*aoy*) + [Adjective / Manner]!
 
 ## Examples
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
 | Drink a lot of water! | ផឹកទឹកឱ្យច្រើន! | *pheuk teuk aoy jreun!* |
-| Get a lot of rest! | សម្រាកឱ្យច្រើន! | *som-raak aoy jreun!* |
 | Eat until you're full! | ញ៉ាំបាយឱ្យឆ្អែត! | *nham baay aoy ch'aet!* |
 | Drive carefully! | បើកឡានឱ្យប្រយ័ត្ន! | *baek laan aoy pro-yat!* |
-| Go to sleep early! | គេងឱ្យលឿន! | *keng aoy leun!* |
-| Study hard / well! | រៀនឱ្យពូកែ! | *rean aoy puu-kae!* |
 
 ## Notes & Common Mistakes
 

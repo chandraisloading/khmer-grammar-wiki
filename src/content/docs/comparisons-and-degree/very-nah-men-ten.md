@@ -11,6 +11,7 @@ related:
   - comparisons-and-degree/too-much-pek
   - tone-emphasis-and-reactions/emphasis-mong
   - tone-emphasis-and-reactions/frustration-meh
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -24,7 +25,7 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 
 ## Structure
 
-> **[Subject] + [Adjective / Feeling Verb] + ណាស់ (*nah*) / មែនទែន (*men ten*)**
+> [Subject] + [Adjective / Feeling Verb] + ណាស់ (*nah*) / មែនទែន (*men ten*)
 
 ## Examples
 

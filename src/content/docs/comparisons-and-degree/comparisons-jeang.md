@@ -11,6 +11,7 @@ related:
   - comparisons-and-degree/even-more-kan-tae
   - comparisons-and-degree/more-and-more-teuv
   - comparisons-and-degree/like-doech
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -21,17 +22,17 @@ Khmer adjectives never change form (no *-er* or *-est* endings). Instead, `ជ�
 
 | Meaning | Pattern | Romanization |
 | :--- | :--- | :--- |
-| more [adj] than B | `[Adj] + ជាង + B` | *[Adj] jeang B* |
-| more [adj] than before | `[Adj] + ជាងមុន` | *[Adj] jeang mun* |
-| the most [adj] *(lit. "more than others")* | `[Adj] + ជាងគេ` | *[Adj] jeang ke* |
+| more [adj] than B | `[Adj]` + `ជាង` + `B` | *[Adj] jeang B* |
+| more [adj] than before | `[Adj]` + `ជាងមុន` | *[Adj] jeang mun* |
+| the most [adj] *(lit. "more than others")* | `[Adj]` + `ជាងគេ` | *[Adj] jeang ke* |
 
 ## Structure
 
-> **Comparing A & B:** `A + [Adjective] + ជាង (jeang) + B`
+> **Comparing A & B:** [A] + [Adjective] + ជាង (*jeang*) + [B]
 >
-> **More than before:** `A + [Adjective] + ជាងមុន (jeang mun)`
+> **More than before:** [A] + [Adjective] + ជាងមុន (*jeang mun*)
 >
-> **The most (Superlative):** `A + [Adjective / Verb] + ជាងគេ (jeang ke)`
+> **The most (Superlative):** [A] + [Adjective / Verb] + ជាងគេ (*jeang ke*)
 
 ## Examples
 

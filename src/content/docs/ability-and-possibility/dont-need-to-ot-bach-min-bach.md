@@ -12,6 +12,7 @@ related:
   - ability-and-possibility/need-trov-kaa
   - suggestions-advice-and-requests/dont-kom
   - sentence-basics/negation-te
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -29,9 +30,9 @@ In casual speech, `មិនបាច់` (*min bach*) very often compresses to 
 
 ## Structure
 
-> **Don't need to / don't have to [do]:** `([Subject]) + អត់បាច់ (*ot bach*) / មិនបាច់ (*min bach*) + [Verb] (+ [Object]) + ទេ (*te*)`
+> **Don't need to / don't have to [do]:** ([Subject]) + អត់បាច់ (*ot bach*) / មិនបាច់ (*min bach*) + [Verb] (+ [Object]) + ទេ (*te*)
 >
-> **Short reply ("No need / Don't bother"):** `អត់បាច់ទេ (*ot bach te*)` / `មិនបាច់ទេ (*min bach te*)`
+> **Short reply ("No need / Don't bother"):** អត់បាច់ទេ (*ot bach te*) / មិនបាច់ទេ (*min bach te*)
 
 ## Examples
 

@@ -10,6 +10,7 @@ sidebar:
 related:
   - asking-questions/when-ang-kal-pel-naa
   - time-and-duration/when-in-the-past-neuv
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -33,13 +34,11 @@ In casual speech, `ថ្ងៃណា` (*thngai naa*) often drops the opening *t
 
 ## Structure
 
-> **Basic "When?" (start or end of question):**
-> `ពេលណា (*pel naa*) / កាលណា (*kal naa*) + [Subject] + [Verb]... ?`
+> **Basic "When?" (start or end of question):** ពេលណា (*pel naa*) / កាលណា (*kal naa*) + [Subject] + [Verb]... ?
 > *or*
-> `[Subject] + [Verb] + ពេលណា? (*pel naa?*) / កាលណា? (*kal naa?*)`
+> [Subject] + [Verb] + ពេលណា? (*pel naa?*) / កាលណា? (*kal naa?*)
 >
-> **Specific time unit ("What day / month / year?"):**
-> `[Subject] + [Verb] + [Time Unit: ថ្ងៃ / ខែ / ឆ្នាំ] + ណា? (*naa?*)`
+> **Specific time unit ("What day / month / year?"):** [Subject] + [Verb] + [Time Unit: ថ្ងៃ / ខែ / ឆ្នាំ] + ណា? (*naa?*)
 
 ## Examples
 

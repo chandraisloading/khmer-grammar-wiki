@@ -22,7 +22,7 @@ In casual speech, `ទើប` (*teup*) is almost always pronounced **`tum`** (fi
 
 ## Structure
 
-> **[Subject] + ទើប(តែ) (*teup (tae)*) + [Verb] (+ [Object])**
+> [Subject] + ទើប(តែ) (*teup (tae)*) + [Verb] (+ [Object])
 
 ## Examples
 

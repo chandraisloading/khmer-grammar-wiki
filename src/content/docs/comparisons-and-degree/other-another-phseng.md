@@ -11,6 +11,7 @@ related:
   - comparisons-and-degree/same-similar-different-knea
   - counting-and-amounts/more-again-teat
   - explaining-and-framing-ideas/besides-outside-of-kraov-pii
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -21,14 +22,14 @@ In daily speech, `ផ្សេង` (*phseng*) frequently appears in two core pat
 
 | Meaning | Khmer | Romanization | Everyday Use |
 | :--- | :--- | :--- | :--- |
-| **another / a different [noun]** | `[Noun] + ផ្សេង` | *[Noun] + phseng* | `ភេសជ្ជៈផ្សេង` (*phe-sa-jeak phseng*, other drinks), `កន្លែងផ្សេង` (*kon-laeng phseng*, another place), `ថ្ងៃផ្សេង` (*thngai phseng*, another day), `អ្នកផ្សេង` (*neak phseng*, someone else / other people) |
-| **various / different kinds of** | `[Noun] + ផ្សេងៗ` | *[Noun] + phseng-phseng* | `ផ្លែឈើផ្សេងៗ` (*phlae-cheu phseng-phseng*, various fruits), `រឿងផ្សេងៗ` (*reung phseng-phseng*, various things) |
+| **another / a different [noun]** | `[Noun]` + `ផ្សេង` | *[Noun] + phseng* | `ភេសជ្ជៈផ្សេង` (*phe-sa-jeak phseng*, other drinks), `កន្លែងផ្សេង` (*kon-laeng phseng*, another place), `ថ្ងៃផ្សេង` (*thngai phseng*, another day), `អ្នកផ្សេង` (*neak phseng*, someone else / other people) |
+| **various / different kinds of** | `[Noun]` + `ផ្សេងៗ` | *[Noun] + phseng-phseng* | `ផ្លែឈើផ្សេងៗ` (*phlae-cheu phseng-phseng*, various fruits), `រឿងផ្សេងៗ` (*reung phseng-phseng*, various things) |
 
 ## Structure
 
-> **"Another / a different [noun]":** `[Noun] + ផ្សេង (*phseng*)`
+> **"Another / a different [noun]":** [Noun] + ផ្សេង (*phseng*)
 >
-> **"Various / different kinds of [noun]":** `[Noun] + ផ្សេងៗ (*phseng-phseng*)`
+> **"Various / different kinds of [noun]":** [Noun] + ផ្សេងៗ (*phseng-phseng*)
 
 ## Examples
 

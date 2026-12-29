@@ -24,9 +24,9 @@ In casual speech, `អញ្ចឹងបាន` (*an-jung baan*) drops its openi
 
 ## Structure
 
-> **Emphasizing the reason ("...that's why..."):** `[Reason], អញ្ចឹងបាន (*an-jung baan*) + [Result]`
+> **Emphasizing the reason ("...that's why..."):** [Reason], អញ្ចឹងបាន (*an-jung baan*) + [Result]
 >
-> **Reacting to an explanation ("Ah, so that's why!"):** `អញ្ចឹងបានអញ្ចឹង! (*an-jung baan an-jung!*)`
+> **Reacting to an explanation ("Ah, so that's why!"):** អញ្ចឹងបានអញ្ចឹង! (*an-jung baan an-jung!*)
 
 ## Examples
 

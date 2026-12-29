@@ -5,6 +5,7 @@ pagefind: false
 tableOfContents: true
 sidebar:
   order: 3
+audioAllTables: true
 ---
 
 Khmer doesn't have one single universal way to spell words in English letters. If you've ever looked up Khmer online, you've probably seen the exact same word spelled four different ways, like `ខ្ញុំ` written as *khnom*, *knhom*, *khnyom*, or *nhom*.

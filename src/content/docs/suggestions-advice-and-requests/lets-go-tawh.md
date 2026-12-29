@@ -20,21 +20,17 @@ Because `តោះ` (*tawh*) works as a complete phrase on its own (`តោះ!`
 
 ## Structure
 
-> **Standalone ("Let's go! / Come on!"):** `តោះ! (*tawh!*)` or `តោះយើង! (*tawh yeung!*)`
+> **Standalone ("Let's go! / Come on!"):** តោះ! (*tawh!*) or តោះយើង! (*tawh yeung!*)
 >
-> **Suggesting an action ("Let's [do X]"):** `តោះ (*tawh*) + (យើង *yeung*) + [Verb] (+ [Object])`
+> **Suggesting an action ("Let's [do X]"):** តោះ (*tawh*) (+ យើង *yeung*) + [Verb] (+ [Object])
 
 ## Examples
 
-| English | Khmer | Romanization | Casual |
-| :--- | :--- | :--- | :--- |
-| Let's go! / Come on! | តោះ! | *tawh!* | — |
-| Come on, let's go! *(lit. "Let's us!")* | តោះយើង! | *tawh yeung!* | — |
-| Come on, let's eat! | តោះ ញ៉ាំបាយ! | *tawh, nham baay!* | — |
-| Come on, let's go home! | តោះ យើងទៅផ្ទះ! | *tawh, yeung teuv phteah!* | — |
-| Let's go get coffee! | តោះ ទៅផឹកកាហ្វេ! | *tawh, teuv pheuk kaa-fe!* | — |
-| Let's stop and rest a little! | តោះ ឈប់សម្រាកបន្តិច! | *tawh, chhop som-raak bon-tik!* | *tawh, chhop som-raak n'tik!* |
-| Come on, let's go hang out! | តោះបង ទៅដើរលេង! | *tawh bong, teuv daeu lang!* | — |
+| English | Khmer | Romanization |
+| :--- | :--- | :--- |
+| Come on, let's go! *(lit. "Let's us!")* | តោះយើង! | *tawh yeung!* |
+| Come on, let's eat! | តោះ ញ៉ាំបាយ! | *tawh, nham baay!* |
+| Come on, let's go hang out! | តោះបង ទៅដើរលេង! | *tawh bong, teuv daeu lang!* |
 
 ## Notes & Common Mistakes
 

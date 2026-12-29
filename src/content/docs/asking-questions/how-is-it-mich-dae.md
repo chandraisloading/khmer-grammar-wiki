@@ -19,7 +19,7 @@ related:
 
 ## Structure
 
-> **[Topic / Experience] + ម៉េចដែរ (*mich dae*)?**
+> [Topic / Experience] + ម៉េចដែរ (*mich dae*)?
 
 ## Examples
 

@@ -11,6 +11,7 @@ related:
   - connecting-ideas-and-conjunctions/as-long-as-aoy-ta
   - connecting-ideas-and-conjunctions/even-if-still-kaw-daeoy
   - connecting-ideas-and-conjunctions/in-case-ka-ra-ney
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -29,9 +30,9 @@ In casual speech, `បើសិនជា` (*ba-sen jea*) is almost always shorte
 
 ## Structure
 
-> **At the beginning:** `បើ (*ba*) / បើសិនជា (*ba-sen jea*) + [Condition], [Result]`
+> **At the beginning:** បើ (*ba*) / បើសិនជា (*ba-sen jea*) + [Condition], [Result]
 >
-> **In the middle:** `[Result] + បើ (*ba*) + [Condition]`
+> **In the middle:** [Result] + បើ (*ba*) + [Condition]
 
 ## Examples
 

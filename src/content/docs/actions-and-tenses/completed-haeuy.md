@@ -22,7 +22,7 @@ In casual speech, `ហើយ` (*haeuy*) is often lightened to **`haey`** or **`h
 
 ## Structure
 
-> **[Subject] + [Verb] (+ [Object]) + ហើយ (*haeuy*)**
+> [Subject] + [Verb] (+ [Object]) + ហើយ (*haeuy*)
 
 ## Examples
 

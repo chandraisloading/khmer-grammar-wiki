@@ -19,7 +19,7 @@ The core meaning of **`តាម` (*taam*)** is **"to follow / go along."** Used
 
 ## Structure
 
-> **"On / via / through [medium / route]":** `[Subject] + [Verb] (+ [Object]) + តាម (*taam*) + [Route / Platform / Medium]`
+> **"On / via / through [medium / route]":** [Subject] + [Verb] (+ [Object]) + តាម (*taam*) + [Route / Platform / Medium]
 
 ## Examples
 

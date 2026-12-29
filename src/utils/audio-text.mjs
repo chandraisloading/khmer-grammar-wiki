@@ -5,7 +5,8 @@ export const VOICE_SREYMOM = 'km-KH-SreymomNeural';
 export const DEFAULT_VOICE = VOICE_PISETH;
 export const DEFAULT_RATE = '-15%';
 export const DEFAULT_SPACE_PAUSE = '250ms';
-export const DEFAULT_DIALOGUE_PAUSE = '0ms';
+export const DEFAULT_SENTENCE_PAUSE = '300ms';
+export const DEFAULT_DIALOGUE_PAUSE = '200ms';
 
 function otherVoice(voice) {
   return voice === VOICE_PISETH ? VOICE_SREYMOM : VOICE_PISETH;
@@ -123,26 +124,33 @@ export function escapeXml(str) {
     .replace(/'/g, '&apos;');
 }
 
-function formatKhmerBody(text, spacePause) {
+function formatKhmerBody(text, spacePause, sentencePause) {
   const segmented = String(text).replace(/ពីរបី/g, '\u200Bពីរ\u200Bបី\u200B');
   return escapeXml(segmented).replace(
-    /(?<![។?!…]) +/g,
-    `<break time="${escapeXml(spacePause)}"/>`
+    /([។?!…])? +/g,
+    (_match, punct) =>
+      punct
+        ? `${punct}<break time="${escapeXml(sentencePause)}"/>`
+        : `<break time="${escapeXml(spacePause)}"/>`
   );
 }
 
 /**
  * Builds Azure AI Speech SSML for a normalized Khmer example sentence.
  * - Multi-line dialogue turns (`\n`) alternate voices between A and B unless
- *   forced to a single voice (with no extra break by default, relying on
- *   Azure's natural voice-switch pause).
- * - Clause spaces in Khmer (spaces not already following sentence-ending
- *   punctuation like `។`, `?`, `!`, `…`) receive a brief 250ms pause.
+ *   forced to a single voice, using `<mstts:silence>` (`Tailing-exact` at
+ *   `200ms` and `Leading-exact` at `0ms`) between turns for a brief, exact
+ *   speaker-turn pause instead of Azure's long default voice-switch padding.
+ * - Sentence spaces within the same speaker voice (spaces following `។`, `?`,
+ *   `!`, or `…`) receive a 300ms pause.
+ * - Clause spaces in Khmer (spaces not following sentence-ending punctuation)
+ *   receive a brief 250ms pause.
  */
 export function buildSsml(normalizedText, options = {}) {
   const override = options.override;
   const rate = override?.rate || options.rate || DEFAULT_RATE;
   const spacePause = options.spacePause || DEFAULT_SPACE_PAUSE;
+  const sentencePause = options.sentencePause || DEFAULT_SENTENCE_PAUSE;
   const dialoguePause = options.dialoguePause || DEFAULT_DIALOGUE_PAUSE;
 
   if (override?.ssml && override.ssml.trim().startsWith('<speak')) {
@@ -178,7 +186,7 @@ export function buildSsml(normalizedText, options = {}) {
   const uniqueVoices = [...new Set(turns.map((t) => t.voice))];
   if (uniqueVoices.length === 1) {
     const body = turns
-      .map((t) => formatKhmerBody(t.text, spacePause))
+      .map((t) => formatKhmerBody(t.text, spacePause, sentencePause))
       .join(hasDialogueBreak ? `<break time="${escapeXml(dialoguePause)}"/>` : ' ');
     return (
       `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="km-KH">` +
@@ -190,21 +198,24 @@ export function buildSsml(normalizedText, options = {}) {
 
   const voiceBlocks = turns
     .map((t, idx) => {
-      const body = formatKhmerBody(t.text, spacePause);
-      const trailingBreak =
-        hasDialogueBreak && idx < turns.length - 1
-          ? `<break time="${escapeXml(dialoguePause)}"/>`
+      const body = formatKhmerBody(t.text, spacePause, sentencePause);
+      const leadingSilence =
+        idx > 0 ? '<mstts:silence type="Leading-exact" value="0ms"/>' : '';
+      const tailingSilence =
+        idx < turns.length - 1
+          ? `<mstts:silence type="Tailing-exact" value="${escapeXml(dialoguePause || '0ms')}"/>`
           : '';
       return (
         `<voice name="${escapeXml(t.voice)}">` +
-        `<prosody rate="${escapeXml(rate)}">${body}${trailingBreak}</prosody>` +
+        `${leadingSilence}${tailingSilence}` +
+        `<prosody rate="${escapeXml(rate)}">${body}</prosody>` +
         `</voice>`
       );
     })
     .join('');
 
   return (
-    `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="km-KH">` +
+    `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="http://www.w3.org/2001/mstts" xml:lang="km-KH">` +
     `${voiceBlocks}</speak>`
   );
 }

@@ -11,6 +11,7 @@ related:
   - comparisons-and-degree/other-another-phseng
   - time-and-duration/number-of-times-dong
   - counting-and-amounts/a-little-bon-tik-vs-tik-tik
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -29,7 +30,7 @@ It shows up constantly in a handful of everyday expressions:
 
 ## Structure
 
-> **[Verb / Amount / Phrase] + ទៀត (*teat*)**
+> [Verb / Amount / Phrase] + ទៀត (*teat*)
 
 ## Examples
 

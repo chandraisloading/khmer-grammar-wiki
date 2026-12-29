@@ -39,9 +39,9 @@ A quick reference of everyday Khmer **emotion and feeling words**. Notice that m
 
 Like other adjectives and state verbs in Khmer, these words work directly after a subject with **no *"to be"* verb needed** (`ខ្ញុំសប្បាយចិត្ត` *knhom sab-baay-jet*, *"I am happy"*).
 
-> **Basic feeling statement:** `[Subject] + [Emotion] (+ ណាស់ nah, "very")`
+> **Basic feeling statement:** [Subject] + [Emotion] (+ ណាស់ *nah*)
 >
-> **Negating a feeling:** `[Subject] + អត់ (*ot*) + [Emotion] + ទេ (*te*)`
+> **Negating a feeling:** [Subject] + អត់ (*ot*) + [Emotion] + ទេ (*te*)
 
 ## Using Emotion Words in Sentences
 

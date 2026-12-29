@@ -11,6 +11,7 @@ related:
   - sequencing-events/strict-sequence-haeuy-baan
   - sequencing-events/preferred-sequence-haeuy-jam
   - sequencing-events/before-mun-pel
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -28,9 +29,9 @@ For example:
 
 ## Structure
 
-> **[Subject] + [Verb] (+ [Object]) + សិន (*sin*)** *(first before other actions)*
+> [Subject] + [Verb] (+ [Object]) + សិន (*sin*) *(first before other actions)*
 >
-> **[Subject] + [Verb] (+ [Object]) + មុន (*mun*)** *(first ahead of other people)*
+> [Subject] + [Verb] (+ [Object]) + មុន (*mun*) *(first ahead of other people)*
 
 ## Examples
 

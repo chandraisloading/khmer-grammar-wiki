@@ -25,11 +25,11 @@ Do not drop `ការ` (*kaa*) when you mean *"need [something]"*. Plain **`ត
 
 ## Structure
 
-> **Needing a thing / noun:** `[Subject] + ត្រូវការ (*trov-kaa*) + [Noun]`
+> **Needing a thing / noun:** [Subject] + ត្រូវការ (*trov-kaa*) + [Noun]
 >
-> **Needing someone to do something:** `[Subject] + ត្រូវការឱ្យ (*trov-kaa aoy*) + [Someone] + [Action]`
+> **Needing someone to do something:** [Subject] + ត្រូវការឱ្យ (*trov-kaa aoy*) + [Someone] + [Action]
 >
-> **Not needing something:** `[Subject] + អត់ត្រូវការ (*ot trov-kaa*) + ([Noun]) + ទេ (*te*)`
+> **Not needing something:** [Subject] + អត់ត្រូវការ (*ot trov-kaa*) + ([Noun]) + ទេ (*te*)
 
 ## Examples
 
@@ -42,5 +42,5 @@ Do not drop `ការ` (*kaa*) when you mean *"need [something]"*. Plain **`ត
 ## Notes & Common Mistakes
 
 - **`ត្រូវការ` (*trov-kaa*) vs. `ត្រូវ(តែ)` (*trov(-tae)*):** Use **`ត្រូវការ` (*trov-kaa*)** for needing a **thing** or requirement (*"I need water"*). When talking about an **action you have to / must do** (*"I must drink water"*, *"I have to go to work"*), use [`ត្រូវ(តែ)` (*trov(-tae)*)](/khmer-grammar-wiki/ability-and-possibility/must-have-to-trov-tae/).
-- **Needing someone else to do something:** Pairing `ត្រូវការ` (*trov-kaa*) with `ឱ្យ` (*aoy*) is the natural everyday way to say *"need help"* (`ត្រូវការឱ្យខ្ញុំជួយ` *trov-kaa aoy knhom juoy*). See [Having Someone Do Something: ឱ្យ (aoy)](/khmer-grammar-wiki/suggestions-advice-and-requests/having-someone-do-aoy/).
+- **Needing someone else to do something:** Pairing `ត្រូវការ` (*trov-kaa*) with `ឱ្យ` (*aoy*) is the natural everyday way to say *"need help"* (`ត្រូវការឱ្យខ្ញុំជួយ` *trov-kaa aoy knhom juoy*). See [Having Someone Do Something: \[Verb\] + ឱ្យ (aoy)](/khmer-grammar-wiki/suggestions-advice-and-requests/having-someone-do-aoy/).
 - **Negating `ត្រូវការ` (*trov-kaa*):** Place `អត់` (*ot*) before `ត្រូវការ` (*trov-kaa*) and `ទេ` (*te*) at the end. See [Negation: អត់ ... ទេ (ot ... te)](/khmer-grammar-wiki/sentence-basics/negation-te/).

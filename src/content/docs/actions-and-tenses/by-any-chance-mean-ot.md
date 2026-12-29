@@ -20,7 +20,7 @@ It is especially common when checking whether someone happened to see, take, or 
 
 ## Structure
 
-> **([Subject]) + មាន (*mean*) + [Verb / Action] + អត់ (*ot*)?**
+> ([Subject]) + មាន (*mean*) + [Verb / Action] + អត់ (*ot*)?
 
 ## Examples
 

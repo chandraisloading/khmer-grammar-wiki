@@ -28,7 +28,7 @@ related:
 
 ## Structure
 
-> **`[Subject] + [Action] + មួយ [Time Unit] ពេញ (*muoy [Time Unit] pinh*)`**
+> [Subject] + [Action] + មួយ (*muoy*) + [Time Unit] + ពេញ (*pinh*)
 
 ## Examples
 

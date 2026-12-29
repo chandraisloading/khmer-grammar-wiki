@@ -10,6 +10,7 @@ sidebar:
 related:
   - emotions-and-feelings/feelings-for-someone-jom-nuah
   - connecting-ideas-and-conjunctions/in-order-to-dam-bei
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -25,9 +26,9 @@ In casual speech, the first syllable of `សម្រាប់` (*som-rap*) can 
 
 ## Structure
 
-> **Intended for someone / something:** `[Noun / Thing] + សម្រាប់ (*som-rap*) + [Person / Use]`
+> **Intended for someone / something:** [Noun / Thing] + សម្រាប់ (*som-rap*) + [Person / Use]
 >
-> **Perspective ("For me, ..."):** `សម្រាប់ (*som-rap*) + [Person], [Statement]`
+> **Perspective ("For me, ..."):** សម្រាប់ (*som-rap*) + [Person], [Statement]
 
 ## Examples
 

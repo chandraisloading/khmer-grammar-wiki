@@ -11,6 +11,7 @@ related:
   - connecting-ideas-and-conjunctions/because-pii-proah
   - explaining-and-framing-ideas/because-of-blame-maok-pii
   - explaining-and-framing-ideas/thats-why-an-jung-baan
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -26,9 +27,9 @@ In casual speech, `ម៉េចបាន` (*mich baan*) shifts to **`mitt baan`*
 
 ## Structure
 
-> **Full "Why?" question:** `ម៉េច (*mich*) / ម៉េចបាន (*mich baan*) / ហេតុអី (*haet ey*) + [Statement]`
+> **Full "Why?" question:** ម៉េច (*mich*) / ម៉េចបាន (*mich baan*) / ហេតុអី (*haet ey*) + [Statement]
 >
-> **Standalone "Why?":** `ម៉េច (បាន) អញ្ចឹង? (*mich (baan) an-jung?*)` *(casual)* / `ហេតុអី? (*haet ey?*)` *(more formal)*
+> **Standalone "Why?":** ម៉េច (បាន) អញ្ចឹង? (*mich (baan) an-jung?*) *(casual)* / ហេតុអី? (*haet ey?*) *(more formal)*
 
 ## Examples
 

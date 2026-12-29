@@ -26,7 +26,7 @@ In casual speech, `ពីអង្កាល់` (*pii ang-kal*) often drops *ang
 
 ## Structure
 
-> **Asking when a past event happened:** `[Subject] + [Event / Verb] + ពី (*pii*) + អង្កាល់? (*ang-kal?*) / ពេលណា? (*pel naa?*)`
+> **Asking when a past event happened:** [Subject] + [Event / Verb] + ពី (*pii*) + អង្កាល់? (*ang-kal?*) / ពេលណា? (*pel naa?*)
 
 ## Examples
 

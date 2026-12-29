@@ -26,7 +26,7 @@ In casual speech, the final *-l* in `ក្បាល` (*kbaal*) often drops to *
 
 ## Structure
 
-> **[Noun] + [Number] + [Classifier]**
+> [Noun] + [Number] + [Classifier]
 
 ## Examples
 

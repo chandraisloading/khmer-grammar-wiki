@@ -11,6 +11,7 @@ related:
   - asking-questions/what-ey-vs-mich
   - asking-questions/how-to-do-mich
   - asking-questions/how-is-it-mich-dae
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -33,9 +34,9 @@ Swapping `ម៉េច` (*mich*) and `អី` (*ey*) on the exact same verb chan
 
 ## Structure
 
-> **Opinions / Speech / Actions:** `[Subject] + [គិត kit / ថា thaa / ធ្វើ thveu] + ម៉េច (mich)?`
+> **Opinions / Speech / Actions:** [Subject] + [គិត kit / ថា thaa / ធ្វើ thveu] + ម៉េច (*mich*)?
 >
-> **Characteristics / Elaboration ("What is X like?"):** `[Subject / Thing] + ម៉េចដែរ (mich dae)?`
+> **Characteristics / Elaboration ("What is X like?"):** [Subject / Thing] + ម៉េចដែរ (*mich dae*)?
 
 ## Examples
 
@@ -43,7 +44,7 @@ Swapping `ម៉េច` (*mich*) and `អី` (*ey*) on the exact same verb chan
 | :--- | :--- | :--- |
 | What do you think? *(opinion)* | គិតម៉េច? | *kit mich?* |
 | What did he/she say? | គាត់ថាម៉េច? | *kuot thaa mich?* |
-| What did he/she tell you? *(pattern: `ប្រាប់ [someone] ថាម៉េច?`)* | គាត់ប្រាប់បងថាម៉េច? | *kuot prap bong thaa mich?* |
+| What did he/she tell you? *(pattern: `ប្រាប់` [someone] `ថាម៉េច?`)* | គាត់ប្រាប់បងថាម៉េច? | *kuot prap bong thaa mich?* |
 | What should I do? / How should I do it? *(lit. "do how [is] good?")* | ធ្វើម៉េចល្អ? | *thveu mich la-aw?* |
 | What is he/she like? *(asking about characteristics)* | គាត់ម៉េចដែរ? | *kuot mich dae?* |
 

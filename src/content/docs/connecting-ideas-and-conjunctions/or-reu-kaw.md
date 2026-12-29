@@ -12,6 +12,7 @@ related:
   - connecting-ideas-and-conjunctions/but-pon-tae
   - asking-questions/question-ot
   - actions-and-tenses/completed-haeuy
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -25,11 +26,11 @@ related:
 
 ## Structure
 
-> **Between nouns / options:** `[Option A] + ឬ / ឬក៏ (*reu / reu-kaw*) + [Option B]`
+> **Between nouns / options:** [Option A] + ឬ / ឬក៏ (*reu / reu-kaw*) + [Option B]
 >
-> **Between actions / clauses:** `[Clause A], ឬ / ឬក៏ (*reu / reu-kaw*) + [Clause B]`
+> **Between actions / clauses:** [Clause A], ឬ / ឬក៏ (*reu / reu-kaw*) + [Clause B]
 >
-> **Common "already or not yet?" question:** `[Subject] + [Verb] (+ [Object]) + ហើយឬនៅ (*haeuy reu neuv*)?`
+> **Common "already or not yet?" question:** [Subject] + [Verb] (+ [Object]) + ហើយឬនៅ (*haeuy reu neuv*)?
 
 ## Examples
 

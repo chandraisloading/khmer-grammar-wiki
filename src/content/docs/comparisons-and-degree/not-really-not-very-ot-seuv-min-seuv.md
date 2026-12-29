@@ -10,6 +10,7 @@ sidebar:
 related:
   - tone-emphasis-and-reactions/not-at-all-sawh
   - sentence-basics/negation-te
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -25,9 +26,9 @@ They **soften** plain negation so your statement sounds polite and natural rathe
 
 ## Structure
 
-> **With an adjective ("not very / not that [adj]"):** `[Subject] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Adjective] (+ ទេ *te*)`
+> **With an adjective ("not very / not that [adj]"):** [Subject] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Adjective] (+ ទេ *te*)
 >
-> **With a verb ("don't really [verb]"):** `[Subject] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Verb] (+ [Object]) (+ ទេ *te*)`
+> **With a verb ("don't really [verb]"):** [Subject] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Verb] (+ [Object]) (+ ទេ *te*)
 
 ## Examples
 

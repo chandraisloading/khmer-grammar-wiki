@@ -10,6 +10,7 @@ sidebar:
 related:
   - ability-and-possibility/need-trov-kaa
   - ability-and-possibility/dont-need-to-ot-bach-min-bach
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -27,9 +28,9 @@ In casual speech, `ត្រូវតែ` (*trov-tae*) lightens to **`trov-ta`**
 
 ## Structure
 
-> **"Must / really have to [do]" (strong):** `[Subject] + ត្រូវតែ (*trov-tae*) + [Action]`
+> **"Must / really have to [do]" (strong):** [Subject] + ត្រូវតែ (*trov-tae*) + [Action]
 >
-> **"Have to / need to [do]" (neutral):** `[Subject] + ត្រូវ (*trov*) + [Action]`
+> **"Have to / need to [do]" (neutral):** [Subject] + ត្រូវ (*trov*) + [Action]
 
 ## Examples
 

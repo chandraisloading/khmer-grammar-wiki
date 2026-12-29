@@ -22,11 +22,11 @@ It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khm
 
 ## Structure
 
-> **Not yet:** `[Subject] + អត់ទាន់ (*ot tuoan*) / មិនទាន់ (*min tuoan*) + [Verb] (+ [Object]) + ទេ (*te*)`
+> **Not yet:** [Subject] + អត់ទាន់ (*ot tuoan*) / មិនទាន់ (*min tuoan*) + [Verb] (+ [Object]) + ទេ (*te*)
 >
-> **Still not yet:** `[Subject] + នៅអត់ទាន់ (*neuv ot tuoan*) + [Verb] (+ [Object]) + ទេ (*te*)`
+> **Still not yet:** [Subject] + នៅអត់ទាន់ (*neuv ot tuoan*) + [Verb] (+ [Object]) + ទេ (*te*)
 >
-> **Short reply:** `អត់ទាន់ទេ (*ot tuoan te*)`: *"Not yet."*
+> **Short reply:** អត់ទាន់ទេ (*ot tuoan te*): *"Not yet."*
 
 ## Examples
 

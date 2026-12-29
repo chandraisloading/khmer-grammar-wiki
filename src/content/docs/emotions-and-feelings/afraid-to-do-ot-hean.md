@@ -10,6 +10,7 @@ sidebar:
 related:
   - emotions-and-feelings/afraid-that-khlaach-thaa
   - emotions-and-feelings/emotional-states-with-objects
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -18,14 +19,14 @@ related:
 
 | Meaning | Expression | Romanization |
 | :--- | :--- | :--- |
-| not afraid to / dare to [do something] | `ហ៊ាន + [Verb]` | *hean + [Verb]* |
-| afraid / scared to [do something] *(lit. "don't dare to")* | `អត់ហ៊ាន + [Verb]` | *ot-hean + [Verb]* |
+| not afraid to / dare to [do something] | `ហ៊ាន` + `[Verb]` | *hean + [Verb]* |
+| afraid / scared to [do something] *(lit. "don't dare to")* | `អត់ហ៊ាន` + `[Verb]` | *ot-hean + [Verb]* |
 
 ## Structure
 
-> **Not afraid / Dare to do something:** `[Subject] + ហ៊ាន (*hean*) + [Verb]`
+> **Not afraid / Dare to do something:** [Subject] + ហ៊ាន (*hean*) + [Verb]
 >
-> **Afraid to do something:** `[Subject] + អត់ហ៊ាន (*ot-hean*) + [Verb] (+ ទេ te)`
+> **Afraid to do something:** [Subject] + អត់ហ៊ាន (*ot-hean*) + [Verb] (+ ទេ *te*)
 
 ## Examples
 

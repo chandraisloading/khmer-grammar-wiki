@@ -12,6 +12,7 @@ related:
   - asking-questions/where-neuv-naa
   - asking-questions/when-pel-naa-kal-naa
   - asking-questions/what-ey-vs-mich
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -32,11 +33,11 @@ Just like other Khmer question words, `[Noun] + ណា` (*naa*) or `មួយណ
 
 ## Structure
 
-> **Which one?:** `[Subject] + [Verb] + មួយណា? (*muoy naa?*)`
+> **Which one?:** [Subject] + [Verb] + មួយណា? (*muoy naa?*)
 >
-> **Which [noun]?:** `[Subject] + [Verb] + [Noun] + ណា? (*naa?*)`
+> **Which [noun]?:** [Subject] + [Verb] + [Noun] + ណា? (*naa?*)
 >
-> **Which [noun / one] is [adjective]?:** `[Noun / មួយ] + ណា (*naa*) + [Adjective]?`
+> **Which [noun / one] is [adjective]?:** [Noun / មួយ] + ណា (*naa*) + [Adjective]?
 
 ## Examples
 

@@ -11,6 +11,7 @@ related:
   - time-and-duration/recent-past-time-minh
   - time-and-duration/now-ey-leuv
   - time-and-duration/early-and-late-leun-yeut
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -29,9 +30,9 @@ In casual speech, `ថ្ងៃ` (*thngai*) drops its opening *th-* to **`ngai`*
 
 ## Structure
 
-> **General / routine ("in the morning", "at night"):** `ពេល (*pel*) + [Time of Day], [Subject] + [Verb]`
+> **General / routine ("in the morning", "at night"):** ពេល (*pel*) + [Time of Day], [Subject] + [Verb]
 >
-> **Specific time ("this evening", "tomorrow morning", "earlier"):** `[Time of Day] + នេះ (*nih*) / ស្អែក (*s'aek*) / មិញ (*minh*)`
+> **Specific time ("this evening", "tomorrow morning", "earlier"):** [Time of Day] + នេះ (*nih*) / ស្អែក (*s'aek*) / មិញ (*minh*)
 
 ## Examples
 

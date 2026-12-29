@@ -11,6 +11,7 @@ related:
   - time-and-duration/ago-the-other-day-mun
   - sequencing-events/later-on-kraoy-maok
   - sequencing-events/next-after-bon-top-maok-vs-bon-top-pii
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -34,9 +35,9 @@ English actually uses the same logic when we say *"the days **following**"*.
 
 ## Structure
 
-> **"[Time amount] later":** `[Time Amount] + ក្រោយ (*kraoy*), [Clause]`
+> **"[Time amount] later":** [Time Amount] + ក្រោយ (*kraoy*), [Clause]
 >
-> **"Next [week / month / year]":** `[Time Unit] + ក្រោយ (*kraoy*)`
+> **"Next [week / month / year]":** [Time Unit] + ក្រោយ (*kraoy*)
 
 ## Examples
 

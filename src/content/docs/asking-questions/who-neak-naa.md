@@ -20,13 +20,13 @@ Just like other Khmer question words, `អ្នកណា` (*neak naa*) stays in
 
 ## Structure
 
-> **Subject ("Who did...?"):** `អ្នកណា (*neak naa*) + [Verb]... ?`
+> **Subject ("Who did...?"):** អ្នកណា (*neak naa*) + [Verb]... ?
 >
-> **Identity ("Who is...?"):** `[Person] + ជាអ្នកណា? (*jea neak naa?*)`
+> **Identity ("Who is...?"):** [Person] + ជាអ្នកណា? (*jea neak naa?*)
 >
-> **Object ("...with/to whom?"):** `[Subject] + [Verb] + ជាមួយអ្នកណា? (*jea-muoy neak naa?*)`
+> **Object ("...with/to whom?"):** [Subject] + [Verb] + ជាមួយអ្នកណា? (*jea-muoy neak naa?*)
 >
-> **Possessive ("Whose...?"):** `[Thing] + (របស់)អ្នកណា? (*(ro-boh) neak naa?*)`
+> **Possessive ("Whose...?"):** [Thing] + (របស់)អ្នកណា? (*(ro-boh) neak naa?*)
 
 ## Examples
 

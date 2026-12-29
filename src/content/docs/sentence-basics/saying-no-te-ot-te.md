@@ -26,11 +26,11 @@ In everyday spoken Khmer, there are three essential ways to answer **"no"** or *
 
 ## Structure
 
-> **Direct "No":** `ទេ (*te*)` / `អត់ទេ (*ot te*)`
+> **Direct "No":** ទេ (*te*) / អត់ទេ (*ot te*)
 >
-> **"No, thank you":** `អត់ទេ (*ot te*), អរគុណ (*aw-kun*)`
+> **"No, thank you":** អត់ទេ (*ot te*), អរគុណ (*aw-kun*)
 >
-> **"No problem / It's nothing":** `អត់អីទេ (*ot ey te*)` *(literally "no what/anything")*
+> **"No problem / It's nothing":** អត់អីទេ (*ot ey te*) *(literally "no what/anything")*
 
 ## Examples
 

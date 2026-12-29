@@ -22,9 +22,9 @@ related:
 
 ## Structure
 
-> **At the beginning ("Since [time / event], ..."):** `តាំងពី (*tang pii*) + [Time / Past Event] (+ មក *maok*), [Clause]`
+> **At the beginning ("Since [time / event], ..."):** តាំងពី (*tang pii*) + [Time / Past Event] (+ មក *maok*), [Clause]
 >
-> **At the end ("... since [time / event]"):** `[Clause] + តាំងពី (*tang pii*) + [Time / Past Event]`
+> **At the end ("... since [time / event]"):** [Clause] + តាំងពី (*tang pii*) + [Time / Past Event]
 
 ## Examples
 

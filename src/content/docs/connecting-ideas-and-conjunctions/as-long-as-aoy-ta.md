@@ -20,9 +20,9 @@ In casual speech, unstressed `តែ` (*tae*) lightens to **`ta`**, so `ឱ្�
 
 ## Structure
 
-> **At the beginning:** `ឱ្យតែ (*aoy-tae*) + [Condition], [Result]`
+> **At the beginning:** ឱ្យតែ (*aoy-tae*) + [Condition], [Result]
 >
-> **In the middle:** `[Result], ឱ្យតែ (*aoy-tae*) + [Condition]`
+> **In the middle:** [Result], ឱ្យតែ (*aoy-tae*) + [Condition]
 
 ## Examples
 

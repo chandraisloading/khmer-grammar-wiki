@@ -12,6 +12,7 @@ related:
   - ability-and-possibility/can-do-aach-baan
   - ability-and-possibility/able-to-manage-kaeut
   - ability-and-possibility/can-you-baan-ot
+audioAllTables: true
 ---
 
 ## Meaning & Usage
@@ -22,7 +23,7 @@ Because Khmer verbs don't change for tense, `[Action] + អត់បាន` work
 
 ## Structure
 
-> **"Can't / Couldn't [do something]":** `([Time]) + [Subject] + [Action] + អត់បាន (*ot baan*) + (ទេ *te*)`
+> **"Can't / Couldn't [do something]":** ([Time]) + [Subject] + [Action] + អត់បាន (*ot baan*) (+ ទេ *te*)
 
 ## Examples
 

@@ -28,11 +28,9 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 
 ## Structure
 
-> **"The first time that..." (often mid-sentence):**
-> `... (លើក)ទីមួយដែល (*(leuk) tii muoy dael*) / (លើក)ដំបូងដែល (*(leuk) dom-boung dael*) + [Event]`
+> **"The first time that..." (often mid-sentence):** ... (លើក)ទីមួយដែល (*(leuk) tii muoy dael*) / (លើក)ដំបូងដែល (*(leuk) dom-boung dael*) + [Event]
 >
-> **"When [event] happened for the first time..." (usually starts a sentence):**
-> `ពេល (*pel*) + [Event] + ដំបូង (*dom-boung*), + [Main Clause]`
+> **"When [event] happened for the first time..." (usually starts a sentence):** ពេល (*pel*) + [Event] + ដំបូង (*dom-boung*), + [Main Clause]
 
 ## Examples
 

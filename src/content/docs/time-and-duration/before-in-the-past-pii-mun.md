@@ -26,9 +26,9 @@ You will often hear **`កាលពីមុន` (*kal pii mun*)** at the start 
 
 ## Structure
 
-> **At the beginning (most common: positive & negative statements, contrasts):** `ពីមុន (*pii mun*) + [Subject] + [Verb / State]`
+> **At the beginning (most common: positive & negative statements, contrasts):** ពីមុន (*pii mun*) + [Subject] + [Verb / State]
 >
-> **At the end (positive statements & questions only):** `[Subject] + [Verb / State] + ពីមុន (*pii mun*)`
+> **At the end (positive statements & questions only):** [Subject] + [Verb / State] + ពីមុន (*pii mun*)
 
 ## Examples
 

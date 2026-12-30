@@ -7,7 +7,7 @@ const PHONETIC_EQUIVALENTS: ReadonlyArray<readonly string[]> = [
   ['te', 'dte'],
   ['tae', 'dtae'],
   ['ta', 'dta'],
-  ['tik', 'dtik'],
+  ['tich', 'dtich', 'tik', 'dtik', 'tech'],
   ['tuoan', 'dtuoan'],
   ['teup', 'dteup'],
   ['taam', 'dtaam'],
@@ -21,6 +21,9 @@ const PHONETIC_EQUIVALENTS: ReadonlyArray<readonly string[]> = [
   ['pon', 'bpon'],
   ['pong', 'bpong'],
   ['proah', 'broah'],
+  ['mech', 'mich'],
+  ['daoy', 'daeoy'],
+  ['baeu', 'ba'],
 ];
 
 function addVariant(set: Set<string>, value: string): void {

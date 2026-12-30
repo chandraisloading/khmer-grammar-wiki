@@ -260,12 +260,21 @@ function cleanRomanization(raw) {
   return trimmed.replace(/\*/g, '').trim();
 }
 
-function makeOptionalPrefix() {
+function makeOptParen(char) {
   return {
     type: 'element',
     tagName: 'span',
-    properties: { className: ['kgw-token__opt-prefix'] },
-    children: [{ type: 'text', value: 'Optional ' }],
+    properties: { className: ['kgw-token__opt-paren'], 'aria-hidden': 'true' },
+    children: [{ type: 'text', value: char }],
+  };
+}
+
+function makeSrOnly(text) {
+  return {
+    type: 'element',
+    tagName: 'span',
+    properties: { className: ['sr-only'] },
+    children: [{ type: 'text', value: text }],
   };
 }
 
@@ -300,8 +309,13 @@ function makeSlotToken(slotLabel, isOptional = false) {
   const classes = ['kgw-token', 'kgw-token--slot'];
   if (isOptional) classes.push('kgw-token--optional');
   const children = [];
-  if (isOptional) children.push(makeOptionalPrefix());
+  if (isOptional) {
+    children.push(makeOptParen('('), makeSrOnly('optional: '));
+  }
   children.push(...textWithKhmerSpans(slotLabel.trim()));
+  if (isOptional) {
+    children.push(makeOptParen(')'));
+  }
   return {
     type: 'element',
     tagName: 'span',
@@ -337,13 +351,15 @@ function makeKhmerToken(khmerText, romText, isOptional = false) {
       tagName: 'span',
       properties: { className: classes },
       children: [
-        makeOptionalPrefix(),
+        makeOptParen('('),
+        makeSrOnly('optional: '),
         {
           type: 'element',
           tagName: 'span',
           properties: { className: ['kgw-token__km-stack'] },
           children: stackChildren,
         },
+        makeOptParen(')'),
       ],
     };
   }
@@ -575,7 +591,12 @@ function tokenizeFormula(str, state, isInsideOptional = false) {
               type: 'element',
               tagName: 'span',
               properties: { className: ['kgw-token-group', 'kgw-token--optional'] },
-              children: [makeOptionalPrefix(), ...innerTokens],
+              children: [
+                makeOptParen('('),
+                makeSrOnly('optional: '),
+                ...innerTokens,
+                makeOptParen(')'),
+              ],
             });
           }
         }
@@ -777,6 +798,15 @@ function buildStructureCard(blockquoteNode) {
   if (rowElements.length === 0) return null;
 
   const cardChildren = [];
+  if (state.hasOptional) {
+    cardChildren.push({
+      type: 'element',
+      tagName: 'div',
+      properties: { className: ['kgw-structure__legend'] },
+      children: [{ type: 'text', value: '( ) = optional' }],
+    });
+  }
+
   if (rowElements.length > 1) {
     cardChildren.push({
       type: 'element',
@@ -809,7 +839,7 @@ function transformChildren(parent) {
     const child = parent.children[i];
     if (!child || child.type !== 'element') continue;
 
-    if (child.tagName === 'h2') {
+    if (child.tagName === 'h2' || child.tagName === 'h3') {
       const headingText = getTextContent(child).trim().toLowerCase();
       inStructureSection = headingText === 'structure';
       continue;

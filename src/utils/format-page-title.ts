@@ -8,7 +8,7 @@ const LATIN_RE = /[A-Za-z]/;
 // Must start with a Khmer character, optional-Khmer paren `(ដែល)`, or `[Slot]`,
 // never with leading whitespace or punctuation like `.` from `vs.` or `,`.
 const TITLE_PAIR_RE =
-  /((?:\([^()]*[\u1780-\u17FF][^()]*\)|\[[^\]]+\]|[\u1780-\u17FF])(?:\.\.\.|\([^()]*[\u1780-\u17FF][^()]*\)|\[[^\]]+\]|[\u1780-\u17FF\u200B?!+\/\s])*?)\s+\(([^()\u1780-\u17FF]*[A-Za-z][^()\u1780-\u17FF]*)\)/g;
+  /((?:\([^()]*[\u1780-\u17FF][^()]*\)|\[[^\]]+\]|[\u1780-\u17FF])(?:\.\.\.|\([^()]*[\u1780-\u17FF][^()]*\)|\[[^\]]+\]|[A-Z][a-z]+|[\u1780-\u17FF\u200B?!+\/\s])*?)\s+\(([^()\u1780-\u17FF]*[A-Za-z][^()\u1780-\u17FF]*)\)/g;
 
 const LEADING_SLOT_PREFIX_RE = /^((?:\[[^\]]+\]\s*(?:\+\s*)?)+)/;
 

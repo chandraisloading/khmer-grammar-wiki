@@ -1,16 +1,19 @@
 ---
-title: "Common Classifiers: នាក់ (neak), ក្បាល (kbaal), ដើម (daeum), គ្រាប់ (kroap), គ្រឿង (kroeung)"
+title: "Common classifiers: នាក់ (neak), ក្បាល (kbaal), & More"
 description: "How to use classifiers like នាក់ (neak) and ក្បាល (kbaal) when counting nouns."
-khmer: "នាក់ / ក្បាល / ដើម / គ្រាប់ / គ្រឿង"
-romanization: ["neak", "kbaal", "kbaa", "daeum", "kroap", "kroeung"]
+khmer: "នាក់ / ក្បាល / ដើម / គ្រាប់ / គ្រឿង / ដុំ"
+romanization: ["neak", "kbaal", "kbaa", "daeum", "kroap", "kreung", "kroeung", "dom"]
 level: A2
 tags: ["nouns", "classifiers", "counting"]
 audioAllTables: true
 sidebar:
   order: 3
+related:
+  - asking-questions/how-many-pon-maan
+  - counting-and-amounts/a-few-pii-bey
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
 When counting nouns in Khmer, a **classifier** (measure word) typically follows the number. Different categories of nouns take different classifiers:
 
@@ -20,9 +23,10 @@ When counting nouns in Khmer, a **classifier** (measure word) typically follows 
 | `ក្បាល` | *kbaal* | Animals and books |
 | `ដើម` | *daeum* | Long objects like sticks, pens, trees, and plants |
 | `គ្រាប់` | *kroap* | Small, round things like tablets, balls, dice, eggs, and seeds (also the word for *"seed"*) |
-| `គ្រឿង` | *kroeung* | Electronics, machines, and transport like bikes (same word as *"ingredients"*) |
+| `គ្រឿង` | *kreung* | Electronics, machines, and transport like bikes (same word as *"ingredients"*) |
+| `ដុំ` | *dom* | A piece, chunk, or scoop (works for ice cream scoops, meat, cake, etc.) |
 
-In casual speech, the final *-l* in `ក្បាល` (*kbaal*) often drops to ***`kbaa`***, and `មួយ` (*muoy*, "one") compresses to ***`m'-`*** before classifiers (e.g., `មួយដើម` → ***`m'daeum`***, `មួយគ្រាប់` → ***`m'kroap`***).
+In fast speech, `មួយ` (*muoy*, "one") compresses to `m'-` before classifiers (e.g., `មួយដើម` → `m'daeum`, `មួយគ្រាប់` → `m'kroap`).
 
 ## Structure
 
@@ -38,20 +42,20 @@ In casual speech, the final *-l* in `ក្បាល` (*kbaal*) often drops to *
 | five pens | ប៊ិចប្រាំដើម | *bich pram daeum* | — |
 | four trees | ដើមឈើបួនដើម | *daeum cheu buon daeum* | — |
 | one medicine tablet | ថ្នាំមួយគ្រាប់ | *th'nam muoy kroap* | *th'nam m'kroap* |
-| two phones | ទូរស័ព្ទពីរគ្រឿង | *tuu-ro-sop pii kroeung* | *tuu-r'sop pii kroeung* |
+| two phones | ទូរស័ព្ទពីរគ្រឿង | *tuu-ro-sop pii kreung* | *tuu-r'sop pii kreung* |
+| two scoops of ice cream | ការ៉េមពីរដុំ | *kaa-rem pii dom* | — |
 
-## Tricky Case: When the Noun Matches Its Classifier
+## Tricky case: when the noun matches its classifier
 
 Some Khmer nouns are the **exact same word** as their own classifier. For example, `គ្រាប់` (*kroap*) means *"seed"* and is also the classifier for small round objects. Because repeating `គ្រាប់` (*kroap*) twice (`គ្រាប់ពីរគ្រាប់`, *kroap pii kroap*) sounds redundant, Khmer handles *"I have 2 seeds"* in two different ways depending on context:
 
 | Situation | Khmer | Romanization | Casual | What Gets Omitted |
 | :--- | :--- | :--- | :--- | :--- |
-| **No prior context** (introducing the seeds) | ខ្ញុំមានគ្រាប់ពីរ។ | *knhom mean kroap pii.* | *nhom mean kroap pii.* | Classifier is omitted (`[Noun] + [Number]`) |
-| **With prior context** (already talking about the seeds) | ខ្ញុំមានពីរគ្រាប់។ | *knhom mean pii kroap.* | *nhom mean pii kroap.* | Object/noun is omitted (`[Number] + [Classifier]`) |
+| No prior context (introducing the seeds) | ខ្ញុំមានគ្រាប់ពីរ។ | *knhom mean kroap pii.* | *nhom mean kroap pii.* | Classifier is omitted (`[Noun] + [Number]`) |
+| With prior context (already talking about the seeds) | ខ្ញុំមានពីរគ្រាប់។ | *knhom mean pii kroap.* | *nhom mean pii kroap.* | Object/noun is omitted (`[Number] + [Classifier]`) |
 
-**Why this doesn't work for other nouns:** If a noun's name does **not** match its classifier (like `ប៊ិច` *bich*, "pen", which uses `ដើម` *daeum*), you cannot say `ខ្ញុំមានពីរដើម` (*knhom mean pii daeum*) out of nowhere. Without prior context, the listener only hears *"I have two long things"* and won't know whether you mean pens, trees, or sticks.
+Why this doesn't work for other nouns: If a noun's name does **not** match its classifier (like `ប៊ិច` *bich*, "pen", which uses `ដើម` *daeum*), you cannot say `ខ្ញុំមានពីរដើម` (*knhom mean pii daeum*) out of nowhere. Without prior context, the listener only hears *"I have two long things"* and won't know whether you mean pens, trees, or sticks.
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Word order:** Notice that Khmer reverses English order: **noun first, then number, then classifier**.
-- **Keeping `នាក់` (*neak*):** In casual speech, classifiers for everyday objects are sometimes dropped when the meaning is obvious, but `នាក់` (*neak*) for people is almost always kept.
+- Keeping `នាក់` (*neak*): In casual speech, classifiers for everyday objects are sometimes dropped when the meaning is obvious, but `នាក់` (*neak*) for people is almost always kept.

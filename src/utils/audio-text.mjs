@@ -124,14 +124,51 @@ export function escapeXml(str) {
     .replace(/'/g, '&apos;');
 }
 
+const KNOWN_REDUPLICATIONS = [
+  ['ដំបូងៗ', '\u200Bដំបូង\u200Bដំបូង\u200B'],
+  ['តិចៗ', '\u200Bតិច\u200Bតិច\u200B'],
+  ['ផ្សេងៗ', '\u200Bផ្សេង\u200Bផ្សេង\u200B'],
+  ['យឺតៗ', '\u200Bយឺត\u200Bយឺត\u200B'],
+  ['ថ្មីៗ', '\u200Bថ្មី\u200Bថ្មី\u200B'],
+  ['យូរៗ', '\u200Bយូរ\u200Bយូរ\u200B'],
+  ['ទៅៗ', '\u200Bទៅ\u200Bទៅ\u200B'],
+];
+
+/**
+ * Expands the Khmer repetition mark `ៗ` (lek too, U+17D7) for Azure TTS,
+ * which otherwise often drops the repeated word:
+ * - Standalone `<word>ៗ` tokens (e.g., Structure Formula Card chips) expand
+ *   unambiguously to `<word>\u200B<word>`.
+ * - Known reduplicated words inside longer sentences expand with zero-width
+ *   space boundaries.
+ */
+function expandKhmerReduplication(text) {
+  let out = String(text);
+  if (!out.includes('ៗ')) return out;
+
+  const standaloneMatch = out.match(/^([\u1780-\u17D3\u17D5-\u17FF]+)ៗ([។?!…]?)$/);
+  if (standaloneMatch) {
+    return `${standaloneMatch[1]}\u200B${standaloneMatch[1]}${standaloneMatch[2]}`;
+  }
+
+  for (const [pattern, replacement] of KNOWN_REDUPLICATIONS) {
+    if (out.includes(pattern)) {
+      out = out.split(pattern).join(replacement);
+    }
+  }
+  return out.replace(/\u200B{2,}/g, '\u200B').replace(/^\u200B+|\u200B+$/g, '');
+}
+
 function formatKhmerBody(text, spacePause, sentencePause) {
-  const segmented = String(text).replace(/ពីរបី/g, '\u200Bពីរ\u200Bបី\u200B');
+  const segmented = expandKhmerReduplication(text).replace(/ពីរបី/g, '\u200Bពីរ\u200Bបី\u200B');
   return escapeXml(segmented).replace(
     /([។?!…])? +/g,
-    (_match, punct) =>
-      punct
+    (_match, punct) => {
+      if (punct === '?') return '?';
+      return punct
         ? `${punct}<break time="${escapeXml(sentencePause)}"/>`
-        : `<break time="${escapeXml(spacePause)}"/>`
+        : `<break time="${escapeXml(spacePause)}"/>`;
+    }
   );
 }
 
@@ -141,8 +178,9 @@ function formatKhmerBody(text, spacePause, sentencePause) {
  *   forced to a single voice, using `<mstts:silence>` (`Tailing-exact` at
  *   `200ms` and `Leading-exact` at `0ms`) between turns for a brief, exact
  *   speaker-turn pause instead of Azure's long default voice-switch padding.
- * - Sentence spaces within the same speaker voice (spaces following `។`, `?`,
- *   `!`, or `…`) receive a 300ms pause.
+ * - Sentence spaces within the same speaker voice: spaces following `។`, `!`,
+ *   or `…` receive a 300ms pause; spaces following `?` emit no extra `<break>`
+ *   because Azure TTS already inserts a natural pause after question marks.
  * - Clause spaces in Khmer (spaces not following sentence-ending punctuation)
  *   receive a brief 250ms pause.
  */

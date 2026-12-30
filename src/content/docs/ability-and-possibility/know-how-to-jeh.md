@@ -1,5 +1,5 @@
 ---
-title: "'Know How To' (Skill): ចេះ (jeh)"
+title: "'Know how to' (skill): ចេះ (jeh)"
 description: "How to say you know how to do a learned skill using ចេះ (jeh)."
 khmer: "ចេះ"
 romanization: ["jeh", "ot jeh", "jeh ... ot"]
@@ -9,23 +9,23 @@ sidebar:
   order: 4
 related:
   - ability-and-possibility/can-do-aach-baan
-  - ability-and-possibility/able-to-manage-kaeut
   - ability-and-possibility/couldnt-cant-ot-baan
+  - ability-and-possibility/able-to-manage-kaeut
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-`ចេះ` (*jeh*) means **"to know how to [do something]"**, expressing a **learned skill or knowledge** (such as speaking a language, cooking, driving, swimming, or reading).
+`ចេះ` (*jeh*) means *"to know how to [do something]"*, expressing a learned skill or knowledge (such as speaking a language, cooking, driving, swimming, or reading).
 
-Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/) is about general ability, availability, or permission, **`ចេះ` (*jeh*)** is specifically about **having the skill** to perform an action. Because of this, `ចេះ` (*jeh*) is preferred when asking whether someone has the skill or knowledge for a task.
+Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/) is about general ability, availability, or permission, `ចេះ` (*jeh*) is specifically about **having the skill** to perform an action. Because of this, `ចេះ` (*jeh*) is preferred when asking whether someone has the skill or knowledge for a task.
 
 ## Structure
 
-> **Positive ("know how to"):** [Who / What] + ចេះ (*jeh*) + [Action / Skill]
+> **Positive:** [Who / What] + ចេះ (*jeh*) + [Action / Skill]
 >
-> **Negative ("don't know how to"):** [Who / What] + អត់ចេះ (*ot jeh*) + [Action / Skill] (+ ទេ *te*)
+> **Negative:** [Who / What] + អត់ចេះ (*ot jeh*) + [Action / Skill] (+ ទេ *te*)
 >
-> **Question ("do you know how to...?"):** ([Who / What]) + ចេះ (*jeh*) + [Action / Skill] + អត់ (*ot*)?
+> **Question:** ([Who / What]) + ចេះ (*jeh*) + [Action / Skill] + អត់ (*ot*)?
 
 ## Examples
 
@@ -35,8 +35,8 @@ Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-
 | Do you know how to cook Khmer food? | បងចេះធ្វើម្ហូបខ្មែរអត់? | *bong jeh thveu ma-hop khmae ot?* | — |
 | I don't know how to swim. | ខ្ញុំអត់ចេះហែលទឹកទេ។ | *knhom ot jeh hael teuk te.* | *nhom ot jeh hael teuk te.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **`ចេះ` (*jeh*) vs. `បាន` (*baan*):** Use **`ចេះ` (*jeh*)** when talking about **skills** (*"Do you know how to cook?"* → `ចេះធ្វើម្ហូបអត់?` *jeh thveu ma-hop ot?*). Use [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/) when talking about **availability, general ability, or permission** (*"Can you cook tonight?"* → `យប់នេះធ្វើម្ហូបបានអត់?` *yup nih thveu ma-hop baan ot?*).
-- **How to answer `ចេះ ... អត់?` (*jeh ... ot?*):** Reply with **`ចេះ` (*jeh*)** (*"Yes, I do"*), **`ចេះតិចៗ` (*jeh tik-tik*)** (*"A little bit"*), or **`អត់ចេះទេ` (*ot jeh te*)** (*"No, I don't"*).
-- **`ចេះ` (*jeh*) vs. `ដឹង` (*deng*):** Use `ចេះ` (*jeh*) for **knowing how to do a skill** (or knowing a language), and `ដឹង` (*deng*) for **knowing facts or information** (e.g., knowing the answer or where someone is).
+- `ចេះ` (*jeh*) vs. `បាន` (*baan*): Use `ចេះ` (*jeh*) when talking about **skills** (*"Do you know how to cook?"* → `ចេះធ្វើម្ហូបអត់?` *jeh thveu ma-hop ot?*). Use [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/) when talking about availability, general ability, or permission (*"Can you cook tonight?"* → `យប់នេះធ្វើម្ហូបបានអត់?` *yup nih thveu ma-hop baan ot?*).
+- How to answer `ចេះ ... អត់?` (*jeh ... ot?*): Reply with `ចេះ` (*jeh*) (*"Yes, I do"*), `ចេះតិចៗ` (*jeh tich tich*) (*"A little bit"*), or `អត់ចេះទេ` (*ot jeh te*) (*"No, I don't"*).
+- `ចេះ` (*jeh*) vs. `ដឹង` (*deng*): Use `ចេះ` (*jeh*) for knowing how to do a skill (or knowing a language), and `ដឹង` (*deng*) for knowing facts or information (e.g., knowing the answer or where someone is).

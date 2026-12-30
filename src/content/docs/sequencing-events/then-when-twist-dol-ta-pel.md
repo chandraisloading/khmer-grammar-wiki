@@ -1,5 +1,5 @@
 ---
-title: "'Then When / But When' (Storytelling Twist): ដល់តែពេល (dol-tae pel) & តែពេល (tae pel)"
+title: "'Then when / but when' (storytelling twist): ដល់តែពេល (dol-tae pel) & តែពេល (tae pel)"
 description: "How to introduce a turning point or twist in a story using ដល់តែពេល (dol-tae pel)."
 khmer: "ដល់តែពេល / តែពេល"
 romanization: ["dol-tae pel", "tae pel", "dol-ta pel", "ta pel", "dael-ta pel"]
@@ -12,17 +12,17 @@ related:
   - time-and-duration/when-in-the-past-neuv
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-In everyday spoken Khmer, **`ដល់តែពេល` (*dol-tae pel*)** combines `ដល់` (*dol*, "reach"), `តែ` (*tae / ta*, emphasis), and `ពេល` (*pel*, "time / when"). It means **"but when it actually came time to..."** or **"once [something] actually happened..."**.
+In everyday spoken Khmer, `ដល់តែពេល` (*dol-tae pel*) combines `ដល់` (*dol*, "reach"), `តែ` (*tae / ta*, emphasis), and `ពេល` (*pel*, "time / when"). It means *"but when it actually came time to..."* or *"once [something] actually happened..."*.
 
-It is a favorite storytelling phrase for introducing a **turning point, contrast, or unexpected twist**, signaling that what actually happened was surprising or different from what you expected.
+It is a favorite storytelling phrase for introducing a turning point, contrast, or unexpected twist, signaling that what actually happened was surprising or different from what you expected.
 
-In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to ***`dol-ta pel`*** and often shortens `ដល់` completely down to ***`ta pel`***.
+In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to `dol-ta pel` and often shortens `ដល់` completely down to `ta pel`.
 
 ## Structure
 
-> ([Setup / Expectation],) ដល់តែពេល (*dol-tae pel*) / តែពេល (*tae pel*) + [What Happened], [Unexpected Result / Twist]
+> (ដល់ *dol*) + តែពេល (*tae pel*) + [Event], [Twist]
 
 ## Examples
 
@@ -32,7 +32,7 @@ In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to ***`dol
 | I thought it would be easy, but when I actually tried it, it was super hard! | ស្មានថាស្រួល ដល់តែពេលសាកមើល ពិបាកណាស់! | *smaan thaa sruol, dol-tae pel saak meul, pi-baak nah!* | *smaan thaa sruol, ta pel saak meul, p'baak nah!* |
 | He said he wasn't hungry, but when the food arrived, he ate the most! | គាត់ថាអត់ឃ្លាន ដល់តែពេលម្ហូបមក គាត់ញ៉ាំច្រើនជាងគេ! | *kuot thaa ot khlean, dol-tae pel ma-hop maok, kuot nham jreun jeang ke!* | *kuot thaa ot khlean, ta pel ma-hop maok, kuot nham jreun jeang ke!* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Punchier than plain `ពេល` (*pel*):** Neutral `ពេល` (*pel*) simply means *"when..."* (see ['When I Was...': ពេល / កាល ... នៅ](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/)). Adding `ដល់តែ` (*dol-tae*) signals *"and then, when the moment actually arrived (plot twist!)..."*.
-- **Two uses of `តែពេល` (*tae pel*):** In storytelling before a twist, `តែពេល` (*tae pel*) works as *"but when..."* (or a fast reduction of `ដល់តែពេល` *dol-tae pel*). In other contexts, `តែពេល` can also mean **"only when..."** (e.g., `តែពេលទំនេរ` *tae pel thom-ne*, *"only when I'm free"*).
+- Punchier than plain `ពេល` (*pel*): Neutral `ពេល` (*pel*) simply means *"when..."* (see ['When I Was...': ពេល / កាល ... នៅ](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/)). Adding `ដល់តែ` (*dol-tae*) signals *"and then, when the moment actually arrived (plot twist!)..."*.
+- Two uses of `តែពេល` (*tae pel*): In storytelling before a twist, `តែពេល` (*tae pel*) works as *"but when..."* (or a fast reduction of `ដល់តែពេល` *dol-tae pel*). In other contexts, `តែពេល` can also mean *"only when..."* (e.g., `តែពេលទំនេរ` *tae pel thom-ne*, *"only when I'm free"*).

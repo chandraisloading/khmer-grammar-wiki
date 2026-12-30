@@ -1,5 +1,5 @@
 ---
-title: "'What About / How About...?': ចុះ (joh)"
+title: "'What about / how about...?': ចុះ (joh)"
 description: "How to ask 'what about...?', 'how about...?', or 'what if...?' using ចុះ (joh)."
 khmer: "ចុះ"
 romanization: ["joh", "choh", "joh bong vinh", "joh ba"]
@@ -8,19 +8,17 @@ tags: ["questions", "conversation", "topics", "basics"]
 sidebar:
   order: 2
 related:
-  - explaining-and-framing-ideas/about-om-pii
-  - asking-questions/how-is-it-mich-dae
+  - asking-questions/how-is-it-mech-dae
+  - tone-emphasis-and-reactions/conversational-an-jung
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-**`ចុះ` (*joh*)** at the beginning of a question means **"What about...?"**, **"How about...?"**, or **"And...?"**. It is used to shift the conversation to another person, option, or follow-up question.
+`ចុះ` (*joh*) at the beginning of a question means *"What about...?"*, *"How about...?"*, or *"And...?"*. It is used to shift the conversation to another person, option, or follow-up question.
 
 ## Structure
 
-> **Shifting to another person, thing, or option ("What about / How about [X]?"):** ចុះ (*joh*) + [Person / Item / Option]?
->
-> **Follow-up question / "What if...?":** ចុះ (*joh*) + [Question / បើ (*ba*) + Condition]?
+> ចុះ (*joh*) , [Question]?
 
 ## Examples
 
@@ -28,11 +26,10 @@ related:
 | :--- | :--- | :--- | :--- |
 | I'm doing well. What about you? | ខ្ញុំសុខសប្បាយទេ។ ចុះបងវិញ? | *knhom sok sab-baay te. joh, bong vinh?* | *nhom sok sab-baay te. joh, bong vinh?* |
 | And how much is that one? | ចុះអាហ្នឹងថ្លៃប៉ុន្មាន? | *joh, a-nung thlai pon-maan?* | *joh, a-nung thlai p'maan?* |
-| What if it rains? | ចុះបើមេឃភ្លៀង? | *joh, ba mek phleang?* | — |
+| And what if it rains? | ចុះបើមេឃភ្លៀង? | *joh, baeu mek phleang?* | *joh, ba mek phleang?* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Often paired with `វិញ` (*vinh*):** While `ចុះ` (*joh*) works on its own, speakers very often add `វិញ` (*vinh*, "back / instead") at the end when bouncing the same question back to someone else or suggesting an alternative (*"What about you?"*, *"How about tomorrow?"*).
-- **Asking *"What if...?"*:** Combine `ចុះ` (*joh*) with [`បើ` (*ba*, "if")](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/if-ba-sen-jea/) to ask **`ចុះបើ ...?` (*joh ba ...?*)** (*"What if...?"*).
-- **Don't use `អំពី` (*om-pii*) for *"What about...?"*:** [`អំពី` (*om-pii*) / `ពី` (*pii*)](/khmer-grammar-wiki/explaining-and-framing-ideas/about-om-pii/) is for topics and media (*"a book about..."*), never for turning a question back to someone or suggesting an alternative.
-- **Other uses of `ចុះ` (*joh*):** Placed at the **end** of a sentence, `ចុះ` (*joh*) softens a suggestion to *"go ahead / okay"* (`ទៅមុនចុះ` *teuv mun joh*, *"Go ahead first"*). As a standalone verb, `ចុះ` (*joh*) means *"to go down / get off"*.
+- Often paired with `វិញ` (*vinh*): While `ចុះ` (*joh*) works on its own, speakers very often add `វិញ` (*vinh*, "back / instead") at the end when bouncing the same question back to someone else or suggesting an alternative (*"What about you?"*, *"How about tomorrow?"*).
+- **Asking *"What if...?"*:** Combine `ចុះ` (*joh*) with [`បើ` (*baeu*, "if")](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/if-baeu-sen-jea/) to ask `ចុះបើ ...?` (*joh baeu ...?*) (*"What if...?"*).
+- Other uses of `ចុះ` (*joh*): Placed at the **end** of a sentence, `ចុះ` (*joh*) softens a suggestion to *"go ahead / okay"* (`ទៅមុនចុះ` *teuv mun joh*, *"Go ahead first"*). As a standalone verb, `ចុះ` (*joh*) means *"to go down / get off"*.

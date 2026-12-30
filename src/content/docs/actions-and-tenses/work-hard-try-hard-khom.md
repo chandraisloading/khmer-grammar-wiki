@@ -1,5 +1,5 @@
 ---
-title: "To Work Hard / Put in Effort: ខំ (khom)"
+title: "To work hard / put in effort: ខំ (khom)"
 description: "How to say you work hard or put effort into an action using ខំ (khom)."
 khmer: "ខំ / ខំប្រឹង"
 romanization: ["khom", "kom", "com", "kom preung", "khom preung", "khom preng"]
@@ -7,21 +7,23 @@ level: B1
 tags: ["verbs", "effort", "basics"]
 sidebar:
   order: 13
+related:
+  - suggestions-advice-and-requests/encouragement-teuv
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-To say **"to work hard at [doing something]"** or **"to put real effort into [verb]"**, Khmer places **`ខំ` (*khom*)** right before the verb.
+To say *"to work hard at [doing something]"* or *"to put real effort into [verb]"*, Khmer places `ខំ` (*khom*) right before the verb.
 
-It is most commonly used for **studying**, **working**, and **practicing skills**:
+It is most commonly used for studying, working, and practicing skills:
 
-- **`ខំរៀន`** (*khom rean*): to study hard
-- **`ខំធ្វើការ`** (*khom thveu kaa*): to work hard
-- **`ខំហាត់`** (*khom hat*): to practice hard
+- `ខំរៀន` (*khom rean*): to study hard
+- `ខំធ្វើការ` (*khom thveu kaa*): to work hard
+- `ខំហាត់` (*khom hat*): to practice hard
 
 ## Structure
 
-> [Who / What] + ខំ (*khom*) + [Action] (+ [Details])
+> [Who / What] + ខំ (*khom*) + [Action]
 
 ## Examples
 
@@ -29,11 +31,11 @@ It is most commonly used for **studying**, **working**, and **practicing skills*
 | :--- | :--- | :--- | :--- |
 | I have to work hard. | ខ្ញុំត្រូវតែខំធ្វើការ។ | *knhom trov-tae khom thveu kaa.* | *nhom trov-ta khom thveu kaa.* |
 | You practice speaking Khmer hard every day. | បងខំហាត់និយាយខ្មែររាល់ថ្ងៃ។ | *bong khom hat ni-yeay khmae roal thngai.* | — |
-| He/she works out hard for good health. | គាត់ខំហាត់ប្រាណដើម្បីសុខភាពល្អ។ | *kuot khom haat praan dam-bei sok-pheap la-aw.* | — |
+| He/she works out hard for good health. | គាត់ខំហាត់ប្រាណដើម្បីសុខភាពល្អ។ | *kuot khom haat praan daeum-bey sok-pheap la-aw.* | — |
 | Study hard! *(encouraging someone)* | ខំរៀនទៅ! | *khom rean teuv!* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Don't confuse `ខំ` (*khom*, "try hard") with `កុំ` (*kom*, "don't"):** Although both are often romanized as *kom*, they are different words in Khmer: **`ខំ`** starts with an **aspirated *kh-*** (a puff of air, like English *c* in *come*) and means *"put in effort,"* while **`កុំ`** starts with an **unaspirated *k-*** (no puff of air) and means *"don't"* (e.g., `កុំទៅ` *kom teuv*, *"don't go"*).
-- **Stronger emphasis with `ខំប្រឹង` (*khom preung*):** You will also hear **`ខំប្រឹង` (*khom preung*)** (*lit. "strive and push yourself"*) when emphasizing extra-hard effort (e.g., `គាត់ខំប្រឹងធ្វើការណាស់` *kuot khom preung thveu kaa nah*, *"He/she works really hard"*).
-- **Pairing with [`ទៅ` (*teuv*)](/khmer-grammar-wiki/suggestions-advice-and-requests/encouragement-teuv/):** Adding `ទៅ` (*teuv*) at the end turns `ខំ` (*khom*) into warm encouragement, like **`ខំរៀនទៅ!`** (*khom rean teuv!*, *"Study hard!"*) or **`ខំធ្វើការទៅ!`** (*khom thveu kaa teuv!*, *"Keep working hard!"*).
+- Don't confuse `ខំ` (*khom*, "try hard") with `កុំ` (*kom*, "don't"): Although both are often romanized as *kom*, they are different words in Khmer: `ខំ` starts with an aspirated *kh-* (a puff of air, like English *c* in *come*) and means *"put in effort,"* while `កុំ` starts with an unaspirated *k-* (no puff of air) and means *"don't"* (e.g., `កុំទៅ` *kom teuv*, *"don't go"*).
+- Stronger emphasis with `ខំប្រឹង` (*khom preung*): You will also hear `ខំប្រឹង` (*khom preung*) (*lit. "strive and push yourself"*) when emphasizing extra-hard effort (e.g., `គាត់ខំប្រឹងធ្វើការណាស់` *kuot khom preung thveu kaa nah*, *"He/she works really hard"*).
+- Pairing with [`ទៅ` (*teuv*)](/khmer-grammar-wiki/suggestions-advice-and-requests/encouragement-teuv/): Adding `ទៅ` (*teuv*) at the end turns `ខំ` (*khom*) into warm encouragement, like `ខំរៀនទៅ!` (*khom rean teuv!*, *"Study hard!"*) or `ខំធ្វើការទៅ!` (*khom thveu kaa teuv!*, *"Keep working hard!"*).

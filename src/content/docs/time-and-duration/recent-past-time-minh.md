@@ -1,5 +1,5 @@
 ---
-title: "Recent Past Time Periods ('Earlier / Last'): មិញ (minh)"
+title: "Recent past time periods ('earlier / last'): មិញ (minh)"
 description: "How to refer to recent past time periods like last night or this morning using មិញ (minh)."
 khmer: "មិញ / យប់មិញ / ព្រឹកមិញ / ម្សិលមិញ"
 romanization: ["minh", "yup minh", "preuk minh", "pruk minh", "mi-sil-minh", "m'sil-minh", "misil-minh", "l'ngeach minh", "thngai trong minh", "ngai trong minh", "ro-seal minh", "preuk mi-sil-minh", "preuk m'sil-minh"]
@@ -14,19 +14,19 @@ related:
 audioAllTables: true
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-Placed **after** a part of the day, **`មិញ` (*minh*)** marks a **very recent past time period**: earlier today, last night, or yesterday. It signals that the time period has just passed.
+Placed **after** a part of the day, `មិញ` (*minh*) marks a very recent past time period: earlier today, last night, or yesterday. It signals that the time period has just passed.
 
 ## Structure
 
-> **At the beginning (most common: sets the past time frame):** [Time Period] + មិញ (*minh*), [Who / What] + [Action] (+ [Details])
+> **At the start:** [Time Period] + មិញ (*minh*), [Who / What] + [Action]
 >
-> **At the end (also natural in statements and questions):** [Who / What] + [Action] (+ [Details]) + [Time Period] + មិញ (*minh*)
+> **At the end:** [Who / What] + [Action] + [Time Period] + មិញ (*minh*)
 
-## Earlier Today vs. Yesterday
+## Earlier today vs. yesterday
 
-**`[Time of Day] + មិញ` (*minh*)** always refers to the **most recent** instance that has already passed, so its meaning depends on what time of day you are speaking:
+`[Time of Day] + មិញ` (*minh*) always refers to the **most recent** instance that has already passed, so its meaning depends on what time of day you are speaking:
 
 | Phrase | Speaking in the Morning (9 AM) | Speaking in the Evening (8 PM) |
 | :--- | :--- | :--- |
@@ -37,7 +37,7 @@ Placed **after** a part of the day, **`មិញ` (*minh*)** marks a **very rece
 | `យប់មិញ` (*yup minh*) | last night | last night |
 
 :::note[Being explicit about yesterday]
-If you want to clearly refer to a part of **yesterday** instead of earlier today, use the word for "yesterday" **`ម្សិលមិញ` (*mi-sil-minh*)** in place of **`មិញ` (*minh*)**: `ព្រឹកម្សិលមិញ` (*preuk mi-sil-minh*, *"yesterday morning"*).
+If you want to clearly refer to a part of **yesterday** instead of earlier today, use the word for "yesterday" `ម្សិលមិញ` (*mi-sil-minh*) in place of `មិញ` (*minh*): `ព្រឹកម្សិលមិញ` (*preuk mi-sil-minh*, *"yesterday morning"*).
 :::
 
 ## Examples
@@ -48,8 +48,7 @@ If you want to clearly refer to a part of **yesterday** instead of earlier today
 | Yesterday he/she didn't come to work. | ម្សិលមិញគាត់អត់បានមកធ្វើការទេ។ | *mi-sil-minh kuot ot baan maok thveu kaa te.* | *m'sil-minh kuot ot baan maok thveu kaa te.* |
 | Mom called me last night. | ម៉ាក់ខលមកខ្ញុំយប់មិញ។ | *mak call maok knhom yup minh.* | *mak call maok nhom yup minh.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **`មិញ` (*minh*) vs. [`មុន` (*mun*)](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/):** Use **`មិញ` (*minh*)** only for very recent periods (earlier today, last night, and yesterday). For anything further back, such as *"the other day"*, *"last week/month/year"*, or *"[X] ago"*, use **`មុន` (*mun*)** instead (`ថ្ងៃមុន` *thngai mun*, `អាទិត្យមុន` *aa-tet mun*, `ខែមុន` *khae mun*, `ឆ្នាំមុន` *chnam mun*). You cannot say `អាទិត្យមិញ` (*aa-tet minh*) or `ឆ្នាំមិញ` (*chnam minh*).
-- **`ព្រឹកមិញ` (*preuk minh*) vs. `ពេលព្រឹក` (*pel preuk*):** `ព្រឹកមិញ` (*preuk minh*) refers specifically to **this morning (which already happened)**, whereas `ពេលព្រឹក` (*pel preuk*, *"in the morning"*) is used for general habits or routines (`ពេលព្រឹកខ្ញុំផឹកកាហ្វេ` *pel preuk knhom pheuk kaa-fe*, *"I drink coffee in the morning"*).
-- **No extra past-tense required:** Because `[Time Period] + មិញ` (*minh*) already anchors the sentence in the past, any events or verbs in your sentence can remain in its base form.
+- `មិញ` (*minh*) vs. [`មុន` (*mun*)](/khmer-grammar-wiki/time-and-duration/ago-the-other-day-mun/): Use `មិញ` (*minh*) only for very recent periods (earlier today, last night, and yesterday). For anything further back, such as *"the other day"*, *"last week/month/year"*, or *"[X] ago"*, use `មុន` (*mun*) instead (`ថ្ងៃមុន` *thngai mun*, `អាទិត្យមុន` *aa-tet mun*, `ខែមុន` *khae mun*, `ឆ្នាំមុន` *chnam mun*). You cannot say `អាទិត្យមិញ` (*aa-tet minh*) or `ឆ្នាំមិញ` (*chnam minh*).
+- `ព្រឹកមិញ` (*preuk minh*) vs. `ពេលព្រឹក` (*pel preuk*): `ព្រឹកមិញ` (*preuk minh*) refers specifically to this morning (which already happened), whereas `ពេលព្រឹក` (*pel preuk*, *"in the morning"*) is used for general habits or routines (`ពេលព្រឹកខ្ញុំផឹកកាហ្វេ` *pel preuk knhom pheuk kaa-fe*, *"I drink coffee in the morning"*).

@@ -1,5 +1,5 @@
 ---
-title: "'Like / As / The Same': ដូច (doech)"
+title: "'Like / as / the same': ដូច (doech)"
 description: "How to compare things and say 'like', 'as', or 'similar to' using ដូច (doech)."
 khmer: "ដូច / ដូចគ្នា / ដូចអញ្ចេះ / ដូចរាល់ដង"
 romanization: ["doech", "doch", "doech knea", "doech n'jeh", "doech roal-dong"]
@@ -14,9 +14,9 @@ related:
 audioAllTables: true
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-`ដូច` (*doech*) means **"like"**, **"as"**, or **"similar to"**. It connects two things being compared (`A + ដូច + B`), and combines with everyday words to form several high-frequency expressions:
+`ដូច` (*doech*) means *"like"*, *"as"*, or *"similar to"*. It connects two things being compared (`A + ដូច + B`), and combines with everyday words to form several high-frequency expressions:
 
 | Meaning | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
@@ -31,7 +31,7 @@ audioAllTables: true
 >
 > **"The same / alike":** [Who / What] + ដូចគ្នា (*doech knea*)
 >
-> **"Like this / like usual":** [Action] + ដូចអញ្ចេះ (*doech an-jeh*) / ដូចរាល់ដង (*doech roal-dong*)
+> **"Like this / like usual":** [Action] + ដូច (*doech*) + អញ្ចេះ (*an-jeh*) / រាល់ដង (*roal-dong*)
 
 ## Examples
 
@@ -43,8 +43,8 @@ audioAllTables: true
 | Do it like this. | ធ្វើដូចអញ្ចេះ។ | *thveu doech an-jeh.* | *thveu doech n'jeh.* |
 | Today I'm drinking coffee like usual. | ថ្ងៃនេះខ្ញុំផឹកកាហ្វេដូចរាល់ដង។ | *thngai nih knhom pheuk kaa-fe doech roal-dong.* | *ngai nih nhom pheuk kaa-fe doech roal-dong.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
 - **Saying *"Same here / Me too"*:** On its own, `ដូចគ្នា!` (*doech knea!*) is a super natural way to say *"Same!"* or *"Same here!"* in conversation.
-- **Showing how to do something:** `ធ្វើដូចអញ្ចេះ` (*thveu doech an-jeh*, "do it like this") is the natural answer to [`ធ្វើម៉េច?` (*thveu mich?*)](/khmer-grammar-wiki/asking-questions/how-to-do-mich/) when demonstrating something.
-- **Optional `ជា` (*jea*) for *"seems like"*:** Pairing `ដូច` (*doech*) with `ជា` (*jea*) as `ដូចជា` (*doech jea*) softens a statement to mean *"it seems like / looks like..."* (e.g., `ដូចជាភ្លៀង` *doech jea phleang*, "it looks like it's going to rain").
+- **Showing how to do something:** `ធ្វើដូចអញ្ចេះ` (*thveu doech an-jeh*, "do it like this") is the natural answer to [`ធ្វើម៉េច?` (*thveu mech?*)](/khmer-grammar-wiki/asking-questions/how-to-do-mech/) when demonstrating something.
+- Optional `ជា` (*jea*) for *"seems like"*: Pairing `ដូច` (*doech*) with `ជា` (*jea*) as `ដូចជា` (*doech jea*) softens a statement to mean *"it seems like / looks like..."* (e.g., `ដូចជាភ្លៀង` *doech jea phleang*, "it looks like it's going to rain").

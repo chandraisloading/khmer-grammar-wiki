@@ -1,5 +1,5 @@
 ---
-title: "Object Placement & Locations ('On, Under, Next To, Behind'): នៅ (neuv)"
+title: "Object placement & locations ('on, under, next to, behind'): នៅ (neuv)"
 description: "How to describe where things are located relative to each other using នៅ (neuv)."
 khmer: "នៅជាប់ / នៅមុខ / នៅក្រោយ / នៅលើ / នៅក្រោម / នៅក្នុង / នៅក្រៅ / ខាងស្ដាំ / ខាងឆ្វេង"
 romanization: ["neuv", "neuw juob", "neuw mouk", "neuw dul mouk", "neuw kraoy", "neuw kaang kraoy", "neuw leu", "neuw pii leu", "neuw kraom", "neuw pii kraom", "neuw knong", "neuw kaang knong", "neuw kraow", "neuw kaang kraow", "kaang s'dam", "neuw kaang s'dam", "kaang chvaeng", "neuw kaang chvaeng"]
@@ -12,23 +12,23 @@ related:
 audioAllTables: true
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-To describe where something is located in relation to another object, Khmer uses **`នៅ` (*neuv*, "to be at / located at")** followed by a **position word** and the reference object.
+To describe where something is located in relation to another object, Khmer uses `នៅ` (*neuv*, "to be at / located at") followed by a **position word** and the reference object.
 
-Most position words have a **casual (short)** form and a **complete** form (adding `ខាង` *khaang* "side", `ពី` *pii*, or `ទល់` *tol*):
+Most position words have a casual (short) form and a complete form (adding `ខាង` *khaang* "side", `ពី` *pii*, or `ទល់` *tol*):
 
 | Meaning | Casual / Short | Complete Form |
 | :--- | :--- | :--- |
-| **next to** | `នៅជាប់` (*neuv juop*) | `នៅជាប់` (*neuv juop*) |
-| **in front of** | `នៅមុខ` (*neuv mouk*) | `នៅទល់មុខ` (*neuv tol mouk*) |
-| **behind** | `នៅក្រោយ` (*neuv kraoy*) | `នៅខាងក្រោយ` (*neuv khaang kraoy*) |
-| **on / on top of** | `នៅលើ` (*neuv leu*) | `នៅពីលើ` (*neuv pii leu*) |
-| **under** | `នៅក្រោម` (*neuv kraom*) | `នៅពីក្រោម` (*neuv pii kraom*) |
-| **inside** | `នៅក្នុង` (*neuv knong*) | `នៅខាងក្នុង` (*neuv khaang knong*) |
-| **outside** | `នៅក្រៅ` (*neuv kraov*) | `នៅខាងក្រៅ` (*neuv khaang kraov*) |
-| **right side / on the right** | `នៅខាងស្ដាំ` (*neuv khaang s'dam*) | `នៅខាងស្ដាំ` (*neuv khaang s'dam*) |
-| **left side / on the left** | `នៅខាងឆ្វេង` (*neuv khaang chvaeng*) | `នៅខាងឆ្វេង` (*neuv khaang chvaeng*) |
+| next to | `នៅជាប់` (*neuv juop*) | `នៅជាប់` (*neuv juop*) |
+| in front of | `នៅមុខ` (*neuv mouk*) | `នៅទល់មុខ` (*neuv tol mouk*) |
+| behind | `នៅក្រោយ` (*neuv kraoy*) | `នៅខាងក្រោយ` (*neuv khaang kraoy*) |
+| on / on top of | `នៅលើ` (*neuv leu*) | `នៅពីលើ` (*neuv pii leu*) |
+| under | `នៅក្រោម` (*neuv kraom*) | `នៅពីក្រោម` (*neuv pii kraom*) |
+| inside | `នៅក្នុង` (*neuv knong*) | `នៅខាងក្នុង` (*neuv khaang knong*) |
+| outside | `នៅក្រៅ` (*neuv kraov*) | `នៅខាងក្រៅ` (*neuv khaang kraov*) |
+| right side / on the right | `នៅខាងស្ដាំ` (*neuv khaang s'dam*) | `នៅខាងស្ដាំ` (*neuv khaang s'dam*) |
+| left side / on the left | `នៅខាងឆ្វេង` (*neuv khaang chvaeng*) | `នៅខាងឆ្វេង` (*neuv khaang chvaeng*) |
 
 ## Structure
 
@@ -51,9 +51,8 @@ Most position words have a **casual (short)** form and a **complete** form (addi
 | The bathroom is on the right side. | បន្ទប់ទឹកនៅខាងស្ដាំ។ | *bon-top teuk neuv khaang s'dam.* | *b'top teuk neuv khaang s'dam.* |
 | My house is on the left side. | ផ្ទះខ្ញុំនៅខាងឆ្វេង។ | *phteah knhom neuv khaang chvaeng.* | *phteah nhom neuv khaang chvaeng.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **No *"is / are"* verb needed:** `នៅ` (*neuv*) already acts as the verb *"to be located at"*. `ទូរស័ព្ទនៅលើតុ` (*tuu-ro-sop neuv leu tok*) is a complete sentence on its own.
-- **When to use the complete form:** Both forms mean the same thing before an object, though the **complete form** (`នៅខាងក្រៅ` *neuv khaang kraov*, `នៅខាងក្រោយ` *neuv khaang kraoy*, `នៅពីលើ` *neuv pii leu*) sounds especially natural when standing alone without an object after it (e.g., *"It's outside"* → `នៅខាងក្រៅ` *neuv khaang kraov*).
-- **`នៅជាប់` (*neuv juop*) vs. `នៅជិត` (*neuv jet*):** Use `នៅជាប់` (*neuv juop*) for **right next to / adjacent to** (immediately beside or touching), and `នៅជិត` (*neuv jet*) for **near / close to** in general.
-- **Don't mix up `ក្រោយ` (*kraoy*) and `ក្រៅ` (*kraov*):** `ក្រោយ` (*kraoy*) = **behind** (ends in *-y*), while `ក្រៅ` (*kraov*) = **outside** (ends in *-v*).
+- **When to use the complete form:** Both forms mean the same thing before an object, though the complete form (`នៅខាងក្រៅ` *neuv khaang kraov*, `នៅខាងក្រោយ` *neuv khaang kraoy*, `នៅពីលើ` *neuv pii leu*) sounds especially natural when standing alone without an object after it (e.g., *"It's outside"* → `នៅខាងក្រៅ` *neuv khaang kraov*).
+- `នៅជាប់` (*neuv juop*) vs. `នៅជិត` (*neuv jet*): Use `នៅជាប់` (*neuv juop*) for right next to / adjacent to (immediately beside or touching), and `នៅជិត` (*neuv jet*) for near / close to in general.
+- Don't mix up `ក្រោយ` (*kraoy*) and `ក្រៅ` (*kraov*): `ក្រោយ` (*kraoy*) = **behind** (ends in *-y*), while `ក្រៅ` (*kraov*) = **outside** (ends in *-v*).

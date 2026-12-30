@@ -1,5 +1,5 @@
 ---
-title: "Encouragement ('Go Ahead / Do It!'): ទៅ (teuv / -euv)"
+title: "Encouragement ('go ahead / do it!'): ទៅ (teuv / -euv)"
 description: "How to encourage someone to go ahead and do something by adding ទៅ (teuv) after a verb."
 khmer: "ទៅ"
 romanization: ["teuv", "teuw", "-euv", "meul'euv", "puk-euv", "touv"]
@@ -8,20 +8,20 @@ tags: ["particles", "conversation", "requests", "verbs"]
 sidebar:
   order: 4
 related:
-  - suggestions-advice-and-requests/recommendations-aoy
+  - suggestions-advice-and-requests/lets-go-tawh
   - suggestions-advice-and-requests/while-at-it-phong
-  - direction-and-placement/direction-maok-vs-teuv
+  - suggestions-advice-and-requests/recommendations-aoy
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-Placed at the **end of a verb**, **`ទៅ` (*teuv*)** acts as a conversational particle of **encouragement**, meaning **"go on!"**, **"go ahead!"**, or **"do it!"**. It turns a bare verb into a warm invitation or nudge to take action.
+Placed at the end of a verb, `ទៅ` (*teuv*) acts as a conversational particle of **encouragement**, meaning *"go on!"*, *"go ahead!"*, or *"do it!"*. It turns a bare verb into a warm invitation or nudge to take action.
 
-In casual speech, sentence-final `ទៅ` (*teuv*) drops its initial *t-* and fuses directly onto the preceding verb as ***`-euv`*** (e.g., `មើលទៅ!` → ***`meul'euv!`***, `ផឹកទៅ!` → ***`pheuk-euv!`***, `ញ៉ាំទៅ!` → ***`nham-euv!`***).
+In casual speech, sentence-final `ទៅ` (*teuv*) drops its initial *t-* and fuses directly onto the preceding verb as `-euv` (e.g., `មើលទៅ!` → `meul'euv!`, `ផឹកទៅ!` → `pheuk-euv!`, `ញ៉ាំទៅ!` → `nham-euv!`).
 
 ## Structure
 
-> [Action] (+ [Details]) + ទៅ! (*teuv!* / spoken *-euv!*)
+> [Action] + ទៅ! (*teuv!* / spoken *-euv!*)
 
 ## Examples
 
@@ -31,10 +31,7 @@ In casual speech, sentence-final `ទៅ` (*teuv*) drops its initial *t-* and fu
 | Go ahead and eat! | ញ៉ាំទៅ! | *nham teuv!* | *nham-euv!* |
 | Go ahead and take one! | យកមួយទៅ! | *yok muoy teuv!* | *yok muoy-euv!* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Softens bare commands:** A standalone verb like `ញ៉ាំ!` (*nham!*) or `ផឹក!` (*pheuk!*) can sound abrupt. Adding **`ទៅ` (*teuv / -euv*)** makes it sound natural, friendly, and encouraging.
+- **Softens bare commands:** A standalone verb like `ញ៉ាំ!` (*nham!*) or `ផឹក!` (*pheuk!*) can sound abrupt. Adding `ទៅ` (*teuv / -euv*) makes it sound natural, friendly, and encouraging.
 - **Particle vs. directional *"go"*:** Even though `ទៅ` (*teuv*) also means *"to go"* (see [Direction Toward vs. Away: មក (maok) & ទៅ (teuv)](/khmer-grammar-wiki/direction-and-placement/direction-maok-vs-teuv/)), at the end of an encouragement like `មើលទៅ!` (*meul'euv!*) or `ផឹកទៅ!` (*pheuk-euv!*) it doesn't mean physically going somewhere. It simply means *"go ahead / do it!"*.
-- **Compare with other suggestion particles:**
-  - Use [`ឱ្យ` (*aoy*)](/khmer-grammar-wiki/suggestions-advice-and-requests/recommendations-aoy/) for caring advice on *how* to do something (`ផឹកទឹកឱ្យច្រើន!` *pheuk teuk aoy jreun!*, *"Drink plenty of water!"*).
-  - Use [`ផង` (*phong*)](/khmer-grammar-wiki/suggestions-advice-and-requests/while-at-it-phong/) for polite favors (*"while you're at it"*).

@@ -1,5 +1,5 @@
 ---
-title: "Confirming & Reassuring ('It Actually Is!'): តើ (ta)"
+title: "Confirming & reassuring ('it actually is!'): តើ (ta)"
 description: "How to end a reply with តើ (ta) to confirm or reassure someone."
 khmer: "តើ"
 romanization: ["ta", "taeu", "teu", "men ta"]
@@ -12,13 +12,13 @@ related:
   - tone-emphasis-and-reactions/agreement-nung-haeuy
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-`តើ` (*ta*) is placed at the **end** of a reply or statement to **confirm or agree** with what someone just asked or said, similar to English **"It does!"**, **"It actually is!"**, or **"Oh, yeah, that's true!"**.
+`តើ` (*ta*) is placed at the **end** of a reply or statement to **confirm or agree** with what someone just asked or said, similar to English *"It does!"*, *"It actually is!"*, or *"Oh, yeah, that's true!"*.
 
-It often carries a warm **reassuring** tone, or hints that **the speaker wasn't expecting to agree** (pleasant surprise or realization): *"Does it taste good?"* → **`ឆ្ងាញ់តើ!` (*chnganh ta!*)** (*"It actually does!"*).
+It often carries a warm **reassuring** tone, or hints that the speaker wasn't expecting to agree (pleasant surprise or realization): *"Does it taste good?"* → `ឆ្ងាញ់តើ!` (*chnganh ta!*) (*"It actually does!"*).
 
-While its careful/textbook pronunciation is *taeu*, in this sentence-final role `តើ` is always pronounced ***`ta`***.
+While its careful/textbook pronunciation is *taeu*, in this sentence-final role `តើ` is always pronounced `ta`.
 
 ## Structure
 
@@ -28,15 +28,14 @@ While its careful/textbook pronunciation is *taeu*, in this sentence-final role 
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| Does it taste good?<br>It does! | ឆ្ងាញ់អត់?<br>ឆ្ងាញ់តើ! | *chnganh ot?*<br>*chnganh ta!* |
+| **A:** Does it taste good?<br>**B:** It does! | **A:** ឆ្ងាញ់អត់?<br>**B:** ឆ្ងាញ់តើ! | **A:** *chnganh ot?*<br>**B:** *chnganh ta!* |
 | It's actually easy! *(reassuring someone)* | ស្រួលតើ! | *sruol ta!* |
 | Oh, that's true! / Yeah, right! *(sudden agreement)* | មែនតើ! | *men ta!* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
 - **Unexpected agreement / reassurance:** Use `តើ` (*ta*) when confirming something the other person (or you yourself) might have been unsure about. It sounds much warmer and more conversational than a flat `ឆ្ងាញ់` (*chnganh*, "tasty").
-- **Don't confuse with `តែ` (*tae*):** `តើ` (*ta*) at the end of a sentence is a confirmation particle, whereas `តែ` (*tae*) means *"but"* or *"only"*.
-- **Compare with `មែន?` (*men?*) and `ហ្នឹងហើយ` (*nung haeuy*):**
+- Compare with `មែន?` (*men?*) and `ហ្នឹងហើយ` (*nung haeuy*):
   - Use [`មែន?` (*men?*)](/khmer-grammar-wiki/asking-questions/confirmation-men/) to **ask** for confirmation (*"..., right?"*).
   - Use [`ហ្នឹងហើយ` (*nung haeuy*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/agreement-nung-haeuy/) as a standalone *"That's right / Exactly!"*.
-  - Use **`តើ` (*ta*)** at the end of a reply (`ឆ្ងាញ់តើ!` *chnganh ta!*) to **confirm / reassure** (*"It actually does / is!"*).
+  - Use `តើ` (*ta*) at the end of a reply (`ឆ្ងាញ់តើ!` *chnganh ta!*) to **confirm / reassure** (*"It actually does / is!"*).

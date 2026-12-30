@@ -1,5 +1,5 @@
 ---
-title: "'Did You Get To...?': បាន ... អត់ (baan ... ot?)"
+title: "'Did you get to...?': បាន ... អត់ (baan ... ot?)"
 description: "How to ask if someone got the chance to do something using បាន ... អត់ (baan ... ot)."
 khmer: "បាន ... អត់?"
 romanization: ["baan ... ot?", "baan ... ot", "baan ot", "baan teuw ... ot"]
@@ -8,14 +8,13 @@ tags: ["sentence-structure", "questions", "verbs", "conversation"]
 sidebar:
   order: 11
 related:
-  - ability-and-possibility/can-you-baan-ot
-  - actions-and-tenses/by-any-chance-mean-ot
   - actions-and-tenses/didnt-do-ot-baan
+  - actions-and-tenses/by-any-chance-mean-ot
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-Placing **`បាន` (*baan*, literally *"get / obtain"*)** before an action and closing with **`អត់?` (*ot?*)** asks whether someone **got the chance to do something**, often translating simply to **"Did you [do X]?"** or **"Did you get to [do X]?"**
+Placing `បាន` (*baan*, literally *"get / obtain"*) before an action and closing with `អត់?` (*ot?*) asks whether someone got the chance to do something, often translating simply to *"Did you [do X]?"* or *"Did you get to [do X]?"*
 
 It carries the natural nuance of *"Did you end up / manage to / get the chance to...?"* in the past.
 
@@ -32,9 +31,8 @@ It carries the natural nuance of *"Did you end up / manage to / get the chance t
 | Did you manage to sleep well last night? | យប់មិញបានគេងលក់អត់? | *yup minh baan keng luok ot?* |
 | Did you get to meet him/her? | បានជួបគាត់អត់? | *baan juop kuot ot?* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **How to answer:** Reply with **`បាន` (*baan*)** (or `បាន + [Verb]`, e.g., `បានទៅ` *baan teuv*, *"Yes, I went"*) for *"yes"*, and **`អត់បានទេ` (*ot baan te*)** or **`អត់ទេ` (*ot te*)** for *"no, I didn't get to"*.
-- **Compare with `មាន ... អត់?` (*mean ... ot?*):** Use [`មាន ... អត់?` (*mean ... ot?*)](/khmer-grammar-wiki/actions-and-tenses/by-any-chance-mean-ot/) for *"Did you happen to... / by any chance...?"* (e.g., *"Did you happen to see my keys?"*), and **`បាន ... អត់?` (*baan ... ot?*)** for *"Did you get the chance to...?"*.
-- **Dropping *"you"*:** Starting straight with `បាន` (*baan*) is completely natural when talking one-on-one; add a title/pronoun in front (`បងបានទៅសៀមរាបអត់?` *bong baan teuv seam reap ot?*) to sound extra polite.
-- **Standard yes/no question ending:** Uses the same everyday `អត់?` (*ot?*) question ending covered in [Yes/No Questions: អត់ (ot) vs. មែន (men)](/khmer-grammar-wiki/asking-questions/question-ot/).
+- **How to answer:** Reply with `បាន` (*baan*) (or `បាន + [Verb]`, e.g., `បានទៅ` *baan teuv*, *"Yes, I went"*) for *"yes"*, and `អត់បានទេ` (*ot baan te*) or `អត់ទេ` (*ot te*) for *"no, I didn't get to"*.
+- Compare with `មាន ... អត់?` (*mean ... ot?*): Use [`មាន ... អត់?` (*mean ... ot?*)](/khmer-grammar-wiki/actions-and-tenses/by-any-chance-mean-ot/) for *"Did you happen to... / by any chance...?"* (e.g., *"Did you happen to see my keys?"*), and `បាន ... អត់?` (*baan ... ot?*) for *"Did you get the chance to...?"*.
+- **Word order vs. *"Can you...?"*:** Putting `បាន` (*baan*) **before** the action asks *"Did you get to...?"*, while putting `បានអត់?` (*baan ot?*) **after** the action asks *"Can you...? / Is it possible?"* (see ['Can You...?' / 'Is It Possible?': Action + បានអត់ (baan ot?)](/khmer-grammar-wiki/ability-and-possibility/can-you-baan-ot/)).

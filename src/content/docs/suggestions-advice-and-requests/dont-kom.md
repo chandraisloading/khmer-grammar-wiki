@@ -1,5 +1,5 @@
 ---
-title: "'Don't Do Something': កុំ (kom)"
+title: "'Don't do something': កុំ (kom)"
 description: "How to tell or advise someone not to do something using កុំ (kom)."
 khmer: "កុំ"
 romanization: ["kom", "kum", "gom", "kom phlech", "kom aoy"]
@@ -8,24 +8,24 @@ tags: ["negation", "commands", "requests", "advice", "basics"]
 sidebar:
   order: 2
 related:
-  - sentence-basics/negation-te
   - suggestions-advice-and-requests/encouragement-teuv
-  - actions-and-tenses/work-hard-try-hard-khom
+  - suggestions-advice-and-requests/friendly-okay-naa
+  - sentence-basics/negation-te
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-**`កុំ` (*kom*)** is placed directly before a verb (or adjective) to mean **"don't"**. It is used for **negative commands, warnings, and caring advice**, such as *"Don't go!"*, *"Don't forget!"*, or *"Don't worry!"*.
+`កុំ` (*kom*) is placed directly before a verb (or adjective) to mean *"don't"*. It is used for negative commands, warnings, and caring advice, such as *"Don't go!"*, *"Don't forget!"*, or *"Don't worry!"*.
 
 Unlike regular negative statements (`អត់ ... ទេ` *ot ... te*), `កុំ` (*kom*) is specifically for directing or advising someone not to do something, and it does **not** take `ទេ` (*te*) at the end.
 
 ## Structure
 
-> **Basic ("Don't [do X]"):** ([Who / What]) + កុំ (*kom*) + [Action / Description] (+ [Details])
+> **Basic:** ([Who / What]) + កុំ (*kom*) + [Action / Description]
 >
-> **Polite ("Please don't [do X]"):** សុំកុំ (*som kom*) + [Action] (+ [Details]) (+ អី *ey*)
+> **Polite:** សុំកុំ (*som kom*) + [Action] (+ អី *ey*)
 >
-> **Gentle / reassuring ("Don't [worry / bother]..."):** កុំ (*kom*) + [Action / Description] + អី (*ey*)
+> **Gentle / reassuring:** កុំ (*kom*) + [Action / Description] + អី (*ey*)
 
 ## Examples
 
@@ -35,8 +35,8 @@ Unlike regular negative statements (`អត់ ... ទេ` *ot ... te*), `កុ
 | Don't do that! | កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* |
 | Don't work too much. | កុំធ្វើការច្រើនពេក។ | *kom thveu-kaa jreun pek.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **`កុំ` (*kom*) vs. `អត់ ... ទេ` (*ot ... te*):** Use **`កុំ` (*kom*)** for commands and advice (`កុំញ៉ាំអាហ្នឹង!` *kom nham a-nung!*, *"Don't eat that!"*), and **`អត់ ... ទេ` (*ot ... te*)** for factual negation (`ខ្ញុំអត់ញ៉ាំអាហ្នឹងទេ` *knhom ot nham a-nung te*, *"I don't eat that"*). Never add `ទេ` (*te*) to the end of a `កុំ` (*kom*) sentence.
+- `កុំ` (*kom*) vs. `អត់ ... ទេ` (*ot ... te*): Use `កុំ` (*kom*) for commands and advice (`កុំញ៉ាំអាហ្នឹង!` *kom nham a-nung!*, *"Don't eat that!"*), and `អត់ ... ទេ` (*ot ... te*) for factual negation (`ខ្ញុំអត់ញ៉ាំអាហ្នឹងទេ` *knhom ot nham a-nung te*, *"I don't eat that"*). Never add `ទេ` (*te*) to the end of a `កុំ` (*kom*) sentence.
 - **Softening the tone:** Bare `កុំ` (*kom*) can sound direct. Pair it with `សុំ` (*som*, *"please"*) at the start (`សុំកុំ...` *som kom...*), `អី` (*ey*) at the end for gentle reassurance (`កុំបារម្ភអី` *kom baa-rom ey*), or `ណា` (*naa*) for a warm reminder (`កុំភ្លេចណា` *kom phlech naa*).
-- **Don't confuse `កុំ` (*kom*, *"don't"*) with `ខំ` (*khom*, *"try hard"*):** `កុំ` (*kom*) uses an **unaspirated *k-*** (no puff of air), while `ខំ` (*khom*) uses an **aspirated *kh-*** (with a puff of air).
+- Don't confuse `កុំ` (*kom*, *"don't"*) with `ខំ` (*khom*, *"try hard"*): `កុំ` (*kom*) uses an unaspirated *k-* (no puff of air), while `ខំ` (*khom*) uses an aspirated *kh-* (with a puff of air).

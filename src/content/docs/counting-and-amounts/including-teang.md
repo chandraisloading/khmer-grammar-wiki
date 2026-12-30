@@ -1,5 +1,5 @@
 ---
-title: "'Including' (When Counting): ទាំង (teang)"
+title: "'Including' (when counting): ទាំង (teang)"
 description: "How to say 'including...' when counting people, days, or objects using ទាំង (teang)."
 khmer: "ទាំង"
 romanization: ["teang", "tdeang", "deang", "teang pii", "tdeang khnom", "tdeang auh"]
@@ -13,21 +13,21 @@ related:
 audioAllTables: true
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-When counting people, days, or objects, Khmer uses **`ទាំង` (*teang*)** right before the item you want to include (meaning **"including..."**), followed by the phrase that gives the total count:
+When counting people, days, or objects, Khmer uses `ទាំង` (*teang*) right before the item you want to include (meaning *"including..."*), followed by the phrase that gives the total count:
 
 | Meaning | Phrase | Romanization |
 | :--- | :--- | :--- |
-| **including me...** | `ទាំងខ្ញុំ`... | *teang knhom...* |
-| **including today...** | `ទាំងថ្ងៃនេះ`... | *teang thngai nih...* |
-| **including all / altogether...** | `ទាំងអស់`... | *teang auh...* |
-| **both (all two)** | `ទាំងពីរ` | *teang pii* |
-| **including [X]...** | `ទាំង` `[Object/Person]`... | *teang [Object/Person]...* |
+| including me... | `ទាំងខ្ញុំ`... | *teang knhom...* |
+| including today... | `ទាំងថ្ងៃនេះ`... | *teang thngai nih...* |
+| including all / altogether... | `ទាំងអស់`... | *teang auh...* |
+| both (all two) | `ទាំងពីរ` | *teang pii* |
+| including [X]... | `ទាំង` `[Object/Person]`... | *teang [Object/Person]...* |
 
 ## Structure
 
-> ទាំង (*teang*) + [Included Details / Person / Time] + [Counting Phrase / Total]
+> ទាំង (*teang*) + [Item / Person] + [Total]
 
 ## Examples
 
@@ -38,8 +38,7 @@ When counting people, days, or objects, Khmer uses **`ទាំង` (*teang*)** 
 | Including all (altogether), there are six people. | ទាំងអស់ មានប្រាំមួយនាក់។ | *teang auh, mean pram muoy neak.* | — |
 | I like both. | ខ្ញុំចូលចិត្តទាំងពីរ។ | *knhom jol-jet teang pii.* | *nhom jol-jet teang pii.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Same `ទាំង` as in "all," "both," and "everyone":** This is the same `ទាំង` (*teang*) found in `ទាំងពីរ` (*teang pii*, *"both"*), `ទាំងអស់` (*teang auh*, *"including all / all"*), and [`ទាំងអស់គ្នា` (*teang auh knea*, *"everyone"*)](/khmer-grammar-wiki/people-pronouns-and-ownership/each-other-together-knea/).
-- **Don't forget classifiers when counting:** When your counting phrase totals people or specific objects, pair the number with the appropriate classifier (like `នាក់` *neak* for people). See [Common Classifiers](/khmer-grammar-wiki/counting-and-amounts/common-classifiers/).
-- **Adding `ផង` (*phong*) for emphasis:** In casual speech, you'll also hear `ទាំង [X] ផង` (*teang [X] phong*, *"including [X] as well"*), e.g., `ទាំងខ្ញុំផង មានប្រាំនាក់` (*teang knhom phong, mean pram neak*).
+- Same `ទាំង` as in "all," "both," and "everyone": This is the same `ទាំង` (*teang*) found in `ទាំងពីរ` (*teang pii*, *"both"*), `ទាំងអស់` (*teang auh*, *"including all / all"*), and [`ទាំងអស់គ្នា` (*teang auh knea*, *"everyone"*)](/khmer-grammar-wiki/people-pronouns-and-ownership/each-other-together-knea/).
+- Adding `ផង` (*phong*) for emphasis: In casual speech, you'll also hear `ទាំង [X] ផង` (*teang [X] phong*, *"including [X] as well"*), e.g., `ទាំងខ្ញុំផង មានប្រាំនាក់` (*teang knhom phong, mean pram neak*).

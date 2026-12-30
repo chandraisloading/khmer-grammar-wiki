@@ -1,5 +1,5 @@
 ---
-title: "'Since' (Time): តាំងពី (tang pii)"
+title: "'Since' (time): តាំងពី (tang pii)"
 description: "How to say 'since' with a starting time or past life stage using តាំងពី (tang pii)."
 khmer: "តាំងពី"
 romanization: ["tang pii", "tang pii ... maok"]
@@ -13,18 +13,18 @@ related:
   - asking-questions/when-ang-kal-pel-naa
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-**`តាំងពី` (*tang pii*)** means **"since"** and marks the **starting point in time** of an ongoing state, habit, or situation. It works before both:
+`តាំងពី` (*tang pii*) means *"since"* and marks the starting point in time of an ongoing state, habit, or situation. It works before both:
 
-- **Specific times, dates, or years** (`តាំងពីឆ្នាំ២០១០` *tang pii chnam pii poun dop*, *"since 2010"*; `តាំងពីព្រឹក` *tang pii preuk*, *"since this morning"*).
-- **Past stages or events** (`តាំងពីខ្ញុំនៅក្មេង` *tang pii knhom neuv kmeng*, *"since I was a kid"*).
+- Specific times, dates, or years (`តាំងពីឆ្នាំ២០១០` *tang pii chnam pii poun dop*, *"since 2010"*; `តាំងពីព្រឹក` *tang pii preuk*, *"since this morning"*).
+- Past stages or events (`តាំងពីខ្ញុំនៅក្មេង` *tang pii knhom neuv kmeng*, *"since I was a kid"*).
 
 ## Structure
 
-> **At the beginning ("Since [time / event], ..."):** តាំងពី (*tang pii*) + [Time / Past Event] (+ មក *maok*), [Idea]
+> **At the start:** តាំងពី (*tang pii*) + [Time / Event] (+ មក *maok*), [Idea]
 >
-> **At the end ("... since [time / event]"):** [Idea] + តាំងពី (*tang pii*) + [Time / Past Event]
+> **At the end:** [Idea] + តាំងពី (*tang pii*) + [Time / Event]
 
 ## Examples
 
@@ -36,8 +36,8 @@ related:
 | Since this morning, I haven't eaten anything yet. | តាំងពីព្រឹកមក ខ្ញុំអត់ទាន់ញ៉ាំអីទេ។ | *tang pii preuk maok, knhom ot tuoan nham ey te.* | *tang pii preuk maok, nhom ot tuoan nham ey te.* |
 | We've known each other since we were in school. | យើងស្គាល់គ្នាតាំងពីនៅរៀន។ | *yeung skoal knea tang pii neuv rean.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Pair with `នៅ` (*neuv*) for past life stages:** Just like [`ពេល ... នៅ` (*pel ... neuv*) / `កាល ... នៅ` (*kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/), include `នៅ` (*neuv*) when referring to a past stage of life: `តាំងពីខ្ញុំនៅក្មេង` (*tang pii knhom neuv kmeng*, *"since I was a kid"*), `តាំងពីនៅរៀន` (*tang pii neuv rean*, *"since school days"*).
-- **Optional `មក` (*maok*, "up to now"):** Adding `មក` (*maok*) after the time phrase (`តាំងពីព្រឹកមក` *tang pii preuk maok*) highlights continuity from that point all the way up to the present.
+- Pair with `នៅ` (*neuv*) for past life stages: Just like [`ពេល ... នៅ` (*pel ... neuv*) / `កាល ... នៅ` (*kal ... neuv*)](/khmer-grammar-wiki/time-and-duration/when-in-the-past-neuv/), include `នៅ` (*neuv*) when referring to a past stage of life: `តាំងពីខ្ញុំនៅក្មេង` (*tang pii knhom neuv kmeng*, *"since I was a kid"*), `តាំងពីនៅរៀន` (*tang pii neuv rean*, *"since school days"*).
+- Optional `មក` (*maok*, "up to now"): Adding `មក` (*maok*) after the time phrase (`តាំងពីព្រឹកមក` *tang pii preuk maok*) highlights continuity from that point all the way up to the present.
 - **Time *"since"* only (not *"since = because"*):** `តាំងពី` (*tang pii*) only expresses **time**. When English *"since"* means *"because"*, use [`ពីព្រោះ` (*pii proah*)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/because-pii-proah/) instead.

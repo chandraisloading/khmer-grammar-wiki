@@ -1,5 +1,5 @@
 ---
-title: "Strict Sequence ('First A, Only Then B'): សិន ហើយបាន (sin haeuy baan)"
+title: "Strict sequence ('first a, only then b'): សិន ហើយបាន (sin haeuy baan)"
 description: "How to express 'first A, only then B' using សិន ហើយបាន (sin haeuy baan)."
 khmer: "សិន ហើយបាន"
 romanization: ["sin haeuy baan", "haeuy baan", "haey baan", "sin"]
@@ -13,14 +13,14 @@ related:
   - connecting-ideas-and-conjunctions/and-then-haeuy
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
 `សិន ហើយបាន` (*sin haeuy baan*) connects two actions in a **strict sequence**:
 
-- **`សិន` (*sin*)** means *"first"* (do A first).
-- **`ហើយបាន` (*haeuy baan*)** means *"and only then"*.
+- `សិន` (*sin*) means *"first"* (do A first).
+- `ហើយបាន` (*haeuy baan*) means *"and only then"*.
 
-Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy baan B*) implies that **B can only happen once A is completed first**.
+Putting them together as `A សិន ហើយបាន B` (*A sin haeuy baan B*) implies that **B can only happen once A is completed first**.
 
 ## Structure
 
@@ -34,8 +34,8 @@ Putting them together as **`A សិន ហើយបាន B`** (*A sin haeuy ba
 | I eat first, and only then take my medicine. | ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan pheuk th'nam.* | *nhom nham baay sin haeuy baan pheuk th'nam.* |
 | He/she finished studying first, and only then looked for a job. | គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea thveu.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Don't drop `សិន` (*sin*):** `សិន` (*sin*) is an important part of the pattern. It explicitly anchors Action A as the thing that must be done **first**.
-- **`សិន ហើយបាន` (*sin haeuy baan*) vs. plain `ហើយ` (*haeuy*):** Plain `ហើយ` (*haeuy*) simply links two events in order (*"and then"*). Using `សិន ហើយបាន` (*sin haeuy baan*) makes the order **strict**: Action A must be completed before Action B can happen.
-- **`សិន ហើយបាន` (*sin haeuy baan*) vs. `សិន ហើយចាំ` (*sin haeuy jam*):** `ហើយបាន` (*haeuy baan*) expresses a strict prerequisite, while `ហើយចាំ` (*haeuy jam*) carries the speaker's opinion that it's **better** to do B after A.
+- Don't drop `សិន` (*sin*): `សិន` (*sin*) is an important part of the pattern. It explicitly anchors Action A as the thing that must be done **first**.
+- `សិន ហើយបាន` (*sin haeuy baan*) vs. plain `ហើយ` (*haeuy*): Plain `ហើយ` (*haeuy*) simply links two events in order (*"and then"*). Using `សិន ហើយបាន` (*sin haeuy baan*) makes the order **strict**: Action A must be completed before Action B can happen.
+- `សិន ហើយបាន` (*sin haeuy baan*) vs. `សិន ហើយចាំ` (*sin haeuy jam*): `ហើយបាន` (*haeuy baan*) expresses a strict prerequisite, while `ហើយចាំ` (*haeuy jam*) carries the speaker's opinion that it's **better** to do B after A.

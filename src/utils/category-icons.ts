@@ -36,24 +36,24 @@ export const CATEGORY_ICON_PATHS: Record<string, string> = {
 };
 
 export const SIDEBAR_LABEL_ICON_PATHS: Record<string, string> = {
-  'Sentence Basics': CATEGORY_ICON_PATHS['sentence-basics'],
-  'People, Pronouns & Ownership':
+  'Sentence basics': CATEGORY_ICON_PATHS['sentence-basics'],
+  'People, pronouns & ownership':
     CATEGORY_ICON_PATHS['people-pronouns-and-ownership'],
-  'Asking Questions': CATEGORY_ICON_PATHS['asking-questions'],
-  'Counting & Amounts': CATEGORY_ICON_PATHS['counting-and-amounts'],
-  'Ability & Possibility': CATEGORY_ICON_PATHS['ability-and-possibility'],
-  'Actions & Tenses': CATEGORY_ICON_PATHS['actions-and-tenses'],
-  'Direction & Placement': CATEGORY_ICON_PATHS['direction-and-placement'],
-  'Comparisons & Degree': CATEGORY_ICON_PATHS['comparisons-and-degree'],
-  'Time & Duration': CATEGORY_ICON_PATHS['time-and-duration'],
-  'Sequencing Events': CATEGORY_ICON_PATHS['sequencing-events'],
-  'Connecting Ideas & Conjunctions':
+  'Asking questions': CATEGORY_ICON_PATHS['asking-questions'],
+  'Counting & amounts': CATEGORY_ICON_PATHS['counting-and-amounts'],
+  'Ability & possibility': CATEGORY_ICON_PATHS['ability-and-possibility'],
+  'Actions & tenses': CATEGORY_ICON_PATHS['actions-and-tenses'],
+  'Direction & placement': CATEGORY_ICON_PATHS['direction-and-placement'],
+  'Comparisons & degree': CATEGORY_ICON_PATHS['comparisons-and-degree'],
+  'Time & duration': CATEGORY_ICON_PATHS['time-and-duration'],
+  'Sequencing events': CATEGORY_ICON_PATHS['sequencing-events'],
+  'Connecting ideas & conjunctions':
     CATEGORY_ICON_PATHS['connecting-ideas-and-conjunctions'],
-  'Emotions & Feelings': CATEGORY_ICON_PATHS['emotions-and-feelings'],
-  'Suggestions, Advice & Requests':
+  'Emotions & feelings': CATEGORY_ICON_PATHS['emotions-and-feelings'],
+  'Suggestions, advice & requests':
     CATEGORY_ICON_PATHS['suggestions-advice-and-requests'],
-  'Tone, Emphasis & Reactions':
+  'Tone, emphasis & reactions':
     CATEGORY_ICON_PATHS['tone-emphasis-and-reactions'],
-  'Explaining & Framing Ideas':
+  'Explaining & framing ideas':
     CATEGORY_ICON_PATHS['explaining-and-framing-ideas'],
 };

@@ -1,5 +1,5 @@
 ---
-title: "And / And Then: ហើយ (haeuy)"
+title: "And / and then: ហើយ (haeuy)"
 description: "How to connect actions in sequence as 'and' or 'and then' using ហើយ (haeuy)."
 khmer: "ហើយ"
 romanization: ["haeuy", "haey"]
@@ -9,16 +9,15 @@ sidebar:
   order: 2
 related:
   - connecting-ideas-and-conjunctions/and-neung-vs-haeuy
-  - actions-and-tenses/completed-haeuy
-  - sequencing-events/strict-sequence-haeuy-baan
   - sequencing-events/preferred-sequence-haeuy-jam
+  - sequencing-events/strict-sequence-haeuy-baan
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-When placed **between** two verb phrases or clauses, `ហើយ` (*haeuy*) acts as a conjunction meaning **"and"** or **"and then"**, linking one action to the next in sequence.
+When placed **between** two verb phrases or clauses, `ហើយ` (*haeuy*) acts as a conjunction meaning *"and"* or *"and then"*, linking one action to the next in sequence.
 
-In casual speech, `ហើយ` (*haeuy*) is often lightened to ***`haey`*** or ***`heuy`***.
+In casual speech, `ហើយ` (*haeuy*) is often lightened to `haey` or `heuy`.
 
 ## Structure
 
@@ -32,8 +31,7 @@ In casual speech, `ហើយ` (*haeuy*) is often lightened to ***`haey`*** or **
 | He/she showered and then went to work. | គាត់ងូតទឹកហើយទៅធ្វើការ។ | *kuot nguut teuk haeuy teuv thveu kaa.* | — |
 | We're going to the market and then having coffee. | យើងទៅផ្សារហើយញ៉ាំកាហ្វេ។ | *yeung teuv phsaa haeuy nham kaa-fe.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- When the subject is the same for both actions, you don't need to repeat the subject after `ហើយ` (*haeuy*).
 - To emphasize *"after that / and then"*, speakers often pair it with `ក៏` (*kaw*) as `ហើយក៏` (*haeuy kaw*) or `រួចហើយ` (*ruoch haeuy*).
-- Don't confuse this with `ហើយ` (*haeuy*) at the **end** of a sentence, where it marks a completed action (*"already"*).
+- Don't confuse this with `ហើយ` (*haeuy*) at the **end** of a sentence, where it marks a completed action (*"already"*; see [Completed Action: ហើយ (haeuy)](/khmer-grammar-wiki/actions-and-tenses/completed-haeuy/)).

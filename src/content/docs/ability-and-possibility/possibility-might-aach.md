@@ -1,5 +1,5 @@
 ---
-title: "Possibility / 'Might / Could' (Forecasting): អាច (aach)"
+title: "Possibility / 'might / could' (forecasting): អាច (aach)"
 description: "How to express possibility, predictions, and forecasting like 'might' or 'could' using អាច (aach)."
 khmer: "អាច"
 romanization: ["aach", "pel yup aach dra-jeak"]
@@ -8,15 +8,15 @@ tags: ["verbs", "possibility", "predictions", "basics"]
 sidebar:
   order: 9
 related:
-  - ability-and-possibility/can-do-aach-baan
   - ability-and-possibility/about-probably-pro-hael
+  - ability-and-possibility/prone-to-ngeay
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-When expressing **possibility, predictions, or forecasting** (*"might"*, *"could"*, *"can get..."*, such as weather or what may happen), Khmer uses **`អាច` (*aach*)** on its own right before the verb or adjective, **without `បាន` (*baan*)** at the end.
+When expressing possibility, predictions, or forecasting (*"might"*, *"could"*, *"can get..."*, such as weather or what may happen), Khmer uses `អាច` (*aach*) on its own right before the verb or adjective, without `បាន` (*baan*) at the end.
 
-While everyday *"can [do]"* (ability, availability, permission) usually drops `អាច` (*aach*) and keeps [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/), **`អាច` (*aach*) is the word used for forecasting and possibility**.
+While everyday *"can [do]"* (ability, availability, permission) usually drops `អាច` (*aach*) and keeps [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/), `អាច` (*aach*) is the word used for forecasting and possibility.
 
 ## Structure
 
@@ -31,10 +31,6 @@ While everyday *"can [do]"* (ability, availability, permission) usually drops `�
 | This road might be congested / have traffic. | ផ្លូវនេះអាចស្ទះ។ | *phleuv nih aach steh.* | — |
 | He/she might arrive late. | គាត់អាចមកយឺត។ | *kuot aach maok yeut.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **No `បាន` (*baan*) at the end:** Unlike ability or permission ([`អាច ... បាន` (*aach ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/)), possibility/forecasting sentences use **`អាច` (*aach*) alone**. Don't add `បាន` (*baan*) at the end of `ពេលយប់អាចត្រជាក់` (*pel yup aach tro-jeak*).
-- **Pairing with `ប្រហែល` (*pro-hael*, "probably / maybe"):** For guessing or estimating (*"probably / around"*), see ['About / Probably / Maybe': ប្រហែល (pro-hael)](/khmer-grammar-wiki/ability-and-possibility/about-probably-pro-hael/).
-- **Comparing with [`អាច ... បាន` (*aach ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/):**
-  - **Ability / permission ("can do"):** drop `អាច`, keep `បាន` (`ស្អែកខ្ញុំទៅបាន` *s'aek knhom teuv baan*, *"I can go tomorrow"*).
-  - **Possibility / forecasting ("might / can get"):** keep `អាច`, no `បាន` (`ស្អែកអាចភ្លៀង` *s'aek aach phleang*, *"It might rain tomorrow"*).
+- No `បាន` (*baan*) at the end: Unlike ability or permission ([`អាច ... បាន` (*aach ... baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-aach-baan/), where you drop `អាច` and keep `បាន`: `ស្អែកខ្ញុំទៅបាន` *s'aek knhom teuv baan*), possibility and forecasting keep `អាច` (*aach*) alone with no `បាន` (`ស្អែកអាចភ្លៀង` *s'aek aach phleang*, *"It might rain tomorrow"*).

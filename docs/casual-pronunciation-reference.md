@@ -33,8 +33,8 @@ Unstressed opening (or middle) syllables drop their vowel and nasal ending, comp
 | `ថ្ងៃ` | *thngai* | `ngai` | Silent opening *th-* (`ថ្ងៃណា` *ngai naa*, `ថ្ងៃនេះ` *ngai nih*) |
 | `អញ្ចឹង` | *an-jung* | `n'jung` / `jung` | Opening *a-* (or *an-*) |
 | `អញ្ចេះ` | *an-jeh* | `n'jeh` / `jeh` | Opening *a-* (or *an-*) |
-| `អង្គុយ` | *ong-guoy* | `ng'guoy` | Opening *o-* |
-| `បន្តិច` | *bon-tik* | `n'tik` | Opening *b-* |
+| `អង្គុយ` | *ong-kuoy* | `ng'kuoy` | Opening *o-* |
+| `បន្តិច` | *bon-tich* | `n'tich` | Opening *b-* |
 
 ## 3. Initial `r` Shifting to `l`
 
@@ -56,7 +56,7 @@ Unstressed opening (or middle) syllables drop their vowel and nasal ending, comp
 | `មួយឆ្នាំ` | *muoy chnam* | `m'chnam` | one year |
 | `មួយដើម` | *muoy daeum* | `m'daeum` | one (long object) |
 | `មួយគ្រាប់` | *muoy kroap* | `m'kroap` | one (small round item) |
-| `មួយគ្រឿង` | *muoy kroeung* | `m'kroeung` | one (machine / device) |
+| `មួយគ្រឿង` | *muoy kreung* | `m'kreung` | one (machine / device) |
 
 ## 5. Fusing High-Frequency Verb & Phrase Pairs
 
@@ -64,8 +64,8 @@ Unstressed opening (or middle) syllables drop their vowel and nasal ending, comp
 | :--- | :--- | :--- | :--- |
 | `មកដល់` | *maok dol* | `ma'dol` | arrive (here) |
 | `ទៅដល់` | *teuv dol* | `te'dol` | arrive (there) |
-| `មកលេង` | *maok lang* | `ma-lang` | come visit / hang out (here) |
-| `ទៅលេង` | *teuv lang* | `te-lang` | go visit / hang out (there) |
+| `មកលេង` | *maok leng* | `ma-leng` | come visit / hang out (here) |
+| `ទៅលេង` | *teuv leng* | `te-leng` | go visit / hang out (there) |
 | `មកពី` | *maok pii* | `mao-pii` | come from / because of |
 | `មិនបាច់` | *min bach* | `m'bach` | no need / don't have to |
 | `ពីអង្កាល់` | *pii ang-kal* | `pii-kal` | when (in the past)? |
@@ -88,9 +88,15 @@ Unstressed opening (or middle) syllables drop their vowel and nasal ending, comp
 
 *Note: `ប៉ុន្តែ` (*pon-tae*, "but") keeps its stressed final syllable and does **not** shorten.*
 
+## 8. Other Common Spoken Shifts
+
+| Khmer | Careful | Casual | Meaning |
+| :--- | :--- | :--- | :--- |
+| `សរសេរ` | *saw-seh* | `ta-seh` | to write |
+
 ---
 
-## 8. What Stays the Same in Both Modes
+## 9. What Stays the Same in Both Modes
 
 1. **Inherent Khmer presyllables:** `ស្អែក` (*s'aek*), `ម្នាក់` (*m'neak*), `ម្ដង` (*m'dong*), `មនុស្ស` (*m'nuh*), `ផ្អែម` (*ph'aem*), `ម្ទេស` (*m'teh*).
-2. **Colloquial Khmer spellings & sentence-final expressive particles:** `ហ្មង` (*mong*), `អី` (*ey*), `ម៉េច` (*mich*), `អត់` (*ot*), and sentence-final `តើ` (*ta*) / `ម្ល៉េះ` (*meh*).
+2. **Colloquial Khmer spellings & sentence-final expressive particles:** `ហ្មង` (*mong*), `អី` (*ey*), `ម៉េច` (*mech*), `អត់` (*ot*), and sentence-final `តើ` (*ta*) / `ម្ល៉េះ` (*meh*).

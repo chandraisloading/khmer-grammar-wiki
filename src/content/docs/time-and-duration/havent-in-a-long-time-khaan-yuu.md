@@ -1,5 +1,5 @@
 ---
-title: "Haven't Done for a Long Time: ខាន ... យូរ (khaan ... yuu)"
+title: "Haven't done for a long time: ខាន ... យូរ (khaan ... yuu)"
 description: "How to say you haven't done something for a long time using ខាន ... យូរ (khaan ... yuu)."
 khmer: "ខាន ... យូរ"
 romanization: ["khaan ... yuu", "kaan yuu", "khaan yuu", "kaan"]
@@ -12,9 +12,9 @@ related:
   - time-and-duration/since-tang-pii
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-`ខាន` (*khaan*, literally *"to miss / skip / go without doing"*) paired with `យូរ` (*yuu*, *"a long time"*) expresses that someone **hasn't done an action for a long time**.
+`ខាន` (*khaan*, literally *"to miss / skip / go without doing"*) paired with `យូរ` (*yuu*, *"a long time"*) expresses that someone hasn't done an action for a long time.
 
 ## Structure
 
@@ -26,11 +26,11 @@ related:
 | :--- | :--- | :--- | :--- |
 | Haven't seen each other for a long time! / Long time no see! | ខានជួបគ្នាយូរ! | *khaan juop knea yuu!* | — |
 | I haven't eaten Khmer food for a long time. | ខ្ញុំខានញ៉ាំម្ហូបខ្មែរយូរហើយ។ | *knhom khaan nham ma-hop khmae yuu haeuy.* | *nhom khaan nham ma-hop khmae yuu haeuy.* |
-| I haven't visited home/the countryside for a long time. | ខ្ញុំខានទៅលេងស្រុកយូរហើយ។ | *knhom khaan teuv lang srok yuu haeuy.* | *nhom khaan te-lang srok yuu haeuy.* |
+| I haven't visited home/the countryside for a long time. | ខ្ញុំខានទៅលេងស្រុកយូរហើយ។ | *knhom khaan teuv leng srok yuu haeuy.* | *nhom khaan te-leng srok yuu haeuy.* |
 | He/she hasn't spoken Khmer for a long time. | គាត់ខាននិយាយភាសាខ្មែរយូរ។ | *kuot khaan ni-yeay phea-saa khmae yuu.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Adding `ហើយ` (*haeuy*):** In everyday speech, adding `ហើយ` (*haeuy*) at the end (`ខានជួបគ្នាយូរហើយ`, *khaan juop knea yuu haeuy*) is very common and emphasizes *"it's already been a long time"*.
-- **Replacing `យូរ` (*yuu*) with a specific duration:** You can swap `យូរ` (*yuu*) for a concrete time period, e.g., `ខានជួបគ្នាពីរឆ្នាំហើយ` (*khaan juop knea pii chnam haeuy*, "haven't seen each other for two years").
+- Adding `ហើយ` (*haeuy*): In everyday speech, adding `ហើយ` (*haeuy*) at the end (`ខានជួបគ្នាយូរហើយ`, *khaan juop knea yuu haeuy*) is very common and emphasizes *"it's already been a long time"*.
+- Replacing `យូរ` (*yuu*) with a specific duration: You can swap `យូរ` (*yuu*) for a concrete time period, e.g., `ខានជួបគ្នាពីរឆ្នាំហើយ` (*khaan juop knea pii chnam haeuy*, "haven't seen each other for two years").
 - **No negation word needed:** `ខាន` (*khaan*) already carries the negative meaning (*"haven't / missed doing"*), so you do **not** add `អត់` (*ot*) or `មិន` (*min*) before it.

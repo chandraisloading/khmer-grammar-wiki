@@ -1,5 +1,5 @@
 ---
-title: "'It Doesn't Matter... The Important Thing Is...': អត់សំខាន់ទេ ... សំខាន់ (ot som-khan te ... som-khan)"
+title: "'It doesn't matter... the important thing is...': អត់សំខាន់ទេ ... សំខាន់ (ot som-khan te ... som-khan)"
 description: "How to say 'it doesn't matter... the important thing is...' using អត់សំខាន់ទេ (ot som-khan te)."
 khmer: "អត់សំខាន់ទេ / សំខាន់"
 romanization: ["ot som-khan te ... som-khan", "ot sum-kan te", "ot sam-kan te", "sum-kan", "sam-kan", "min som-khan te"]
@@ -9,20 +9,20 @@ sidebar:
   order: 12
 related:
   - connecting-ideas-and-conjunctions/no-matter-kaw
-  - connecting-ideas-and-conjunctions/even-if-still-kaw-daeoy
+  - connecting-ideas-and-conjunctions/even-if-still-kaw-daoy
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-To express **"It doesn't matter that / if [condition]"**, Khmer places the condition **first** and follows it with **`អត់សំខាន់ទេ` (*ot som-khan te*, literally "is not important")**.
+To express *"It doesn't matter that / if [condition]"*, Khmer places the condition **first** and follows it with `អត់សំខាន់ទេ` (*ot som-khan te*, literally "is not important").
 
-To make the thought more complete and natural, speakers very often follow up immediately with a second sentence starting with **`សំខាន់` (*som-khan*, "the important thing is...")** followed by what *does* matter.
+To make the thought more complete and natural, speakers very often follow up immediately with a second sentence starting with `សំខាន់` (*som-khan*, "the important thing is...") followed by what *does* matter.
 
 ## Structure
 
-> **"It doesn't matter that/if...":** [Condition] + អត់សំខាន់ទេ (*ot som-khan te*)
+> **Doesn't matter:** [Condition] + អត់សំខាន់ទេ (*ot som-khan te*)
 >
-> **Complete two-part structure:** [Condition] + អត់សំខាន់ទេ (*ot som-khan te*)។ សំខាន់ (*som-khan*), [What Does Matter]
+> **Two-part contrast:** [Condition] + អត់សំខាន់ទេ (*ot som-khan te*)។ សំខាន់ (*som-khan*), [What Matters]
 
 ## Examples
 
@@ -33,8 +33,7 @@ To make the thought more complete and natural, speakers very often follow up imm
 | It doesn't matter if you're late. The important thing is, you came. | មកយឺតអត់សំខាន់ទេ។ សំខាន់ បងមក។ | *maok yeut ot som-khan te. som-khan, bong maok.* |
 | Winning doesn't matter. The important thing is, we had fun. | ឈ្នះអត់សំខាន់ទេ។ សំខាន់ យើងបានសប្បាយ។ | *chneah ot som-khan te. som-khan, yeung baan sab-baay.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Condition comes *first*:** Unlike English (*"**It doesn't matter** if you're late"*), Khmer puts the condition at the beginning and ends with **`អត់សំខាន់ទេ` (*ot som-khan te*)** (*"Arriving late **doesn't matter**"*).
+- **Condition comes *first*:** Unlike English (*"It doesn't matter if you're late"*), Khmer puts the condition at the beginning and ends with `អត់សំខាន់ទេ` (*ot som-khan te*) (*"Arriving late **doesn't matter**"*).
 - **No word for *"if"* or *"whether"* needed:** You can place a bare verb phrase (`មកយឺត` *maok yeut*, "arriving late"), an *"or"* choice (`ទិញមួយឬក៏ពីរ` *tinh muoy reu kaw pii*, "buy 1 or 2"), or an `អត់` (*ot*) yes/no question (`គេគិតដូចគ្នាអត់` *ke kit doech knea ot*, "do they agree or not") directly before `អត់សំខាន់ទេ` (*ot som-khan te*).
-- **Compare with `ក៏` (*kaw*):** For a shorter *"no matter [A], [B]"* structure (`អីក៏បាន` *ey kaw baan*, *"whatever is fine"*), see [No Matter ('No Matter A, B'): ក៏ (kaw)](/khmer-grammar-wiki/connecting-ideas-and-conjunctions/no-matter-kaw/).

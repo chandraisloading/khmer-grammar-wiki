@@ -1,5 +1,5 @@
 ---
-title: "Asking 'Where?': នៅណា (neuv naa)"
+title: "Asking 'where?': នៅណា (neuv naa)"
 description: "How to ask 'where?' and 'where is...?' by placing នៅណា (neuv naa) at the end."
 khmer: "នៅណា / នៅឯណា"
 romanization: ["neuv naa", "neuw naa", "nov naa", "neuw ae naa", "teuw naa", "naa"]
@@ -11,17 +11,17 @@ related:
   - direction-and-placement/object-placement-neuv
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-To ask **"Where?"** or **"Where is [something / someone]?"**, Khmer uses **`នៅណា?` (*neuv naa?*)**, combining `នៅ` (*neuv*, "to be at / located at") and `ណា` (*naa*, "which / where").
+To ask *"Where?"* or *"Where is [something / someone]?"*, Khmer uses `នៅណា?` (*neuv naa?*), combining `នៅ` (*neuv*, "to be at / located at") and `ណា` (*naa*, "which / where").
 
 Just like other Khmer question words, `នៅណា?` (*neuv naa?*) stays **at the end of the sentence** (in the exact spot where the location goes in the answer).
 
 ## Structure
 
-> **Where is [something / someone]?:** [Who / What] + នៅណា? (*neuv naa?*)
+> **Where is...:** [Who / What] + នៅណា? (*neuv naa?*)
 >
-> **Where do you [verb]?:** [Who / What] + [Action] + នៅណា? (*neuv naa?*)
+> **Where do you...:** [Who / What] + [Action] + នៅណា? (*neuv naa?*)
 
 ## Examples
 
@@ -34,11 +34,9 @@ Just like other Khmer question words, `នៅណា?` (*neuv naa?*) stays **at t
 | Where do you work? | បងធ្វើការនៅណា? | *bong thveu kaa neuv naa?* | — |
 | Where are you eating? | ញ៉ាំបាយនៅណា? | *nham baay neuv naa?* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
 - **No *"is / are"* verb needed:** `នៅ` (*neuv*) already acts as *"to be located at"*, so `ផ្ទះអ្នកនៅណា?` (*phteah neak neuv naa?*) is a complete question on its own.
-- **No word-order flip:** Unlike English (*"**Where** is my phone?"*), Khmer keeps normal statement order and puts `នៅណា?` (*neuv naa?*) at the end (*"My phone is **where**?"*).
-- **With movement verbs, drop `នៅ` (*neuv*):** When asking *"Where are you going?"* or *"Where are you from?"*, replace `នៅ` (*neuv*) with the movement verb instead:
-  - **`ទៅណា?`** (*teuv naa?*) = *"Where are you going?"*
-  - **`មកពីណា?`** (*maok pii naa?*) = *"Where are you from?"*
-- **Answering `នៅណា?` (*neuv naa?*):** Simply replace `ណា` (*naa*) with the location. See [Object Placement & Locations: នៅ (neuv)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuv/).
+- With movement verbs, drop `នៅ` (*neuv*): When asking *"Where are you going?"* or *"Where are you from?"*, replace `នៅ` (*neuv*) with the movement verb instead:
+  - `ទៅណា?` (*teuv naa?*) = *"Where are you going?"*
+  - `មកពីណា?` (*maok pii naa?*) = *"Where are you from?"*

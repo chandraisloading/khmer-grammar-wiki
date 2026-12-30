@@ -8,29 +8,28 @@ tags: ["nouns", "counting", "quantifiers", "numbers"]
 sidebar:
   order: 5
 related:
-  - counting-and-amounts/common-classifiers
+  - counting-and-amounts/a-little-bon-tich-vs-tich-tich
   - counting-and-amounts/some-khlah
-  - counting-and-amounts/a-little-bon-tik-vs-tik-tik
-  - time-and-duration/number-of-times-dong
+  - counting-and-amounts/common-classifiers
 audioAllTables: true
 ---
 
 ## Meaning & Usage
 
-To say **"a few"** or **"a couple"** in Khmer, you would say literally "two or three": place `ពីរ` (*pii*, "two") and `បី` (*bey*, "three") directly side by side as **`ពីរបី` (*pii-bey*)**, with no *"or"* (`ឬ` *reu*) in between.
+To say *"a few"* or *"a couple"* in Khmer, you would say literally "two or three": place `ពីរ` (*pii*, "two") and `បី` (*bey*, "three") directly side by side as `ពីរបី` (*pii-bey*), with no *"or"* (`ឬ` *reu*) in between.
 
 `ពីរបី` (*pii-bey*) works just like any regular number in Khmer:
 
 | Meaning | Pattern | Khmer | Romanization |
 | :--- | :--- | :--- | :--- |
-| **a few days / minutes / times** | **With time / frequency units** | `ពីរបីថ្ងៃ` / `ពីរបីនាទី` / `ពីរបីដង` | *pii-bey thngai* / *pii-bey nea-tii* / *pii-bey dong* |
-| **a few friends / books** | **With a noun + classifier** | `មិត្តភក្តិពីរបីនាក់` / `សៀវភៅពីរបីក្បាល` | *mit-pheak pii-bey neak* / *seav-pheuv pii-bey kbaal* |
+| a few days / minutes / times | With time / frequency units | `ពីរបីថ្ងៃ` / `ពីរបីនាទី` / `ពីរបីដង` | *pii-bey thngai* / *pii-bey nea-tii* / *pii-bey dong* |
+| a few friends / books | With a noun + classifier | `មិត្តភក្តិពីរបីនាក់` / `សៀវភៅពីរបីក្បាល` | *mit-pheak pii-bey neak* / *seav-pheuv pii-bey kbaal* |
 
 ## Structure
 
-> **With a time or frequency unit:** ពីរបី (*pii-bey*) + [Time Unit / Counter]
+> **Time / frequency:** ពីរបី (*pii-bey*) + [Time Unit]
 >
-> **With countable items:** [Item] + ពីរបី (*pii-bey*) + [Classifier]
+> **Countable items:** [Item] + ពីរបី (*pii-bey*) + [Classifier]
 
 ## Examples
 
@@ -45,4 +44,4 @@ To say **"a few"** or **"a couple"** in Khmer, you would say literally "two or t
 
 - **Put the noun first:** Just like regular numbers, `ពីរបី` (*pii-bey*) comes **after** the noun and **before** the classifier (`មិត្តភក្តិពីរបីនាក់` *mit-pheak pii-bey neak*, lit. *"friends two-three [people]"*). With time and frequency words (`ថ្ងៃ` *thngai*, `នាទី` *nea-tii*, `ដង` *dong*), `ពីរបី` (*pii-bey*) goes directly before the unit.
 - **Pattern with other adjacent numbers:** Khmer uses the same pattern for rough estimates with any pair of consecutive numbers, such as `បីបួន` (*bey-buon*, *"three or four"*) or `បួនប្រាំ` (*buon-pram*, *"four or five"*), e.g., `បីបួនម៉ោង` (*bey-buon maong*, *"three or four hours"*).
-- **`ពីរបី` (*pii-bey*) vs. `ខ្លះ` (*khlah*) and `តិចៗ` (*tik tik*):** Use **`ពីរបី` (*pii-bey*)** for a small **countable** number (*a few days, a few friends*), [`ខ្លះ` (*khlah*)](/khmer-grammar-wiki/counting-and-amounts/some-khlah/) for an unspecified subset (*some people, some money*), and [`តិចៗ` (*tik tik*)](/khmer-grammar-wiki/counting-and-amounts/a-little-bon-tik-vs-tik-tik/) for a small **uncountable** amount (*a little bit of sugar*).
+- `ពីរបី` (*pii-bey*) vs. `ខ្លះ` (*khlah*) and `តិចៗ` (*tich tich*): Use `ពីរបី` (*pii-bey*) for a small **countable** number (*a few days, a few friends*), [`ខ្លះ` (*khlah*)](/khmer-grammar-wiki/counting-and-amounts/some-khlah/) for an unspecified subset (*some people, some money*), and [`តិចៗ` (*tich tich*)](/khmer-grammar-wiki/counting-and-amounts/a-little-bon-tich-vs-tich-tich/) for a small **uncountable** amount (*a little bit of sugar*).

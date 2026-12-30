@@ -1,5 +1,5 @@
 ---
-title: "'Able To / Manage To': កើត (kaeut) & កើតអត់ (kaeut ot?)"
+title: "'Able to / manage to': កើត (kaeut) & កើតអត់ (kaeut ot?)"
 description: "How to say or ask whether someone can manage an action using កើត (kaeut)."
 khmer: "កើត / កើតអត់ / អត់កើត"
 romanization: ["kaeut ot?", "kaeut", "kaeut ot", "ot kaeut", "ot kaeut te", "kert"]
@@ -9,25 +9,25 @@ sidebar:
   order: 11
 related:
   - ability-and-possibility/can-do-aach-baan
-  - ability-and-possibility/couldnt-cant-ot-baan
   - ability-and-possibility/know-how-to-jeh
+  - ability-and-possibility/couldnt-cant-ot-baan
   - ability-and-possibility/can-you-baan-ot
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manageable"**, or **"doable"**. Unlike neutral `បាន` (*baan*), it specifically acknowledges a **difficult situation, health issue, lack of time, or poor conditions**.
+Placed after an action, `កើត` (*kaeut*) means *"able to"*, *"manageable"*, or *"doable"*. Unlike neutral `បាន` (*baan*), it specifically acknowledges a difficult situation, health issue, lack of time, or poor conditions.
 
-- **`[Action] + កើតអត់?` (*kaeut ot?*):** *"Are you able to...? / Can you manage to...?"* (given the circumstances)
-- **`[Action] + អត់កើតទេ` (*ot kaeut te*):** *"Can't manage to... / It's not doable / not viable."* With food, `ញ៉ាំអត់កើតទេ` (*nham ot kaeut te*) means *"cannot be eaten"* (unsafe or gross).
+- `[Action] + កើតអត់?` (*kaeut ot?*): *"Are you able to...? / Can you manage to...?"* (given the circumstances)
+- `[Action] + អត់កើតទេ` (*ot kaeut te*): *"Can't manage to... / It's not doable / not viable."* With food, `ញ៉ាំអត់កើតទេ` (*nham ot kaeut te*) means *"cannot be eaten"* (unsafe or gross).
 
 ## Structure
 
-> **Asking ("Are you able to...?"):** ([Who / What]) + [Action] + កើតអត់ (*kaeut ot*)?
+> **Question:** ([Who / What]) + [Action] + កើតអត់ (*kaeut ot*)?
 >
-> **Negative ("Can't manage / not doable"):** [Who / What] + [Action] + អត់កើត (*ot kaeut*) (+ ទេ *te*)
+> **Negative:** [Who / What] + [Action] + អត់កើត (*ot kaeut*) (+ ទេ *te*)
 >
-> **Positive ("Able to / doable"):** [Who / What] + [Action] + កើត (*kaeut*)
+> **Positive:** [Who / What] + [Action] + កើត (*kaeut*)
 
 ## Examples
 
@@ -37,8 +37,8 @@ Placed after an action, **`កើត` (*kaeut*)** means **"able to"**, **"manage
 | I cannot go with you, I have a lot of work today. | ខ្ញុំទៅជាមួយបងអត់កើតទេ ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *knhom teuv jea-muoy bong ot kaeut te, thngai nih knhom mean kaa-ngea jreun.* | *nhom teuv jea-muoy bong ot kaeut te, ngai nih nhom mean kaa-ngea jreun.* |
 | This food cannot be eaten. *(for safety or because it's gross; implies it looks or seems bad)* | ម្ហូបនេះញ៉ាំអត់កើតទេ។ | *ma-hop nih nham ot kaeut te.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **`កើត` (*kaeut*) vs. `បាន` (*baan*):** Use [`បាន` (*baan*) / `អត់បាន` (*ot baan*)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/) for general ability or permission. Switch to **`កើត` (*kaeut*)** when you want to acknowledge **difficult conditions**, such as pain, illness, a packed schedule, or whether something is even viable.
-- **With food (`ញ៉ាំកើតអត់?` *nham kaeut ot?*):** Pairing `ញ៉ាំ` (*nham*, *"eat"*) with `កើត` (*kaeut*) carries the sense of **"edible"**. Asking `ញ៉ាំកើតអត់?` (*nham kaeut ot?*) means *"Is this edible?"*, and `ម្ហូបនេះញ៉ាំអត់កើតទេ` (*ma-hop nih nham ot kaeut te*) means *"This food isn't edible / can't be eaten."*
-- **How to answer `កើតអត់?` (*kaeut ot?*):** Reply with **`កើត` (*kaeut*)** (*"Yes, I can manage"*) or **`អត់កើតទេ` (*ot kaeut te*)** (*"No, I can't"*).
+- `កើត` (*kaeut*) vs. `បាន` (*baan*): Use [`បាន` (*baan*) / `អត់បាន` (*ot baan*)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/) for general ability or permission. Switch to `កើត` (*kaeut*) when you want to acknowledge **difficult conditions**, such as pain, illness, a packed schedule, or whether something is even viable.
+- **With food** (`ញ៉ាំកើតអត់?` *nham kaeut ot?*): Pairing `ញ៉ាំ` (*nham*, *"eat"*) with `កើត` (*kaeut*) carries the sense of *"edible"*. Asking `ញ៉ាំកើតអត់?` (*nham kaeut ot?*) means *"Is this edible?"*, and `ម្ហូបនេះញ៉ាំអត់កើតទេ` (*ma-hop nih nham ot kaeut te*) means *"This food isn't edible / can't be eaten."*
+- How to answer `កើតអត់?` (*kaeut ot?*): Reply with `កើត` (*kaeut*) (*"Yes, I can manage"*) or `អត់កើតទេ` (*ot kaeut te*) (*"No, I can't"*).

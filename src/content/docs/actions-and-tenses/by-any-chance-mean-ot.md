@@ -1,5 +1,5 @@
 ---
-title: "'Did You Happen To...?' ('By Any Chance'): មាន ... អត់ (mean ... ot?)"
+title: "'Did you happen to...?' ('by any chance'): មាន ... អត់ (mean ... ot?)"
 description: "How to ask a casual 'did you happen to...?' question using មាន ... អត់ (mean ... ot)."
 khmer: "មាន ... អត់?"
 romanization: ["mean ... ot?", "mien ... ot", "mien ot", "mien keung ... ot"]
@@ -12,9 +12,9 @@ related:
   - asking-questions/question-ot
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-Placing **`មាន` (*mean*, literally *"have"*)** before a verb and closing with **`អត់?` (*ot?*)** creates a casual, soft **"Did you happen to...?"** or **"By any chance did you...?"** question.
+Placing `មាន` (*mean*, literally *"have"*) before a verb and closing with `អត់?` (*ot?*) creates a casual, soft *"Did you happen to...?"* or *"By any chance did you...?"* question.
 
 It is especially common when checking whether someone happened to see, take, or do something, sounding much gentler and less accusatory than asking directly without `មាន` (*mean*).
 
@@ -29,9 +29,7 @@ It is especially common when checking whether someone happened to see, take, or 
 | Did you happen to see my phone? | មានឃើញទូរស័ព្ទខ្ញុំអត់? | *mean kheunh tuu-ro-sop knhom ot?* | *mean kheunh tuu-r'sop nhom ot?* |
 | Did you happen to see my keys? | មានឃើញសោខ្ញុំអត់? | *mean kheunh sao knhom ot?* | *mean kheunh sao nhom ot?* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Why `មាន` (*mean*) matters:** Without `មាន` (*mean*), a question like *"Did you eat my chocolate?"* sounds more direct or blunt. Adding **`មាន` (*mean*)** before the verb gives it the casual, softer nuance of *"Did you happen to... / By any chance did you...?"*.
-- **Dropping *"you"*:** Starting straight with `មាន` (*mean*) is completely natural when speaking directly to someone; you can also put a pronoun in front if you want to be more polite (`បងមានឃើញសោខ្ញុំអត់?` *bong mean kheunh sao knhom ot?*).
-- **How to answer:** Reply with **`មាន` (*mean*)** (*"Yes, I did"*) or **`អត់ទេ` (*ot te*) / `អត់មានទេ` (*ot mean te*)** (*"No, I didn't"*), or repeat the verb (`អត់ឃើញទេ` *ot kheunh te*, *"Didn't see it"*).
-- **Standard yes/no question ending:** This pattern uses the same everyday `អត់?` (*ot?*) question ending covered in [Yes/No Questions: អត់ (ot) vs. មែន (men)](/khmer-grammar-wiki/asking-questions/question-ot/).
+- Why `មាន` (*mean*) matters: Without `មាន` (*mean*), a question like *"Did you eat my chocolate?"* sounds more direct or blunt. Adding `មាន` (*mean*) before the verb gives it the casual, softer nuance of *"Did you happen to... / By any chance did you...?"*.
+- **How to answer:** Reply with `មាន` (*mean*) (*"Yes, I did"*) or `អត់ទេ` (*ot te*) / `អត់មានទេ` (*ot mean te*) (*"No, I didn't"*), or repeat the verb (`អត់ឃើញទេ` *ot kheunh te*, *"Didn't see it"*).

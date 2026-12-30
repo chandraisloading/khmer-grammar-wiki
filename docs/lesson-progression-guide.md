@@ -36,7 +36,7 @@ Check the frontmatter fields validated by `src/content.config.ts`:
 | `romanization` | Recommended | String or array of alternate spellings (including casual variants) for search indexing. |
 | `tags` | Optional | Topic keywords indexed for search. |
 | `sidebar.order` | Recommended | Controls position within the topical sidebar folder. |
-| `related` | Optional | Array of up to **4** doc slugs (validated against the `docs` collection). Consider adding a reciprocal link on closely related pages. |
+| `related` | Recommended (for lessons) | Array of **1 to 4** topic-based doc slugs (validated against the `docs` collection), ordered closest match first (then `A1` -> `B2`). Link reciprocally on genuine topical pairs. |
 | `audioAllTables` | Optional | Set `true` if audio buttons should also be generated for tables outside `## Examples`. |
 
 ### Step 2: Add the slug to `src/data/study-plans.ts`

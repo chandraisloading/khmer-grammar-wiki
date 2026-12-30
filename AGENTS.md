@@ -11,8 +11,14 @@ Before planning or making changes on **every prompt**, review the project docume
 
 ## Prose & Copy Style
 
+- **Use sentence case everywhere and keep headers plain:** Write all page `title`s, `##`/`###` headings (including `## Meaning & usage` and `## Notes & common mistakes`), callout titles, table headers, sidebar/category labels, and learning progression stage titles in sentence case, with no boldface (`**...**`) and no all-caps words for emphasis. Capitalize only the first word, proper nouns (`Khmer`, `Cambodian`, `Battambang`, `English`), acronyms (`CEFR`, `IPA`, `SVO`), the pronoun `I`, and CEFR level titles (`Level A1: Foundational` through `Level B2: Upper-Intermediate`).
 - **Avoid em dashes (`—`) in prose and copy:** Do not use em dashes in page descriptions, explanations, notes, headings, or inline glosses. Use concise, straightforward writing instead (periods, commas, colons, parentheses, or tighter phrasing).
 - **CEFR level titles:** Format CEFR level titles and links as `Level <tag>: <name>` (e.g., `Level A1: Foundational`, `Level A2: Beginner`, `Level B1: Intermediate`, `Level B2: Upper-Intermediate`).
+- **Use boldface sparingly:** Avoid stacked styling and heavy mid-sentence bolding:
+  - Do not wrap backticked Khmer or romanization chips in bold or bold-italic (write `` `កើត` (*kaeut*) `` and `` `lo-boh` `` instead of `` **`កើត` (*kaeut*)** `` or `` ***`lo-boh`*** ``).
+  - Use italic quotes (`*"able to"*`) rather than bold quotes (`**"able to"**`) for English glosses.
+  - Keep reference/comparison table cells plain (no full-cell bolding), except for intra-word phonetic highlights in `romanization-guide.md` (e.g., `*"s**t**op"*`).
+  - Reserve prose boldface for `## Structure` multi-pattern labels (`> **Question:**`), dialogue speaker labels in `## Examples` (`**A:**` and `**B:**`, always bolded in every column where they appear), short plain-text bullet lead-in labels (`- **Put the noun first:**`), UI labels (`**Careful | Casual**`), and 1 to 2 key learner takeaways or contrasts per page (such as **commonly dropped**, **often omitted**, **only for direct equivalence**, or **almost nobody uses `អ្នក` (*neak*) in actual, daily conversation**). Unbold chip-based bullet lead-ins so the Khmer chips act as the visual anchor.
 - **Exception to preserve:**
   - Keep standalone `| — |` cells in the `Casual` column of example tables (used by `src/plugins/rehype-casual-pronunciation.mjs` to mark rows with no casual pronunciation shift).
 

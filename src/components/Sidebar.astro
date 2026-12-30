@@ -37,7 +37,7 @@ import { SIDEBAR_LABEL_ICON_PATHS } from '../utils/category-icons';
         const paths = iconPaths[text];
         if (paths) groupLabel.prepend(createIcon(paths));
 
-        if (text === 'Learning Journey') {
+        if (text === 'Learning journey') {
           const levelLinks = li.querySelectorAll('ul a');
           for (const link of levelLinks) {
             if (link.querySelector('.kgw-sidebar-level-badge')) continue;
@@ -173,7 +173,7 @@ import { SIDEBAR_LABEL_ICON_PATHS } from '../utils/category-icons';
   }
 
   #starlight__sidebar ul.top-level > li:nth-child(3)::before {
-    content: 'Grammar Topics';
+    content: 'Grammar topics';
     display: block;
     padding-inline: var(--sl-sidebar-item-padding-inline, 0.5rem);
     margin-bottom: 0.45rem;

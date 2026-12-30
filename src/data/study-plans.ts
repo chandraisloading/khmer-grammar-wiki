@@ -65,7 +65,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
   A1: [
     {
       id: 'first-sentences',
-      title: '1. First Sentences',
+      title: '1. First sentences',
       slugs: [
         'sentence-basics/word-order',
         'people-pronouns-and-ownership/personal-pronouns-knhom-kuot',
@@ -79,22 +79,22 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'asking-questions',
-      title: '2. Asking Questions',
+      title: '2. Asking questions',
       slugs: [
         'asking-questions/question-ot',
-        'asking-questions/what-ey-vs-mich',
+        'asking-questions/what-ey-vs-mech',
         'asking-questions/who-neak-naa',
         'asking-questions/where-neuv-naa',
-        'asking-questions/how-is-it-mich-dae',
+        'asking-questions/how-is-it-mech-dae',
         'asking-questions/how-many-pon-maan',
         'asking-questions/when-pel-naa-kal-naa',
-        'asking-questions/why-mich-baan-haet-ey',
+        'asking-questions/why-mech-baan-haet-ey',
         'asking-questions/which-naa',
       ],
     },
     {
       id: 'describing-your-world',
-      title: '3. Describing Your World',
+      title: '3. Describing your world',
       slugs: [
         'people-pronouns-and-ownership/possession-ro-boh',
         'people-pronouns-and-ownership/with-someone-jea-muoy',
@@ -102,13 +102,13 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'emotions-and-feelings/common-emotion-words',
         'comparisons-and-degree/very-nah-men-ten',
         'comparisons-and-degree/too-much-pek',
-        'counting-and-amounts/a-little-bon-tik-vs-tik-tik',
+        'counting-and-amounts/a-little-bon-tich-vs-tich-tich',
         'counting-and-amounts/a-lot-jreun',
       ],
     },
     {
       id: 'in-the-moment',
-      title: '4. In the Moment',
+      title: '4. In the moment',
       slugs: [
         'time-and-duration/now-ey-leuv',
         'time-and-duration/a-moment-muoy-phlet',
@@ -119,7 +119,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'getting-things-done',
-      title: '5. Getting Things Done',
+      title: '5. Getting things done',
       slugs: [
         'suggestions-advice-and-requests/polite-please-som',
         'suggestions-advice-and-requests/dont-kom',
@@ -132,7 +132,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'connecting-ideas',
-      title: '6. Connecting Ideas',
+      title: '6. Connecting ideas',
       slugs: [
         'connecting-ideas-and-conjunctions/and-neung-vs-haeuy',
         'connecting-ideas-and-conjunctions/and-then-haeuy',
@@ -146,7 +146,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
   A2: [
     {
       id: 'around-town',
-      title: '1. Around Town',
+      title: '1. Around town',
       slugs: [
         'counting-and-amounts/common-classifiers',
         'counting-and-amounts/some-khlah',
@@ -161,7 +161,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'comparing-things',
-      title: '2. Comparing Things',
+      title: '2. Comparing things',
       slugs: [
         'comparisons-and-degree/comparisons-jeang',
         'comparisons-and-degree/like-doech',
@@ -177,7 +177,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'talking-about-the-past',
-      title: '3. Talking About the Past',
+      title: '3. Talking about the past',
       slugs: [
         'actions-and-tenses/didnt-do-ot-baan',
         'actions-and-tenses/just-completed-teup',
@@ -190,7 +190,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'daily-routines',
-      title: '4. Daily Routines',
+      title: '4. Daily routines',
       slugs: [
         'time-and-duration/times-of-day-pel',
         'time-and-duration/recent-past-time-minh',
@@ -205,23 +205,23 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'figuring-things-out',
-      title: '5. Figuring Things Out',
+      title: '5. Figuring things out',
       slugs: [
         'ability-and-possibility/can-you-baan-ot',
         'ability-and-possibility/couldnt-cant-ot-baan',
         'ability-and-possibility/dont-need-to-ot-bach-min-bach',
         'ability-and-possibility/about-probably-pro-hael',
-        'asking-questions/how-to-do-mich',
+        'asking-questions/how-to-do-mech',
         'asking-questions/when-ang-kal-pel-naa',
         'asking-questions/confirmation-men',
       ],
     },
     {
       id: 'natural-conversations',
-      title: '6. Natural Conversations',
+      title: '6. Natural conversations',
       slugs: [
-        'connecting-ideas-and-conjunctions/if-ba-sen-jea',
-        'connecting-ideas-and-conjunctions/in-order-to-dam-bei',
+        'connecting-ideas-and-conjunctions/if-baeu-sen-jea',
+        'connecting-ideas-and-conjunctions/in-order-to-daeum-bey',
         'connecting-ideas-and-conjunctions/so-therefore-an-jung',
         'explaining-and-framing-ideas/like-this-like-that-an-jeh-an-jung',
         'suggestions-advice-and-requests/encouragement-teuv',
@@ -235,7 +235,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
   B1: [
     {
       id: 'telling-stories',
-      title: '1. Telling Stories',
+      title: '1. Telling stories',
       slugs: [
         'sequencing-events/first-sin-vs-mun',
         'sequencing-events/preferred-sequence-haeuy-jam',
@@ -243,29 +243,30 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'sequencing-events/first-time-tii-muoy-dom-boung',
         'sequencing-events/originally-at-first-dom-boung',
         'sequencing-events/first-step-dom-boung',
-        'sequencing-events/next-after-bon-top-maok-vs-bon-top-pii',
+        'sequencing-events/next-after-bon-toap-maok-vs-bon-toap-pii',
         'sequencing-events/later-on-kraoy-maok',
         'direction-and-placement/follow-afterward-taam-kraoy',
       ],
     },
     {
       id: 'change-over-time',
-      title: '2. Change Over Time',
+      title: '2. Change over time',
       slugs: [
         'time-and-duration/when-in-the-past-neuv',
         'time-and-duration/since-tang-pii',
         'time-and-duration/duration-for-how-long-baan-haeuy',
         'time-and-duration/whole-time-period-pinh',
         'comparisons-and-degree/degree-extent-pon-naa',
+        'comparisons-and-degree/this-much-that-much-pon-neh-pon-nung',
         'comparisons-and-degree/even-more-kan-tae',
         'comparisons-and-degree/more-and-more-teuv',
-        'counting-and-amounts/at-least-yang-tik',
+        'counting-and-amounts/at-least-yang-tich',
         'counting-and-amounts/including-teang',
       ],
     },
     {
       id: 'connecting-the-dots',
-      title: '3. Connecting the Dots',
+      title: '3. Connecting the dots',
       slugs: [
         'explaining-and-framing-ideas/the-one-who-neak-dael',
         'explaining-and-framing-ideas/that-in-context-nung',
@@ -279,7 +280,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'giving-advice',
-      title: '4. Giving Advice',
+      title: '4. Giving advice',
       slugs: [
         'suggestions-advice-and-requests/having-someone-do-aoy',
         'suggestions-advice-and-requests/letting-allowing-aoy',
@@ -289,7 +290,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'everyday-check-ins',
-      title: '5. Everyday Check-Ins',
+      title: '5. Everyday check-ins',
       slugs: [
         'actions-and-tenses/did-you-get-to-baan-ot',
         'actions-and-tenses/by-any-chance-mean-ot',
@@ -301,7 +302,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'real-life-reactions',
-      title: '6. Real-Life Reactions',
+      title: '6. Real-life reactions',
       slugs: [
         'emotions-and-feelings/how-you-felt-mean-aa-rom',
         'emotions-and-feelings/happy-glad-that-dael-baan',
@@ -318,29 +319,29 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
   B2: [
     {
       id: 'weighing-both-sides',
-      title: '1. Weighing Both Sides',
+      title: '1. Weighing both sides',
       slugs: [
         'connecting-ideas-and-conjunctions/although-men-pon-tae',
-        'connecting-ideas-and-conjunctions/even-if-still-kaw-daeoy',
+        'connecting-ideas-and-conjunctions/even-if-still-kaw-daoy',
         'connecting-ideas-and-conjunctions/no-matter-kaw',
         'connecting-ideas-and-conjunctions/in-case-ka-ra-ney',
       ],
     },
     {
       id: 'guiding-discussions',
-      title: '2. Guiding Discussions',
+      title: '2. Guiding discussions',
       slugs: [
         'explaining-and-framing-ideas/introducing-idea-keu',
         'explaining-and-framing-ideas/doesnt-matter-ot-som-khan-te',
         'explaining-and-framing-ideas/the-thing-that-reung-ro-boh-ey',
         'explaining-and-framing-ideas/asking-about-points-trong-naa',
-        'asking-questions/what-using-mich',
+        'asking-questions/what-using-mech',
         'sequencing-events/then-when-twist-dol-ta-pel',
       ],
     },
     {
       id: 'natural-phrasing',
-      title: '3. Natural Phrasing',
+      title: '3. Natural phrasing',
       slugs: [
         'actions-and-tenses/action-and-result',
         'ability-and-possibility/able-to-manage-kaeut',
@@ -349,12 +350,12 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
     },
     {
       id: 'between-the-lines',
-      title: '4. Between the Lines',
+      title: '4. Between the lines',
       slugs: [
         'tone-emphasis-and-reactions/confirmation-ta',
         'tone-emphasis-and-reactions/frustration-meh',
         'tone-emphasis-and-reactions/hesitance-but-kaw-pon-tae',
-        'emotions-and-feelings/feelings-for-someone-jom-nuah',
+        'emotions-and-feelings/feelings-for-someone-jom-nuoh',
       ],
     },
   ],

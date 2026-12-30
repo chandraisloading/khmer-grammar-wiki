@@ -118,8 +118,9 @@ function extractStructureKhmerRows(filePath, content) {
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
-    if (line.startsWith('## ')) {
-      inStructure = line.trim().toLowerCase() === '## structure';
+    if (line.startsWith('## ') || line.startsWith('### ')) {
+      const headingText = line.replace(/^#{2,3}\s+/, '').trim().toLowerCase();
+      inStructure = headingText === 'structure';
       continue;
     }
     if (!inStructure || !line.startsWith('>')) continue;

@@ -1,5 +1,5 @@
 ---
-title: "'Not Yet': អត់ទាន់ (ot tuoan)"
+title: "'Not yet': អត់ទាន់ (ot tuoan)"
 description: "How to say an action hasn't happened yet using អត់ទាន់ (ot tuoan) or មិនទាន់ (min tuoan)."
 khmer: "អត់ទាន់ / មិនទាន់"
 romanization: ["ot tuoan", "ot duoan", "ot toan", "min duoan", "min toan", "neuw ot duoan", "duoan", "toan"]
@@ -14,17 +14,17 @@ related:
   - actions-and-tenses/didnt-do-ot-baan
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-`អត់ទាន់` (*ot tuoan*), or the more formal/written `មិនទាន់` (*min tuoan*), is placed right **before a verb** (typically closed with `ទេ` *te*) to express that **an action has not happened yet**.
+`អត់ទាន់` (*ot tuoan*), or the more formal/written `មិនទាន់` (*min tuoan*), is placed right **before a verb** (typically closed with `ទេ` *te*) to express that an action has not happened yet.
 
-It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khmer-grammar-wiki/actions-and-tenses/completed-haeuy/): it shows that the action hasn't taken place *so far*, while usually leaving open that it will happen later. Said on its own (`អត់ទាន់ទេ` *ot tuoan te*), it is the natural everyday way to answer **"Not yet."**
+It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khmer-grammar-wiki/actions-and-tenses/completed-haeuy/): it shows that the action hasn't taken place *so far*, while usually leaving open that it will happen later. Said on its own (`អត់ទាន់ទេ` *ot tuoan te*), it is the natural everyday way to answer *"Not yet."*
 
 ## Structure
 
-> **Not yet:** [Who / What] + អត់ទាន់ (*ot tuoan*) / មិនទាន់ (*min tuoan*) + [Action] (+ [Details]) + ទេ (*te*)
+> **Not yet:** [Who / What] + អត់ (*ot*) / មិន (*min*) + ទាន់ (*tuoan*) + [Action] + ទេ (*te*)
 >
-> **Still not yet:** [Who / What] + នៅអត់ទាន់ (*neuv ot tuoan*) + [Action] (+ [Details]) + ទេ (*te*)
+> **Still not yet:** [Who / What] + នៅអត់ទាន់ (*neuv ot tuoan*) + [Action] + ទេ (*te*)
 >
 > **Short reply:** អត់ទាន់ទេ (*ot tuoan te*): *"Not yet."*
 
@@ -36,10 +36,8 @@ It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khm
 | He/she hasn't arrived yet. | គាត់អត់ទាន់មកដល់ទេ។ | *kuot ot tuoan maok dol te.* | *kuot ot tuoan ma'dol te.* |
 | Not yet. | អត់ទាន់ទេ។ | *ot tuoan te.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **`អត់ទាន់` (*ot tuoan*) vs. plain `អត់` (*ot*):** Plain [`អត់ ... ទេ` (*ot ... te*)](/khmer-grammar-wiki/sentence-basics/negation-te/) simply negates the verb (`ខ្ញុំអត់ញ៉ាំទេ` = *"I'm not eating / I didn't eat"*), while **`អត់ទាន់ ... ទេ` (*ot tuoan ... te*)** specifically means *"not **yet**"* (it hasn't happened *so far*).
-- **Natural reply to `...ហើយឬនៅ?` (*...haeuy reu neuv?*):** When someone asks if you've done something yet (`ញ៉ាំបាយហើយឬនៅ?` *nham baay haeuy reu neuv?*, *"Have you eaten yet?"*), answer `ហើយ` (*haeuy*, *"Already"*) or **`អត់ទាន់ទេ` (*ot tuoan te*, *"Not yet"*)**.
-- **`អត់ទាន់` (*ot tuoan*) vs. `មិនទាន់` (*min tuoan*):** Both mean *"not yet"*; `អត់ទាន់` (*ot tuoan*) is everyday spoken Khmer, while `មិនទាន់` (*min tuoan*) is more formal or written.
-- **Adding `នៅ` (*neuv*) for *"still not yet"*:** Putting `នៅ` (*neuv*, *"still"*) right before `អត់ទាន់` (*ot tuoan*) emphasizes that something *still* hasn't happened (`នៅអត់ទាន់មកដល់ទេ` *neuv ot tuoan maok dol te*, *"still hasn't arrived yet"*).
+- Natural reply to `...ហើយឬនៅ?` (*...haeuy reu neuv?*): When someone asks if you've done something yet (`ញ៉ាំបាយហើយឬនៅ?` *nham baay haeuy reu neuv?*, *"Have you eaten yet?"*), answer `ហើយ` (*haeuy*, *"Already"*) or `អត់ទាន់ទេ` (*ot tuoan te*, *"Not yet"*).
+- Adding `នៅ` (*neuv*) for *"still not yet"*: Putting `នៅ` (*neuv*, *"still"*) right before `អត់ទាន់` (*ot tuoan*) emphasizes that something *still* hasn't happened (`នៅអត់ទាន់មកដល់ទេ` *neuv ot tuoan maok dol te*, *"still hasn't arrived yet"*).
 - **Inside Action + Result structures:** You can also place `អត់ទាន់` (*ot tuoan*) in the middle of an [Action + Result](/khmer-grammar-wiki/actions-and-tenses/action-and-result/) pair to show the result hasn't been achieved *yet*. For example, `គិតអត់ទាន់ឃើញ` (*kit ot tuoan kheunh*, *"haven't figured it out / decided yet"*) or `ញ៉ាំអត់ទាន់អស់` (*nham ot tuoan auh*, *"haven't finished eating it yet"*).

@@ -1,5 +1,5 @@
 ---
-title: "Finished Already: រួចហើយ (ruoch haeuy)"
+title: "Finished already: រួចហើយ (ruoch haeuy)"
 description: "How to say you have completely finished an action already using រួចហើយ (ruoch haeuy)."
 khmer: "រួចហើយ"
 romanization: ["ruoch haeuy", "rouech haeuy", "rouech haey", "rouech"]
@@ -9,20 +9,20 @@ sidebar:
   order: 4
 related:
   - actions-and-tenses/completed-haeuy
-  - actions-and-tenses/just-completed-teup
   - actions-and-tenses/not-yet-ot-tuoan
+  - actions-and-tenses/just-completed-teup
   - actions-and-tenses/action-and-result
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-`រួចហើយ` (*ruoch haeuy*) combines **`រួច` (*ruoch*, "finished / done")** with **`ហើយ` (*haeuy*, "already")**. Placed after a verb phrase, it expresses **having completely finished an action already**. It is stronger and more definitive than using `ហើយ` (*haeuy*) on its own.
+`រួចហើយ` (*ruoch haeuy*) combines `រួច` (*ruoch*, "finished / done") with `ហើយ` (*haeuy*, "already"). Placed after a verb phrase, it expresses having completely finished an action already. It is stronger and more definitive than using `ហើយ` (*haeuy*) on its own.
 
-In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to ***`ruoch haey`*** or blends into ***`ruoch-ey`***.
+In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to `ruoch haey` or blends into `ruoch-ey`.
 
 ## Structure
 
-> [Who / What] + [Action] (+ [Details]) + រួចហើយ (*ruoch haeuy*)
+> [Who / What] + [Action] + រួចហើយ (*ruoch haeuy*)
 
 ## Examples
 
@@ -33,8 +33,8 @@ In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to ***`ruoc
 | He/she has already finished showering. | គាត់ងូតទឹករួចហើយ។ | *kuot ngoot teuk ruoch haeuy.* | — |
 | I've already sent the email. | ខ្ញុំផ្ញើអ៊ីមែលរួចហើយ។ | *knhom phnhaeu email ruoch haeuy.* | *nhom phnhaeu email ruoch haeuy.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **`រួចហើយ` (*ruoch haeuy*) vs. plain `ហើយ` (*haeuy*):** Both indicate completion, but adding `រួច` (*ruoch*) emphasizes that a task or process is **all done / completely wrapped up**.
+- `រួចហើយ` (*ruoch haeuy*) vs. plain `ហើយ` (*haeuy*): Both indicate completion, but adding `រួច` (*ruoch*) emphasizes that a task or process is all done / completely wrapped up.
 - **Standalone reply:** Said on its own, `រួចហើយ!` (*ruoch haeuy!*) is a natural way to say *"All done!"* or *"I'm finished!"*.
 - **Saying "Not finished yet":** Pair `អត់ទាន់` (*ot tuoan*, "not yet") with `រួច` (*ruoch*) and `ទេ` (*te*): `អត់ទាន់រួចទេ` (*ot tuoan ruoch te*, "Not done yet").

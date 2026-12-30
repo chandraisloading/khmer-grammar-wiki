@@ -1,5 +1,5 @@
 ---
-title: "'On / Via / Through / Along': តាម (taam)"
+title: "'On / via / through / along': តាម (taam)"
 description: "How to say 'on', 'via', 'through', or 'along' for routes, TV, and apps using តាម (taam)."
 khmer: "តាម / នៅតាមផ្លូវ"
 romanization: ["taam", "neuw taam phleuv"]
@@ -11,15 +11,15 @@ related:
   - direction-and-placement/follow-afterward-taam-kraoy
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-The core meaning of **`តាម` (*taam*)** is **"to follow / go along."** Used as a preposition, it translates to **"on," "via," "through,"** or **"along"** whenever something travels along a **route** (`នៅតាមផ្លូវ` *neuv taam phleuv*, *"on the way"*) or happens through a **medium, device, app, website, or platform** (TV, computer, Instagram, phone, etc.).
+The core meaning of `តាម` (*taam*) is *"to follow / go along."* Used as a preposition, it translates to **"on," "via," "through,"** or *"along"* whenever something travels along a **route** (`នៅតាមផ្លូវ` *neuv taam phleuv*, *"on the way"*) or happens through a medium, device, app, website, or platform (TV, computer, Instagram, phone, etc.).
 
-> Looking for **`តាមក្រោយ` (*taam kraoy*, "to follow afterward / join later")**? See ['Follow Afterward / Join Later': តាមក្រោយ (taam kraoy)](/khmer-grammar-wiki/direction-and-placement/follow-afterward-taam-kraoy/).
+> Looking for `តាមក្រោយ` (*taam kraoy*, "to follow afterward / join later")? See ['Follow Afterward / Join Later': តាមក្រោយ (taam kraoy)](/khmer-grammar-wiki/direction-and-placement/follow-afterward-taam-kraoy/).
 
 ## Structure
 
-> [Who / What] + [Action] (+ [Details]) + តាម (*taam*) + [Route / Platform / Medium]
+> [Who / What] + [Action] + តាម (*taam*) + [Route / Medium]
 
 ## Examples
 
@@ -30,6 +30,6 @@ The core meaning of **`តាម` (*taam*)** is **"to follow / go along."** Used
 | I learn Khmer on the computer. | ខ្ញុំរៀនខ្មែរតាមកុំព្យូទ័រ។ | *knhom rean khmae taam kom-pyuu-teu.* | *nhom rean khmae taam kom-pyuu-teu.* |
 | I sent a video on Instagram. | ខ្ញុំផ្ញើវីដេអូតាមអ៊ីនស្តាក្រាម។ | *knhom phnhaeu vi-de-o taam iin-staa-kraam.* | *nhom phnhaeu vi-de-o taam iin-staa-kraam.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Don't use `នៅលើ` (*neuv leu*, "on top of") for devices, apps, or TV:** Where English says *"on TV"*, *"on the computer"*, or *"on Instagram"*, use **`តាម` (*taam*)** (*"via / through"*), not physical *"on top of."*
+- Don't use `នៅលើ` (*neuv leu*, "on top of") for devices, apps, or TV: Where English says *"on TV"*, *"on the computer"*, or *"on Instagram"*, use `តាម` (*taam*) (*"via / through"*), not physical *"on top of."*

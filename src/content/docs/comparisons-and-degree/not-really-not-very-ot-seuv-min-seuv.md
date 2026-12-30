@@ -1,5 +1,5 @@
 ---
-title: "'Not Really / Not Very': អត់សូវ / មិនសូវ (ot seuv / min seuv)"
+title: "'Not really / not very': អត់សូវ / មិនសូវ (ot seuv / min seuv)"
 description: "How to soften negation to say 'not really' or 'not very' using អត់សូវ (ot seuv)."
 khmer: "អត់សូវ / មិនសូវ"
 romanization: ["ot seuv", "men seuv", "min seuv", "ot sov", "men sov", "seuv"]
@@ -8,22 +8,22 @@ tags: ["adjectives", "degree", "negation", "conversation", "basics"]
 sidebar:
   order: 3
 related:
-  - tone-emphasis-and-reactions/not-at-all-sawh
   - sentence-basics/negation-te
+  - tone-emphasis-and-reactions/not-at-all-sawh
 audioAllTables: true
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-Placed before an **adjective** or **verb**, **`អត់សូវ` (*ot seuv*)** and **`មិនសូវ` (*min seuv*)** mean **"not really," "not very,"** or **"not that [adj / verb]."**
+Placed before an **adjective** or **verb**, `អត់សូវ` (*ot seuv*) and `មិនសូវ` (*min seuv*) mean "not really," "not very," or *"not that [adj / verb]."*
 
 They soften plain negation so your statement sounds polite and natural rather than blunt (for example, *"not very good"* instead of *"bad"*, or *"I don't really like rain"*).
 
 ## Structure
 
-> **With a description ("not very / not that..."):** [Who / What] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Description] (+ ទេ *te*)
+> **With a description:** [Who / What] + អត់ (*ot*) / មិន (*min*) + សូវ (*seuv*) + [Description] (+ ទេ *te*)
 >
-> **With an action ("don't really..."):** [Who / What] + អត់សូវ (*ot seuv*) / មិនសូវ (*min seuv*) + [Action] (+ [Details]) (+ ទេ *te*)
+> **With an action:** [Who / What] + អត់ (*ot*) / មិន (*min*) + សូវ (*seuv*) + [Action] (+ ទេ *te*)
 
 ## Examples
 
@@ -36,8 +36,7 @@ They soften plain negation so your statement sounds polite and natural rather th
 | I don't really know. | ខ្ញុំអត់សូវដឹងទេ។ | *knhom ot seuv deung te.* | *nhom ot seuv deung te.* |
 | He/she doesn't really talk much. | គាត់មិនសូវនិយាយច្រើនទេ។ | *kuot min seuv ni-yeay jreun te.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Always pair `សូវ` (*seuv*) with `អត់` (*ot*) or `មិន` (*min*):** `សូវ` (*seuv*) is only used in negative phrases, never on its own in a positive sentence.
+- Always pair `សូវ` (*seuv*) with `អត់` (*ot*) or `មិន` (*min*): `សូវ` (*seuv*) is only used in negative phrases, never on its own in a positive sentence.
 - **Polite indirectness:** Saying `អត់សូវល្អទេ` (*ot seuv la-aw te*, *"not very good"*) or `អត់សូវឆ្ងាញ់ទេ` (*ot seuv chnganh te*, *"not very delicious"*) is the natural, polite way to express mild criticism in Khmer.
-- **Softening vs. strengthening negation:** `អត់សូវ` (*ot seuv*) **softens** a negative (*"not really"*), whereas adding [`សោះ` (*sawh*)](/khmer-grammar-wiki/tone-emphasis-and-reactions/not-at-all-sawh/) at the end **strengthens** it (*"not at all"*).

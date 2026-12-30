@@ -86,9 +86,9 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "7caef1eb9d6d": {
-      "text": "ស្អែកបងទៅអត់?\nប្រហែលទៅ។",
-      "careful": "careful/7caef1eb9d6d-dialogue.mp3",
+    "ca9e392ba771": {
+      "text": "A: ស្អែកបងទៅអត់?\nB: ប្រហែលទៅ។",
+      "careful": "careful/ca9e392ba771-dialogue.mp3",
       "voice": "km-KH-SreymomNeural+km-KH-PisethNeural",
       "rate": "-15%"
     },
@@ -274,22 +274,28 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
+    "eab26e3b5e1e": {
+      "text": "អត់",
+      "careful": "careful/eab26e3b5e1e-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "1e03eef29c92": {
+      "text": "មិន",
+      "careful": "careful/1e03eef29c92-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "41b3f1a9246c": {
+      "text": "បាច់",
+      "careful": "careful/41b3f1a9246c-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
     "ed7f60f2369c": {
       "text": "ទេ",
       "careful": "careful/ed7f60f2369c-voice1.mp3",
       "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "4b5475400ee5": {
-      "text": "អត់បាច់ទេ",
-      "careful": "careful/4b5475400ee5-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "33b8736c5902": {
-      "text": "មិនបាច់ទេ",
-      "careful": "careful/33b8736c5902-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
   },
@@ -1032,16 +1038,22 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "7aa680a70aa3": {
-      "text": "អត់ទាន់",
-      "careful": "careful/7aa680a70aa3-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
+    "eab26e3b5e1e": {
+      "text": "អត់",
+      "careful": "careful/eab26e3b5e1e-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "1411b6803926": {
-      "text": "មិនទាន់",
-      "careful": "careful/1411b6803926-voice1.mp3",
+    "1e03eef29c92": {
+      "text": "មិន",
+      "careful": "careful/1e03eef29c92-voice1.mp3",
       "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "fa6518c7b720": {
+      "text": "ទាន់",
+      "careful": "careful/fa6518c7b720-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "ed7f60f2369c": {
@@ -1179,7 +1191,7 @@
       "rate": "-15%"
     }
   },
-  "asking-questions/how-is-it-mich-dae": {
+  "asking-questions/how-is-it-mech-dae": {
     "65c47d915e90": {
       "text": "ការងារថ្មីម៉េចដែរ?",
       "careful": "careful/65c47d915e90-voice1.mp3",
@@ -1249,7 +1261,7 @@
       "rate": "-15%"
     }
   },
-  "asking-questions/how-to-do-mich": {
+  "asking-questions/how-to-do-mech": {
     "6915028bec7c": {
       "text": "អានេះខ្មែរថាម៉េច?",
       "careful": "careful/6915028bec7c-voice1.mp3",
@@ -1278,12 +1290,6 @@
       "text": "ម៉េច",
       "careful": "careful/57bd989dfee5-voice1.mp3",
       "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "8677a290218e": {
-      "text": "ខ្មែរថាម៉េច",
-      "careful": "careful/8677a290218e-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
   },
@@ -1387,7 +1393,7 @@
       "rate": "-15%"
     }
   },
-  "asking-questions/what-ey-vs-mich": {
+  "asking-questions/what-ey-vs-mech": {
     "3a32d3be4e63": {
       "text": "នេះអីគេ?",
       "careful": "careful/3a32d3be4e63-voice1.mp3",
@@ -1431,7 +1437,7 @@
       "rate": "-15%"
     }
   },
-  "asking-questions/what-using-mich": {
+  "asking-questions/what-using-mech": {
     "d92042831e3e": {
       "text": "គិតម៉េច?",
       "careful": "careful/d92042831e3e-voice1.mp3",
@@ -1459,18 +1465,6 @@
     "7d9f92dda8a9": {
       "text": "គាត់ថាម៉េច?",
       "careful": "careful/7d9f92dda8a9-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "96a10c66aacd": {
-      "text": "ប្រាប់",
-      "careful": "careful/96a10c66aacd-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "e1d7c7410ea0": {
-      "text": "ថាម៉េច?",
-      "careful": "careful/e1d7c7410ea0-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -1632,18 +1626,6 @@
       "text": "បងរៀនចប់ឆ្នាំណា?",
       "careful": "careful/d66e82f9ea8d-voice1.mp3",
       "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "789eb46e67f0": {
-      "text": "ពេលណា",
-      "careful": "careful/789eb46e67f0-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "d268d681d063": {
-      "text": "កាលណា",
-      "careful": "careful/d268d681d063-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "c585076e3865": {
@@ -1857,7 +1839,7 @@
       "rate": "-15%"
     }
   },
-  "asking-questions/why-mich-baan-haet-ey": {
+  "asking-questions/why-mech-baan-haet-ey": {
     "57bd989dfee5": {
       "text": "ម៉េច",
       "careful": "careful/57bd989dfee5-voice1.mp3",
@@ -2012,24 +1994,6 @@
     }
   },
   "comparisons-and-degree/degree-extent-pon-naa": {
-    "4abb95583dd9": {
-      "text": "ប៉ុណ្ណា",
-      "careful": "careful/4abb95583dd9-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "40e45d0c8635": {
-      "text": "ប៉ុណ្ណេះ",
-      "careful": "careful/40e45d0c8635-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "170ccd5646ed": {
-      "text": "ប៉ុណ្ណឹង",
-      "careful": "careful/170ccd5646ed-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
     "b54c675c0d61": {
       "text": "តូចប៉ុណ្ណា?",
       "careful": "careful/b54c675c0d61-voice2.mp3",
@@ -2048,15 +2012,15 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "e28934b24c57": {
-      "text": "ដាក់ស្ករប៉ុណ្ណេះ។",
-      "careful": "careful/e28934b24c57-voice2.mp3",
+    "daa4a8206c6d": {
+      "text": "ថ្ងៃនេះបងរវល់ប៉ុណ្ណា?",
+      "careful": "careful/daa4a8206c6d-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "d23e9dca5c66": {
-      "text": "ប៉ុណ្ណឹងបានហើយ។",
-      "careful": "careful/d23e9dca5c66-voice1.mp3",
+    "4abb95583dd9": {
+      "text": "ប៉ុណ្ណា",
+      "careful": "careful/4abb95583dd9-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
@@ -2083,18 +2047,6 @@
     "78dc4122ecb3": {
       "text": "កាន់តែ",
       "careful": "careful/78dc4122ecb3-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "ffc70602738c": {
-      "text": "ទៅៗ",
-      "careful": "careful/ffc70602738c-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "ece80fef1631": {
-      "text": "ជាងមុន",
-      "careful": "careful/ece80fef1631-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
@@ -2182,18 +2134,6 @@
     }
   },
   "comparisons-and-degree/not-really-not-very-ot-seuv-min-seuv": {
-    "4fe4a0167693": {
-      "text": "អត់សូវ",
-      "careful": "careful/4fe4a0167693-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "c28354c70269": {
-      "text": "មិនសូវ",
-      "careful": "careful/c28354c70269-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
     "72306c3bc92c": {
       "text": "ខ្ញុំអត់សូវចូលចិត្តភ្លៀងទេ។",
       "careful": "careful/72306c3bc92c-voice1.mp3",
@@ -2228,6 +2168,24 @@
       "text": "គាត់មិនសូវនិយាយច្រើនទេ។",
       "careful": "careful/76938068b7a3-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "eab26e3b5e1e": {
+      "text": "អត់",
+      "careful": "careful/eab26e3b5e1e-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "1e03eef29c92": {
+      "text": "មិន",
+      "careful": "careful/1e03eef29c92-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "e090f64e1792": {
+      "text": "សូវ",
+      "careful": "careful/e090f64e1792-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
     "ed7f60f2369c": {
@@ -2366,15 +2324,89 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "6033490ddb16": {
-      "text": "ហើយនឹង",
-      "careful": "careful/6033490ddb16-voice1.mp3",
+    "f2602f769cfc": {
+      "text": "ដូច",
+      "careful": "careful/f2602f769cfc-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "99576d9c5ac8": {
-      "text": "នឹង",
-      "careful": "careful/99576d9c5ac8-voice2.mp3",
+    "efacc20f4e18": {
+      "text": "ស្រដៀង",
+      "careful": "careful/efacc20f4e18-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "a2a128ec72c4": {
+      "text": "ខុស",
+      "careful": "careful/a2a128ec72c4-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "de2ece2c2ed4": {
+      "text": "គ្នា",
+      "careful": "careful/de2ece2c2ed4-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "comparisons-and-degree/this-much-that-much-pon-neh-pon-nung": {
+    "40e45d0c8635": {
+      "text": "ប៉ុណ្ណេះ",
+      "careful": "careful/40e45d0c8635-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "170ccd5646ed": {
+      "text": "ប៉ុណ្ណឹង",
+      "careful": "careful/170ccd5646ed-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "af2c799cc992": {
+      "text": "ដាក់ទឹកប៉ុណ្ណេះមែន?",
+      "careful": "careful/af2c799cc992-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "3e6f9e5dc16d": {
+      "text": "អត់ទេ ដាក់ប៉ុណ្ណេះ។",
+      "careful": "careful/3e6f9e5dc16d-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "00ebc5c64677": {
+      "text": "ប៉ុណ្ណេះ?",
+      "careful": "careful/00ebc5c64677-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "45b65b1ae39e": {
+      "text": "ចាស ប៉ុណ្ណឹងបាន។",
+      "careful": "careful/45b65b1ae39e-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "02aaeb849e70": {
+      "text": "មានប៉ុណ្ណឹង។",
+      "careful": "careful/02aaeb849e70-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "885a6a84220f": {
+      "text": "ថ្ងៃនេះមានប៉ុណ្ណឹង!",
+      "careful": "careful/885a6a84220f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "e626b53d6f01": {
+      "text": "យកប៉ុណ្ណឹងសិន។",
+      "careful": "careful/e626b53d6f01-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "d23e9dca5c66": {
+      "text": "ប៉ុណ្ណឹងបានហើយ។",
+      "careful": "careful/d23e9dca5c66-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
@@ -2677,7 +2709,7 @@
       "rate": "-15%"
     }
   },
-  "connecting-ideas-and-conjunctions/even-if-still-kaw-daeoy": {
+  "connecting-ideas-and-conjunctions/even-if-still-kaw-daoy": {
     "b32f87f76f05": {
       "text": "ភ្លៀងក៏ដោយ ក៏យើងនៅតែទៅក្រៅ។",
       "careful": "careful/b32f87f76f05-voice2.mp3",
@@ -2721,7 +2753,7 @@
       "rate": "-15%"
     }
   },
-  "connecting-ideas-and-conjunctions/if-ba-sen-jea": {
+  "connecting-ideas-and-conjunctions/if-baeu-sen-jea": {
     "dbadedf54d4a": {
       "text": "បើ",
       "careful": "careful/dbadedf54d4a-voice1.mp3",
@@ -2809,7 +2841,7 @@
       "rate": "-15%"
     }
   },
-  "connecting-ideas-and-conjunctions/in-order-to-dam-bei": {
+  "connecting-ideas-and-conjunctions/in-order-to-daeum-bey": {
     "a555ddf1e5fd": {
       "text": "ដើម្បី",
       "careful": "careful/a555ddf1e5fd-voice1.mp3",
@@ -3059,7 +3091,7 @@
       "rate": "-15%"
     }
   },
-  "counting-and-amounts/a-little-bon-tik-vs-tik-tik": {
+  "counting-and-amounts/a-little-bon-tich-vs-tich-tich": {
     "9bc43d18d59b": {
       "text": "បន្តិច",
       "careful": "careful/9bc43d18d59b-voice1.mp3",
@@ -3207,7 +3239,7 @@
       "rate": "-15%"
     }
   },
-  "counting-and-amounts/at-least-yang-tik": {
+  "counting-and-amounts/at-least-yang-tich": {
     "25a3c319a6c2": {
       "text": "មួយភូមិមានវត្តយ៉ាងតិចមួយ។",
       "careful": "careful/25a3c319a6c2-voice1.mp3",
@@ -3270,6 +3302,12 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
+    "a2d93a5cbec1": {
+      "text": "ដុំ",
+      "careful": "careful/a2d93a5cbec1-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
     "8dcdb08daaf9": {
       "text": "មានប៉ុន្មាននាក់?",
       "careful": "careful/8dcdb08daaf9-voice2.mp3",
@@ -3309,6 +3347,12 @@
     "96c0fca0d291": {
       "text": "ទូរស័ព្ទពីរគ្រឿង",
       "careful": "careful/96c0fca0d291-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "5d26daa34d50": {
+      "text": "ការ៉េមពីរដុំ",
+      "careful": "careful/5d26daa34d50-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -3766,10 +3810,10 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "9f592c8cf5d6": {
-      "text": "វិញ",
-      "careful": "careful/9f592c8cf5d6-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
+    "b099f85e6abd": {
+      "text": "ត្រឡប់",
+      "careful": "careful/b099f85e6abd-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "f13f2eaad469": {
@@ -3781,6 +3825,12 @@
     "444c488b7f1d": {
       "text": "មក",
       "careful": "careful/444c488b7f1d-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "9f592c8cf5d6": {
+      "text": "វិញ",
+      "careful": "careful/9f592c8cf5d6-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
@@ -4064,6 +4114,18 @@
       "text": "កន្លែងនោះស្អាតណាស់!",
       "careful": "careful/586430b9dd71-voice1.mp3",
       "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "349091a6e3bf": {
+      "text": "ទី",
+      "careful": "careful/349091a6e3bf-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "c44af378c589": {
+      "text": "កន្លែង",
+      "careful": "careful/c44af378c589-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
   },
@@ -4351,7 +4413,7 @@
       "rate": "-15%"
     }
   },
-  "emotions-and-feelings/feelings-for-someone-jom-nuah": {
+  "emotions-and-feelings/feelings-for-someone-jom-nuoh": {
     "56db25434ad8": {
       "text": "សប្បាយចិត្តជំនួស!",
       "careful": "careful/56db25434ad8-voice1.mp3",
@@ -4510,9 +4572,15 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "8e4522cf242e": {
-      "text": "និយាយអំពី",
-      "careful": "careful/8e4522cf242e-voice2.mp3",
+    "541af6be89e5": {
+      "text": "និយាយ",
+      "careful": "careful/541af6be89e5-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "dae4ee3200eb": {
+      "text": "អំពី",
+      "careful": "careful/dae4ee3200eb-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -4520,12 +4588,6 @@
       "text": "ពី",
       "careful": "careful/f26f5e042cb2-voice1.mp3",
       "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "dae4ee3200eb": {
-      "text": "អំពី",
-      "careful": "careful/dae4ee3200eb-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
   },
@@ -4782,27 +4844,15 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "170ccd5646ed": {
-      "text": "ប៉ុណ្ណឹង",
-      "careful": "careful/170ccd5646ed-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
     "03221154da01": {
       "text": "អាហ្នឹង",
-      "careful": "careful/03221154da01-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
+      "careful": "careful/03221154da01-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
     "d79dda153bd4": {
       "text": "កន្លែងហ្នឹង",
-      "careful": "careful/d79dda153bd4-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "5b13c64cdad2": {
-      "text": "មានប៉ុណ្ណឹង!",
-      "careful": "careful/5b13c64cdad2-voice2.mp3",
+      "careful": "careful/d79dda153bd4-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -4824,9 +4874,9 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "5286d1be7f95": {
-      "text": "មានអីទៀតអត់?\nអត់ទេ មានប៉ុណ្ណឹង!",
-      "careful": "careful/5286d1be7f95-dialogue.mp3",
+    "ac0846cb8d59": {
+      "text": "A: ស្អែកម៉ោងប្រាំបីបងទំនេរអត់?\nB: អត់ទេ ពេលហ្នឹងខ្ញុំរវល់។",
+      "careful": "careful/ac0846cb8d59-dialogue.mp3",
       "voice": "km-KH-SreymomNeural+km-KH-PisethNeural",
       "rate": "-15%"
     },
@@ -4898,8 +4948,8 @@
   "explaining-and-framing-ideas/the-thing-that-reung-ro-boh-ey": {
     "c1983413ccb4": {
       "text": "រឿង",
-      "careful": "careful/c1983413ccb4-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
+      "careful": "careful/c1983413ccb4-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "c2f55b45c0b6": {
@@ -4964,8 +5014,8 @@
     },
     "03221154da01": {
       "text": "អាហ្នឹង",
-      "careful": "careful/03221154da01-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
+      "careful": "careful/03221154da01-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
   },
@@ -5146,12 +5196,6 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "96a10c66aacd": {
-      "text": "ប្រាប់",
-      "careful": "careful/96a10c66aacd-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
     "f44286846f8f": {
       "text": "ភាសា",
       "careful": "careful/f44286846f8f-voice2.mp3",
@@ -5162,12 +5206,6 @@
       "text": "ផឹក",
       "careful": "careful/add48f9ae111-voice1.mp3",
       "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "fdc464885315": {
-      "text": "ភ្នំ",
-      "careful": "careful/fdc464885315-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "37a37b28a7b7": {
@@ -5296,22 +5334,10 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "c4f0547f8d7f": {
-      "text": "ក៏",
-      "careful": "careful/c4f0547f8d7f-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
     "e0cddd56c475": {
       "text": "អរគុណ",
       "careful": "careful/e0cddd56c475-voice1.mp3",
       "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "b13350ae98e8": {
-      "text": "ល្អ",
-      "careful": "careful/b13350ae98e8-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "efe25c149e5d": {
@@ -5519,18 +5545,6 @@
     "7b15d8888cca": {
       "text": "កូនញ៉ាំបាយខ្លួនឯង។",
       "careful": "careful/7b15d8888cca-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "7139761281ae": {
-      "text": "ដោយ ខ្លួនឯង",
-      "careful": "careful/7139761281ae-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "690c8971f724": {
-      "text": "របស់ ខ្លួនឯង",
-      "careful": "careful/690c8971f724-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
@@ -5940,24 +5954,6 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "b7e4b8d1af89": {
-      "text": "អ៊ី",
-      "careful": "careful/b7e4b8d1af89-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "eb9452ef8eba": {
-      "text": "កុង",
-      "careful": "careful/eb9452ef8eba-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "708f86954ffe": {
-      "text": "ម៉ា",
-      "careful": "careful/708f86954ffe-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
     "e6761194eaab": {
       "text": "បងញ៉ាំបាយហើយឬនៅ?",
       "careful": "careful/e6761194eaab-voice1.mp3",
@@ -5991,6 +5987,72 @@
     "ee54ee3f1306": {
       "text": "មីងសុខសប្បាយអត់?",
       "careful": "careful/ee54ee3f1306-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "70847d31fa92": {
+      "text": "លោក",
+      "careful": "careful/70847d31fa92-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "e3a74de24da4": {
+      "text": "លោកបង",
+      "careful": "careful/e3a74de24da4-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "8eeb758a8661": {
+      "text": "លោកតា",
+      "careful": "careful/8eeb758a8661-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "4f14a0398ed7": {
+      "text": "លោកគ្រូ",
+      "careful": "careful/4f14a0398ed7-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "1d98500cdda2": {
+      "text": "អ្នកគ្រូ",
+      "careful": "careful/1d98500cdda2-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "5ea53639b1f0": {
+      "text": "លោកយាយ",
+      "careful": "careful/5ea53639b1f0-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "aa0371c510af": {
+      "text": "ហ៊ា",
+      "careful": "careful/aa0371c510af-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "520257f24902": {
+      "text": "ចែ",
+      "careful": "careful/520257f24902-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "b7e4b8d1af89": {
+      "text": "អ៊ី",
+      "careful": "careful/b7e4b8d1af89-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "eb9452ef8eba": {
+      "text": "កុង",
+      "careful": "careful/eb9452ef8eba-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "708f86954ffe": {
+      "text": "ម៉ា",
+      "careful": "careful/708f86954ffe-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
@@ -6052,10 +6114,10 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "a3eef9d1b7cc": {
-      "text": "អត់ទេ អរគុណ។",
-      "careful": "careful/a3eef9d1b7cc-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
+    "991381048330": {
+      "text": "A: សុំទោសបង!\nB: អត់អីទេ!",
+      "careful": "careful/991381048330-dialogue.mp3",
+      "voice": "km-KH-PisethNeural+km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "eab26e3b5e1e": {
@@ -6128,34 +6190,16 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "2ccae2015874": {
-      "text": "អត់អីទេ",
-      "careful": "careful/2ccae2015874-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
     "a3eef9d1b7cc": {
       "text": "អត់ទេ អរគុណ។",
       "careful": "careful/a3eef9d1b7cc-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "f89f1c562d14": {
-      "text": "ញ៉ាំបាយអត់?\nទេ អរគុណ។",
-      "careful": "careful/f89f1c562d14-dialogue.mp3",
-      "voice": "km-KH-PisethNeural+km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "45492f7713bb": {
-      "text": "សុំទោសបង!\nអត់អីទេ!",
-      "careful": "careful/45492f7713bb-dialogue.mp3",
+    "5b67a6c4f408": {
+      "text": "A: ញ៉ាំបាយអត់?\nB: ទេ អរគុណ។",
+      "careful": "careful/5b67a6c4f408-dialogue.mp3",
       "voice": "km-KH-SreymomNeural+km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "5c65427e41ab": {
-      "text": "អរគុណច្រើន!\nចាស អត់អីទេ។",
-      "careful": "careful/5c65427e41ab-dialogue.mp3",
-      "voice": "km-KH-PisethNeural+km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "e0cddd56c475": {
@@ -6194,12 +6238,6 @@
       "text": "ភ្នំពេញគឺជារាជធានីនៃប្រទេសកម្ពុជា។",
       "careful": "careful/5cc53760f484-voice1.mp3",
       "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "048057cfde69": {
-      "text": "គឺជា",
-      "careful": "careful/048057cfde69-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "20f9b5bb959d": {
@@ -6335,24 +6373,6 @@
       "careful": "careful/1c98132f3746-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
-    },
-    "43842416c94e": {
-      "text": "បន្ទាប់មក",
-      "careful": "careful/43842416c94e-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "6b4ae2de2e55": {
-      "text": "ហើយចាំ",
-      "careful": "careful/6b4ae2de2e55-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "4224377c8779": {
-      "text": "ហើយ",
-      "careful": "careful/4224377c8779-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
     }
   },
   "sequencing-events/first-time-tii-muoy-dom-boung": {
@@ -6392,27 +6412,33 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "6040bfb3d9ac": {
-      "text": "លើកទីមួយដែល",
-      "careful": "careful/6040bfb3d9ac-voice1.mp3",
+    "1b4f0ba1b35d": {
+      "text": "លើក",
+      "careful": "careful/1b4f0ba1b35d-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "970fffc084f3": {
-      "text": "លើកដំបូងដែល",
-      "careful": "careful/970fffc084f3-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "2fc7f57967d8": {
-      "text": "ពេល",
-      "careful": "careful/2fc7f57967d8-voice2.mp3",
+    "46160175df81": {
+      "text": "ទីមួយ",
+      "careful": "careful/46160175df81-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "1c98132f3746": {
       "text": "ដំបូង",
       "careful": "careful/1c98132f3746-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "6b603bb8c371": {
+      "text": "ដែល",
+      "careful": "careful/6b603bb8c371-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "2fc7f57967d8": {
+      "text": "ពេល",
+      "careful": "careful/2fc7f57967d8-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
@@ -6442,26 +6468,20 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
+    "160e37d090ea": {
+      "text": "ដំបូងៗ",
+      "careful": "careful/160e37d090ea-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
     "8b782b4470dd": {
       "text": "ក្រោយមក",
       "careful": "careful/8b782b4470dd-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
-    },
-    "160e37d090ea": {
-      "text": "ដំបូងៗ",
-      "careful": "careful/160e37d090ea-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "384bb04c80e0": {
-      "text": "តែ",
-      "careful": "careful/384bb04c80e0-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
     }
   },
-  "sequencing-events/next-after-bon-top-maok-vs-bon-top-pii": {
+  "sequencing-events/next-after-bon-toap-maok-vs-bon-toap-pii": {
     "43842416c94e": {
       "text": "បន្ទាប់មក",
       "careful": "careful/43842416c94e-voice1.mp3",
@@ -6544,20 +6564,8 @@
     },
     "160e37d090ea": {
       "text": "ដំបូងៗ",
-      "careful": "careful/160e37d090ea-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "384bb04c80e0": {
-      "text": "តែ",
-      "careful": "careful/384bb04c80e0-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "25bfb1abc62a": {
-      "text": "ប៉ុន្តែ",
-      "careful": "careful/25bfb1abc62a-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
+      "careful": "careful/160e37d090ea-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     }
   },
@@ -6568,9 +6576,9 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "3da21571017f": {
-      "text": "សម្រាកសិនហើយចាំធ្វើការបន្ត។",
-      "careful": "careful/3da21571017f-voice2.mp3",
+    "1b0dd4aa8300": {
+      "text": "ខ្ញុំផឹកកាហ្វេសិនហើយចាំធ្វើការ។",
+      "careful": "careful/1b0dd4aa8300-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -6642,12 +6650,6 @@
       "text": "គាត់ថាអត់ឃ្លាន ដល់តែពេលម្ហូបមក គាត់ញ៉ាំច្រើនជាងគេ!",
       "careful": "careful/5a93557c5e50-voice1.mp3",
       "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "2b70ce7129d4": {
-      "text": "ដល់តែពេល",
-      "careful": "careful/2b70ce7129d4-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "83ae801c4764": {
@@ -7028,9 +7030,9 @@
     }
   },
   "suggestions-advice-and-requests/while-at-it-phong": {
-    "367dfddfa01d": {
-      "text": "ខ្ញុំទៅផ្សារ។\nទិញបន្លែផង!",
-      "careful": "careful/367dfddfa01d-dialogue.mp3",
+    "4d2303532a12": {
+      "text": "A: ខ្ញុំទៅផ្សារ។\nB: ទិញបន្លែផង!",
+      "careful": "careful/4d2303532a12-dialogue.mp3",
       "voice": "km-KH-PisethNeural+km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -7912,15 +7914,15 @@
     }
   },
   "tone-emphasis-and-reactions/agreement-nung-haeuy": {
-    "bf7b96be657b": {
-      "text": "ថ្ងៃនេះក្តៅណាស់មែន?\nហ្នឹងហើយ!",
-      "careful": "careful/bf7b96be657b-dialogue.mp3",
+    "d34a2138dd7a": {
+      "text": "A: ថ្ងៃនេះក្តៅណាស់មែន?\nB: ហ្នឹងហើយ!",
+      "careful": "careful/d34a2138dd7a-dialogue.mp3",
       "voice": "km-KH-PisethNeural+km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "110f384f3887": {
-      "text": "គាត់មកពីភ្នំពេញមែន?\nហ្នឹងហើយ ហ្នឹងហើយ!",
-      "careful": "careful/110f384f3887-dialogue.mp3",
+    "62c96b20f99a": {
+      "text": "A: គាត់មកពីភ្នំពេញមែន?\nB: ហ្នឹងហើយ ហ្នឹងហើយ!",
+      "careful": "careful/62c96b20f99a-dialogue.mp3",
       "voice": "km-KH-SreymomNeural+km-KH-PisethNeural",
       "rate": "-15%"
     },
@@ -7964,9 +7966,9 @@
     }
   },
   "tone-emphasis-and-reactions/confirmation-ta": {
-    "f11aadf85905": {
-      "text": "ឆ្ងាញ់អត់?\nឆ្ងាញ់តើ!",
-      "careful": "careful/f11aadf85905-dialogue.mp3",
+    "54a39dc69638": {
+      "text": "A: ឆ្ងាញ់អត់?\nB: ឆ្ងាញ់តើ!",
+      "careful": "careful/54a39dc69638-dialogue.mp3",
       "voice": "km-KH-PisethNeural+km-KH-SreymomNeural",
       "rate": "-15%"
     },

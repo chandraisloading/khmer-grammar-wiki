@@ -1,5 +1,5 @@
 ---
-title: "'When I Was...' (Talking About the Past): ពេល / កាល ... នៅ (pel / kal ... neuv)"
+title: "'When I was...' (talking about the past): ពេល / កាល ... នៅ (pel / kal ... neuv)"
 description: "How to talk about past life stages and states like 'when I was...' using ពេល ... នៅ (pel ... neuv)."
 khmer: "ពេល ... នៅ / កាល ... នៅ"
 romanization: ["pel ... neuv", "pel", "pel ... neuw", "kal ... neuw", "kal ... neuv", "neuw", "neuv"]
@@ -14,22 +14,22 @@ related:
   - sequencing-events/then-when-twist-dol-ta-pel
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-When talking about a **past stage of life, role, or ongoing state** (*"when I was young"*, *"when I was a student"*, *"when he was sick"*), Khmer pairs **`ពេល` (*pel*, "when")** or **`កាល` (*kal*, "back when")** with **`នៅ` (*neuv*, literally "still")** before the state or verb.
+When talking about a past stage of life, role, or ongoing state (*"when I was young"*, *"when I was a student"*, *"when he was sick"*), Khmer pairs `ពេល` (*pel*, "when") or `កាល` (*kal*, "back when") with `នៅ` (*neuv*, literally "still") before the state or verb.
 
-- **Use `នៅ` (*neuv*)** for past **ages, life stages, jobs/roles, and physical states** (`ក្មេង` *kmeng*, `រៀន` *rean*, `បង្រៀន` *bong-rean*, `ឈឺ` *cheu*).
-- **Do *not* use `នៅ` (*neuv*)** for **feelings or emotions** (`ពិបាកចិត្ត` *pi-baak jet*, `ខឹង` *kheung*).
+- Use `នៅ` (*neuv*) for past ages, life stages, jobs/roles, and physical states (`ក្មេង` *kmeng*, `រៀន` *rean*, `បង្រៀន` *bong-rean*, `ឈឺ` *cheu*).
+- Do *not* use `នៅ` (*neuv*) for **feelings or emotions** (`ពិបាកចិត្ត` *pi-baak jet*, `ខឹង` *kheung*).
 
 ## Structure
 
-> **Past stage / role / state:** ពេល (*pel*) / កាល (*kal*) + [Who / What] + នៅ (*neuv*) + [State / Action]
+> **Past stage / state:** ពេល (*pel*) / កាល (*kal*) + [Who / What] + នៅ (*neuv*) + [State / Action]
 >
-> **Past feeling / emotion (no `នៅ`):** ពេល (*pel*) / កាល (*kal*) + [Who / What] + [Emotion]
+> **Past emotion:** ពេល (*pel*) / កាល (*kal*) + [Who / What] + [Emotion]
 
 ## Examples
 
-### 1. Past Stages, Roles & Physical States (with `នៅ` *neuv*)
+### 1. Past stages, roles & physical states (with `នៅ` *neuv*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
@@ -39,16 +39,15 @@ When talking about a **past stage of life, role, or ongoing state** (*"when I wa
 | When he was sick, I made porridge for him. | ពេលគាត់នៅឈឺ ខ្ញុំធ្វើបបរឱ្យគាត់។ | *pel kuot neuv cheu, knhom thveu bo-bo aoy kuot.* | *pel kuot neuv cheu, nhom thveu bo-bo aoy kuot.* |
 | When she was my manager, we weren't as close as we are now. *(lit. "when she worked as my boss...")* | ពេលគាត់នៅធ្វើមេខ្ញុំ យើងអត់ជិតស្និទ្ធដូចឥឡូវ។ | *pel kuot neuv thveu may knhom, yeung ot jet-s'net doech ey-leuv.* | *pel kuot neuv thveu may nhom, yeung ot jet-s'net doech ey-leuv.* |
 
-### 2. Feelings & Emotions (drop `នៅ` *neuv*)
+### 2. Feelings & emotions (drop `នៅ` *neuv*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | When she was sad... | កាលគាត់ពិបាកចិត្ត... | *kal kuot pi-baak jet...* | *kal kuot p'baak jet...* |
 | When he was angry, he didn't talk to anyone. | ពេលគាត់ខឹង គាត់អត់និយាយជាមួយអ្នកណាទេ។ | *pel kuot kheung, kuot ot ni-yeay jea-muoy neak naa te.* | — |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **Skip `នៅ` (*neuv*) for emotions:** Don't say `ពេលខ្ញុំនៅពិបាកចិត្ត` for *"When I was sad..."*. Just drop `នៅ` (*neuv*) and say **`ពេលខ្ញុំពិបាកចិត្ត`** (*pel knhom pi-baak jet*) or **`កាលខ្ញុំពិបាកចិត្ត`** (*kal knhom pi-baak jet*).
-- **English role nouns → Khmer verbs (use `ធ្វើ` *thveu* for titles):** Where English says *"when I was a **student**"* or *"when he was a **teacher**"*, natural Khmer turns the role into a verb: `នៅរៀន` (*neuv rean*, "still studying") and `នៅបង្រៀន` (*neuv bong-rean*, "still teaching"). When a role is a title without its own verb (like *"manager / boss"*), add **`ធ្វើ` (*thveu*, "to do / work as")** before it: `ពេលគាត់នៅធ្វើមេខ្ញុំ` (*pel kuot neuv thveu may knhom*, *"when she worked as my manager"*).
-- **`ពេល` (*pel*) vs. `កាល` (*kal*):** `ពេល` (*pel*, "when / time") works for past, present, or future, while `កាល` (*kal*) specifically points to the **past** (*"back when..."*).
-- **Combining with `ជាមួយ` (*jea-muoy*):** Notice how the last example pairs this pattern with [`ជាមួយ` (*jea-muoy*)](/khmer-grammar-wiki/people-pronouns-and-ownership/with-someone-jea-muoy/) and [`អត់ ... ទេ` (*ot ... te*)](/khmer-grammar-wiki/sentence-basics/negation-te/) for *"didn't talk to anyone"*.
+- Skip `នៅ` (*neuv*) for emotions: Don't say `ពេលខ្ញុំនៅពិបាកចិត្ត` for *"When I was sad..."*. Just drop `នៅ` (*neuv*) and say `ពេលខ្ញុំពិបាកចិត្ត` (*pel knhom pi-baak jet*) or `កាលខ្ញុំពិបាកចិត្ត` (*kal knhom pi-baak jet*).
+- **English role nouns → Khmer verbs** (use `ធ្វើ` *thveu* for titles): Where English says *"when I was a **student**"* or *"when he was a **teacher**"*, natural Khmer turns the role into a verb: `នៅរៀន` (*neuv rean*, "still studying") and `នៅបង្រៀន` (*neuv bong-rean*, "still teaching"). When a role is a title without its own verb (like *"manager / boss"*), add `ធ្វើ` (*thveu*, "to do / work as") before it: `ពេលគាត់នៅធ្វើមេខ្ញុំ` (*pel kuot neuv thveu may knhom*, *"when she worked as my manager"*).
+- `ពេល` (*pel*) vs. `កាល` (*kal*): `ពេល` (*pel*, "when / time") works for past, present, or future, while `កាល` (*kal*) specifically points to the **past** (*"back when..."*).

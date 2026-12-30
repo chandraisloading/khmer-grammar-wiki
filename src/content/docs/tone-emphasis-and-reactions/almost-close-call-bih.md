@@ -1,5 +1,5 @@
 ---
-title: "'Almost / That Was Close!': ប៊ិះ (bih)"
+title: "'Almost / that was close!': ប៊ិះ (bih)"
 description: "How to say something almost happened in a close call or narrow miss using ប៊ិះ (bih)."
 khmer: "ប៊ិះ"
 romanization: ["bih", "bih!", "bih-bih"]
@@ -11,17 +11,17 @@ related:
   - actions-and-tenses/about-to-jet
 ---
 
-## Meaning & Usage
+## Meaning & usage
 
-**`ប៊ិះ` (*bih*)** means **"almost"** or **"nearly"**, specifically for a **close call or narrow miss** (something that *almost* happened, usually accidental, surprising, or unwanted, but didn't).
+`ប៊ិះ` (*bih*) means *"almost"* or *"nearly"*, specifically for a close call or narrow miss (something that *almost* happened, usually accidental, surprising, or unwanted, but didn't).
 
-Said on its own as an exclamation, **`ប៊ិះ!` (*bih!*)** means **"That was close!"**
+Said on its own as an exclamation, `ប៊ិះ!` (*bih!*) means *"That was close!"*
 
 ## Structure
 
-> **Exclamation ("That was close!"):** ប៊ិះ! (*bih!*)
+> **That was close!:** ប៊ិះ! (*bih!*)
 >
-> **Almost did something:** ([Who / What]) + ប៊ិះ (*bih*) + [Action]
+> **Almost did:** ([Who / What]) + ប៊ិះ (*bih*) + [Action]
 
 ## Examples
 
@@ -31,9 +31,9 @@ Said on its own as an exclamation, **`ប៊ិះ!` (*bih!*)** means **"That wa
 | I almost forgot. | ខ្ញុំប៊ិះភ្លេច។ | *knhom bih phlech.* | *nhom bih phlech.* |
 | I almost fell. | ខ្ញុំប៊ិះដួល។ | *knhom bih duol.* | *nhom bih duol.* |
 
-## Notes & Common Mistakes
+## Notes & common mistakes
 
-- **`ប៊ិះ` (*bih*) vs. [`ជិត` (*jet*)](/khmer-grammar-wiki/actions-and-tenses/about-to-jet/):** Both can translate to English *"almost"* or *"close"*, but they are not interchangeable:
-  - Use **`ប៊ិះ` (*bih*)** for a **close call / narrow miss** (*"I almost fell"*, *"I almost forgot"*, *"That was close!"*).
-  - Use **`ជិត` (*jet*)** for **about to happen / approaching completion** (*"I'm almost there"* → `ខ្ញុំជិតដល់ហើយ` *knhom jet dol haeuy*) or **physical distance** (*"close to home"* → `ជិតផ្ទះ` *jet phteah*).
-- **Optional `តែ` (*tae*) or `នឹង` (*neung*) for extra emphasis:** You may also hear **`ប៊ិះតែ` (*bih tae*)** or **`ប៊ិះនឹង` (*bih neung*)** before a verb to emphasize how close the call was (*"came this close to..."*), though plain **`ប៊ិះ` (*bih*)** is the quickest everyday form.
+- `ប៊ិះ` (*bih*) vs. [`ជិត` (*jet*)](/khmer-grammar-wiki/actions-and-tenses/about-to-jet/): Both can translate to English *"almost"* or *"close"*, but they are not interchangeable:
+  - Use `ប៊ិះ` (*bih*) for a close call / narrow miss (*"I almost fell"*, *"I almost forgot"*, *"That was close!"*).
+  - Use `ជិត` (*jet*) for about to happen / approaching completion (*"I'm almost there"* → `ខ្ញុំជិតដល់ហើយ` *knhom jet dol haeuy*) or **physical distance** (*"close to home"* → `ជិតផ្ទះ` *jet phteah*).
+- Optional `តែ` (*tae*) or `នឹង` (*neung*) for extra emphasis: You may also hear `ប៊ិះតែ` (*bih tae*) or `ប៊ិះនឹង` (*bih neung*) before a verb to emphasize how close the call was (*"came this close to..."*), though plain `ប៊ិះ` (*bih*) is the quickest everyday form.

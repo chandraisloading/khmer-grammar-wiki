@@ -1,5 +1,5 @@
 ---
-title: "'Or': ឬ (reu) & ឬក៏ (reu-kaw)"
+title: "Or: ឬ (reu) & ឬក៏ (reu-kaw)"
 description: "How to offer choices or alternatives with 'or' using ឬ (reu) and ឬក៏ (reu-kaw)."
 khmer: "ឬ / ឬក៏"
 romanization: ["reu-kaw", "reu", "reu kaw", "reu-gaw", "reu gaw", "reukaw", "ru", "ry"]
@@ -34,11 +34,11 @@ audioAllTables: true
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Would you like coffee or tea? | បងផឹកកាហ្វេឬតែ? | *bong pheuk kaa-fe reu tae?* | — |
-| Have you eaten yet? *(lit. "eaten rice already or not yet?")* | ញ៉ាំបាយហើយឬនៅ? | *nham baay haeuy reu neuv?* | — |
-| Are we staying home today, or going out? | ថ្ងៃនេះយើងនៅផ្ទះ ឬក៏ទៅក្រៅ? | *thngai nih yeung neuv phteah, reu-kaw teuv kraov?* | *ngai nih yeung neuv phteah, reu-kaw teuv kraov?* |
-| I can come today or tomorrow. | ខ្ញុំមកថ្ងៃនេះឬថ្ងៃស្អែកបាន។ | *knhom maok thngai nih reu thngai s'aek baan.* | *nhom maok ngai nih reu ngai s'aek baan.* |
-| You can use cash or a card. | បងប្រើលុយឬក៏កាតបាន។ | *bong praeu luoy reu-kaw kaat baan.* | — |
+| Would you like coffee or tea? | បងផឹកកាហ្វេ**ឬ**តែ? | *bong pheuk kaa-fe **reu** tae?* | — |
+| Have you eaten yet? *(lit. "eaten rice already or not yet?")* | ញ៉ាំបាយហើយ**ឬ**នៅ? | *nham baay haeuy **reu** neuv?* | — |
+| Are we staying home today, or going out? | ថ្ងៃនេះយើងនៅផ្ទះ **ឬក៏**ទៅក្រៅ? | *thngai nih yeung neuv phteah, **reu-kaw** teuv kraov?* | *ngai nih yeung neuv phteah, **reu-kaw** teuv kraov?* |
+| I can come today or tomorrow. | ខ្ញុំមកថ្ងៃនេះ**ឬ**ថ្ងៃស្អែកបាន។ | *knhom maok thngai nih **reu** thngai s'aek baan.* | *nhom maok ngai nih **reu** ngai s'aek baan.* |
+| You can use cash or a card. | បងប្រើលុយ**ឬក៏**កាតបាន។ | *bong praeu luoy **reu-kaw** kaat baan.* | — |
 
 ## Notes & common mistakes
 

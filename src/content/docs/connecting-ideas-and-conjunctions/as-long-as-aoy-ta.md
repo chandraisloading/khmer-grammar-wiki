@@ -1,5 +1,5 @@
 ---
-title: "'As long as': ឱ្យតែ (aoy-tae / aoy-ta)"
+title: "As long as: ឱ្យតែ (aoy-tae / aoy-ta)"
 description: "How to say 'as long as' or 'provided that' using ឱ្យតែ (aoy-tae)."
 khmer: "ឱ្យតែ"
 romanization: ["aoy-tae", "aoy-ta", "oy-ta", "oy-tae"]
@@ -30,15 +30,15 @@ In casual speech, unstressed `តែ` (*tae*) lightens to `ta`, so `ឱ្យត
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| As long as you're happy, I'm happy. | ឱ្យតែបងសប្បាយចិត្ត ខ្ញុំសប្បាយចិត្ត។ | *aoy-tae bong sab-baay-jet, knhom sab-baay-jet.* | *aoy-ta bong sab-baay-jet, nhom sab-baay-jet.* |
-| As long as work finishes at 5pm, I'm happy. | ឱ្យតែការងារចប់ម៉ោងប្រាំ ខ្ញុំសប្បាយចិត្ត។ | *aoy-tae kaa-ngea jop maong pram, knhom sab-baay-jet.* | *aoy-ta kaa-ngea jop maong pram, nhom sab-baay-jet.* |
+| As long as you're happy, I'm happy. | **ឱ្យតែ**បងសប្បាយចិត្ត ខ្ញុំសប្បាយចិត្ត។ | ***aoy-tae*** *bong sab-baay-jet, knhom sab-baay-jet.* | ***aoy-ta*** *bong sab-baay-jet, nhom sab-baay-jet.* |
+| As long as work finishes at 5pm, I'm happy. | **ឱ្យតែ**ការងារចប់ម៉ោងប្រាំ ខ្ញុំសប្បាយចិត្ត។ | ***aoy-tae*** *kaa-ngea jop maong pram, knhom sab-baay-jet.* | ***aoy-ta*** *kaa-ngea jop maong pram, nhom sab-baay-jet.* |
 
 ### 2. In the middle of a sentence
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Just do whatever you want, as long as you're happy. | ធ្វើអីធ្វើទៅ ឱ្យតែសប្បាយចិត្ត។ | *thveu ey thveu teuv, aoy-tae sab-baay-jet.* | *thveu ey thveu teuv, aoy-ta sab-baay-jet.* |
-| Just buy whatever you want, as long as you have money. | ទិញអីទិញទៅ ឱ្យតែមានលុយ។ | *tinh ey tinh teuv, aoy-tae mean luoy.* | *tinh ey tinh teuv, aoy-ta mean luoy.* |
+| Just do whatever you want, as long as you're happy. | ធ្វើអីធ្វើទៅ **ឱ្យតែ**សប្បាយចិត្ត។ | *thveu ey thveu teuv, **aoy-tae** sab-baay-jet.* | *thveu ey thveu teuv, **aoy-ta** sab-baay-jet.* |
+| Just buy whatever you want, as long as you have money. | ទិញអីទិញទៅ **ឱ្យតែ**មានលុយ។ | *tinh ey tinh teuv, **aoy-tae** mean luoy.* | *tinh ey tinh teuv, **aoy-ta** mean luoy.* |
 
 ## Notes & common mistakes
 

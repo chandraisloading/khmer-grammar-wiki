@@ -1,5 +1,5 @@
 ---
-title: "Describing nouns ('that / who / which'): ដែល (dael)"
+title: "Describing nouns (that / who / which): ដែល (dael)"
 description: "How to describe or specify a noun with 'that / who / which' using ដែល (dael)."
 khmer: "ដែល"
 romanization: ["dael", "dae", "neak dael", "neak dae", "kon-laeng dael", "gon-laeng dael", "pel dael"]
@@ -30,9 +30,9 @@ In casual speech, `ដែល` (*dael*) drops its final *-l* to `dae`, and is **o
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| The food that Mom made is really delicious! | ម្ហូបដែលម៉ាក់ធ្វើឆ្ងាញ់ណាស់! | *ma-hop dael mak thveu chnganh nah!* | *ma-hop dae mak thveu chnganh nah!* |
-| Anyone who wants to go can let me know. | អ្នកដែលចង់ទៅអាចប្រាប់ខ្ញុំបាន។ | *neak dael jong teuv aach prap knhom baan.* | *neak dae jong teuv aach prap nhom baan.* |
-| I miss the times when we used to hang out. | ខ្ញុំនឹកពេលដែលយើងធ្លាប់ដើរលេង។ | *knhom neuk pel dael yeung thloap daeu leng.* | *nhom neuk pel dae yeung thloap daeu leng.* |
+| The food that Mom made is really delicious! | ម្ហូប**ដែល**ម៉ាក់ធ្វើឆ្ងាញ់ណាស់! | *ma-hop **dael** mak thveu chnganh nah!* | *ma-hop **dae** mak thveu chnganh nah!* |
+| Anyone who wants to go can let me know. | អ្នក**ដែល**ចង់ទៅអាចប្រាប់ខ្ញុំបាន។ | *neak **dael** jong teuv aach prap knhom baan.* | *neak **dae** jong teuv aach prap nhom baan.* |
+| I miss the times when we used to hang out. | ខ្ញុំនឹកពេល**ដែល**យើងធ្លាប់ដើរលេង។ | *knhom neuk pel **dael** yeung thloap daeu leng.* | *nhom neuk pel **dae** yeung thloap daeu leng.* |
 
 ## Notes & common mistakes
 

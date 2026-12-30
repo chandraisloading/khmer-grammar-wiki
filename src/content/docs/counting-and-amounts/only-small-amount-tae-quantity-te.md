@@ -1,5 +1,5 @@
 ---
-title: "'Only / just [Small Amount]': តែ Quantity ទេ (tae ... te)"
+title: "Only / just a small amount: តែ ... ទេ (tae ... te)"
 description: "How to emphasize a small number, amount, or duration using តែ ... ទេ (tae ... te)."
 khmer: "[Action] + តែ [Quantity] ទេ"
 romanization: ["tae ... te", "ta ... te", "baan tae ... te", "tae pii te", "tae bey maong te"]
@@ -33,12 +33,12 @@ In casual speech, unstressed `តែ` (*tae*) lightens to `ta`, placing the stre
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I only used 2 napkins. | ខ្ញុំប្រើក្រដាសតែពីរទេ។ | *knhom praeu kro-daah tae pii te.* | *nhom praeu kro-daah ta pii te.* |
-| I slept for only 3 hours. | ខ្ញុំគេងបានតែបីម៉ោងទេ។ | *knhom keng baan tae bey maong te.* | *nhom keng baan ta bey maong te.* |
-| I only have 5 dollars. | ខ្ញុំមានលុយតែប្រាំដុល្លារទេ។ | *knhom mean luoy tae pram do-laa te.* | *nhom mean luoy ta pram do-laa te.* |
-| The market only had one apple left! | ផ្សារនៅសល់ផ្លែប៉ោមតែមួយទេ! | *phsaa neuv-sol phlae paom tae muoy te!* | *phsaa neuv-sol phlae paom ta muoy te!* |
-| He/she only stayed in Phnom Penh for 2 days. | គាត់នៅភ្នំពេញបានតែពីរថ្ងៃទេ។ | *kuot neuv phnom pinh baan tae pii thngai te.* | *kuot neuv phnom pinh baan ta pii ngai te.* |
-| I've only studied Khmer for 1 month. | ខ្ញុំរៀនខ្មែរបានតែមួយខែទេ។ | *knhom rean khmae baan tae muoy khae te.* | *nhom rean khmae baan ta m'khae te.* |
+| I only used 2 napkins. | ខ្ញុំប្រើក្រដាស**តែ**ពីរ**ទេ**។ | *knhom praeu kro-daah **tae** pii **te**.* | *nhom praeu kro-daah **ta** pii **te**.* |
+| I slept for only 3 hours. | ខ្ញុំគេងបាន**តែ**បីម៉ោង**ទេ**។ | *knhom keng baan **tae** bey maong **te**.* | *nhom keng baan **ta** bey maong **te**.* |
+| I only have 5 dollars. | ខ្ញុំមានលុយ**តែ**ប្រាំដុល្លារ**ទេ**។ | *knhom mean luoy **tae** pram do-laa **te**.* | *nhom mean luoy **ta** pram do-laa **te**.* |
+| The market only had one apple left! | ផ្សារនៅសល់ផ្លែប៉ោម**តែ**មួយ**ទេ**! | *phsaa neuv-sol phlae paom **tae** muoy **te**!* | *phsaa neuv-sol phlae paom **ta** muoy **te**!* |
+| He/she only stayed in Phnom Penh for 2 days. | គាត់នៅភ្នំពេញបាន**តែ**ពីរថ្ងៃ**ទេ**។ | *kuot neuv phnom pinh baan **tae** pii thngai **te**.* | *kuot neuv phnom pinh baan **ta** pii ngai **te**.* |
+| I've only studied Khmer for 1 month. | ខ្ញុំរៀនខ្មែរបាន**តែ**មួយខែ**ទេ**។ | *knhom rean khmae baan **tae** muoy khae **te**.* | *nhom rean khmae baan **ta** m'khae **te**.* |
 
 ## Notes & common mistakes
 

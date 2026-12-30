@@ -1,5 +1,5 @@
 ---
-title: "'What about / how about...?': ចុះ (joh)"
+title: "What about / how about?: ចុះ (joh)"
 description: "How to ask 'what about...?', 'how about...?', or 'what if...?' using ចុះ (joh)."
 khmer: "ចុះ"
 romanization: ["joh", "choh", "joh bong vinh", "joh ba"]
@@ -24,9 +24,9 @@ related:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm doing well. What about you? | ខ្ញុំសុខសប្បាយទេ។ ចុះបងវិញ? | *knhom sok sab-baay te. joh, bong vinh?* | *nhom sok sab-baay te. joh, bong vinh?* |
-| And how much is that one? | ចុះអាហ្នឹងថ្លៃប៉ុន្មាន? | *joh, a-nung thlai pon-maan?* | *joh, a-nung thlai p'maan?* |
-| And what if it rains? | ចុះបើមេឃភ្លៀង? | *joh, baeu mek phleang?* | *joh, ba mek phleang?* |
+| I'm doing well. What about you? | ខ្ញុំសុខសប្បាយទេ។ **ចុះ**បងវិញ? | *knhom sok sab-baay te. **joh**, bong vinh?* | *nhom sok sab-baay te. **joh**, bong vinh?* |
+| And how much is that one? | **ចុះ**អាហ្នឹងថ្លៃប៉ុន្មាន? | ***joh***, *a-nung thlai pon-maan?* | ***joh***, *a-nung thlai p'maan?* |
+| And what if it rains? | **ចុះ**បើមេឃភ្លៀង? | ***joh***, *baeu mek phleang?* | ***joh***, *ba mek phleang?* |
 
 ## Notes & common mistakes
 

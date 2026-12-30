@@ -1,5 +1,5 @@
 ---
-title: "'About' (topics & media): អំពី (om-pii) / ពី (pii)"
+title: "About (topics & media): អំពី (om-pii) / ពី (pii)"
 description: "How to say 'about' for topics, books, and movies using អំពី (om-pii) or ពី (pii)."
 khmer: "អំពី / ពី"
 romanization: ["om-pii", "pii", "am-pii", "ompii"]
@@ -31,9 +31,9 @@ Use `អំពី` (*om-pii*) or `ពី` (*pii*) for subjects, books, movies, a
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| This book is about Cambodian history. | សៀវភៅនេះនិយាយអំពីប្រវត្តិសាស្ត្រខ្មែរ។ | *seav-pheuv nih ni-yeay om-pii pro-voat-te-sah khmae.* | — |
-| What is this movie about? | រឿងនេះនិយាយពីអី? | *reung nih ni-yeay pii ey?* | — |
-| Today, we will learn about Cambodian culture. | ថ្ងៃនេះ យើងនឹងរៀនអំពីវប្បធម៌ខ្មែរ។ | *thngai nih, yeung neung rean om-pii voap-po-thoa khmae.* | *ngai nih, yeung neung rean om-pii voap-po-thoa khmae.* |
+| This book is about Cambodian history. | សៀវភៅនេះនិយាយ**អំពី**ប្រវត្តិសាស្ត្រខ្មែរ។ | *seav-pheuv nih ni-yeay **om-pii** pro-voat-te-sah khmae.* | — |
+| What is this movie about? | រឿងនេះនិយាយ**ពី**អី? | *reung nih ni-yeay **pii** ey?* | — |
+| Today, we will learn about Cambodian culture. | ថ្ងៃនេះ យើងនឹងរៀន**អំពី**វប្បធម៌ខ្មែរ។ | *thngai nih, yeung neung rean **om-pii** voap-po-thoa khmae.* | *ngai nih, yeung neung rean **om-pii** voap-po-thoa khmae.* |
 
 ## Notes & common mistakes
 

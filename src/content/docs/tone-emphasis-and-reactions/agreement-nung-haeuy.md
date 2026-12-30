@@ -1,5 +1,5 @@
 ---
-title: "Agreement ('that's right'): ហ្នឹងហើយ (nung haeuy)"
+title: "Agreement (that's right): ហ្នឹងហើយ (nung haeuy)"
 description: "How to agree with someone by saying 'that's right' or 'exactly' using ហ្នឹងហើយ (nung haeuy)."
 khmer: "ហ្នឹងហើយ"
 romanization: ["nung haeuy", "nung-ey", "neung haeuy", "neung-ey", "neng-ey"]
@@ -25,9 +25,9 @@ In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into `nung-ey`
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** It's really hot today, right?<br>**B:** That's right! | **A:** ថ្ងៃនេះក្តៅណាស់មែន?<br>**B:** ហ្នឹងហើយ! | **A:** *thngai nih kdav nah men?*<br>**B:** *nung haeuy!* | **A:** *thngai nih kdav nah men?*<br>**B:** *nung-ey!* |
-| **A:** He/she is from Phnom Penh, right?<br>**B:** Yes, exactly! | **A:** គាត់មកពីភ្នំពេញមែន?<br>**B:** ហ្នឹងហើយ ហ្នឹងហើយ! | **A:** *kuot maok pii phnom pinh men?*<br>**B:** *nung haeuy nung haeuy!* | **A:** *kuot mao-pii phnom pinh men?*<br>**B:** *nung-ey nung-ey!* |
-| Right, I like it too. | ហ្នឹងហើយ ខ្ញុំចូលចិត្តដែរ។ | *nung haeuy, knhom jol-jet dae.* | *nung-ey, nhom jol-jet dae.* |
+| **A:** It's really hot today, right?<br>**B:** That's right! | **A:** ថ្ងៃនេះក្តៅណាស់មែន?<br>**B:** **ហ្នឹងហើយ**! | **A:** *thngai nih kdav nah men?*<br>**B:** ***nung haeuy***! | **A:** *thngai nih kdav nah men?*<br>**B:** ***nung-ey***! |
+| **A:** He/she is from Phnom Penh, right?<br>**B:** Yes, exactly! | **A:** គាត់មកពីភ្នំពេញមែន?<br>**B:** **ហ្នឹងហើយ ហ្នឹងហើយ**! | **A:** *kuot maok pii phnom pinh men?*<br>**B:** ***nung haeuy nung haeuy***! | **A:** *kuot mao-pii phnom pinh men?*<br>**B:** ***nung-ey nung-ey***! |
+| Right, I like it too. | **ហ្នឹងហើយ** ខ្ញុំចូលចិត្តដែរ។ | ***nung haeuy***, *knhom jol-jet dae.* | ***nung-ey***, *nhom jol-jet dae.* |
 
 :::tip[Bonus: rapid repetition for emphatic agreement]
 Native speakers very often repeat `nung-ey` quickly in succession (`ហ្នឹងហើយ ហ្នឹងហើយ`, *nung-ey nung-ey!*) to express enthusiastic or emphatic agreement, much like English *"Yeah, yeah!"*, *"Totally!"*, or *"Right, right!"*.

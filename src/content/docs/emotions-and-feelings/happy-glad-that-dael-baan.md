@@ -29,11 +29,11 @@ In daily conversation, `ដែល` (*dael*) is **usually dropped**, and the subj
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm happy that I'm learning Khmer. | ខ្ញុំសប្បាយចិត្តបានរៀនខ្មែរ។ | *knhom sab-baay-jet baan rean khmae.* | *nhom sab-baay-jet baan rean khmae.* |
-| So happy that older uncle came to visit! | សប្បាយចិត្តបានអ៊ំមកលេង! | *sab-baay-jet baan om maok leng!* | *sab-baay-jet baan om ma-leng!* |
-| I'm happy that I got to meet/see everyone. | ខ្ញុំសប្បាយចិត្តដែលបានជួបអ្នកទាំងអស់គ្នា។ | *knhom sab-baay-jet dael baan juop neak teang auh knea.* | *nhom sab-baay-jet dae baan juop neak teang auh knea.* |
-| Mom is happy that her child came home. | ម៉ាក់សប្បាយចិត្តដែលបានកូនមកផ្ទះ។ | *mak sab-baay-jet dael baan koun maok phteah.* | *mak sab-baay-jet dae baan koun maok phteah.* |
-| I'm glad that the weather is nice today. | ខ្ញុំសប្បាយចិត្តបានអាកាសធាតុល្អថ្ងៃនេះ។ | *knhom sab-baay-jet baan aa-kaah-theat la-aw thngai nih.* | *nhom sab-baay-jet baan aa-kaah-theat la-aw ngai nih.* |
+| I'm happy that I'm learning Khmer. | ខ្ញុំសប្បាយចិត្ត**បាន**រៀនខ្មែរ។ | *knhom sab-baay-jet **baan** rean khmae.* | *nhom sab-baay-jet **baan** rean khmae.* |
+| So happy that older uncle came to visit! | សប្បាយចិត្ត**បាន**អ៊ំមកលេង! | *sab-baay-jet **baan** om maok leng!* | *sab-baay-jet **baan** om ma-leng!* |
+| I'm happy that I got to meet/see everyone. | ខ្ញុំសប្បាយចិត្ត**ដែលបាន**ជួបអ្នកទាំងអស់គ្នា។ | *knhom sab-baay-jet **dael baan** juop neak teang auh knea.* | *nhom sab-baay-jet **dae baan** juop neak teang auh knea.* |
+| Mom is happy that her child came home. | ម៉ាក់សប្បាយចិត្ត**ដែលបាន**កូនមកផ្ទះ។ | *mak sab-baay-jet **dael baan** koun maok phteah.* | *mak sab-baay-jet **dae baan** koun maok phteah.* |
+| I'm glad that the weather is nice today. | ខ្ញុំសប្បាយចិត្ត**បាន**អាកាសធាតុល្អថ្ងៃនេះ។ | *knhom sab-baay-jet **baan** aa-kaah-theat la-aw thngai nih.* | *nhom sab-baay-jet **baan** aa-kaah-theat la-aw ngai nih.* |
 
 ## Notes & common mistakes
 

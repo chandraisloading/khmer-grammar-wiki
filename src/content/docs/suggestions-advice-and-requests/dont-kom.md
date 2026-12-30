@@ -1,5 +1,5 @@
 ---
-title: "'Don't do something': កុំ (kom)"
+title: "Don't do something: កុំ (kom)"
 description: "How to tell or advise someone not to do something using កុំ (kom)."
 khmer: "កុំ"
 romanization: ["kom", "kum", "gom", "kom phlech", "kom aoy"]
@@ -31,9 +31,9 @@ Unlike regular negative statements (`អត់ ... ទេ` *ot ... te*), `កុ
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Don't worry about it. | កុំបារម្ភអី។ | *kom baa-rom ey.* | — |
-| Don't do that! | កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* |
-| Don't work too much. | កុំធ្វើការច្រើនពេក។ | *kom thveu-kaa jreun pek.* | — |
+| Don't worry about it. | **កុំ**បារម្ភអី។ | ***kom*** *baa-rom ey.* | — |
+| Don't do that! | **កុំ**ធ្វើអញ្ចឹង! | ***kom*** *thveu an-jung!* | ***kom*** *thveu n'jung!* |
+| Don't work too much. | **កុំ**ធ្វើការច្រើនពេក។ | ***kom*** *thveu-kaa jreun pek.* | — |
 
 ## Notes & common mistakes
 

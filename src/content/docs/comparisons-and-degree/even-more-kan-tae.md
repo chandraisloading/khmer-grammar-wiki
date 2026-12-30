@@ -1,5 +1,5 @@
 ---
-title: "'Even more / increasingly': កាន់តែ (kan tae)"
+title: "Even more / increasingly: កាន់តែ (kan tae)"
 description: "How to say 'even more' or 'the more..., the more...' using កាន់តែ (kan tae)."
 khmer: "កាន់តែ"
 romanization: ["kan tae", "gan tae", "kan ta", "kan tae ... kan tae"]
@@ -30,9 +30,9 @@ In casual speech, unstressed `តែ` (*tae*) often lightens to `ta`, so `កា
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Today the weather is even hotter. | ថ្ងៃនេះមេឃកាន់តែក្តៅ។ | *thngai nih mek kan tae kdav.* | *ngai nih mek kan ta kdav.* |
-| Nowadays things are even more expensive than before. | ឥឡូវអីវ៉ាន់កាន់តែថ្លៃជាងមុន។ | *ey-leuv ey-van kan tae thlai jeang mun.* | *ey-leuv ey-van kan ta thlai jeang mun.* |
-| The more you study, the more you understand. | កាន់តែរៀន កាន់តែយល់។ | *kan tae rean, kan tae yul.* | *kan ta rean, kan ta yul.* |
+| Today the weather is even hotter. | ថ្ងៃនេះមេឃ**កាន់តែ**ក្តៅ។ | *thngai nih mek **kan tae** kdav.* | *ngai nih mek **kan ta** kdav.* |
+| Nowadays things are even more expensive than before. | ឥឡូវអីវ៉ាន់**កាន់តែ**ថ្លៃជាងមុន។ | *ey-leuv ey-van **kan tae** thlai jeang mun.* | *ey-leuv ey-van **kan ta** thlai jeang mun.* |
+| The more you study, the more you understand. | **កាន់តែ**រៀន **កាន់តែ**យល់។ | ***kan tae*** *rean, **kan tae** yul.* | ***kan ta*** *rean, **kan ta** yul.* |
 
 ## Notes & common mistakes
 

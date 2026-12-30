@@ -1,5 +1,5 @@
 ---
-title: "'Too / too much': ពេក (pek)"
+title: "Too / too much: ពេក (pek)"
 description: "How to say something is 'too' or 'too much' after an adjective with ពេក (pek)."
 khmer: "ពេក"
 romanization: ["pek", "peik"]
@@ -25,9 +25,9 @@ related:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Today is too hot. | ថ្ងៃនេះក្តៅពេក។ | *thngai nih kdav pek.* | *ngai nih kdav pek.* |
-| This food is too spicy. | ម្ហូបនេះហឹរពេក។ | *ma-hop nih heul pek.* | — |
-| This shirt is way too expensive. | អាវនេះថ្លៃពេកហើយ។ | *aav nih thlai pek haeuy.* | — |
+| Today is too hot. | ថ្ងៃនេះក្តៅ**ពេក**។ | *thngai nih kdav **pek**.* | *ngai nih kdav **pek**.* |
+| This food is too spicy. | ម្ហូបនេះហឹរ**ពេក**។ | *ma-hop nih heul **pek**.* | — |
+| This shirt is way too expensive. | អាវនេះថ្លៃ**ពេក**ហើយ។ | *aav nih thlai **pek** haeuy.* | — |
 
 ## Notes & common mistakes
 

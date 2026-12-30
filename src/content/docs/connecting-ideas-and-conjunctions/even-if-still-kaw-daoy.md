@@ -1,5 +1,5 @@
 ---
-title: "'Even if... still': ក៏ដោយ ... ក៏ (kaw daoy ... kaw)"
+title: "Even if: ក៏ដោយ ... ក៏ (kaw daoy ... kaw)"
 description: "How to say 'even if..., still...' using ក៏ដោយ (kaw daoy) and ក៏ (kaw)."
 khmer: "ក៏ដោយ ... ក៏"
 romanization: ["kaw daoy ... kaw", "kaw daoy", "kaw daeoy ... kaw", "gaw daeoy", "gaw daoey", "kor daoy", "gaw daeoy ... gaw", "neuw ta"]
@@ -29,10 +29,10 @@ In casual speech, `នៅតែ` (*neuv tae*, "still") lightens to `neuv ta`.
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Even if it rains, we're still going out. | ភ្លៀងក៏ដោយ ក៏យើងនៅតែទៅក្រៅ។ | *phleang kaw daoy, kaw yeung neuv tae teuv kraov.* | *phleang kaw daoy, kaw yeung neuv ta teuv kraov.* |
-| Even if I'm tired, I'll finish this task. | ខ្ញុំអស់កម្លាំងក៏ដោយ ក៏ខ្ញុំធ្វើការងារចប់។ | *knhom auh kom-lang kaw daoy, kaw knhom thveu kaa-ngea jop.* | *nhom auh k'lang kaw daoy, kaw nhom thveu kaa-ngea jop.* |
-| Even if it's expensive *(no matter how expensive)*, I'll still buy it. | ថ្លៃប៉ុណ្ណាក៏ដោយ ក៏ខ្ញុំទិញដែរ។ | *thlai pon-naa kaw daoy, kaw knhom tinh dae.* | *thlai p'naa kaw daoy, kaw nhom tinh dae.* |
-| Even if you can't speak Khmer, Cambodia is still a good place to visit. | អត់ចេះនិយាយខ្មែរក៏ដោយ ក៏ស្រុកខ្មែរនៅតែជាកន្លែងដើរលេងល្អ។ | *ot jeh ni-yeay khmae kaw daoy, kaw srok khmae neuv tae jea kon-laeng daeu leng la-aw.* | *ot jeh ni-yeay khmae kaw daoy, kaw srok khmae neuv ta jea k'laeng daeu leng la-aw.* |
+| Even if it rains, we're still going out. | ភ្លៀង**ក៏ដោយ** **ក៏**យើងនៅតែទៅក្រៅ។ | *phleang **kaw daoy**, **kaw** yeung neuv tae teuv kraov.* | *phleang **kaw daoy**, **kaw** yeung neuv ta teuv kraov.* |
+| Even if I'm tired, I'll finish this task. | ខ្ញុំអស់កម្លាំង**ក៏ដោយ** **ក៏**ខ្ញុំធ្វើការងារចប់។ | *knhom auh kom-lang **kaw daoy**, **kaw** knhom thveu kaa-ngea jop.* | *nhom auh k'lang **kaw daoy**, **kaw** nhom thveu kaa-ngea jop.* |
+| Even if it's expensive *(no matter how expensive)*, I'll still buy it. | ថ្លៃប៉ុណ្ណា**ក៏ដោយ** **ក៏**ខ្ញុំទិញដែរ។ | *thlai pon-naa **kaw daoy**, **kaw** knhom tinh dae.* | *thlai p'naa **kaw daoy**, **kaw** nhom tinh dae.* |
+| Even if you can't speak Khmer, Cambodia is still a good place to visit. | អត់ចេះនិយាយខ្មែរ**ក៏ដោយ** **ក៏**ស្រុកខ្មែរនៅតែជាកន្លែងដើរលេងល្អ។ | *ot jeh ni-yeay khmae **kaw daoy**, **kaw** srok khmae neuv tae jea kon-laeng daeu leng la-aw.* | *ot jeh ni-yeay khmae **kaw daoy**, **kaw** srok khmae neuv ta jea k'laeng daeu leng la-aw.* |
 
 ## Notes & common mistakes
 

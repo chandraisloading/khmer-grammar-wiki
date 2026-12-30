@@ -31,9 +31,9 @@ In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and s
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** I was sick all of last month!<br/>**B:** Is that so? / Really?! | **A:** ខែមុនខ្ញុំឈឺមួយខែពេញ!<br/>**B:** អញ្ចឹង! | **A:** *khae mun knhom cheu muoy khae pinh!*<br/>**B:** *an-jung!* | **A:** *khae mun nhom cheu m'khae pinh!*<br/>**B:** *n'jung!* |
-| **A:** Tomorrow I have to go to Siem Reap.<br/>**B:** Oh really! For how many days? | **A:** ស្អែកខ្ញុំត្រូវទៅសៀមរាប។<br/>**B:** អញ្ចឹង! ទៅប៉ុន្មានថ្ងៃ? | **A:** *s'aek knhom trov teuv seam reap.*<br/>**B:** *an-jung! teuv pon-maan thngai?* | **A:** *s'aek nhom trov teuv seam reap.*<br/>**B:** *n'jung! teuv p'maan ngai?* |
-| I like eating fruit and stuff like that. | ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើអីអញ្ចឹង។ | *knhom jol-jet nham phlae cheu ey an-jung.* | *nhom jol-jet nham phlae cheu ey n'jung.* |
+| **A:** I was sick all of last month!<br/>**B:** Is that so? / Really?! | **A:** ខែមុនខ្ញុំឈឺមួយខែពេញ!<br/>**B:** **អញ្ចឹង**! | **A:** *khae mun knhom cheu muoy khae pinh!*<br/>**B:** ***an-jung***! | **A:** *khae mun nhom cheu m'khae pinh!*<br/>**B:** ***n'jung***! |
+| **A:** Tomorrow I have to go to Siem Reap.<br/>**B:** Oh really! For how many days? | **A:** ស្អែកខ្ញុំត្រូវទៅសៀមរាប។<br/>**B:** **អញ្ចឹង**! ទៅប៉ុន្មានថ្ងៃ? | **A:** *s'aek knhom trov teuv seam reap.*<br/>**B:** ***an-jung***! *teuv pon-maan thngai?* | **A:** *s'aek nhom trov teuv seam reap.*<br/>**B:** ***n'jung***! *teuv p'maan ngai?* |
+| I like eating fruit and stuff like that. | ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើ**អីអញ្ចឹង**។ | *knhom jol-jet nham phlae cheu **ey an-jung**.* | *nhom jol-jet nham phlae cheu **ey n'jung**.* |
 
 ## Notes & common mistakes
 

@@ -46,11 +46,11 @@ In these examples, notice how `ម៉េច` (*mech*) and `អី` (*ey*) on the
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| What do you think? *(opinion)* | គិតម៉េច? | *kit mech?* |
-| What did he/she say? | គាត់ថាម៉េច? | *kuot thaa mech?* |
-| What did he/she tell you? | គាត់ប្រាប់បងថាម៉េច? | *kuot prap bong thaa mech?* |
-| What should I do? / How should I do it? *(see Notes for explanation)* | ធ្វើម៉េចល្អ? | *thveu mech la-aw?* |
-| What is he/she like? *(asking about characteristics)* | គាត់ម៉េចដែរ? | *kuot mech dae?* |
+| What do you think? *(opinion)* | គិត**ម៉េច**? | *kit **mech**?* |
+| What did he/she say? | គាត់ថា**ម៉េច**? | *kuot thaa **mech**?* |
+| What did he/she tell you? | គាត់ប្រាប់បងថា**ម៉េច**? | *kuot prap bong thaa **mech**?* |
+| What should I do? / How should I do it? *(see Notes for explanation)* | ធ្វើ**ម៉េច**ល្អ? | *thveu **mech** la-aw?* |
+| What is he/she like? *(asking about characteristics)* | គាត់**ម៉េចដែរ**? | *kuot **mech dae**?* |
 
 :::tip[Fun note: annoyed "what?!" with ម៉េច?! (mech?!)]
 If someone keeps pestering or calling you and you're annoyed (like snapping back *"What do you want?!"*), you would use `ម៉េច?!` (*mech?!*), not `អី` (*ey*).

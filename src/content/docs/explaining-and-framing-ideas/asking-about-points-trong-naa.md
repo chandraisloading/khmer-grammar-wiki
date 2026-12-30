@@ -37,11 +37,11 @@ In conversation, you don't need to repeat the whole question in your reply. You 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** What do you like about Cambodia?<br>**B:** I like Cambodia because the food is delicious. | **A:** ចូលចិត្តស្រុកខ្មែរត្រង់ណា?<br>**B:** ចូលចិត្តស្រុកខ្មែរត្រង់ម្ហូបឆ្ងាញ់។ | **A:** *jol-jet srok khmae trong naa?*<br>**B:** *jol-jet srok khmae trong ma-hop chnganh.* | — |
-| **A:** What do you find difficult about learning Khmer?<br>**B:** The difficult part is reading the script. | **A:** រៀនភាសាខ្មែរពិបាកត្រង់ណា?<br>**B:** ពិបាកត្រង់អានអក្សរ។ | **A:** *rean phea-saa khmae pi-baak trong naa?*<br>**B:** *pi-baak trong aan ak-saa.* | **A:** *rean phea-saa khmae p'baak trong naa?*<br>**B:** *p'baak trong aan ak-saa.* |
-| **A:** What makes you want to work here?<br>**B:** I want to work here because it's close to home. | **A:** បងចង់ធ្វើការនៅទីនេះត្រង់ណា?<br>**B:** ចង់ធ្វើការនៅទីនេះត្រង់ជិតផ្ទះ។ | **A:** *bong jong thveu kaa neuv tii nih trong naa?*<br>**B:** *jong thveu kaa neuv tii nih trong jet phteah.* | — |
-| **A:** Which part don't you understand?<br>**B:** I don't understand this part. | **A:** អត់យល់ត្រង់ណា?<br>**B:** អត់យល់ត្រង់កន្លែងនេះ។ | **A:** *ot yul trong naa?*<br>**B:** *ot yul trong kon-laeng nih.* | **A:** *ot yul trong naa?*<br>**B:** *ot yul trong k'laeng nih.* |
-| **A:** How are those two different?<br>**B:** The difference is the price. | **A:** ពីរហ្នឹងខុសគ្នាត្រង់ណា?<br>**B:** ខុសគ្នាត្រង់តម្លៃ។ | **A:** *pii nung khoh knea trong naa?*<br>**B:** *khoh knea trong dom-lai.* | — |
+| **A:** What do you like about Cambodia?<br>**B:** I like Cambodia because the food is delicious. | **A:** ចូលចិត្តស្រុកខ្មែរ**ត្រង់ណា**?<br>**B:** ចូលចិត្តស្រុកខ្មែរ**ត្រង់**ម្ហូបឆ្ងាញ់។ | **A:** *jol-jet srok khmae **trong naa**?*<br>**B:** *jol-jet srok khmae **trong** ma-hop chnganh.* | — |
+| **A:** What do you find difficult about learning Khmer?<br>**B:** The difficult part is reading the script. | **A:** រៀនភាសាខ្មែរពិបាក**ត្រង់ណា**?<br>**B:** ពិបាក**ត្រង់**អានអក្សរ។ | **A:** *rean phea-saa khmae pi-baak **trong naa**?*<br>**B:** *pi-baak **trong** aan ak-saa.* | **A:** *rean phea-saa khmae p'baak **trong naa**?*<br>**B:** *p'baak **trong** aan ak-saa.* |
+| **A:** What makes you want to work here?<br>**B:** I want to work here because it's close to home. | **A:** បងចង់ធ្វើការនៅទីនេះ**ត្រង់ណា**?<br>**B:** ចង់ធ្វើការនៅទីនេះ**ត្រង់**ជិតផ្ទះ។ | **A:** *bong jong thveu kaa neuv tii nih **trong naa**?*<br>**B:** *jong thveu kaa neuv tii nih **trong** jet phteah.* | — |
+| **A:** Which part don't you understand?<br>**B:** I don't understand this part. | **A:** អត់យល់**ត្រង់ណា**?<br>**B:** អត់យល់**ត្រង់**កន្លែងនេះ។ | **A:** *ot yul **trong naa**?*<br>**B:** *ot yul **trong** kon-laeng nih.* | **A:** *ot yul **trong naa**?*<br>**B:** *ot yul **trong** k'laeng nih.* |
+| **A:** How are those two different?<br>**B:** The difference is the price. | **A:** ពីរហ្នឹងខុសគ្នា**ត្រង់ណា**?<br>**B:** ខុសគ្នា**ត្រង់**តម្លៃ។ | **A:** *pii nung khoh knea **trong naa**?*<br>**B:** *khoh knea **trong** dom-lai.* | — |
 
 ## Notes & common mistakes
 

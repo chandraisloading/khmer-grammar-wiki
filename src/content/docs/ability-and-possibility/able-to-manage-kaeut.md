@@ -1,5 +1,5 @@
 ---
-title: "'Able to / manage to': កើត (kaeut) & កើតអត់ (kaeut ot?)"
+title: "Able to / manage to: កើត (kaeut) & កើតអត់ (kaeut ot?)"
 description: "How to say or ask whether someone can manage an action using កើត (kaeut)."
 khmer: "កើត / កើតអត់ / អត់កើត"
 romanization: ["kaeut ot?", "kaeut", "kaeut ot", "ot kaeut", "ot kaeut te", "kert"]
@@ -33,9 +33,9 @@ Placed after an action, `កើត` (*kaeut*) means *"able to"*, *"manageable"*,
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Your hands hurt. Can you cook today? | ដៃបងឈឺ ថ្ងៃនេះធ្វើម្ហូបកើតអត់? | *daai bong cheu, thngai nih thveu ma-hop kaeut ot?* | *daai bong cheu, ngai nih thveu ma-hop kaeut ot?* |
-| I cannot go with you, I have a lot of work today. | ខ្ញុំទៅជាមួយបងអត់កើតទេ ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *knhom teuv jea-muoy bong ot kaeut te, thngai nih knhom mean kaa-ngea jreun.* | *nhom teuv jea-muoy bong ot kaeut te, ngai nih nhom mean kaa-ngea jreun.* |
-| This food cannot be eaten. *(for safety or because it's gross; implies it looks or seems bad)* | ម្ហូបនេះញ៉ាំអត់កើតទេ។ | *ma-hop nih nham ot kaeut te.* | — |
+| Your hands hurt. Can you cook today? | ដៃបងឈឺ ថ្ងៃនេះធ្វើម្ហូប**កើតអត់**? | *daai bong cheu, thngai nih thveu ma-hop **kaeut ot**?* | *daai bong cheu, ngai nih thveu ma-hop **kaeut ot**?* |
+| I cannot go with you, I have a lot of work today. | ខ្ញុំទៅជាមួយបង**អត់កើត**ទេ ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *knhom teuv jea-muoy bong **ot kaeut** te, thngai nih knhom mean kaa-ngea jreun.* | *nhom teuv jea-muoy bong **ot kaeut** te, ngai nih nhom mean kaa-ngea jreun.* |
+| This food cannot be eaten. *(for safety or because it's gross; implies it looks or seems bad)* | ម្ហូបនេះញ៉ាំ**អត់កើត**ទេ។ | *ma-hop nih nham **ot kaeut** te.* | — |
 
 ## Notes & common mistakes
 

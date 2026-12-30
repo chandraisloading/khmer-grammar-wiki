@@ -1,5 +1,5 @@
 ---
-title: "'More / Again / Else': ទៀត (teat)"
+title: "More / again / else: ទៀត (teat)"
 description: "How to say 'more', 'again', or 'else' using ទៀត (teat)."
 khmer: "ទៀត"
 romanization: ["teat", "tiet", "thaem teat", "taem teat", "muoy teat", "m'dong teat"]
@@ -35,11 +35,11 @@ It shows up constantly in a handful of everyday expressions:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Have some more! *(eat more!)* | ញ៉ាំថែមទៀតទៅ! | *nham thaem teat teuv!* | — |
-| One more coffee, please. | សុំកាហ្វេមួយទៀត។ | *som kaa-fe muoy teat.* | — |
-| Could you say that one more time? | សុំនិយាយម្ដងទៀតបានអត់? | *som ni-yeay m'dong teat baan ot?* | — |
-| Wait a little bit longer. | ចាំបន្តិចទៀត។ | *jam bon-tich teat.* | *jam n'tich teat.* |
-| Is there anything else? | មានអីទៀតអត់? | *mean ey teat ot?* | — |
+| Have some more! *(eat more!)* | ញ៉ាំថែម**ទៀត**ទៅ! | *nham thaem **teat** teuv!* | — |
+| One more coffee, please. | សុំកាហ្វេមួយ**ទៀត**។ | *som kaa-fe muoy **teat**.* | — |
+| Could you say that one more time? | សុំនិយាយម្ដង**ទៀត**បានអត់? | *som ni-yeay m'dong **teat** baan ot?* | — |
+| Wait a little bit longer. | ចាំបន្តិច**ទៀត**។ | *jam bon-tich **teat**.* | *jam n'tich **teat**.* |
+| Is there anything else? | មានអី**ទៀត**អត់? | *mean ey **teat** ot?* | — |
 
 ## Notes & Common Mistakes
 

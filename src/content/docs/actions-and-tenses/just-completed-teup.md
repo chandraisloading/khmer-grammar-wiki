@@ -1,5 +1,5 @@
 ---
-title: "'Just did / just completed': ទើប (teup)"
+title: "Just did / just completed: ទើប (teup)"
 description: "How to say you 'just did' or 'just completed' an action using ទើប (teup / spoken tum)."
 khmer: "ទើប / ទើបតែ"
 romanization: ["teup", "teub", "tum", "teub tae", "tum ta", "teup tae", "toep"]
@@ -27,9 +27,9 @@ In casual speech, `ទើប` (*teup*) is almost always pronounced `tum` (final 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I just ate. | ខ្ញុំទើបញ៉ាំបាយ។ | *knhom teup nham baay.* | *nhom tum nham baay.* |
-| He/she just arrived. | គាត់ទើបតែមកដល់។ | *kuot teup tae maok dol.* | *kuot tum ta ma'dol.* |
-| It just stopped raining. | មេឃទើបតែឈប់ភ្លៀង។ | *mek teup tae chop phleang.* | *mek tum ta chop phleang.* |
+| I just ate. | ខ្ញុំ**ទើប**ញ៉ាំបាយ។ | *knhom **teup** nham baay.* | *nhom **tum** nham baay.* |
+| He/she just arrived. | គាត់**ទើបតែ**មកដល់។ | *kuot **teup tae** maok dol.* | *kuot **tum ta** ma'dol.* |
+| It just stopped raining. | មេឃ**ទើបតែ**ឈប់ភ្លៀង។ | *mek **teup tae** chop phleang.* | *mek **tum ta** chop phleang.* |
 
 ## Notes & common mistakes
 

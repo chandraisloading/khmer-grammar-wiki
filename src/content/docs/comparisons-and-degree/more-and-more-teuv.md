@@ -1,5 +1,5 @@
 ---
-title: "'More and more' (gradual change): ទៅ ... ទៅ (teuv ... teuv)"
+title: "More and more (gradual change): ទៅ ... ទៅ (teuv ... teuv)"
 description: "How to describe gradual 'more and more' change by repeating an adjective with ទៅ (teuv)."
 khmer: "ទៅ ... ទៅ"
 romanization: ["teuv ... teuv", "teuw ... teuw", "kdav teuw kdav teuw", "thlai teuw thlai teuw", "kan tae"]
@@ -28,9 +28,9 @@ Here, `ទៅ` (*teuv*, "to go / onward") signals ongoing progression forward in
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| The weather is getting hotter and hotter. | អាកាសធាតុក្តៅទៅ ក្តៅទៅ។ | *aa-kaah-theat kdav teuv, kdav teuv.* |
-| Things are getting more and more expensive. | អីវ៉ាន់ថ្លៃទៅ ថ្លៃទៅ។ | *ey-van thlai teuv, thlai teuv.* |
-| His/her Khmer is getting better and better. | ភាសាខ្មែរគាត់ល្អទៅ ល្អទៅ។ | *phea-saa khmae kuot la-aw teuv, la-aw teuv.* |
+| The weather is getting hotter and hotter. | អាកាសធាតុក្តៅ**ទៅ** ក្តៅ**ទៅ**។ | *aa-kaah-theat kdav **teuv**, kdav **teuv**.* |
+| Things are getting more and more expensive. | អីវ៉ាន់ថ្លៃ**ទៅ** ថ្លៃ**ទៅ**។ | *ey-van thlai **teuv**, thlai **teuv**.* |
+| His/her Khmer is getting better and better. | ភាសាខ្មែរគាត់ល្អ**ទៅ** ល្អ**ទៅ**។ | *phea-saa khmae kuot la-aw **teuv**, la-aw **teuv**.* |
 
 ## Notes & common mistakes
 

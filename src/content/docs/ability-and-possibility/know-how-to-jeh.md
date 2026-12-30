@@ -1,5 +1,5 @@
 ---
-title: "'Know how to' (skill): ចេះ (jeh)"
+title: "Know how to (skill): ចេះ (jeh)"
 description: "How to say you know how to do a learned skill using ចេះ (jeh)."
 khmer: "ចេះ"
 romanization: ["jeh", "ot jeh", "jeh ... ot"]
@@ -31,9 +31,9 @@ Where [`បាន` (*baan*)](/khmer-grammar-wiki/ability-and-possibility/can-do-
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| He/she knows how to speak Khmer. / He/she speaks Khmer. | គាត់ចេះនិយាយខ្មែរ។ | *kuot jeh ni-yeay khmae.* | — |
-| Do you know how to cook Khmer food? | បងចេះធ្វើម្ហូបខ្មែរអត់? | *bong jeh thveu ma-hop khmae ot?* | — |
-| I don't know how to swim. | ខ្ញុំអត់ចេះហែលទឹកទេ។ | *knhom ot jeh hael teuk te.* | *nhom ot jeh hael teuk te.* |
+| He/she knows how to speak Khmer. / He/she speaks Khmer. | គាត់**ចេះ**និយាយខ្មែរ។ | *kuot **jeh** ni-yeay khmae.* | — |
+| Do you know how to cook Khmer food? | បង**ចេះ**ធ្វើម្ហូបខ្មែរអត់? | *bong **jeh** thveu ma-hop khmae ot?* | — |
+| I don't know how to swim. | ខ្ញុំអត់**ចេះ**ហែលទឹកទេ។ | *knhom ot **jeh** hael teuk te.* | *nhom ot **jeh** hael teuk te.* |
 
 ## Notes & common mistakes
 

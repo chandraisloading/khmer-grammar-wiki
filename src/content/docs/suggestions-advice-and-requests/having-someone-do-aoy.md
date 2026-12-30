@@ -1,5 +1,5 @@
 ---
-title: "Having someone do something ('want / make / tell / ask'): Verb + ឱ្យ (aoy)"
+title: "Having someone do something (want / make / tell / ask): Verb + ឱ្យ (aoy)"
 description: "How to use ឱ្យ (aoy) to say you want, make, tell, or ask someone to do something."
 khmer: "ចង់ឱ្យ / ត្រូវការឱ្យ / ធ្វើឱ្យ / ប្រាប់ ... ឱ្យ / សុំ ... ឱ្យ"
 romanization: ["jong aoy", "trov-kaa aoy", "twer aoy", "ter a", "prap aoy", "som aoy", "aoy"]
@@ -41,35 +41,35 @@ In casual speech, unstressed `ឱ្យ` (*aoy*) often reduces to a quick `a` (e
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I want him/her to come visit my house. | ខ្ញុំចង់ឱ្យគាត់មកលេងផ្ទះខ្ញុំ។ | *knhom jong aoy kuot maok leng phteah knhom.* | *nhom jong aoy kuot ma-leng phteah nhom.* |
-| Mom wants me to learn Khmer. | ម៉ាក់ចង់ឱ្យខ្ញុំរៀនខ្មែរ។ | *mak jong aoy knhom rean khmae.* | *mak jong aoy nhom rean khmae.* |
+| I want him/her to come visit my house. | ខ្ញុំ**ចង់ឱ្យ**គាត់មកលេងផ្ទះខ្ញុំ។ | *knhom **jong aoy** kuot maok leng phteah knhom.* | *nhom **jong aoy** kuot ma-leng phteah nhom.* |
+| Mom wants me to learn Khmer. | ម៉ាក់**ចង់ឱ្យ**ខ្ញុំរៀនខ្មែរ។ | *mak **jong aoy** knhom rean khmae.* | *mak **jong aoy** nhom rean khmae.* |
 
 ### 2. Make someone do something (`ធ្វើឱ្យ` *thveu aoy*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| When I was young, my Khmer teacher made me cry. | ពេលខ្ញុំនៅក្មេង គ្រូបង្រៀនខ្មែរធ្វើឱ្យខ្ញុំយំ។ | *pel knhom neuv kmeng, kruu bong-rean khmae thveu aoy knhom youm.* | *pel nhom neuv kmeng, kruu b'rean khmae ter a nhom youm.* |
-| This news made me very happy! | ព័ត៌មាននេះធ្វើឱ្យខ្ញុំសប្បាយចិត្តណាស់! | *poa-d'mean nih thveu aoy knhom sab-baay-jet nah!* | *poa-d'mean nih thveu aoy nhom sab-baay-jet nah!* |
+| When I was young, my Khmer teacher made me cry. | ពេលខ្ញុំនៅក្មេង គ្រូបង្រៀនខ្មែរ**ធ្វើឱ្យ**ខ្ញុំយំ។ | *pel knhom neuv kmeng, kruu bong-rean khmae **thveu aoy** knhom youm.* | *pel nhom neuv kmeng, kruu b'rean khmae **ter a** nhom youm.* |
+| This news made me very happy! | ព័ត៌មាននេះ**ធ្វើឱ្យ**ខ្ញុំសប្បាយចិត្តណាស់! | *poa-d'mean nih **thveu aoy** knhom sab-baay-jet nah!* | *poa-d'mean nih **thveu aoy** nhom sab-baay-jet nah!* |
 
 ### 3. Tell someone to do something (`ប្រាប់ ... ឱ្យ` *prap ... aoy*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Dad told me to buy coffee. | ប៉ាប្រាប់ខ្ញុំឱ្យទិញកាហ្វេ។ | *paa prap knhom aoy tinh kaa-fe.* | *paa prap nhom aoy tinh kaa-fe.* |
-| The teacher told the students to read the lesson. | គ្រូប្រាប់សិស្សឱ្យអានមេរៀន។ | *kruu prap seh aoy aan me-rean.* | — |
+| Dad told me to buy coffee. | ប៉ា**ប្រាប់**ខ្ញុំ**ឱ្យ**ទិញកាហ្វេ។ | *paa **prap** knhom **aoy** tinh kaa-fe.* | *paa **prap** nhom **aoy** tinh kaa-fe.* |
+| The teacher told the students to read the lesson. | គ្រូ**ប្រាប់**សិស្ស**ឱ្យ**អានមេរៀន។ | *kruu **prap** seh **aoy** aan me-rean.* | — |
 
 ### 4. Ask someone to do something (`សុំ ... ឱ្យ` *som ... aoy*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I asked my husband to cook dinner tonight. | ខ្ញុំសុំប្ដីឱ្យធ្វើម្ហូបយប់នេះ។ | *knhom som p'dey aoy thveu ma-hop yup nih.* | *nhom som p'dey aoy thveu ma-hop yup nih.* |
-| I asked him/her to help me out a bit. | ខ្ញុំសុំគាត់ឱ្យជួយខ្ញុំបន្តិច។ | *knhom som kuot aoy juoy knhom bon-tich.* | *nhom som kuot aoy juoy nhom n'tich.* |
+| I asked my husband to cook dinner tonight. | ខ្ញុំ**សុំ**ប្ដី**ឱ្យ**ធ្វើម្ហូបយប់នេះ។ | *knhom **som** p'dey **aoy** thveu ma-hop yup nih.* | *nhom **som** p'dey **aoy** thveu ma-hop yup nih.* |
+| I asked him/her to help me out a bit. | ខ្ញុំ**សុំ**គាត់**ឱ្យ**ជួយខ្ញុំបន្តិច។ | *knhom **som** kuot **aoy** juoy knhom bon-tich.* | *nhom **som** kuot **aoy** juoy nhom n'tich.* |
 
 ### 5. Need someone to do something (`ត្រូវការឱ្យ` *trov-kaa aoy*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| If you need help, you can call me. *(lit. "if you need me to help...")* | បើត្រូវការឱ្យខ្ញុំជួយ ខលមកខ្ញុំបាន។ | *baeu trov-kaa aoy knhom juoy, call maok knhom baan.* | *ba trov-kaa aoy nhom juoy, call maok nhom baan.* |
+| If you need help, you can call me. *(lit. "if you need me to help...")* | បើ**ត្រូវការឱ្យ**ខ្ញុំជួយ ខលមកខ្ញុំបាន។ | *baeu **trov-kaa aoy** knhom juoy, call maok knhom baan.* | *ba **trov-kaa aoy** nhom juoy, call maok nhom baan.* |
 
 ## Notes & common mistakes
 

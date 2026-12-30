@@ -1,5 +1,5 @@
 ---
-title: "Possibility / 'might / could' (forecasting): អាច (aach)"
+title: "Possibility / might / could (forecasting): អាច (aach)"
 description: "How to express possibility, predictions, and forecasting like 'might' or 'could' using អាច (aach)."
 khmer: "អាច"
 romanization: ["aach", "pel yup aach dra-jeak"]
@@ -26,10 +26,10 @@ While everyday *"can [do]"* (ability, availability, permission) usually drops `�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| It can get cold at night. *(possibility / prediction)* | ពេលយប់អាចត្រជាក់។ | *pel yup aach tro-jeak.* | *pel yup aach t'jeak.* |
-| It might rain tomorrow. | ស្អែកអាចភ្លៀង។ | *s'aek aach phleang.* | — |
-| This road might be congested / have traffic. | ផ្លូវនេះអាចស្ទះ។ | *phleuv nih aach steh.* | — |
-| He/she might arrive late. | គាត់អាចមកយឺត។ | *kuot aach maok yeut.* | — |
+| It can get cold at night. *(possibility / prediction)* | ពេលយប់**អាច**ត្រជាក់។ | *pel yup **aach** tro-jeak.* | *pel yup **aach** t'jeak.* |
+| It might rain tomorrow. | ស្អែក**អាច**ភ្លៀង។ | *s'aek **aach** phleang.* | — |
+| This road might be congested / have traffic. | ផ្លូវនេះ**អាច**ស្ទះ។ | *phleuv nih **aach** steh.* | — |
+| He/she might arrive late. | គាត់**អាច**មកយឺត។ | *kuot **aach** maok yeut.* | — |
 
 ## Notes & common mistakes
 

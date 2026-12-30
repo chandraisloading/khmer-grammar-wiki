@@ -1,5 +1,5 @@
 ---
-title: "'That's why...': អញ្ចឹងបាន (an-jung baan)"
+title: "That's why: អញ្ចឹងបាន (an-jung baan)"
 description: "How to say 'that's why...' and react to an explanation using អញ្ចឹងបាន (an-jung baan)."
 khmer: "អញ្ចឹងបាន / អញ្ចឹងបានអញ្ចឹង"
 romanization: ["an-jung baan", "anh-jung baan", "n'jung baan", "jung baan", "jung baan an-jung", "an-jung baan jea"]
@@ -31,10 +31,10 @@ In casual speech, `អញ្ចឹងបាន` (*an-jung baan*) drops its openi
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I had a headache this morning, that's why I missed class. | ពេលព្រឹកខ្ញុំឈឺក្បាល អញ្ចឹងបានអត់បានទៅរៀន។ | *pel preuk knhom cheu kbaal, an-jung baan ot baan teuv rean.* | *pel preuk nhom cheu kbaa, n'jung baan ot baan teuv rean.* |
-| Ah, so that's why! *(when you get the explanation for something)* | អញ្ចឹងបានអញ្ចឹង! | *an-jung baan an-jung!* | *n'jung baan n'jung!* |
-| Traffic was super jammed, that's why I arrived late. | ផ្លូវស្ទះខ្លាំងណាស់ អញ្ចឹងបានខ្ញុំមកយឺត។ | *phleuv steah khlang nah, an-jung baan knhom maok yeut.* | *phleuv steah khlang nah, n'jung baan nhom maok yeut.* |
-| He/she couldn't sleep last night, that's why they're tired today. | គាត់គេងអត់លក់យប់មិញ អញ្ចឹងបានថ្ងៃនេះហត់។ | *kuot keng ot luok yup minh, an-jung baan thngai nih hot.* | *kuot keng ot luok yup minh, n'jung baan ngai nih hot.* |
+| I had a headache this morning, that's why I missed class. | ពេលព្រឹកខ្ញុំឈឺក្បាល **អញ្ចឹងបាន**អត់បានទៅរៀន។ | *pel preuk knhom cheu kbaal, **an-jung baan** ot baan teuv rean.* | *pel preuk nhom cheu kbaa, **n'jung baan** ot baan teuv rean.* |
+| Ah, so that's why! *(when you get the explanation for something)* | **អញ្ចឹងបានអញ្ចឹង**! | ***an-jung baan an-jung***! | ***n'jung baan n'jung***! |
+| Traffic was super jammed, that's why I arrived late. | ផ្លូវស្ទះខ្លាំងណាស់ **អញ្ចឹងបាន**ខ្ញុំមកយឺត។ | *phleuv steah khlang nah, **an-jung baan** knhom maok yeut.* | *phleuv steah khlang nah, **n'jung baan** nhom maok yeut.* |
+| He/she couldn't sleep last night, that's why they're tired today. | គាត់គេងអត់លក់យប់មិញ **អញ្ចឹងបាន**ថ្ងៃនេះហត់។ | *kuot keng ot luok yup minh, **an-jung baan** thngai nih hot.* | *kuot keng ot luok yup minh, **n'jung baan** ngai nih hot.* |
 
 ## Notes & common mistakes
 

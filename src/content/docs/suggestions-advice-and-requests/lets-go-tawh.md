@@ -1,5 +1,5 @@
 ---
-title: "'Let's / come on': តោះ (tawh)"
+title: "Let's / come on: តោះ (tawh)"
 description: "How to say 'let's' or 'come on' to invite others to do something using តោះ (tawh)."
 khmer: "តោះ"
 romanization: ["tawh", "toh", "taoh", "tah", "tawh yeung", "toh yeung"]
@@ -28,9 +28,9 @@ Because `តោះ` (*tawh*) works as a complete phrase on its own (`តោះ!`
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| Come on, let's go! *(lit. "Let's us!")* | តោះយើង! | *tawh yeung!* |
-| Come on, let's eat! | តោះ ញ៉ាំបាយ! | *tawh, nham baay!* |
-| Come on, let's go hang out! | តោះបង ទៅដើរលេង! | *tawh bong, teuv daeu leng!* |
+| Come on, let's go! *(lit. "Let's us!")* | **តោះ**យើង! | ***tawh*** *yeung!* |
+| Come on, let's eat! | **តោះ** ញ៉ាំបាយ! | ***tawh***, *nham baay!* |
+| Come on, let's go hang out! | **តោះ**បង ទៅដើរលេង! | ***tawh*** *bong, teuv daeu leng!* |
 
 ## Notes & common mistakes
 

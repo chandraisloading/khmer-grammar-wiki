@@ -1,5 +1,5 @@
 ---
-title: "'Almost / that was close!': ប៊ិះ (bih)"
+title: "Almost / that was close!: ប៊ិះ (bih)"
 description: "How to say something almost happened in a close call or narrow miss using ប៊ិះ (bih)."
 khmer: "ប៊ិះ"
 romanization: ["bih", "bih!", "bih-bih"]
@@ -27,9 +27,9 @@ Said on its own as an exclamation, `ប៊ិះ!` (*bih!*) means *"That was clo
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| That was close! | ប៊ិះ! | *bih!* | — |
-| I almost forgot. | ខ្ញុំប៊ិះភ្លេច។ | *knhom bih phlech.* | *nhom bih phlech.* |
-| I almost fell. | ខ្ញុំប៊ិះដួល។ | *knhom bih duol.* | *nhom bih duol.* |
+| That was close! | **ប៊ិះ**! | ***bih***! | — |
+| I almost forgot. | ខ្ញុំ**ប៊ិះ**ភ្លេច។ | *knhom **bih** phlech.* | *nhom **bih** phlech.* |
+| I almost fell. | ខ្ញុំ**ប៊ិះ**ដួល។ | *knhom **bih** duol.* | *nhom **bih** duol.* |
 
 ## Notes & common mistakes
 

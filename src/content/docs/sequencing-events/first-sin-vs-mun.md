@@ -1,5 +1,5 @@
 ---
-title: "'First': សិន (sin) vs. មុន (mun)"
+title: "First: សិន (sin) vs. មុន (mun)"
 description: "How to contrast សិន (sin) for doing an action first with មុន (mun) for going ahead of others."
 khmer: "សិន / មុន"
 romanization: ["sin", "sen", "mun", "mon"]
@@ -37,10 +37,10 @@ For example:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'll eat first (before doing other things). | ខ្ញុំញ៉ាំសិន។ | *knhom nham sin.* | *nhom nham sin.* |
-| I'll eat first (before everyone else). | ខ្ញុំញ៉ាំមុន។ | *knhom nham mun.* | *nhom nham mun.* |
-| I'll shower first, then go to sleep. | ខ្ញុំងូតទឹកសិន ហើយទៅគេង។ | *knhom nguut teuk sin, haeuy teuv keng.* | *nhom nguut teuk sin, haeuy teuv keng.* |
-| I'll shower first, because you shower too long. | ខ្ញុំងូតទឹកមុន ដោយសារបងងូតទឹកយូរពេក។ | *knhom nguut teuk mun, daoy-saa bong nguut teuk yuu pek.* | *nhom nguut teuk mun, d'saa bong nguut teuk yuu pek.* |
+| I'll eat first (before doing other things). | ខ្ញុំញ៉ាំ**សិន**។ | *knhom nham **sin**.* | *nhom nham **sin**.* |
+| I'll eat first (before everyone else). | ខ្ញុំញ៉ាំ**មុន**។ | *knhom nham **mun**.* | *nhom nham **mun**.* |
+| I'll shower first, then go to sleep. | ខ្ញុំងូតទឹក**សិន** ហើយទៅគេង។ | *knhom nguut teuk **sin**, haeuy teuv keng.* | *nhom nguut teuk **sin**, haeuy teuv keng.* |
+| I'll shower first, because you shower too long. | ខ្ញុំងូតទឹក**មុន** ដោយសារបងងូតទឹកយូរពេក។ | *knhom nguut teuk **mun**, daoy-saa bong nguut teuk yuu pek.* | *nhom nguut teuk **mun**, d'saa bong nguut teuk yuu pek.* |
 
 ## Notes & Common Mistakes
 

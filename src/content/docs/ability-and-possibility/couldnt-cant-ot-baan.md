@@ -1,5 +1,5 @@
 ---
-title: "'Can't' / 'couldn't': Action + អត់បាន (ot baan)"
+title: "Can't / couldn't: Action + អត់បាន (ot baan)"
 description: "How to say you 'can't' or 'couldn't' do something by placing អត់បាន (ot baan) after an action."
 khmer: "អត់បាន"
 romanization: ["ot baan", "ot baan te", "min baan te"]
@@ -29,11 +29,11 @@ Because Khmer verbs don't change for tense, `[Action] + អត់បាន` work
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| He couldn't call me last night. | យប់មិញគាត់ខលមកអត់បានទេ។ | *yup minh kuot call maok ot baan te.* | — |
-| I couldn't go to the gym yesterday. | ម្សិលមិញខ្ញុំទៅកន្លែងហាត់ប្រាណអត់បានទេ។ | *mi-sil-minh knhom teuv kon-laeng haat praan ot baan te.* | *m'sil-minh nhom teuv k'laeng haat praan ot baan te.* |
-| I can't / couldn't finish my work on time. | ខ្ញុំធ្វើការងារចប់ទាន់ពេលអត់បានទេ។ | *knhom thveu kaa-ngea jop tuoan pel ot baan te.* | *nhom thveu kaa-ngea jop tuoan pel ot baan te.* |
-| I can't go today, I'm busy. | ថ្ងៃនេះខ្ញុំទៅអត់បានទេ ខ្ញុំរវល់។ | *thngai nih knhom teuv ot baan te, knhom ro-vuol.* | *ngai nih nhom teuv ot baan te, nhom l'vuul.* |
-| I can't / couldn't sleep. | ខ្ញុំគេងអត់បានទេ។ | *knhom keng ot baan te.* | *nhom keng ot baan te.* |
+| He couldn't call me last night. | យប់មិញគាត់ខលមក**អត់បាន**ទេ។ | *yup minh kuot call maok **ot baan** te.* | — |
+| I couldn't go to the gym yesterday. | ម្សិលមិញខ្ញុំទៅកន្លែងហាត់ប្រាណ**អត់បាន**ទេ។ | *mi-sil-minh knhom teuv kon-laeng haat praan **ot baan** te.* | *m'sil-minh nhom teuv k'laeng haat praan **ot baan** te.* |
+| I can't / couldn't finish my work on time. | ខ្ញុំធ្វើការងារចប់ទាន់ពេល**អត់បាន**ទេ។ | *knhom thveu kaa-ngea jop tuoan pel **ot baan** te.* | *nhom thveu kaa-ngea jop tuoan pel **ot baan** te.* |
+| I can't go today, I'm busy. | ថ្ងៃនេះខ្ញុំទៅ**អត់បាន**ទេ ខ្ញុំរវល់។ | *thngai nih knhom teuv **ot baan** te, knhom ro-vuol.* | *ngai nih nhom teuv **ot baan** te, nhom l'vuul.* |
+| I can't / couldn't sleep. | ខ្ញុំគេង**អត់បាន**ទេ។ | *knhom keng **ot baan** te.* | *nhom keng **ot baan** te.* |
 
 ## Critical word order: `Action + អត់បាន` vs. `អត់បាន + Action`
 

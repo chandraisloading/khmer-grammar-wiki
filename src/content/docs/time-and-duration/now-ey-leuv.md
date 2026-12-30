@@ -1,5 +1,5 @@
 ---
-title: "'Now': ឥឡូវ (ey-leuv)"
+title: "Now: ឥឡូវ (ey-leuv)"
 description: "How to say 'now' or 'these days' in a broad sense using ឥឡូវ (ey-leuv)."
 khmer: "ឥឡូវ"
 romanization: ["ey-leuv", "a-leuv", "aleuv", "eyleuv", "ey-loeu", "a-loeu", "ilouv", "ey-leuw", "a-leuw"]
@@ -29,10 +29,10 @@ In everyday casual speech, `ឥឡូវ` (*ey-leuv*) is commonly pronounced `a-
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| What are you doing / up to these days? | ឥឡូវបងធ្វើអីខ្លះ? | *ey-leuv bong thveu ey khlah?* | *a-leuv bong thveu ey khlah?* |
-| I'm really busy these days / right now! | ឥឡូវខ្ញុំរវល់ណាស់! | *ey-leuv knhom ro-vuol nah!* | *a-leuv nhom l'vuul nah!* |
-| What time is it now? | ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong pon-maan haeuy?* | *a-leuv maong p'maan haeuy?* |
-| Before I didn't know how to speak Khmer, but now I do. | ពីមុនខ្ញុំអត់ចេះនិយាយខ្មែរទេ តែឥឡូវចេះហើយ។ | *pii mun knhom ot jeh ni-yeay khmae te, tae ey-leuv jeh haeuy.* | *pii mun nhom ot jeh ni-yeay khmae te, ta a-leuv jeh haeuy.* |
+| What are you doing / up to these days? | **ឥឡូវ**បងធ្វើអីខ្លះ? | ***ey-leuv*** *bong thveu ey khlah?* | ***a-leuv*** *bong thveu ey khlah?* |
+| I'm really busy these days / right now! | **ឥឡូវ**ខ្ញុំរវល់ណាស់! | ***ey-leuv*** *knhom ro-vuol nah!* | ***a-leuv*** *nhom l'vuul nah!* |
+| What time is it now? | **ឥឡូវ**ម៉ោងប៉ុន្មានហើយ? | ***ey-leuv*** *maong pon-maan haeuy?* | ***a-leuv*** *maong p'maan haeuy?* |
+| Before I didn't know how to speak Khmer, but now I do. | ពីមុនខ្ញុំអត់ចេះនិយាយខ្មែរទេ តែ**ឥឡូវ**ចេះហើយ។ | *pii mun knhom ot jeh ni-yeay khmae te, tae **ey-leuv** jeh haeuy.* | *pii mun nhom ot jeh ni-yeay khmae te, ta **a-leuv** jeh haeuy.* |
 
 ## Notes & common mistakes
 

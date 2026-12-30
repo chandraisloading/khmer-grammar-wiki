@@ -238,6 +238,27 @@ function injectInlineCodeAudio(node, manifest, audioBaseUrl, { allowLinkSiblingB
   node.children = nextChildren;
 }
 
+function markExampleHighlights(node) {
+  if (!node || !Array.isArray(node.children)) return;
+  for (const child of node.children) {
+    if (!child || child.type !== 'element') continue;
+    if (child.tagName === 'strong') {
+      const text = getTextWithBreaks(child).trim();
+      if (text) {
+        child.properties = child.properties || {};
+        const classes = Array.isArray(child.properties.className)
+          ? child.properties.className
+          : [];
+        const cls = /^[A-Z]:$/.test(text) ? 'kgw-speaker-label' : 'kgw-example-highlight';
+        if (!classes.includes(cls)) {
+          child.properties.className = [...classes, cls];
+        }
+      }
+    }
+    markExampleHighlights(child);
+  }
+}
+
 function injectAudioIntoTable(table, manifest, audioBaseUrl, { includeAllColumns = false } = {}) {
   const thead = findDirectChild(table, 'thead');
   const tbody = findDirectChild(table, 'tbody');
@@ -250,6 +271,9 @@ function injectAudioIntoTable(table, manifest, audioBaseUrl, { includeAllColumns
   const khIdx = headerCells.findIndex(
     (th) => getTextWithBreaks(th).trim().toLowerCase() === 'khmer'
   );
+  const romIdx = headerCells.findIndex(
+    (th) => getTextWithBreaks(th).trim().toLowerCase() === 'romanization'
+  );
   if (khIdx === -1 && !includeAllColumns) return;
 
   const bodyRows = getElementsByTag(tbody, 'tr');
@@ -258,6 +282,7 @@ function injectAudioIntoTable(table, manifest, audioBaseUrl, { includeAllColumns
     for (let colIdx = 0; colIdx < cells.length; colIdx++) {
       const td = cells[colIdx];
       if (colIdx === khIdx) {
+        markExampleHighlights(td);
         if (hasKhmerCodeDescendant(td)) {
           injectInlineCodeAudio(td, manifest, audioBaseUrl, { allowLinkSiblingButton: true });
         } else {
@@ -281,8 +306,13 @@ function injectAudioIntoTable(table, manifest, audioBaseUrl, { includeAllColumns
             }
           }
         }
-      } else if (includeAllColumns) {
-        injectInlineCodeAudio(td, manifest, audioBaseUrl);
+      } else {
+        if (colIdx === romIdx) {
+          markExampleHighlights(td);
+        }
+        if (includeAllColumns) {
+          injectInlineCodeAudio(td, manifest, audioBaseUrl);
+        }
       }
     }
   }

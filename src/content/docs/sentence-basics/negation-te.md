@@ -28,11 +28,11 @@ Said on its own (or as `អត់ទេ` *ot te*), `ទេ` (*te*) means *"No"*.
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I don't know. | ខ្ញុំអត់ដឹងទេ។ | *knhom ot deung te.* | *nhom ot deung te.* |
-| I don't eat spicy food. | ខ្ញុំអត់ញ៉ាំហឹរទេ។ | *knhom ot nham heul te.* | *nhom ot nham heul te.* |
-| He/she is not going. | គាត់អត់ទៅទេ។ | *kuot ot teuv te.* | — |
-| This shirt is not expensive. | អាវនេះមិនថ្លៃទេ។ | *aav nih min thlai te.* | — |
-| **A:** Sorry!<br>**B:** No problem! / It's okay! | **A:** សុំទោសបង!<br>**B:** អត់អីទេ! | **A:** *som-toh bong!*<br>**B:** *ot ey te!* | — |
+| I don't know. | ខ្ញុំ**អត់**ដឹង**ទេ**។ | *knhom **ot** deung **te**.* | *nhom **ot** deung **te**.* |
+| I don't eat spicy food. | ខ្ញុំ**អត់**ញ៉ាំហឹរ**ទេ**។ | *knhom **ot** nham heul **te**.* | *nhom **ot** nham heul **te**.* |
+| He/she is not going. | គាត់**អត់**ទៅ**ទេ**។ | *kuot **ot** teuv **te**.* | — |
+| This shirt is not expensive. | អាវនេះ**មិន**ថ្លៃ**ទេ**។ | *aav nih **min** thlai **te**.* | — |
+| **A:** Sorry!<br>**B:** No problem! / It's okay! | **A:** សុំទោសបង!<br>**B:** **អត់**អី**ទេ**! | **A:** *som-toh bong!*<br>**B:** ***ot*** *ey **te**!* | — |
 
 ## Notes & common mistakes
 

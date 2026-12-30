@@ -1,5 +1,5 @@
 ---
-title: "'Ago / the other day': ថ្ងៃមុន (thngai mun) & កាលពី ... មុន (kal pii ... mun)"
+title: "Ago / the other day: ថ្ងៃមុន (thngai mun) & កាលពី ... មុន (kal pii ... mun)"
 description: "How to say 'the other day' and '[time] ago' using មុន (mun) and កាលពី ... មុន (kal pii ... mun)."
 khmer: "ថ្ងៃមុន / ប៉ុន្មានថ្ងៃមុន / កាលពី ... មុន"
 romanization: ["thngai mun", "bon-maan thngai mun", "kal pii ... mun", "kal pii dop chnam mun", "mun"]
@@ -32,9 +32,9 @@ Placed **after** a time word or duration, `មុន` (*mun*, "before") expresse
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| The other day, I ran into him/her at the market. | ថ្ងៃមុន ខ្ញុំជួបគាត់នៅផ្សារ។ | *thngai mun, knhom juop kuot neuv phsaa.* | *thngai mun, nhom juop kuot neuv phsaa.* |
-| A few days ago, it rained really hard! | ប៉ុន្មានថ្ងៃមុន មេឃភ្លៀងខ្លាំងណាស់! | *pon-maan thngai mun, mek phleang khlang nah!* | *p'maan thngai mun, mek phleang khlang nah!* |
-| He/she left two hours ago. | គាត់ចេញទៅពីរម៉ោងមុន។ | *kuot jenh teuv pii maong mun.* | — |
+| The other day, I ran into him/her at the market. | ថ្ងៃ**មុន** ខ្ញុំជួបគាត់នៅផ្សារ។ | *thngai **mun**, knhom juop kuot neuv phsaa.* | *thngai **mun**, nhom juop kuot neuv phsaa.* |
+| A few days ago, it rained really hard! | ប៉ុន្មានថ្ងៃ**មុន** មេឃភ្លៀងខ្លាំងណាស់! | *pon-maan thngai **mun**, mek phleang khlang nah!* | *p'maan thngai **mun**, mek phleang khlang nah!* |
+| He/she left two hours ago. | គាត់ចេញទៅពីរម៉ោង**មុន**។ | *kuot jenh teuv pii maong **mun**.* | — |
 
 ## Further back in the past: `កាលពី ... មុន` (*kal pii ... mun*)
 
@@ -44,8 +44,8 @@ When talking about something farther back in the past (such as years ago), wrap 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Ten years ago, I was still in school. | កាលពីដប់ឆ្នាំមុន ខ្ញុំនៅរៀននៅឡើយ។ | *kal pii dop chnam mun, knhom neuv rean neuv laeuy.* | *kal pii dop chnam mun, nhom neuv rean neuv laeuy.* |
-| Two years ago, I went to Cambodia. | កាលពីពីរឆ្នាំមុន ខ្ញុំធ្លាប់ទៅកម្ពុជា។ | *kal pii pii chnam mun, knhom thloap teuv kam-pu-jea.* | *kal pii pii chnam mun, nhom thloap teuv kam-pu-jea.* |
+| Ten years ago, I was still in school. | **កាលពី**ដប់ឆ្នាំ**មុន** ខ្ញុំនៅរៀននៅឡើយ។ | ***kal pii*** *dop chnam **mun**, knhom neuv rean neuv laeuy.* | ***kal pii*** *dop chnam **mun**, nhom neuv rean neuv laeuy.* |
+| Two years ago, I went to Cambodia. | **កាលពី**ពីរឆ្នាំ**មុន** ខ្ញុំធ្លាប់ទៅកម្ពុជា។ | ***kal pii*** *pii chnam **mun**, knhom thloap teuv kam-pu-jea.* | ***kal pii*** *pii chnam **mun**, nhom thloap teuv kam-pu-jea.* |
 
 ## Notes & common mistakes
 

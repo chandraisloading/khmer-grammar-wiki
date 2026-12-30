@@ -1,5 +1,5 @@
 ---
-title: "'Not at all / nothing at all': សោះ (sawh)"
+title: "Not at all / nothing at all: សោះ (sawh)"
 description: "How to emphasize total negation as 'not at all' by ending a negative sentence with សោះ (sawh)."
 khmer: "សោះ"
 romanization: ["sawh", "soh", "saoh", "ey sawh", "ot ey sawh", "ot mean sawh"]
@@ -34,24 +34,24 @@ related:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I don't understand anything at all! | ខ្ញុំអត់យល់អីសោះ! | *knhom ot yul ey sawh!* | *nhom ot yul ey sawh!* |
-| I don't know anything at all. | ខ្ញុំអត់ដឹងអីសោះ។ | *knhom ot deung ey sawh.* | *nhom ot deung ey sawh.* |
-| There's nothing at all. | អត់មានអីសោះ។ | *ot mean ey sawh.* | — |
+| I don't understand anything at all! | ខ្ញុំអត់យល់អី**សោះ**! | *knhom ot yul ey **sawh**!* | *nhom ot yul ey **sawh**!* |
+| I don't know anything at all. | ខ្ញុំអត់ដឹងអី**សោះ**។ | *knhom ot deung ey **sawh**.* | *nhom ot deung ey **sawh**.* |
+| There's nothing at all. | អត់មានអី**សោះ**។ | *ot mean ey **sawh**.* | — |
 
 ### 2. "Not ... at all" (`អត់ ... សោះ` *ot ... sawh*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Not delicious at all. | អត់ឆ្ងាញ់សោះ។ | *ot chnganh sawh.* | — |
-| I can't speak Khmer at all. | ខ្ញុំអត់ចេះនិយាយខ្មែរសោះ។ | *knhom ot jeh ni-yeay khmae sawh.* | *nhom ot jeh ni-yeay khmae sawh.* |
-| He/she doesn't care at all. | គាត់អត់ខ្វល់សោះ។ | *kuot ot khwol sawh.* | — |
+| Not delicious at all. | អត់ឆ្ងាញ់**សោះ**។ | *ot chnganh **sawh**.* | — |
+| I can't speak Khmer at all. | ខ្ញុំអត់ចេះនិយាយខ្មែរ**សោះ**។ | *knhom ot jeh ni-yeay khmae **sawh**.* | *nhom ot jeh ni-yeay khmae **sawh**.* |
+| He/she doesn't care at all. | គាត់អត់ខ្វល់**សោះ**។ | *kuot ot khwol **sawh**.* | — |
 
 ### 3. "No [Noun] at all" (`អត់មាន ... សោះ` *ot mean ... sawh*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I don't have any time at all. | ខ្ញុំអត់មានពេលសោះ។ | *knhom ot mean pel sawh.* | *nhom ot mean pel sawh.* |
-| There's nobody here at all. | នៅទីនេះអត់មានមនុស្សសោះ។ | *neuv tii nih ot mean m'nuh sawh.* | — |
+| I don't have any time at all. | ខ្ញុំអត់មានពេល**សោះ**។ | *knhom ot mean pel **sawh**.* | *nhom ot mean pel **sawh**.* |
+| There's nobody here at all. | នៅទីនេះអត់មានមនុស្ស**សោះ**។ | *neuv tii nih ot mean m'nuh **sawh**.* | — |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "'To feel that' / how you feel: មានអារម្មណ៍ថា (mean aa-rom thaa)"
+title: "To feel that / how you feel: មានអារម្មណ៍ថា (mean aa-rom thaa)"
 description: "How to say 'to feel that...' and ask how someone feels using មានអារម្មណ៍ថា (mean aa-rom thaa)."
 khmer: "មានអារម្មណ៍ថា / មានអារម្មណ៍ម៉េចដែរ?"
 romanization: ["mean aa-rom thaa", "mien arom thaa", "mien aa-rom thaa", "mien arom", "mien arom mich-dae", "khnom mien arom thaa", "arom"]
@@ -36,9 +36,9 @@ To ask *"How do / did you feel?"*, pair `មានអារម្មណ៍` (*me
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I feel that Khmer is getting easier. | ខ្ញុំមានអារម្មណ៍ថាភាសាខ្មែរកាន់តែស្រួល។ | *knhom mean aa-rom thaa phea-saa khmae kan tae sruol.* | *nhom mean aa-rom thaa phea-saa khmae kan ta sruol.* |
-| I have a feeling that he/she is mad at me. | ខ្ញុំមានអារម្មណ៍ថាគាត់ដូចជាខឹងខ្ញុំ។ | *knhom mean aa-rom thaa kuot doech jea kheung knhom.* | *nhom mean aa-rom thaa kuot doech jea kheung nhom.* |
-| When you heard that news, how did you feel? | ពេលបងឮដំណឹងហ្នឹង បងមានអារម្មណ៍ម៉េចដែរ? | *pel bong leu dom-neung nung, bong mean aa-rom mech-dae?* | — |
+| I feel that Khmer is getting easier. | ខ្ញុំ**មានអារម្មណ៍ថា**ភាសាខ្មែរកាន់តែស្រួល។ | *knhom **mean aa-rom thaa** phea-saa khmae kan tae sruol.* | *nhom **mean aa-rom thaa** phea-saa khmae kan ta sruol.* |
+| I have a feeling that he/she is mad at me. | ខ្ញុំ**មានអារម្មណ៍ថា**គាត់ដូចជាខឹងខ្ញុំ។ | *knhom **mean aa-rom thaa** kuot doech jea kheung knhom.* | *nhom **mean aa-rom thaa** kuot doech jea kheung nhom.* |
+| When you heard that news, how did you feel? | ពេលបងឮដំណឹងហ្នឹង បង**មានអារម្មណ៍ម៉េចដែរ**? | *pel bong leu dom-neung nung, bong **mean aa-rom mech-dae**?* | — |
 
 ## Notes & common mistakes
 

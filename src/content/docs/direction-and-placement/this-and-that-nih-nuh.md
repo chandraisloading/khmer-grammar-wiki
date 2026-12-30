@@ -1,5 +1,5 @@
 ---
-title: "'This' & 'that': នេះ (nih) & នោះ (nuh)"
+title: "This & that: នេះ (nih) & នោះ (nuh)"
 description: "How to say 'this' and 'that' for nearby or distant things using នេះ (nih) and នោះ (nuh)."
 khmer: "នេះ / នោះ / អានេះ / អានោះ"
 romanization: ["nih", "nuh", "aa-nih", "aa-nuh", "a-nih", "a-nuh", "aa nih", "aa nuh", "neh", "noh", "tii nih", "tii nuh"]
@@ -45,13 +45,13 @@ When you want to point to an object on its own without repeating the noun (*"thi
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| This coffee is really delicious! | កាហ្វេនេះឆ្ងាញ់ណាស់! | *kaa-fe nih chnganh nah!* | — |
-| That shop over there is really big. | ហាងនោះធំណាស់។ | *haang nuh thom nah.* | — |
-| How much is this one? | អានេះថ្លៃប៉ុន្មាន? | *aa-nih thlai pon-maan?* | *aa-nih thlai p'maan?* |
-| I want that one over there. | ខ្ញុំចង់បានអានោះ។ | *knhom jong baan aa-nuh.* | *nhom jong baan aa-nuh.* |
-| This is my phone. | អានេះទូរស័ព្ទខ្ញុំ។ | *aa-nih tuu-ro-sop knhom.* | *aa-nih tuu-r'sop nhom.* |
-| Today the weather is really nice. *(lit. "this day")* | ថ្ងៃនេះអាកាសធាតុល្អណាស់។ | *thngai nih aa-kaah-theat la-aw nah.* | *ngai nih aa-kaah-theat la-aw nah.* |
-| That place over there is really pretty! | កន្លែងនោះស្អាតណាស់! | *kon-laeng nuh s'aat nah!* | *k'laeng nuh s'aat nah!* |
+| This coffee is really delicious! | កាហ្វេ**នេះ**ឆ្ងាញ់ណាស់! | *kaa-fe **nih** chnganh nah!* | — |
+| That shop over there is really big. | ហាង**នោះ**ធំណាស់។ | *haang **nuh** thom nah.* | — |
+| How much is this one? | **អានេះ**ថ្លៃប៉ុន្មាន? | ***aa-nih*** *thlai pon-maan?* | ***aa-nih*** *thlai p'maan?* |
+| I want that one over there. | ខ្ញុំចង់បាន**អានោះ**។ | *knhom jong baan **aa-nuh**.* | *nhom jong baan **aa-nuh**.* |
+| This is my phone. | **អានេះ**ទូរស័ព្ទខ្ញុំ។ | ***aa-nih*** *tuu-ro-sop knhom.* | ***aa-nih*** *tuu-r'sop nhom.* |
+| Today the weather is really nice. *(lit. "this day")* | ថ្ងៃ**នេះ**អាកាសធាតុល្អណាស់។ | *thngai **nih** aa-kaah-theat la-aw nah.* | *ngai **nih** aa-kaah-theat la-aw nah.* |
+| That place over there is really pretty! | កន្លែង**នោះ**ស្អាតណាស់! | *kon-laeng **nuh** s'aat nah!* | *k'laeng **nuh** s'aat nah!* |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "'Follow afterward / join later': តាមក្រោយ (taam kraoy)"
+title: "Follow afterward / join later: តាមក្រោយ (taam kraoy)"
 description: "How to say 'follow afterward' or 'join later' using តាមក្រោយ (taam kraoy)."
 khmer: "តាមក្រោយ / ទៅតាមក្រោយ / មកតាមក្រោយ"
 romanization: ["taam kraoy", "teuw taam kraoy", "maok taam kraoy"]
@@ -32,9 +32,9 @@ Literally *"follow behind / follow after"*, it is most often paired with a movem
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| You can go first, I'll join you later. *(suggestion)* | ទៅមុនបាន ខ្ញុំទៅតាមក្រោយ។ | *teuv mun baan, knhom teuv taam kraoy.* | *teuv mun baan, nhom teuv taam kraoy.* |
-| He/she is coming later / following afterward. | គាត់មកតាមក្រោយ។ | *kuot maok taam kraoy.* | — |
-| Go ahead and eat first, I'll follow afterward. | បងញ៉ាំមុនទៅ ខ្ញុំទៅតាមក្រោយ។ | *bong nham mun teuv, knhom teuv taam kraoy.* | *bong nham mun teuv, nhom teuv taam kraoy.* |
+| You can go first, I'll join you later. *(suggestion)* | ទៅមុនបាន ខ្ញុំទៅ**តាមក្រោយ**។ | *teuv mun baan, knhom teuv **taam kraoy**.* | *teuv mun baan, nhom teuv **taam kraoy**.* |
+| He/she is coming later / following afterward. | គាត់មក**តាមក្រោយ**។ | *kuot maok **taam kraoy**.* | — |
+| Go ahead and eat first, I'll follow afterward. | បងញ៉ាំមុនទៅ ខ្ញុំទៅ**តាមក្រោយ**។ | *bong nham mun teuv, knhom teuv **taam kraoy**.* | *bong nham mun teuv, nhom teuv **taam kraoy**.* |
 
 ## Notes & common mistakes
 

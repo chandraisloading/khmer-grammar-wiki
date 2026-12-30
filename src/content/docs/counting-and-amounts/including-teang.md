@@ -1,5 +1,5 @@
 ---
-title: "'Including' (when counting): ទាំង (teang)"
+title: "Including (when counting): ទាំង (teang)"
 description: "How to say 'including...' when counting people, days, or objects using ទាំង (teang)."
 khmer: "ទាំង"
 romanization: ["teang", "tdeang", "deang", "teang pii", "tdeang khnom", "tdeang auh"]
@@ -33,10 +33,10 @@ When counting people, days, or objects, Khmer uses `ទាំង` (*teang*) righ
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Including me, there are five people. | ទាំងខ្ញុំ មានប្រាំនាក់។ | *teang knhom, mean pram neak.* | *teang nhom, mean pram neak.* |
-| Including today, I've studied for three days already. | ទាំងថ្ងៃនេះ ខ្ញុំរៀនបានបីថ្ងៃហើយ។ | *teang thngai nih, knhom rean baan bey thngai haeuy.* | *teang ngai nih, nhom rean baan bey ngai haeuy.* |
-| Including all (altogether), there are six people. | ទាំងអស់ មានប្រាំមួយនាក់។ | *teang auh, mean pram muoy neak.* | — |
-| I like both. | ខ្ញុំចូលចិត្តទាំងពីរ។ | *knhom jol-jet teang pii.* | *nhom jol-jet teang pii.* |
+| Including me, there are five people. | **ទាំង**ខ្ញុំ មានប្រាំនាក់។ | ***teang*** *knhom, mean pram neak.* | ***teang*** *nhom, mean pram neak.* |
+| Including today, I've studied for three days already. | **ទាំង**ថ្ងៃនេះ ខ្ញុំរៀនបានបីថ្ងៃហើយ។ | ***teang*** *thngai nih, knhom rean baan bey thngai haeuy.* | ***teang*** *ngai nih, nhom rean baan bey ngai haeuy.* |
+| Including all (altogether), there are six people. | **ទាំង**អស់ មានប្រាំមួយនាក់។ | ***teang*** *auh, mean pram muoy neak.* | — |
+| I like both. | ខ្ញុំចូលចិត្ត**ទាំង**ពីរ។ | *knhom jol-jet **teang** pii.* | *nhom jol-jet **teang** pii.* |
 
 ## Notes & common mistakes
 

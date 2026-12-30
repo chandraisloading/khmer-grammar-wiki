@@ -39,27 +39,27 @@ In casual speech, `ម៉េចបាន` (*mech baan*) can shorten to just `ម
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Why? / Why is that? *(casual)* | ម៉េចអញ្ចឹង? | *mech an-jung?* | *mech n'jung?* |
-| Why? *(more formal)* | ហេតុអី? | *haet ey?* | — |
+| Why? / Why is that? *(casual)* | **ម៉េចអញ្ចឹង**? | ***mech an-jung***? | ***mech n'jung***? |
+| Why? *(more formal)* | **ហេតុអី**? | ***haet ey***? | — |
 
 ### 2. Everyday / casual "why?" (`ម៉េចបាន` *mech baan*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Why do you want to learn Khmer? | ម៉េចបានបងចង់រៀនខ្មែរ? | *mech baan bong jong rean khmae?* | — |
-| Why are you late today? | ម៉េចបានថ្ងៃនេះបងមកយឺត? | *mech baan thngai nih bong maok yeut?* | *mech baan ngai nih bong maok yeut?* |
-| Why didn't you come yesterday? | ម៉េចបានម្សិលមិញបងអត់បានមក? | *mech baan mi-sil-minh bong ot baan maok?* | *mech baan m'sil-minh bong ot baan maok?* |
-| Why is she laughing? | ម៉េចបានគាត់សើច? | *mech baan kuot saeuch?* | — |
-| Why were you upset? | ម៉េចបានបងអន់ចិត្ត? | *mech baan bong on-jet?* | — |
-| Why did he call you? | ម៉េចបានគាត់ខលមកបង? | *mech baan kuot call maok bong?* | — |
+| Why do you want to learn Khmer? | **ម៉េចបាន**បងចង់រៀនខ្មែរ? | ***mech baan*** *bong jong rean khmae?* | — |
+| Why are you late today? | **ម៉េចបាន**ថ្ងៃនេះបងមកយឺត? | ***mech baan*** *thngai nih bong maok yeut?* | ***mech baan*** *ngai nih bong maok yeut?* |
+| Why didn't you come yesterday? | **ម៉េចបាន**ម្សិលមិញបងអត់បានមក? | ***mech baan*** *mi-sil-minh bong ot baan maok?* | ***mech baan*** *m'sil-minh bong ot baan maok?* |
+| Why is she laughing? | **ម៉េចបាន**គាត់សើច? | ***mech baan*** *kuot saeuch?* | — |
+| Why were you upset? | **ម៉េចបាន**បងអន់ចិត្ត? | ***mech baan*** *bong on-jet?* | — |
+| Why did he call you? | **ម៉េចបាន**គាត់ខលមកបង? | ***mech baan*** *kuot call maok bong?* | — |
 
 ### 3. Polite / professional "why?" (`ហេតុអី` *haet ey*)
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| Why do you want to learn the Khmer language? | ហេតុអីបងចង់រៀនភាសាខ្មែរ? | *haet ey bong jong rean phea-saa khmae?* |
-| Why did you choose this job? | ហេតុអីបងជ្រើសរើសការងារនេះ? | *haet ey bong jreuh-reuh kaa-ngea nih?* |
-| Why did you stop eating meat? | ហេតុអីបងឈប់ញ៉ាំសាច់? | *haet ey bong chop nham sach?* |
+| Why do you want to learn the Khmer language? | **ហេតុអី**បងចង់រៀនភាសាខ្មែរ? | ***haet ey*** *bong jong rean phea-saa khmae?* |
+| Why did you choose this job? | **ហេតុអី**បងជ្រើសរើសការងារនេះ? | ***haet ey*** *bong jreuh-reuh kaa-ngea nih?* |
+| Why did you stop eating meat? | **ហេតុអី**បងឈប់ញ៉ាំសាច់? | ***haet ey*** *bong chop nham sach?* |
 
 ## Notes & common mistakes
 

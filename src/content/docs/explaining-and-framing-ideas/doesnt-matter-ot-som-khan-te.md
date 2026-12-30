@@ -1,5 +1,5 @@
 ---
-title: "'It doesn't matter... the important thing is...': អត់សំខាន់ទេ ... សំខាន់ (ot som-khan te ... som-khan)"
+title: "It doesn't matter, what matters is: អត់សំខាន់ទេ ... សំខាន់ (ot som-khan te ... som-khan)"
 description: "How to say 'it doesn't matter... the important thing is...' using អត់សំខាន់ទេ (ot som-khan te)."
 khmer: "អត់សំខាន់ទេ / សំខាន់"
 romanization: ["ot som-khan te ... som-khan", "ot sum-kan te", "ot sam-kan te", "sum-kan", "sam-kan", "min som-khan te"]
@@ -28,10 +28,10 @@ To make the thought more complete and natural, speakers very often follow up imm
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| It doesn't matter if you buy 1 or 2; it will be the same price. | ទិញមួយឬក៏ពីរអត់សំខាន់ទេ តម្លៃដូចគ្នា។ | *tinh muoy reu kaw pii ot som-khan te; dom-lai doech knea.* |
-| It doesn't matter if they agree or not. | គេគិតដូចគ្នាអត់ អត់សំខាន់ទេ។ | *ke kit doech knea ot, ot som-khan te.* |
-| It doesn't matter if you're late. The important thing is, you came. | មកយឺតអត់សំខាន់ទេ។ សំខាន់ បងមក។ | *maok yeut ot som-khan te. som-khan, bong maok.* |
-| Winning doesn't matter. The important thing is, we had fun. | ឈ្នះអត់សំខាន់ទេ។ សំខាន់ យើងបានសប្បាយ។ | *chneah ot som-khan te. som-khan, yeung baan sab-baay.* |
+| It doesn't matter if you buy 1 or 2; it will be the same price. | ទិញមួយឬក៏ពីរ**អត់សំខាន់ទេ** តម្លៃដូចគ្នា។ | *tinh muoy reu kaw pii **ot som-khan te**; dom-lai doech knea.* |
+| It doesn't matter if they agree or not. | គេគិតដូចគ្នាអត់ **អត់សំខាន់ទេ**។ | *ke kit doech knea ot, **ot som-khan te**.* |
+| It doesn't matter if you're late. The important thing is, you came. | មកយឺត**អត់សំខាន់ទេ**។ **សំខាន់** បងមក។ | *maok yeut **ot som-khan te**. **som-khan**, bong maok.* |
+| Winning doesn't matter. The important thing is, we had fun. | ឈ្នះ**អត់សំខាន់ទេ**។ **សំខាន់** យើងបានសប្បាយ។ | *chneah **ot som-khan te**. **som-khan**, yeung baan sab-baay.* |
 
 ## Notes & common mistakes
 

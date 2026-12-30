@@ -1,5 +1,5 @@
 ---
-title: "'Just / merely' (downplaying): គ្រាន់តែ ... ទេ (kroan tae ... te)"
+title: "Just / merely (downplaying): គ្រាន់តែ ... ទេ (kroan tae ... te)"
 description: "How to downplay an action as 'just' or 'merely' using គ្រាន់តែ ... ទេ (kroan tae ... te)."
 khmer: "គ្រាន់តែ ... ទេ"
 romanization: ["kroan tae ... te", "groan tae ... te", "groan ta ... te", "kroan ta ... te", "groan tae", "groan ta"]
@@ -28,9 +28,9 @@ In casual speech, unstressed `តែ` (*tae*) lightens to `ta`, so `គ្រា
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm just joking! | ខ្ញុំគ្រាន់តែលេងសើចទេ! | *knhom kroan tae lang saech te!* | *nhom kroan ta lang saech te!* |
-| I just wanted to look around, but the seller asked me questions the whole time. | ខ្ញុំគ្រាន់តែចង់ដើរមើលលេងទេ ប៉ុន្តែអ្នកលក់សួរខ្ញុំរហូត។ | *knhom kroan tae jong daeu meul lang te, pon-tae neak luok suo knhom ro-hoat.* | *nhom kroan ta jong daeu meul lang te, pon-tae neak luok suo nhom lo'hoat.* |
-| We're just friends. | ពួកយើងគ្រាន់តែជាមិត្តភក្តិទេ។ | *puok yeung kroan tae jea mit-pheak te.* | *puok yeung kroan ta jea mit-pheak te.* |
+| I'm just joking! | ខ្ញុំ**គ្រាន់តែ**លេងសើច**ទេ**! | *knhom **kroan tae** lang saech **te**!* | *nhom **kroan ta** lang saech **te**!* |
+| I just wanted to look around, but the seller asked me questions the whole time. | ខ្ញុំ**គ្រាន់តែ**ចង់ដើរមើលលេង**ទេ** ប៉ុន្តែអ្នកលក់សួរខ្ញុំរហូត។ | *knhom **kroan tae** jong daeu meul lang **te**, pon-tae neak luok suo knhom ro-hoat.* | *nhom **kroan ta** jong daeu meul lang **te**, pon-tae neak luok suo nhom lo'hoat.* |
+| We're just friends. | ពួកយើង**គ្រាន់តែ**ជាមិត្តភក្តិ**ទេ**។ | *puok yeung **kroan tae** jea mit-pheak **te**.* | *puok yeung **kroan ta** jea mit-pheak **te**.* |
 
 ## Notes & common mistakes
 

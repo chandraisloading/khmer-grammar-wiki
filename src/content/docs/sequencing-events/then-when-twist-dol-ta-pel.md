@@ -1,5 +1,5 @@
 ---
-title: "'Then when / but when' (storytelling twist): ដល់តែពេល (dol-tae pel) & តែពេល (tae pel)"
+title: "Then when / but when (storytelling twist): ដល់តែពេល (dol-tae pel) & តែពេល (tae pel)"
 description: "How to introduce a turning point or twist in a story using ដល់តែពេល (dol-tae pel)."
 khmer: "ដល់តែពេល / តែពេល"
 romanization: ["dol-tae pel", "tae pel", "dol-ta pel", "ta pel", "dael-ta pel"]
@@ -28,9 +28,9 @@ In casual speech, `ដល់តែពេល` (*dol-tae pel*) lightens to `dol-ta
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Right when we wanted to go, it started pouring! | ដល់តែពេលចង់ទៅ ភ្លៀងធ្លាក់ហ្មង! | *dol-tae pel jong teuv, phleang thleak mong!* | *dol-ta pel jong teuv, phleang thleak mong!* |
-| I thought it would be easy, but when I actually tried it, it was super hard! | ស្មានថាស្រួល ដល់តែពេលសាកមើល ពិបាកណាស់! | *smaan thaa sruol, dol-tae pel saak meul, pi-baak nah!* | *smaan thaa sruol, ta pel saak meul, p'baak nah!* |
-| He said he wasn't hungry, but when the food arrived, he ate the most! | គាត់ថាអត់ឃ្លាន ដល់តែពេលម្ហូបមក គាត់ញ៉ាំច្រើនជាងគេ! | *kuot thaa ot khlean, dol-tae pel ma-hop maok, kuot nham jreun jeang ke!* | *kuot thaa ot khlean, ta pel ma-hop maok, kuot nham jreun jeang ke!* |
+| Right when we wanted to go, it started pouring! | **ដល់តែពេល**ចង់ទៅ ភ្លៀងធ្លាក់ហ្មង! | ***dol-tae pel*** *jong teuv, phleang thleak mong!* | ***dol-ta pel*** *jong teuv, phleang thleak mong!* |
+| I thought it would be easy, but when I actually tried it, it was super hard! | ស្មានថាស្រួល **ដល់តែពេល**សាកមើល ពិបាកណាស់! | *smaan thaa sruol, **dol-tae pel** saak meul, pi-baak nah!* | *smaan thaa sruol, **ta pel** saak meul, p'baak nah!* |
+| He said he wasn't hungry, but when the food arrived, he ate the most! | គាត់ថាអត់ឃ្លាន **ដល់តែពេល**ម្ហូបមក គាត់ញ៉ាំច្រើនជាងគេ! | *kuot thaa ot khlean, **dol-tae pel** ma-hop maok, kuot nham jreun jeang ke!* | *kuot thaa ot khlean, **ta pel** ma-hop maok, kuot nham jreun jeang ke!* |
 
 ## Notes & common mistakes
 

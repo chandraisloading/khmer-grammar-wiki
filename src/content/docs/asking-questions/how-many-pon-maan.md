@@ -30,12 +30,12 @@ Just like a regular number, `ប៉ុន្មាន` (*pon-maan*) sits in the 
 
 | Category | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- | :--- |
-| Money / Price | How much does this cost? | អានេះថ្លៃប៉ុន្មាន? | *aa-nih thlai pon-maan?* | *aa-nih thlai p'maan?* |
-| Age | How old are you? | អូនអាយុប៉ុន្មាន? | *oun aa-yu pon-maan?* | *oun aa-yu p'maan?* |
-| Days | How many days are you going to Cambodia? | បងទៅស្រុកខ្មែរប៉ុន្មានថ្ងៃ? | *bong teuv srok khmae pon-maan thngai?* | *bong teuv srok khmae p'maan thngai?* |
-| How Long | How long do we have to wait? | ត្រូវចាំយូរប៉ុន្មាន? | *trov jam yuu pon-maan?* | *trov jam yuu p'maan?* |
-| Time | What time is it now? *(lit. "hour how many?")* | ឥឡូវម៉ោងប៉ុន្មានហើយ? | *ey-leuv maong pon-maan haeuy?* | *ey-leuv maong p'maan haeuy?* |
-| People | How many people are there? | មានប៉ុន្មាននាក់? | *mean pon-maan neak?* | *mean p'maan neak?* |
+| Money / Price | How much does this cost? | អានេះថ្លៃ**ប៉ុន្មាន**? | *aa-nih thlai **pon-maan**?* | *aa-nih thlai **p'maan**?* |
+| Age | How old are you? | អូនអាយុ**ប៉ុន្មាន**? | *oun aa-yu **pon-maan**?* | *oun aa-yu **p'maan**?* |
+| Days | How many days are you going to Cambodia? | បងទៅស្រុកខ្មែរ**ប៉ុន្មាន**ថ្ងៃ? | *bong teuv srok khmae **pon-maan** thngai?* | *bong teuv srok khmae **p'maan** thngai?* |
+| How Long | How long do we have to wait? | ត្រូវចាំយូរ**ប៉ុន្មាន**? | *trov jam yuu **pon-maan**?* | *trov jam yuu **p'maan**?* |
+| Time | What time is it now? *(lit. "hour how many?")* | ឥឡូវម៉ោង**ប៉ុន្មាន**ហើយ? | *ey-leuv maong **pon-maan** haeuy?* | *ey-leuv maong **p'maan** haeuy?* |
+| People | How many people are there? | មាន**ប៉ុន្មាន**នាក់? | *mean **pon-maan** neak?* | *mean **p'maan** neak?* |
 
 ## Notes & common mistakes
 

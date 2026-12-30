@@ -32,10 +32,10 @@ Both `ចាស` (*jaa*) and `បាទ` (*baat*) are the standard way to say *"
 
 | English | Khmer | Romanization | Casual | Speaker |
 | :--- | :--- | :--- | :--- | :--- |
-| Yes, thank you very much. | ចាស អរគុណច្រើន។ | *jaa, aw-kun jreun.* | — | Woman |
-| Yes, thank you very much. | បាទ អរគុណច្រើន។ | *baat, aw-kun jreun.* | — | Man |
-| Yes, I already ate. | ចាស ខ្ញុំញ៉ាំបាយហើយ។ | *jaa, knhom nham baay haeuy.* | *jaa, nhom nham baay haeuy.* | Woman |
-| Yes, I can speak English. | បាទ ខ្ញុំចេះនិយាយអង់គ្លេស។ | *baat, knhom jeh ni-yeay ong-kleh.* | *baat, nhom jeh ni-yeay ong-kleh.* | Man |
+| Yes, thank you very much. | **ចាស** អរគុណច្រើន។ | ***jaa***, *aw-kun jreun.* | — | Woman |
+| Yes, thank you very much. | **បាទ** អរគុណច្រើន។ | ***baat***, *aw-kun jreun.* | — | Man |
+| Yes, I already ate. | **ចាស** ខ្ញុំញ៉ាំបាយហើយ។ | ***jaa***, *knhom nham baay haeuy.* | ***jaa***, *nhom nham baay haeuy.* | Woman |
+| Yes, I can speak English. | **បាទ** ខ្ញុំចេះនិយាយអង់គ្លេស។ | ***baat***, *knhom jeh ni-yeay ong-kleh.* | ***baat***, *nhom jeh ni-yeay ong-kleh.* | Man |
 
 ## Notes & common mistakes
 

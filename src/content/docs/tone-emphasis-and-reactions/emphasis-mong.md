@@ -34,16 +34,16 @@ related:
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| Super intense / really strong! | ខ្លាំងហ្មង! | *khlang mong!* |
-| Seriously delicious! | ឆ្ងាញ់ហ្មង! | *chnganh mong!* |
-| Super pretty! | ស្អាតហ្មង! | *s'aat mong!* |
+| Super intense / really strong! | ខ្លាំង**ហ្មង**! | *khlang **mong**!* |
+| Seriously delicious! | ឆ្ងាញ់**ហ្មង**! | *chnganh **mong**!* |
+| Super pretty! | ស្អាត**ហ្មង**! | *s'aat **mong**!* |
 
 ### 2. Directness (`Action + ហ្មង` *mong*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I just went straight home. | ខ្ញុំទៅផ្ទះហ្មង។ | *knhom teuv phteah mong.* | *nhom teuv phteah mong.* |
-| Let's just eat right now! | ញ៉ាំឥឡូវហ្មង! | *nham ey-leuv mong!* | — |
+| I just went straight home. | ខ្ញុំទៅផ្ទះ**ហ្មង**។ | *knhom teuv phteah **mong**.* | *nhom teuv phteah **mong**.* |
+| Let's just eat right now! | ញ៉ាំឥឡូវ**ហ្មង**! | *nham ey-leuv **mong**!* | — |
 
 ## Notes & common mistakes
 

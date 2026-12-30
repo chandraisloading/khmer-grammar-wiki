@@ -1,5 +1,5 @@
 ---
-title: "Degree & extent ('how much / how [adjective]'): ប៉ុណ្ណា (pon-naa)"
+title: "How much / to what extent: ប៉ុណ្ណា (pon-naa)"
 description: "How to ask 'how much?' or 'how [adjective]?' for degree and extent using ប៉ុណ្ណា (pon-naa)."
 khmer: "ប៉ុណ្ណា"
 romanization: ["pon-naa", "bon-naa", "p'naa"]
@@ -34,10 +34,10 @@ The opening `ប៉ុន` (*pon*) literally means *"equal"* or *"as much as"*, 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| How small? | តូចប៉ុណ្ណា? | *toech pon-naa?* | *toech p'naa?* |
-| How tall? | ខ្ពស់ប៉ុណ្ណា? | *khpuoh pon-naa?* | *khpuoh p'naa?* |
-| How much sugar do you want? *(lit. "put how much sugar?")* | ដាក់ស្ករប៉ុណ្ណា? | *dak skaw pon-naa?* | *dak skaw p'naa?* |
-| How busy are you today? | ថ្ងៃនេះបងរវល់ប៉ុណ្ណា? | *thngai nih bong ro-vuol pon-naa?* | *ngai nih bong l'vuul p'naa?* |
+| How small? | តូច**ប៉ុណ្ណា**? | *toech **pon-naa**?* | *toech **p'naa**?* |
+| How tall? | ខ្ពស់**ប៉ុណ្ណា**? | *khpuoh **pon-naa**?* | *khpuoh **p'naa**?* |
+| How much sugar do you want? *(lit. "put how much sugar?")* | ដាក់ស្ករ**ប៉ុណ្ណា**? | *dak skaw **pon-naa**?* | *dak skaw **p'naa**?* |
+| How busy are you today? | ថ្ងៃនេះបងរវល់**ប៉ុណ្ណា**? | *thngai nih bong ro-vuol **pon-naa**?* | *ngai nih bong l'vuul **p'naa**?* |
 
 ## Notes & common mistakes
 

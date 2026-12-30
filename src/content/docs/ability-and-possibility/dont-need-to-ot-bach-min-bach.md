@@ -1,5 +1,5 @@
 ---
-title: "'Don't need to / no need': អត់បាច់ / មិនបាច់ (ot bach / min bach)"
+title: "Don't need to / no need: អត់បាច់ / មិនបាច់ (ot bach / min bach)"
 description: "How to say 'don't need to' or 'no need' using អត់បាច់ (ot bach) or មិនបាច់ (min bach)."
 khmer: "អត់បាច់ / មិនបាច់"
 romanization: ["ot bach", "min bach", "m'bach", "mbach", "men bach", "ot bach te", "min bach te", "bach"]
@@ -36,9 +36,9 @@ In casual speech, `មិនបាច់` (*min bach*) very often compresses to 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| No need for a bag, thank you. *(lit. "no need to put it in a bag")* | មិនបាច់ដាក់ថង់ទេ អរគុណ។ | *min bach dak thong te, aw-kun.* | *m'bach dak thong te, aw-kun.* |
-| You don't need to buy anything to bring over. | មិនបាច់ទិញអីមកទេ។ | *min bach tinh ey maok te.* | *m'bach tinh ey maok te.* |
-| I don't have to work today. | ថ្ងៃនេះខ្ញុំអត់បាច់ធ្វើការទេ។ | *thngai nih knhom ot bach thveu-kaa te.* | *ngai nih nhom ot bach thveu-kaa te.* |
+| No need for a bag, thank you. *(lit. "no need to put it in a bag")* | **មិនបាច់**ដាក់ថង់ទេ អរគុណ។ | ***min bach*** *dak thong te, aw-kun.* | ***m'bach*** *dak thong te, aw-kun.* |
+| You don't need to buy anything to bring over. | **មិនបាច់**ទិញអីមកទេ។ | ***min bach*** *tinh ey maok te.* | ***m'bach*** *tinh ey maok te.* |
+| I don't have to work today. | ថ្ងៃនេះខ្ញុំ**អត់បាច់**ធ្វើការទេ។ | *thngai nih knhom **ot bach** thveu-kaa te.* | *ngai nih nhom **ot bach** thveu-kaa te.* |
 
 ## Notes & common mistakes
 

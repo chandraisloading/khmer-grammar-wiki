@@ -1,5 +1,5 @@
 ---
-title: "'Let / Allow' Someone to Do Something: ឱ្យ (aoy)"
+title: "Let / allow someone to do something: ឱ្យ (aoy)"
 description: "How to say 'let' or 'allow' someone to do something using ឱ្យ (aoy)."
 khmer: "ឱ្យ"
 romanization: ["aoy", "oy", "ot aoy", "ot aoy te", "kom aoy", "a"]
@@ -27,9 +27,9 @@ It negates like any regular verb with `អត់ ... ទេ` (*ot ... te*) to me
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Let me help you. | ឱ្យខ្ញុំជួយ។ | *aoy knhom juoy.* | *aoy nhom juoy.* |
-| Can you let me take a quick look? | ឱ្យខ្ញុំមើលបន្តិចបានអត់? | *aoy knhom meul bon-tich baan ot?* | *aoy nhom meul n'tich baan ot?* |
-| Mom doesn't let me go out at night. | ម៉ាក់អត់ឱ្យខ្ញុំទៅដើរលេងយប់ទេ។ | *mak ot aoy knhom teuv daeu leng yup te.* | *mak ot aoy nhom teuv daeu leng yup te.* |
+| Let me help you. | **ឱ្យ**ខ្ញុំជួយ។ | ***aoy*** *knhom juoy.* | ***aoy*** *nhom juoy.* |
+| Can you let me take a quick look? | **ឱ្យ**ខ្ញុំមើលបន្តិចបានអត់? | ***aoy*** *knhom meul bon-tich baan ot?* | ***aoy*** *nhom meul n'tich baan ot?* |
+| Mom doesn't let me go out at night. | ម៉ាក់អត់**ឱ្យ**ខ្ញុំទៅដើរលេងយប់ទេ។ | *mak ot **aoy** knhom teuv daeu leng yup te.* | *mak ot **aoy** nhom teuv daeu leng yup te.* |
 
 ## Notes & Common Mistakes
 

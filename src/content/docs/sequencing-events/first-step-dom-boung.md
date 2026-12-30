@@ -1,5 +1,5 @@
 ---
-title: "'First, ...' (steps & instructions): ដំបូង (dom-boung)"
+title: "First of all (steps & instructions): ដំបូង (dom-boung)"
 description: "How to introduce the first step in instructions or a sequence using ដំបូង (dom-boung)."
 khmer: "ដំបូង"
 romanization: ["dom-boung", "dom-bong", "d'boung", "dom-boung laeuy", "d'boung laeuy"]
@@ -30,9 +30,9 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| First, boil the water, then put the noodles in. | ដំបូងដាំទឹកឱ្យពុះ បន្ទាប់មកដាក់មីចូល។ | *dom-boung dam teuk aoy puh, bon-toap maok dak mii jol.* | *d'boung dam teuk aoy puh, bon-top mao dak mii jol.* |
-| First, wash the vegetables clean, then slice them. | ដំបូងលាងបន្លែឱ្យស្អាត ហើយចាំហាន់វា។ | *dom-boung leang bon-lae aoy s'aat, haeuy jam han vea.* | *d'boung leang bon-lae aoy s'aat, haeuy jam han vea.* |
-| First, open the app, then enter your phone number. | ដំបូងបើកកម្មវិធី ហើយបញ្ចូលលេខទូរស័ព្ទ។ | *dom-boung baek kam-vi-thii, haeuy bon-jol lek tuu-ro-sop.* | *d'boung baek kam-vi-thii, haeuy bon-jol lek tuu-r'sop.* |
+| First, boil the water, then put the noodles in. | **ដំបូង**ដាំទឹកឱ្យពុះ បន្ទាប់មកដាក់មីចូល។ | ***dom-boung*** *dam teuk aoy puh, bon-toap maok dak mii jol.* | ***d'boung*** *dam teuk aoy puh, bon-top mao dak mii jol.* |
+| First, wash the vegetables clean, then slice them. | **ដំបូង**លាងបន្លែឱ្យស្អាត ហើយចាំហាន់វា។ | ***dom-boung*** *leang bon-lae aoy s'aat, haeuy jam han vea.* | ***d'boung*** *leang bon-lae aoy s'aat, haeuy jam han vea.* |
+| First, open the app, then enter your phone number. | **ដំបូង**បើកកម្មវិធី ហើយបញ្ចូលលេខទូរស័ព្ទ។ | ***dom-boung*** *baek kam-vi-thii, haeuy bon-jol lek tuu-ro-sop.* | ***d'boung*** *baek kam-vi-thii, haeuy bon-jol lek tuu-r'sop.* |
 
 ## Notes & common mistakes
 

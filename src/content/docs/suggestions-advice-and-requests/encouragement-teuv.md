@@ -1,5 +1,5 @@
 ---
-title: "Encouragement ('go ahead / do it!'): ទៅ (teuv / -euv)"
+title: "Encouragement (go ahead / do it!): ទៅ (teuv / -euv)"
 description: "How to encourage someone to go ahead and do something by adding ទៅ (teuv) after a verb."
 khmer: "ទៅ"
 romanization: ["teuv", "teuw", "-euv", "meul'euv", "puk-euv", "touv"]
@@ -27,9 +27,9 @@ In casual speech, sentence-final `ទៅ` (*teuv*) drops its initial *t-* and fu
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Go watch it! / Go ahead and watch it! | មើលទៅ! | *meul teuv!* | *meul'euv!* |
-| Go ahead and eat! | ញ៉ាំទៅ! | *nham teuv!* | *nham-euv!* |
-| Go ahead and take one! | យកមួយទៅ! | *yok muoy teuv!* | *yok muoy-euv!* |
+| Go watch it! / Go ahead and watch it! | មើល**ទៅ**! | *meul **teuv**!* | *meul'**euv**!* |
+| Go ahead and eat! | ញ៉ាំ**ទៅ**! | *nham **teuv**!* | *nham-**euv**!* |
+| Go ahead and take one! | យកមួយ**ទៅ**! | *yok muoy **teuv**!* | *yok muoy-**euv**!* |
 
 ## Notes & common mistakes
 

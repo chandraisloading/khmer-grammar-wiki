@@ -1,5 +1,5 @@
 ---
-title: "'A lot / many / much': ច្រើន (jreun)"
+title: "A lot / many / much: ច្រើន (jreun)"
 description: "How to say 'a lot', 'many', or 'much' with nouns and verbs using ច្រើន (jreun)."
 khmer: "ច្រើន"
 romanization: ["jreun", "jraeun", "jraen", "chraeun", "chraen", "chreun", "jroen"]
@@ -32,10 +32,10 @@ audioAllTables: true
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Today I have a lot of work. | ថ្ងៃនេះខ្ញុំមានការងារច្រើន។ | *thngai nih knhom mean kaa-ngea jreun.* | *ngai nih nhom mean kaa-ngea jreun.* |
-| I drink a lot of water every day. | ខ្ញុំផឹកទឹកច្រើនរាល់ថ្ងៃ។ | *knhom pheuk teuk jreun roal thngai.* | *nhom pheuk teuk jreun roal ngai.* |
-| Thank you very much! | អរគុណច្រើន! | *aw-kun jreun!* | — |
-| He/she eats the most. | គាត់ញ៉ាំច្រើនជាងគេ។ | *kuot nham jreun jeang ke.* | — |
+| Today I have a lot of work. | ថ្ងៃនេះខ្ញុំមានការងារ**ច្រើន**។ | *thngai nih knhom mean kaa-ngea **jreun**.* | *ngai nih nhom mean kaa-ngea **jreun**.* |
+| I drink a lot of water every day. | ខ្ញុំផឹកទឹក**ច្រើន**រាល់ថ្ងៃ។ | *knhom pheuk teuk **jreun** roal thngai.* | *nhom pheuk teuk **jreun** roal ngai.* |
+| Thank you very much! | អរគុណ**ច្រើន**! | *aw-kun **jreun**!* | — |
+| He/she eats the most. | គាត់ញ៉ាំ**ច្រើន**ជាងគេ។ | *kuot nham **jreun** jeang ke.* | — |
 
 ## Notes & common mistakes
 

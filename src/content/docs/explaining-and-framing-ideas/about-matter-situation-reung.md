@@ -1,5 +1,5 @@
 ---
-title: "'About' (matters, events & feelings): រឿង (reung)"
+title: "About (matters, events & feelings): រឿង (reung)"
 description: "How to say 'about' for matters, events, and feelings using រឿង (reung)."
 khmer: "រឿង"
 romanization: ["reung", "rueang", "roeung"]
@@ -32,11 +32,11 @@ Use `រឿង` (*reung*) in everyday conversation for personal matters, situati
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| What are you guys talking about? | និយាយគ្នារឿងអី? | *ni-yeay knea reung ey?* | — |
-| I already heard about that. | ខ្ញុំឮរឿងហ្នឹងហើយ។ | *knhom leu reung nung haeuy.* | *nhom leu reung nung haeuy.* |
-| I have a funny story! | ខ្ញុំមានរឿងកំប្លែង! | *knhom mean reung kom-plaeng!* | *nhom mean reung kom-plaeng!* |
-| I feel sad about what happened last night. | ខ្ញុំពិបាកចិត្តរឿងយប់មិញ។ | *knhom pi-baak-jet reung yup minh.* | *nhom p'baak-jet reung yup minh.* |
-| I feel happy about the trip. | ខ្ញុំសប្បាយចិត្តរឿងដើរលេង។ | *knhom sab-baay-jet reung daeu leng.* | *nhom sab-baay-jet reung daeu leng.* |
+| What are you guys talking about? | និយាយគ្នា**រឿង**អី? | *ni-yeay knea **reung** ey?* | — |
+| I already heard about that. | ខ្ញុំឮ**រឿង**ហ្នឹងហើយ។ | *knhom leu **reung** nung haeuy.* | *nhom leu **reung** nung haeuy.* |
+| I have a funny story! | ខ្ញុំមាន**រឿង**កំប្លែង! | *knhom mean **reung** kom-plaeng!* | *nhom mean **reung** kom-plaeng!* |
+| I feel sad about what happened last night. | ខ្ញុំពិបាកចិត្ត**រឿង**យប់មិញ។ | *knhom pi-baak-jet **reung** yup minh.* | *nhom p'baak-jet **reung** yup minh.* |
+| I feel happy about the trip. | ខ្ញុំសប្បាយចិត្ត**រឿង**ដើរលេង។ | *knhom sab-baay-jet **reung** daeu leng.* | *nhom sab-baay-jet **reung** daeu leng.* |
 
 ## Notes & common mistakes
 

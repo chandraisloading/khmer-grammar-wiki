@@ -1,5 +1,5 @@
 ---
-title: "'Go back / come back': ត្រឡប់ទៅ / ត្រឡប់មក (tro-lop teuv / tro-lop maok)"
+title: "Go back / come back: ត្រឡប់ទៅ / ត្រឡប់មក (tro-lop teuv / tro-lop maok)"
 description: "How to say 'go back' and 'come back' using ត្រឡប់ទៅ (tro-lop teuv) and ត្រឡប់មក (tro-lop maok)."
 khmer: "ត្រឡប់ទៅ / ត្រឡប់មក"
 romanization: ["tro-lop teuv", "tro-lop teuw", "tro-lop maok", "tra-lop teuw", "tra-lop maok", "t'lop teuw", "t'lop mao", "tro-lop teuw vinh", "tro-lop maok vinh", "tro-lop"]
@@ -35,9 +35,9 @@ In casual speech, `ត្រឡប់` (*tro-lop*) often compresses to `t'lop`, 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Mom, I'm going back home. *(away from speaker)* | ម៉ាក់ ខ្ញុំត្រឡប់ទៅផ្ទះហើយ។ | *mak, knhom tro-lop teuv phteah haeuy.* | *mak, nhom t'lop teuv phteah haeuy.* |
-| When are you coming back? *(toward speaker)* | ពេលណាបងត្រឡប់មកវិញ? | *pel naa bong tro-lop maok vinh?* | *pel naa bong t'lop mao vinh?* |
-| Next week he/she is going back to Cambodia. | អាទិត្យក្រោយគាត់ត្រឡប់ទៅស្រុកខ្មែរ។ | *aa-tet kraoy kuot tro-lop teuv srok khmae.* | *aa-tet kraoy kuot t'lop teuv srok khmae.* |
+| Mom, I'm going back home. *(away from speaker)* | ម៉ាក់ ខ្ញុំ**ត្រឡប់ទៅ**ផ្ទះហើយ។ | *mak, knhom **tro-lop teuv** phteah haeuy.* | *mak, nhom **t'lop teuv** phteah haeuy.* |
+| When are you coming back? *(toward speaker)* | ពេលណាបង**ត្រឡប់មក**វិញ? | *pel naa bong **tro-lop maok** vinh?* | *pel naa bong **t'lop mao** vinh?* |
+| Next week he/she is going back to Cambodia. | អាទិត្យក្រោយគាត់**ត្រឡប់ទៅ**ស្រុកខ្មែរ។ | *aa-tet kraoy kuot **tro-lop teuv** srok khmae.* | *aa-tet kraoy kuot **t'lop teuv** srok khmae.* |
 
 ## Notes & common mistakes
 

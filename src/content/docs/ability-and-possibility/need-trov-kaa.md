@@ -1,5 +1,5 @@
 ---
-title: "'To need': ត្រូវការ (trov-kaa)"
+title: "To need: ត្រូវការ (trov-kaa)"
 description: "How to say you need something or need someone to do something using ត្រូវការ (trov-kaa)."
 khmer: "ត្រូវការ"
 romanization: ["trov-kaa", "trov-gaa", "treuv gaa"]
@@ -36,9 +36,9 @@ Do not drop `ការ` (*kaa*) when you mean *"need [something]"*. Plain `ត�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I need water. | ខ្ញុំត្រូវការទឹក។ | *knhom trov-kaa teuk.* | *nhom trov-kaa teuk.* |
-| I need you to help. | ខ្ញុំត្រូវការឱ្យបងជួយ។ | *knhom trov-kaa aoy bong juoy.* | *nhom trov-kaa aoy bong juoy.* |
-| I don't need it. | ខ្ញុំអត់ត្រូវការទេ។ | *knhom ot trov-kaa te.* | *nhom ot trov-kaa te.* |
+| I need water. | ខ្ញុំ**ត្រូវការ**ទឹក។ | *knhom **trov-kaa** teuk.* | *nhom **trov-kaa** teuk.* |
+| I need you to help. | ខ្ញុំ**ត្រូវការ**ឱ្យបងជួយ។ | *knhom **trov-kaa** aoy bong juoy.* | *nhom **trov-kaa** aoy bong juoy.* |
+| I don't need it. | ខ្ញុំអត់**ត្រូវការ**ទេ។ | *knhom ot **trov-kaa** te.* | *nhom ot **trov-kaa** te.* |
 
 ## Notes & common mistakes
 

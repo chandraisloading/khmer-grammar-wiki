@@ -27,8 +27,8 @@ In casual speech, `កំពុង` (*kom-pong*) often compresses to `k'pong` (o
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I am eating rice. | ខ្ញុំកំពុងញ៉ាំបាយ។ | *knhom kom-pong nham baay.* | *nhom k'pong nham baay.* |
-| He/she is studying Khmer. | គាត់កំពុងរៀនភាសាខ្មែរ។ | *kuot kom-pong rean phea-saa khmae.* | *kuot k'pong rean phea-saa khmae.* |
+| I am eating rice. | ខ្ញុំ**កំពុង**ញ៉ាំបាយ។ | *knhom **kom-pong** nham baay.* | *nhom **k'pong** nham baay.* |
+| He/she is studying Khmer. | គាត់**កំពុង**រៀនភាសាខ្មែរ។ | *kuot **kom-pong** rean phea-saa khmae.* | *kuot **k'pong** rean phea-saa khmae.* |
 
 ## Notes & common mistakes
 

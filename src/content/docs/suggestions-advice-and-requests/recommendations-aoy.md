@@ -1,5 +1,5 @@
 ---
-title: "Recommendations & advice ('make sure to...'): ឱ្យ (aoy)"
+title: "Recommendations & advice (make sure to): ឱ្យ (aoy)"
 description: "How to give warm advice or suggestions like 'make sure to...' using ឱ្យ (aoy)."
 khmer: "ឱ្យ"
 romanization: ["aoy", "oy", "puk tuk aoy jreun", "som-rak aoy jreun"]
@@ -26,9 +26,9 @@ While `ឱ្យ` (*aoy*) literally means *"to give"* or *"so that"*, placing `�
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| Drink a lot of water! | ផឹកទឹកឱ្យច្រើន! | *pheuk teuk aoy jreun!* |
-| Eat until you're full! | ញ៉ាំបាយឱ្យឆ្អែត! | *nham baay aoy ch'aet!* |
-| Drive carefully! | បើកឡានឱ្យប្រយ័ត្ន! | *baek laan aoy pro-yat!* |
+| Drink a lot of water! | ផឹកទឹក**ឱ្យ**ច្រើន! | *pheuk teuk **aoy** jreun!* |
+| Eat until you're full! | ញ៉ាំបាយ**ឱ្យ**ឆ្អែត! | *nham baay **aoy** ch'aet!* |
+| Drive carefully! | បើកឡាន**ឱ្យ**ប្រយ័ត្ន! | *baek laan **aoy** pro-yat!* |
 
 ## Notes & common mistakes
 

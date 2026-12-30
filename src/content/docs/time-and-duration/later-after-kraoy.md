@@ -1,5 +1,5 @@
 ---
-title: "'[Time] later / next': ក្រោយ (kraoy)"
+title: "Some time later: ក្រោយ (kraoy)"
 description: "How to say '[time] later' and 'next week, month, or year' using ក្រោយ (kraoy)."
 khmer: "ក្រោយ"
 romanization: ["kraoy", "dop ni-tii kraoy", "pi thngai kraoy", "atet kraoy", "chnam kraoy"]
@@ -43,11 +43,11 @@ English actually uses the same logic when we say *"the days following"*.
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Ten minutes later, he/she arrived. | ដប់នាទីក្រោយ គាត់មកដល់។ | *dop nea-tii kraoy, kuot maok dol.* | *dop nea-tii kraoy, kuot ma'dol.* |
-| Two days later, it stopped raining. | ពីរថ្ងៃក្រោយ មេឃឈប់ភ្លៀង។ | *pii thngai kraoy, mek chop phleang.* | — |
-| A few months later, they got married. | ប៉ុន្មានខែក្រោយ គេរៀបការ។ | *pon-maan khae kraoy, ke reap-kaa.* | *p'maan khae kraoy, ke reap-kaa.* |
-| Next week, I'm going to Siem Reap. | អាទិត្យក្រោយ ខ្ញុំទៅសៀមរាប។ | *aa-tet kraoy, knhom teuv seam reap.* | *aa-tet kraoy, nhom teuv seam reap.* |
-| Next year, you'll graduate. | ឆ្នាំក្រោយ បងរៀនចប់ហើយ។ | *chnam kraoy, bong rean jop haeuy.* | — |
+| Ten minutes later, he/she arrived. | ដប់នាទី**ក្រោយ** គាត់មកដល់។ | *dop nea-tii **kraoy**, kuot maok dol.* | *dop nea-tii **kraoy**, kuot ma'dol.* |
+| Two days later, it stopped raining. | ពីរថ្ងៃ**ក្រោយ** មេឃឈប់ភ្លៀង។ | *pii thngai **kraoy**, mek chop phleang.* | — |
+| A few months later, they got married. | ប៉ុន្មានខែ**ក្រោយ** គេរៀបការ។ | *pon-maan khae **kraoy**, ke reap-kaa.* | *p'maan khae **kraoy**, ke reap-kaa.* |
+| Next week, I'm going to Siem Reap. | អាទិត្យ**ក្រោយ** ខ្ញុំទៅសៀមរាប។ | *aa-tet **kraoy**, knhom teuv seam reap.* | *aa-tet **kraoy**, nhom teuv seam reap.* |
+| Next year, you'll graduate. | ឆ្នាំ**ក្រោយ** បងរៀនចប់ហើយ។ | *chnam **kraoy**, bong rean jop haeuy.* | — |
 
 ## Notes & common mistakes
 

@@ -35,16 +35,16 @@ In modern spoken Khmer, turning a statement into a **yes/no question** depends o
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Are you eating rice? / Want to eat? | ញ៉ាំបាយអត់? | *nham baay ot?* | — |
-| Is this coffee delicious? | កាហ្វេនេះឆ្ងាញ់អត់? | *kaa-fe nih chnganh ot?* | — |
-| Are you free today? | ថ្ងៃនេះបងទំនេរអត់? | *thngai nih bong tom-ne ot?* | *ngai nih bong tom-ne ot?* |
+| Are you eating rice? / Want to eat? | ញ៉ាំបាយ**អត់**? | *nham baay **ot**?* | — |
+| Is this coffee delicious? | កាហ្វេនេះឆ្ងាញ់**អត់**? | *kaa-fe nih chnganh **ot**?* | — |
+| Are you free today? | ថ្ងៃនេះបងទំនេរ**អត់**? | *thngai nih bong tom-ne **ot**?* | *ngai nih bong tom-ne **ot**?* |
 
 ### 2. Using `មែន?` (*men?*) to ask if something is something
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Is she/he a teacher? | គាត់គ្រូបង្រៀនមែន? | *kuot kruu bong-rean men?* | *kuot kruu b'rean men?* |
-| Is this your phone? | នេះទូរស័ព្ទបងមែន? | *nih tuu-ro-sop bong men?* | *nih tuu-r'sop bong men?* |
+| Is she/he a teacher? | គាត់គ្រូបង្រៀន**មែន**? | *kuot kruu bong-rean **men**?* | *kuot kruu b'rean **men**?* |
+| Is this your phone? | នេះទូរស័ព្ទបង**មែន**? | *nih tuu-ro-sop bong **men**?* | *nih tuu-r'sop bong **men**?* |
 
 ## Notes & common mistakes
 

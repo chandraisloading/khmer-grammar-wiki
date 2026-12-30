@@ -1,5 +1,5 @@
 ---
-title: "'Always' / 'all the time': រហូត (ro-hoat)"
+title: "Always / all the time: រហូត (ro-hoat)"
 description: "How to say something happens 'always', 'all the time', or continuously using រហូត (ro-hoat)."
 khmer: "រហូត"
 romanization: ["ro-hoat", "lo'hoat", "lo-hoat"]
@@ -26,9 +26,9 @@ In casual speech, the initial *r-* in `រហូត` (*ro-hoat*) shifts to *l-*,
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| It rained all the time / non-stop today. | ថ្ងៃនេះភ្លៀងរហូត។ | *thngai nih phleang ro-hoat.* | *thngai nih phleang lo'hoat.* |
-| No matter how busy she is, she always calls her parents. | គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។ | *kuot ro-vuol pon-naa, kaw call teuv paa mak ro-hoat.* | *kuot l'vuul pon-naa, kaw call teuv paa mak lo'hoat.* |
-| He/she is always late. | គាត់មកយឺតរហូត។ | *kuot maok yeut ro-hoat.* | *kuot maok yeut lo'hoat.* |
+| It rained all the time / non-stop today. | ថ្ងៃនេះភ្លៀង**រហូត**។ | *thngai nih phleang **ro-hoat**.* | *thngai nih phleang **lo'hoat**.* |
+| No matter how busy she is, she always calls her parents. | គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់**រហូត**។ | *kuot ro-vuol pon-naa, kaw call teuv paa mak **ro-hoat**.* | *kuot l'vuul pon-naa, kaw call teuv paa mak **lo'hoat**.* |
+| He/she is always late. | គាត់មកយឺត**រហូត**។ | *kuot maok yeut **ro-hoat**.* | *kuot maok yeut **lo'hoat**.* |
 
 ## Notes & common mistakes
 

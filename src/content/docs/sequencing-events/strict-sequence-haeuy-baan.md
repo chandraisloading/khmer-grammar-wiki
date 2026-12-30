@@ -1,5 +1,5 @@
 ---
-title: "Strict sequence ('first a, only then b'): សិន ហើយបាន (sin haeuy baan)"
+title: "First this, only then that: strict sequence using សិន ហើយបាន (sin haeuy baan)"
 description: "How to express 'first A, only then B' using សិន ហើយបាន (sin haeuy baan)."
 khmer: "សិន ហើយបាន"
 romanization: ["sin haeuy baan", "haeuy baan", "haey baan", "sin"]
@@ -30,9 +30,9 @@ Putting them together as `A សិន ហើយបាន B` (*A sin haeuy baan B
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Finish your homework first, and only then watch TV. | ធ្វើការងារផ្ទះសិនហើយបានមើលទូរទស្សន៍។ | *thveu kaa-ngea phteah sin haeuy baan meul tuu-ro-tuah.* | *thveu kaa-ngea phteah sin haeuy baan meul tuu-r'tuah.* |
-| I eat first, and only then take my medicine. | ខ្ញុំញ៉ាំបាយសិនហើយបានផឹកថ្នាំ។ | *knhom nham baay sin haeuy baan pheuk th'nam.* | *nhom nham baay sin haeuy baan pheuk th'nam.* |
-| He/she finished studying first, and only then looked for a job. | គាត់រៀនចប់សិនហើយបានរកការងារធ្វើ។ | *kuot rean jop sin haeuy baan rok kaa-ngea thveu.* | — |
+| Finish your homework first, and only then watch TV. | ធ្វើការងារផ្ទះ**សិនហើយបាន**មើលទូរទស្សន៍។ | *thveu kaa-ngea phteah **sin haeuy baan** meul tuu-ro-tuah.* | *thveu kaa-ngea phteah **sin haeuy baan** meul tuu-r'tuah.* |
+| I eat first, and only then take my medicine. | ខ្ញុំញ៉ាំបាយ**សិនហើយបាន**ផឹកថ្នាំ។ | *knhom nham baay **sin haeuy baan** pheuk th'nam.* | *nhom nham baay **sin haeuy baan** pheuk th'nam.* |
+| He/she finished studying first, and only then looked for a job. | គាត់រៀនចប់**សិនហើយបាន**រកការងារធ្វើ។ | *kuot rean jop **sin haeuy baan** rok kaa-ngea thveu.* | — |
 
 ## Notes & common mistakes
 

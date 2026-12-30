@@ -1,5 +1,5 @@
 ---
-title: "'Other / another / different': ផ្សេង (phseng)"
+title: "Other / another / different: ផ្សេង (phseng)"
 description: "How to say 'other', 'another', or 'various' using ផ្សេង (phseng) and ផ្សេងៗ (phseng-phseng)."
 khmer: "ផ្សេង"
 romanization: ["phseng", "pseng", "psang", "phsaeng", "phseng teat", "phseng phseng"]
@@ -35,11 +35,11 @@ In daily speech, `ផ្សេង` (*phseng*) frequently appears in two core pat
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Do you have other drinks? | មានភេសជ្ជៈផ្សេងអត់? | *mean phe-sa-jeak phseng ot?* | — |
-| Is there anything else? | មានអីផ្សេងទៀតអត់? | *mean ey phseng teat ot?* | — |
-| Let's go to another place. | យើងទៅកន្លែងផ្សេងទៅ។ | *yeung teuv kon-laeng phseng teuv.* | *yeung teuv k'laeng phseng teuv.* |
-| Ask someone else, I don't know. | សួរអ្នកផ្សេងទៅ ខ្ញុំអត់ដឹងទេ។ | *suo neak phseng teuv, knhom ot deung te.* | *suo neak phseng teuv, nhom ot deung te.* |
-| This market has lots of different kinds of fruit. | ផ្សារនេះមានផ្លែឈើផ្សេងៗច្រើន។ | *phsaa nih mean phlae-cheu phseng-phseng jreun.* | — |
+| Do you have other drinks? | មានភេសជ្ជៈ**ផ្សេង**អត់? | *mean phe-sa-jeak **phseng** ot?* | — |
+| Is there anything else? | មានអី**ផ្សេង**ទៀតអត់? | *mean ey **phseng** teat ot?* | — |
+| Let's go to another place. | យើងទៅកន្លែង**ផ្សេង**ទៅ។ | *yeung teuv kon-laeng **phseng** teuv.* | *yeung teuv k'laeng **phseng** teuv.* |
+| Ask someone else, I don't know. | សួរអ្នក**ផ្សេង**ទៅ ខ្ញុំអត់ដឹងទេ។ | *suo neak **phseng** teuv, knhom ot deung te.* | *suo neak **phseng** teuv, nhom ot deung te.* |
+| This market has lots of different kinds of fruit. | ផ្សារនេះមានផ្លែឈើ**ផ្សេងៗ**ច្រើន។ | *phsaa nih mean phlae-cheu **phseng-phseng** jreun.* | — |
 
 ## Notes & common mistakes
 

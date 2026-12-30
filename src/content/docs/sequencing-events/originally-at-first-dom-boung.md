@@ -1,5 +1,5 @@
 ---
-title: "'Originally / at first': ដំបូងៗ (dom-boung dom-boung)"
+title: "Originally / at first: ដំបូងៗ (dom-boung dom-boung)"
 description: "How to say 'originally' or 'at first' using ដំបូងៗ (dom-boung dom-boung)."
 khmer: "ដំបូងៗ / ដំបូង"
 romanization: ["dom-boung dom-boung", "dom-bong dom-boung", "d'boung d'boung", "dom-boung", "d'boung"]
@@ -30,10 +30,10 @@ In casual speech, `ដំបូង` (*dom-boung*) compresses its first syllable 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| At first I didn't like it, but now I do. | ដំបូងៗខ្ញុំអត់ចូលចិត្តទេ តែឥឡូវចូលចិត្តហើយ។ | *dom-boung dom-boung knhom ot jol-jet te, tae ey-leuv jol-jet haeuy.* | *d'boung d'boung nhom ot jol-jet te, ta ey-leuv jol-jet haeuy.* |
-| Originally, learning Khmer was very hard! | ដំបូងៗរៀនខ្មែរពិបាកណាស់! | *dom-boung dom-boung rean khmae pi-baak nah!* | *d'boung d'boung rean khmae p'baak nah!* |
-| At first I thought he/she was a teacher. | ដំបូងៗខ្ញុំស្មានថាគាត់ជាគ្រូ។ | *dom-boung dom-boung knhom smaan thaa kuot jea kruu.* | *d'boung d'boung nhom smaan thaa kuot jea kruu.* |
-| Originally we planned to go to Siem Reap, but later we changed our minds. | ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae kraoy maok b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta kraoy maok b'do jet.* |
+| At first I didn't like it, but now I do. | **ដំបូងៗ**ខ្ញុំអត់ចូលចិត្តទេ តែឥឡូវចូលចិត្តហើយ។ | ***dom-boung dom-boung*** *knhom ot jol-jet te, tae ey-leuv jol-jet haeuy.* | ***d'boung d'boung*** *nhom ot jol-jet te, ta ey-leuv jol-jet haeuy.* |
+| Originally, learning Khmer was very hard! | **ដំបូងៗ**រៀនខ្មែរពិបាកណាស់! | ***dom-boung dom-boung*** *rean khmae pi-baak nah!* | ***d'boung d'boung*** *rean khmae p'baak nah!* |
+| At first I thought he/she was a teacher. | **ដំបូងៗ**ខ្ញុំស្មានថាគាត់ជាគ្រូ។ | ***dom-boung dom-boung*** *knhom smaan thaa kuot jea kruu.* | ***d'boung d'boung*** *nhom smaan thaa kuot jea kruu.* |
+| Originally we planned to go to Siem Reap, but later we changed our minds. | **ដំបូងៗ**យើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | ***dom-boung dom-boung*** *yeung krong teuv seam reap, tae kraoy maok b'do jet.* | ***d'boung d'boung*** *yeung krong teuv seam reap, ta kraoy maok b'do jet.* |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "'When I was...' (talking about the past): ពេល / កាល ... នៅ (pel / kal ... neuv)"
+title: "Back when I was (talking about the past): ពេល / កាល ... នៅ (pel / kal ... neuv)"
 description: "How to talk about past life stages and states like 'when I was...' using ពេល ... នៅ (pel ... neuv)."
 khmer: "ពេល ... នៅ / កាល ... នៅ"
 romanization: ["pel ... neuv", "pel", "pel ... neuw", "kal ... neuw", "kal ... neuv", "neuw", "neuv"]
@@ -33,18 +33,18 @@ When talking about a past stage of life, role, or ongoing state (*"when I was yo
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| When I was young... | កាលខ្ញុំនៅក្មេង... | *kal knhom neuv kmeng...* | *kal nhom neuv kmeng...* |
-| When I was a student... *(lit. "when I was still studying...")* | កាលខ្ញុំនៅរៀន... | *kal knhom neuv rean...* | *kal nhom neuv rean...* |
-| When he was a teacher... *(lit. "when he was still teaching...")* | កាលគាត់នៅបង្រៀន... | *kal kuot neuv bong-rean...* | *kal kuot neuv b'rean...* |
-| When he was sick, I made porridge for him. | ពេលគាត់នៅឈឺ ខ្ញុំធ្វើបបរឱ្យគាត់។ | *pel kuot neuv cheu, knhom thveu bo-bo aoy kuot.* | *pel kuot neuv cheu, nhom thveu bo-bo aoy kuot.* |
-| When she was my manager, we weren't as close as we are now. *(lit. "when she worked as my boss...")* | ពេលគាត់នៅធ្វើមេខ្ញុំ យើងអត់ជិតស្និទ្ធដូចឥឡូវ។ | *pel kuot neuv thveu may knhom, yeung ot jet-s'net doech ey-leuv.* | *pel kuot neuv thveu may nhom, yeung ot jet-s'net doech ey-leuv.* |
+| When I was young... | **កាល**ខ្ញុំ**នៅ**ក្មេង... | ***kal*** *knhom **neuv** kmeng...* | ***kal*** *nhom **neuv** kmeng...* |
+| When I was a student... *(lit. "when I was still studying...")* | **កាល**ខ្ញុំ**នៅ**រៀន... | ***kal*** *knhom **neuv** rean...* | ***kal*** *nhom **neuv** rean...* |
+| When he was a teacher... *(lit. "when he was still teaching...")* | **កាល**គាត់**នៅ**បង្រៀន... | ***kal*** *kuot **neuv** bong-rean...* | ***kal*** *kuot **neuv** b'rean...* |
+| When he was sick, I made porridge for him. | **ពេល**គាត់**នៅ**ឈឺ ខ្ញុំធ្វើបបរឱ្យគាត់។ | ***pel*** *kuot **neuv** cheu, knhom thveu bo-bo aoy kuot.* | ***pel*** *kuot **neuv** cheu, nhom thveu bo-bo aoy kuot.* |
+| When she was my manager, we weren't as close as we are now. *(lit. "when she worked as my boss...")* | **ពេល**គាត់**នៅ**ធ្វើមេខ្ញុំ យើងអត់ជិតស្និទ្ធដូចឥឡូវ។ | ***pel*** *kuot **neuv** thveu may knhom, yeung ot jet-s'net doech ey-leuv.* | ***pel*** *kuot **neuv** thveu may nhom, yeung ot jet-s'net doech ey-leuv.* |
 
 ### 2. Feelings & emotions (drop `នៅ` *neuv*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| When she was sad... | កាលគាត់ពិបាកចិត្ត... | *kal kuot pi-baak jet...* | *kal kuot p'baak jet...* |
-| When he was angry, he didn't talk to anyone. | ពេលគាត់ខឹង គាត់អត់និយាយជាមួយអ្នកណាទេ។ | *pel kuot kheung, kuot ot ni-yeay jea-muoy neak naa te.* | — |
+| When she was sad... | **កាល**គាត់ពិបាកចិត្ត... | ***kal*** *kuot pi-baak jet...* | ***kal*** *kuot p'baak jet...* |
+| When he was angry, he didn't talk to anyone. | **ពេល**គាត់ខឹង គាត់អត់និយាយជាមួយអ្នកណាទេ។ | ***pel*** *kuot kheung, kuot ot ni-yeay jea-muoy neak naa te.* | — |
 
 ## Notes & common mistakes
 

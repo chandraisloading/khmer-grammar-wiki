@@ -1,5 +1,5 @@
 ---
-title: "Personal pronouns: ខ្ញុំ (knhom), គាត់ (kuot), & More"
+title: "Personal pronouns: ខ្ញុំ (knhom), គាត់ (kuot), & more"
 description: "How to use everyday personal pronouns like ខ្ញុំ (knhom), ពួកយើង (puok yeung), and គាត់ (kuot)."
 khmer: "ខ្ញុំ / ពួកយើង / យើង / គាត់ / ពួកគាត់ / ពួកគេ / វា / នាង"
 romanization: ["puok yeung", "puok kuot", "puok ke", "knhom", "khnom", "nhom", "puk-yeung", "pouk-yeung", "pouk yeung", "pu-yeung", "yeung", "kuot", "koat", "puk-kuot", "pouk-kort", "pouk kuot", "pu-kuot", "puk-ke", "pouk-ke", "pouk ke", "pu-ke", "ke", "vea", "via", "neang"]
@@ -34,13 +34,13 @@ In casual speech, plural prefixes in `ពួកយើង` / `ពួកគាត�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| My name is Chandra. | ខ្ញុំឈ្មោះចន្ត្រា។ | *knhom chmuoh jan-traa.* | *nhom chmuoh jan-traa.* |
-| We are from America. | យើងមកពីអាមេរិក។ | *yeung maok pii aa-me-rik.* | *yeung mao-pii aa-me-rik.* |
-| He/she is my sibling. | គាត់ជាបងប្អូនខ្ញុំ។ | *kuot jea bong p'oun knhom.* | *kuot jea bong p'oun nhom.* |
-| He/she is 26 years old. | គាត់អាយុម្ភៃប្រាំមួយឆ្នាំ។ | *kuot aa-yu m'phey pram-muoy chnam.* | — |
-| They are my parents. *(respectful, for parents and elders)* | ពួកគាត់ជាប៉ាម៉ាក់ខ្ញុំ។ | *puok kuot jea paa mak knhom.* | *pu-kuot jea paa mak nhom.* |
-| They are Khmer. | ពួកគេជាជនជាតិខ្មែរ។ | *puok ke jea jon-jeat khmae.* | *pu-ke jea jon-jeat khmae.* |
-| This is my dog, it's really smart! | នេះជាឆ្កែខ្ញុំ វាឆ្លាតណាស់! | *nih jea chkae knhom, vea chlaat nah!* | *nih jea chkae nhom, vea chlaat nah!* |
+| My name is Chandra. | **ខ្ញុំ**ឈ្មោះចន្ត្រា។ | ***knhom*** *chmuoh jan-traa.* | ***nhom*** *chmuoh jan-traa.* |
+| We are from America. | **យើង**មកពីអាមេរិក។ | ***yeung*** *maok pii aa-me-rik.* | ***yeung*** *mao-pii aa-me-rik.* |
+| He/she is my sibling. | **គាត់**ជាបងប្អូន**ខ្ញុំ**។ | ***kuot*** *jea bong p'oun **knhom**.* | ***kuot*** *jea bong p'oun **nhom**.* |
+| He/she is 26 years old. | **គាត់**អាយុម្ភៃប្រាំមួយឆ្នាំ។ | ***kuot*** *aa-yu m'phey pram-muoy chnam.* | — |
+| They are my parents. *(respectful, for parents and elders)* | **ពួកគាត់**ជាប៉ាម៉ាក់**ខ្ញុំ**។ | ***puok kuot*** *jea paa mak **knhom**.* | ***pu-kuot*** *jea paa mak **nhom**.* |
+| They are Khmer. | **ពួកគេ**ជាជនជាតិខ្មែរ។ | ***puok ke*** *jea jon-jeat khmae.* | ***pu-ke*** *jea jon-jeat khmae.* |
+| This is my dog, it's really smart! | នេះជាឆ្កែ**ខ្ញុំ** **វា**ឆ្លាតណាស់! | *nih jea chkae **knhom**, **vea** chlaat nah!* | *nih jea chkae **nhom**, **vea** chlaat nah!* |
 
 ## Notes & common mistakes
 

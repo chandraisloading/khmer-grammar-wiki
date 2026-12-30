@@ -1,5 +1,5 @@
 ---
-title: "'The thing that...': រឿង (reung), របស់ (ro-boh), & អី (ey)"
+title: "The thing that: រឿង (reung), របស់ (ro-boh), & អី (ey)"
 description: "How to choose between រឿង (reung), របស់ (ro-boh), and អី (ey) to say 'the thing that...'."
 khmer: "រឿង / របស់ / អី / អានេះ / អាហ្នឹង"
 romanization: ["reung", "ro-boh", "rueng", "lobos", "r'bah", "robos", "ey", "a-nih", "a-neng"]
@@ -45,8 +45,8 @@ Use `រឿង` (*reung*) whenever the "thing" is a topic, issue, or matter bein
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| This is the thing that I was talking about. | អានេះរឿងដែលខ្ញុំនិយាយ។ | *a-nih reung dael knhom ni-yeay.* | *a-nih reung dae nhom ni-yeay.* |
-| I don't remember the thing we talked about yesterday. | ខ្ញុំអត់ចាំរឿងដែលយើងនិយាយម្សិលមិញទេ។ | *knhom ot jam reung dael yeung ni-yeay mi-sil-minh te.* | *nhom ot jam reung dae yeung ni-yeay m'sil-minh te.* |
+| This is the thing that I was talking about. | អានេះ**រឿង**ដែលខ្ញុំនិយាយ។ | *a-nih **reung** dael knhom ni-yeay.* | *a-nih **reung** dae nhom ni-yeay.* |
+| I don't remember the thing we talked about yesterday. | ខ្ញុំអត់ចាំ**រឿង**ដែលយើងនិយាយម្សិលមិញទេ។ | *knhom ot jam **reung** dael yeung ni-yeay mi-sil-minh te.* | *nhom ot jam **reung** dae yeung ni-yeay m'sil-minh te.* |
 
 ### 2. Physical object: `របស់` (*ro-boh*)
 
@@ -54,8 +54,8 @@ Use `របស់` (*ro-boh*) when the "thing" is a **physical item**:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| She found the thing that she lost yesterday. | គាត់រកឃើញរបស់គាត់បាត់ម្សិលមិញ។ | *kuot rok kheunh ro-boh kuot bat mi-sil-minh.* | *kuot rok kheunh lo-boh kuot bat m'sil-minh.* |
-| This is the thing that I bought from the market. | អានេះរបស់ដែលខ្ញុំទិញពីផ្សារ។ | *a-nih ro-boh dael knhom tinh pii phsaa.* | *a-nih lo-boh dae nhom tinh pii phsaa.* |
+| She found the thing that she lost yesterday. | គាត់រកឃើញ**របស់**គាត់បាត់ម្សិលមិញ។ | *kuot rok kheunh **ro-boh** kuot bat mi-sil-minh.* | *kuot rok kheunh **lo-boh** kuot bat m'sil-minh.* |
+| This is the thing that I bought from the market. | អានេះ**របស់**ដែលខ្ញុំទិញពីផ្សារ។ | *a-nih **ro-boh** dael knhom tinh pii phsaa.* | *a-nih **lo-boh** dae nhom tinh pii phsaa.* |
 
 ### 3. General / abstract "thing / what": `អី` (*ey*)
 
@@ -63,8 +63,8 @@ Use `អី` (*ey*) for an abstract or general "thing / what" (such as a behavio
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| That's the thing that annoys me most. | អាហ្នឹងអីដែលធ្វើឲ្យខ្ញុំធុញជាងគេ។ | *a-nung ey dael thveu aoy knhom thoinh jeang ke.* | *a-nung ey dae thveu aoy nhom thoinh jeang ke.* |
-| I don't understand what he/she said. | ខ្ញុំអត់យល់អីដែលគាត់និយាយទេ។ | *knhom ot yul ey dael kuot ni-yeay te.* | *nhom ot yul ey dae kuot ni-yeay te.* |
+| That's the thing that annoys me most. | អាហ្នឹង**អី**ដែលធ្វើឲ្យខ្ញុំធុញជាងគេ។ | *a-nung **ey** dael thveu aoy knhom thoinh jeang ke.* | *a-nung **ey** dae thveu aoy nhom thoinh jeang ke.* |
+| I don't understand what he/she said. | ខ្ញុំអត់យល់**អី**ដែលគាត់និយាយទេ។ | *knhom ot yul **ey** dael kuot ni-yeay te.* | *nhom ot yul **ey** dae kuot ni-yeay te.* |
 
 ## Notes & common mistakes
 

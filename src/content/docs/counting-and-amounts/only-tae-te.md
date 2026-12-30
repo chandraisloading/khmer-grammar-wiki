@@ -1,5 +1,5 @@
 ---
-title: "'Only / just': តែ ... ទេ (tae ... te)"
+title: "Only / just: តែ ... ទេ (tae ... te)"
 description: "How to say 'only' or 'just' a specific thing or activity using តែ ... ទេ (tae ... te)."
 khmer: "តែ ... ទេ"
 romanization: ["tae ... te", "ta ... te", "tae te", "ta te"]
@@ -31,10 +31,10 @@ In casual speech, unstressed `តែ` (*tae*) lightens to `ta` (e.g., `ញ៉ា
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I only eat vegetables. | ខ្ញុំញ៉ាំតែបន្លែទេ។ | *knhom nham tae bon-lae te.* | *nhom nham ta bon-lae te.* |
-| I only like singing, I don't really like dancing. | ខ្ញុំចូលចិត្តតែច្រៀងទេ អត់សូវចូលចិត្តរាំ។ | *knhom jol-jet tae jreang te, ot seuv jol-jet roam.* | *nhom jol-jet ta jreang te, ot seuv jol-jet roam.* |
-| I only speak English. | ខ្ញុំចេះនិយាយតែភាសាអង់គ្លេសទេ។ | *knhom jeh ni-yeay tae phea-saa ong-kleh te.* | *nhom jeh ni-yeay ta phea-saa ong-kleh te.* |
-| The cafe only sells bubble tea. | ហាងកាហ្វេលក់តែតែគុជទេ។ | *haang kaa-fe luok tae tae kuch te.* | *haang kaa-fe luok ta tae kuch te.* |
+| I only eat vegetables. | ខ្ញុំញ៉ាំ**តែ**បន្លែ**ទេ**។ | *knhom nham **tae** bon-lae **te**.* | *nhom nham **ta** bon-lae **te**.* |
+| I only like singing, I don't really like dancing. | ខ្ញុំចូលចិត្ត**តែ**ច្រៀង**ទេ** អត់សូវចូលចិត្តរាំ។ | *knhom jol-jet **tae** jreang **te**, ot seuv jol-jet roam.* | *nhom jol-jet **ta** jreang **te**, ot seuv jol-jet roam.* |
+| I only speak English. | ខ្ញុំចេះនិយាយ**តែ**ភាសាអង់គ្លេស**ទេ**។ | *knhom jeh ni-yeay **tae** phea-saa ong-kleh **te**.* | *nhom jeh ni-yeay **ta** phea-saa ong-kleh **te**.* |
+| The cafe only sells bubble tea. | ហាងកាហ្វេលក់**តែ**តែគុជ**ទេ**។ | *haang kaa-fe luok **tae** tae kuch **te**.* | *haang kaa-fe luok **ta** tae kuch **te**.* |
 
 ## Notes & common mistakes
 

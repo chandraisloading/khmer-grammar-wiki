@@ -1,5 +1,5 @@
 ---
-title: "Feeling for someone else ('happy/excited for you'): ជំនួស (jom-nuoh)"
+title: "Feeling for someone else (happy/excited for you): ជំនួស (jom-nuoh)"
 description: "How to say you feel happy or excited for someone else using ជំនួស (jom-nuoh)."
 khmer: "ជំនួស"
 romanization: ["jom-nuoh", "jom-nuah", "jom-nuahh", "chom-nuos", "jom-nuos"]
@@ -28,9 +28,9 @@ In one-on-one conversation, it is very natural to **drop both the subject (*"I"*
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Happy for you! | សប្បាយចិត្តជំនួស! | *sab-baay-jet jom-nuoh!* | — |
-| I'm excited for you! | រំភើបជំនួស! | *rum-pheup jom-nuoh!* | — |
-| I'm happy for him/her. | ខ្ញុំសប្បាយចិត្តជំនួសគាត់។ | *knhom sab-baay-jet jom-nuoh kuot.* | *nhom sab-baay-jet jom-nuoh kuot.* |
+| Happy for you! | សប្បាយចិត្ត**ជំនួស**! | *sab-baay-jet **jom-nuoh**!* | — |
+| I'm excited for you! | រំភើប**ជំនួស**! | *rum-pheup **jom-nuoh**!* | — |
+| I'm happy for him/her. | ខ្ញុំសប្បាយចិត្ត**ជំនួស**គាត់។ | *knhom sab-baay-jet **jom-nuoh** kuot.* | *nhom sab-baay-jet **jom-nuoh** kuot.* |
 
 ## Notes & common mistakes
 

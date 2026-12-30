@@ -1,5 +1,5 @@
 ---
-title: "Hesitance & softening 'but...': ក៏ ... ដែរ ប៉ុន្តែ (kaw ... dae, pon-tae)"
+title: "Hesitance & softening 'but': ក៏ ... ដែរ ប៉ុន្តែ (kaw ... dae, pon-tae)"
 description: "How to soften a reluctant 'but...' using ក៏ ... ដែរ ប៉ុន្តែ (kaw ... dae, pon-tae)."
 khmer: "ក៏ ... ដែរ ប៉ុន្តែ"
 romanization: ["kaw ... dae, pon-tae", "gaw ... dae, bontae", "gaw bontae", "gaw dae bontae", "bontae", "gaw"]
@@ -27,9 +27,9 @@ Even if no one else said the same thing first, pairing `ក៏` (*kaw*) with `�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I want to go too, but I don't have time. | ខ្ញុំក៏ចង់ទៅដែរ ប៉ុន្តែខ្ញុំអត់មានពេលទេ។ | *knhom kaw jong teuv dae, pon-tae knhom ot mean pel te.* | *nhom kaw jong teuv dae, pon-tae nhom ot mean pel te.* |
-| I want to help too, but I'm really busy today! | ខ្ញុំក៏ចង់ជួយដែរ ប៉ុន្តែថ្ងៃនេះខ្ញុំរវល់ណាស់! | *knhom kaw jong juoy dae, pon-tae thngai nih knhom ro-vuol nah!* | *nhom kaw jong juoy dae, pon-tae ngai nih nhom l'vuul nah!* |
-| This food is delicious, but it's a little spicy. | ម្ហូបនេះក៏ឆ្ងាញ់ ប៉ុន្តែហឹរបន្តិច។ | *ma-hop nih kaw chnganh, pon-tae heul bon-tich.* | *ma-hop nih kaw chnganh, pon-tae heul n'tich.* |
+| I want to go too, but I don't have time. | ខ្ញុំ**ក៏**ចង់ទៅ**ដែរ** **ប៉ុន្តែ**ខ្ញុំអត់មានពេលទេ។ | *knhom **kaw** jong teuv **dae**, **pon-tae** knhom ot mean pel te.* | *nhom **kaw** jong teuv **dae**, **pon-tae** nhom ot mean pel te.* |
+| I want to help too, but I'm really busy today! | ខ្ញុំ**ក៏**ចង់ជួយ**ដែរ** **ប៉ុន្តែ**ថ្ងៃនេះខ្ញុំរវល់ណាស់! | *knhom **kaw** jong juoy **dae**, **pon-tae** thngai nih knhom ro-vuol nah!* | *nhom **kaw** jong juoy **dae**, **pon-tae** ngai nih nhom l'vuul nah!* |
+| This food is delicious, but it's a little spicy. | ម្ហូបនេះ**ក៏**ឆ្ងាញ់ **ប៉ុន្តែ**ហឹរបន្តិច។ | *ma-hop nih **kaw** chnganh, **pon-tae** heul bon-tich.* | *ma-hop nih **kaw** chnganh, **pon-tae** heul n'tich.* |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "'Prone to / easily happens': ងាយ (ngeay)"
+title: "Prone to / easily happens: ងាយ (ngeay)"
 description: "How to say something is 'prone to' happening or happens easily using ងាយ (ngeay)."
 khmer: "ងាយ"
 romanization: ["ngeay", "ngiey", "ngeay bat", "ngeay pro-lak", "ngeay baek", "ngeay cheu"]
@@ -26,9 +26,9 @@ Unlike English *"easy"*, everyday spoken Khmer does **not** use `ងាយ` (*ng
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| This key is really prone to getting lost! | កូនសោនេះងាយបាត់ណាស់! | *koun-sao nih ngeay bat nah!* |
-| White shirts get dirty very easily! | អាវពណ៌សងាយប្រឡាក់ណាស់! | *aav poa saw ngeay pro-lak nah!* |
-| He/she gets sick very easily! | គាត់ងាយឈឺណាស់! | *kuot ngeay cheu nah!* |
+| This key is really prone to getting lost! | កូនសោនេះ**ងាយ**បាត់ណាស់! | *koun-sao nih **ngeay** bat nah!* |
+| White shirts get dirty very easily! | អាវពណ៌ស**ងាយ**ប្រឡាក់ណាស់! | *aav poa saw **ngeay** pro-lak nah!* |
+| He/she gets sick very easily! | គាត់**ងាយ**ឈឺណាស់! | *kuot **ngeay** cheu nah!* |
 
 ## Notes & common mistakes
 

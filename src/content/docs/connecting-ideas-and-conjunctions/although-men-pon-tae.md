@@ -1,5 +1,5 @@
 ---
-title: "'Although' (real / past facts): មែន ប៉ុន្តែ (men, pon-tae)"
+title: "Although (real / past facts): មែន ប៉ុន្តែ (men, pon-tae)"
 description: "How to say 'although' for real or past facts using មែន (men) and ប៉ុន្តែ (pon-tae)."
 khmer: "មែន ... ប៉ុន្តែ"
 romanization: ["men, pon-tae", "men bontae", "men, bontae", "men", "bontae"]
@@ -27,10 +27,10 @@ To say *"Although [A], [B]"* for real facts or things that already happened, Khm
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Although the food was expensive, it was delicious. | ម្ហូបថ្លៃមែន ប៉ុន្តែឆ្ងាញ់។ | *ma-hop thlai men, pon-tae chnganh.* | — |
-| Although it was late, we still kept talking (with each other). | យប់មែន ប៉ុន្តែយើងនៅតែនិយាយគ្នា។ | *yup men, pon-tae yeung neuv tae ni-yeay knea.* | *yup men, pon-tae yeung neuv ta ni-yeay knea.* |
-| Although I was nervous, I talked to him in Khmer. | ភ័យមែន ប៉ុន្តែខ្ញុំនិយាយខ្មែរជាមួយគាត់។ | *phey men, pon-tae knhom ni-yeay khmae jea-muoy kuot.* | *phey men, pon-tae nhom ni-yeay khmae jea-muoy kuot.* |
-| Although she apologized, he was still upset. | គាត់សុំទោសមែន ប៉ុន្តែគាត់នៅតែអន់ចិត្ត។ | *kuot som-toh men, pon-tae kuot neuv tae on-jet.* | *kuot som-toh men, pon-tae kuot neuv ta on-jet.* |
+| Although the food was expensive, it was delicious. | ម្ហូបថ្លៃ**មែន** **ប៉ុន្តែ**ឆ្ងាញ់។ | *ma-hop thlai **men**, **pon-tae** chnganh.* | — |
+| Although it was late, we still kept talking (with each other). | យប់**មែន** **ប៉ុន្តែ**យើងនៅតែនិយាយគ្នា។ | *yup **men**, **pon-tae** yeung neuv tae ni-yeay knea.* | *yup **men**, **pon-tae** yeung neuv ta ni-yeay knea.* |
+| Although I was nervous, I talked to him in Khmer. | ភ័យ**មែន** **ប៉ុន្តែ**ខ្ញុំនិយាយខ្មែរជាមួយគាត់។ | *phey **men**, **pon-tae** knhom ni-yeay khmae jea-muoy kuot.* | *phey **men**, **pon-tae** nhom ni-yeay khmae jea-muoy kuot.* |
+| Although she apologized, he was still upset. | គាត់សុំទោស**មែន** **ប៉ុន្តែ**គាត់នៅតែអន់ចិត្ត។ | *kuot som-toh **men**, **pon-tae** kuot neuv tae on-jet.* | *kuot som-toh **men**, **pon-tae** kuot neuv ta on-jet.* |
 
 ## Notes & common mistakes
 

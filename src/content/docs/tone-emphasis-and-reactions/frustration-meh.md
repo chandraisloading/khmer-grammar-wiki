@@ -1,5 +1,5 @@
 ---
-title: "Frustration & disbelief ('why so ...?!'): ម្ល៉េះ (meh)"
+title: "Frustration & disbelief (why so?!): ម្ល៉េះ (meh)"
 description: "How to express frustration or disbelief after an adjective using ម្ល៉េះ (meh)."
 khmer: "ម្ល៉េះ"
 romanization: ["meh", "m'leh", "mleh"]
@@ -27,9 +27,9 @@ While its careful/textbook pronunciation is *m'leh*, in this exclamatory role `�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Why is it taking so long! / So slow! | យូរម្ល៉េះ! | *yuu meh!* | — |
-| Why so lazy! / So lazy! | ខ្ជិលម្ល៉េះ! | *k'jel meh!* | — |
-| Why is it so hot today?! | ថ្ងៃនេះក្តៅម្ល៉េះ! | *thngai nih kdav meh!* | *ngai nih kdav meh!* |
+| Why is it taking so long! / So slow! | យូរ**ម្ល៉េះ**! | *yuu **meh**!* | — |
+| Why so lazy! / So lazy! | ខ្ជិល**ម្ល៉េះ**! | *k'jel **meh**!* | — |
+| Why is it so hot today?! | ថ្ងៃនេះក្តៅ**ម្ល៉េះ**! | *thngai nih kdav **meh**!* | *ngai nih kdav **meh**!* |
 
 ## Notes & common mistakes
 

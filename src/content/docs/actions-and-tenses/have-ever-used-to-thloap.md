@@ -1,5 +1,5 @@
 ---
-title: "'Have ever / never / used to': ធ្លាប់ (thloap) & អត់ធ្លាប់ (ot thloap)"
+title: "Have ever / never / used to: ធ្លាប់ (thloap) & អត់ធ្លាប់ (ot thloap)"
 description: "How to express past experience or habits like 'have ever' and 'used to' using ធ្លាប់ (thloap)."
 khmer: "ធ្លាប់ / អត់ធ្លាប់ / ធ្លាប់ ... អត់?"
 romanization: ["thloap", "thloab", "thlop", "ot thloab", "ot thloap", "ot thlop", "thloab ... ot"]
@@ -37,11 +37,11 @@ To say someone has **never** done something before, negate it with `អត់ធ
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I've been to Cambodia twice. | ខ្ញុំធ្លាប់ទៅកម្ពុជាពីរដង។ | *knhom thloap teuv kam-pu-jea pii dong.* | *nhom thloap teuv kam-pu-jea pii dong.* |
-| Before, I used to live in Phnom Penh. | ពីមុន ខ្ញុំធ្លាប់នៅភ្នំពេញ។ | *pii mun, knhom thloap neuv phnom pinh.* | *pii mun, nhom thloap neuv phnom pinh.* |
-| I've never been to Japan. | ខ្ញុំអត់ធ្លាប់ទៅជប៉ុនទេ។ | *knhom ot thloap teuv ja-pon te.* | *nhom ot thloap teuv ja-pon te.* |
-| He/she has never eaten durian. | គាត់អត់ធ្លាប់ញ៉ាំទុរេនទេ។ | *kuot ot thloap nham tu-ren te.* | — |
-| Have you ever been to Siem Reap? | បងធ្លាប់ទៅសៀមរាបអត់? | *bong thloap teuv seam reap ot?* | — |
+| I've been to Cambodia twice. | ខ្ញុំ**ធ្លាប់**ទៅកម្ពុជាពីរដង។ | *knhom **thloap** teuv kam-pu-jea pii dong.* | *nhom **thloap** teuv kam-pu-jea pii dong.* |
+| Before, I used to live in Phnom Penh. | ពីមុន ខ្ញុំ**ធ្លាប់**នៅភ្នំពេញ។ | *pii mun, knhom **thloap** neuv phnom pinh.* | *pii mun, nhom **thloap** neuv phnom pinh.* |
+| I've never been to Japan. | ខ្ញុំ**អត់ធ្លាប់**ទៅជប៉ុនទេ។ | *knhom **ot thloap** teuv ja-pon te.* | *nhom **ot thloap** teuv ja-pon te.* |
+| He/she has never eaten durian. | គាត់**អត់ធ្លាប់**ញ៉ាំទុរេនទេ។ | *kuot **ot thloap** nham tu-ren te.* | — |
+| Have you ever been to Siem Reap? | បង**ធ្លាប់**ទៅសៀមរាប**អត់**? | *bong **thloap** teuv seam reap **ot**?* | — |
 
 :::tip[Everyday alternative: អត់ដែល (ot dael) for "never"]
 You will also frequently hear `អត់ដែល` (*ot dael*) (formal: `មិនដែល` *min dael*) used in the exact same slot as `អត់ធ្លាប់` (*ot thloap*) to mean *"never"*. For example: `ខ្ញុំអត់ដែលទៅជប៉ុនទេ។` (*knhom ot dael teuv ja-pon te.*, *"I've never been to Japan."*).

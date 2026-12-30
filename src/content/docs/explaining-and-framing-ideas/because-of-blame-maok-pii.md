@@ -1,5 +1,5 @@
 ---
-title: "Blaming / stressing the cause ('because of...!'): មកពី (maok pii)"
+title: "Blaming / stressing the cause (it's because of): មកពី (maok pii)"
 description: "How to stress a cause or blame someone with 'because of' using មកពី (maok pii)."
 khmer: "មកពី"
 romanization: ["maok pii", "mao pii", "mao-pi", "mok pii"]
@@ -37,9 +37,9 @@ In casual speech, `មក` (*maok*) drops its final *-k* so `មកពី` (*mao
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** Why didn't you go to the market?<br>**B:** Because of the rain! | **A:** ម៉េចបានអត់ទៅផ្សារ?<br>**B:** មកពីភ្លៀង! | **A:** *mech baan ot teuv phsaa?*<br>**B:** *maok pii phleang!* | **A:** *mech baan ot teuv phsaa?*<br>**B:** *mao-pii phleang!* |
-| **A:** Why didn't you come?<br>**B:** It's because you forgot to tell me! | **A:** ម៉េចបានអត់មក?<br>**B:** មកពីបងភ្លេចប្រាប់ខ្ញុំ! | **A:** *mech baan ot maok?*<br>**B:** *maok pii bong phlech prap knhom!* | **A:** *mech baan ot maok?*<br>**B:** *mao-pii bong phlech prap nhom!* |
-| **A:** Why did you arrive late?<br>**B:** It's because of traffic that it took me a whole hour! | **A:** ម៉េចបានមកយឺត?<br>**B:** មកពីស្ទះផ្លូវ បានជាខ្ញុំអស់មួយម៉ោងពេញ! | **A:** *mech baan maok yeut?*<br>**B:** *maok pii steah phleuv, baan jea knhom auh muoy maong pinh!* | **A:** *mech baan maok yeut?*<br>**B:** *mao-pii steah phleuv, baan jea nhom auh muoy maong pinh!* |
+| **A:** Why didn't you go to the market?<br>**B:** Because of the rain! | **A:** ម៉េចបានអត់ទៅផ្សារ?<br>**B:** **មកពី**ភ្លៀង! | **A:** *mech baan ot teuv phsaa?*<br>**B:** ***maok pii*** *phleang!* | **A:** *mech baan ot teuv phsaa?*<br>**B:** ***mao-pii*** *phleang!* |
+| **A:** Why didn't you come?<br>**B:** It's because you forgot to tell me! | **A:** ម៉េចបានអត់មក?<br>**B:** **មកពី**បងភ្លេចប្រាប់ខ្ញុំ! | **A:** *mech baan ot maok?*<br>**B:** ***maok pii*** *bong phlech prap knhom!* | **A:** *mech baan ot maok?*<br>**B:** ***mao-pii*** *bong phlech prap nhom!* |
+| **A:** Why did you arrive late?<br>**B:** It's because of traffic that it took me a whole hour! | **A:** ម៉េចបានមកយឺត?<br>**B:** **មកពី**ស្ទះផ្លូវ បានជាខ្ញុំអស់មួយម៉ោងពេញ! | **A:** *mech baan maok yeut?*<br>**B:** ***maok pii*** *steah phleuv, baan jea knhom auh muoy maong pinh!* | **A:** *mech baan maok yeut?*<br>**B:** ***mao-pii*** *steah phleuv, baan jea nhom auh muoy maong pinh!* |
 
 ## Notes & common mistakes
 

@@ -28,10 +28,10 @@ In casual speech, `រួចហើយ` (*ruoch haeuy*) often softens to `ruoch h
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I've already finished my homework. | ខ្ញុំធ្វើការងារផ្ទះរួចហើយ។ | *knhom thveu kaa-ngea phteah ruoch haeuy.* | *nhom thveu kaa-ngea phteah ruoch haeuy.* |
-| I've already finished eating. | ខ្ញុំញ៉ាំបាយរួចហើយ។ | *knhom nham baay ruoch haeuy.* | *nhom nham baay ruoch haeuy.* |
-| He/she has already finished showering. | គាត់ងូតទឹករួចហើយ។ | *kuot ngoot teuk ruoch haeuy.* | — |
-| I've already sent the email. | ខ្ញុំផ្ញើអ៊ីមែលរួចហើយ។ | *knhom phnhaeu email ruoch haeuy.* | *nhom phnhaeu email ruoch haeuy.* |
+| I've already finished my homework. | ខ្ញុំធ្វើការងារផ្ទះ**រួចហើយ**។ | *knhom thveu kaa-ngea phteah **ruoch haeuy**.* | *nhom thveu kaa-ngea phteah **ruoch haeuy**.* |
+| I've already finished eating. | ខ្ញុំញ៉ាំបាយ**រួចហើយ**។ | *knhom nham baay **ruoch haeuy**.* | *nhom nham baay **ruoch haeuy**.* |
+| He/she has already finished showering. | គាត់ងូតទឹក**រួចហើយ**។ | *kuot ngoot teuk **ruoch haeuy**.* | — |
+| I've already sent the email. | ខ្ញុំផ្ញើអ៊ីមែល**រួចហើយ**។ | *knhom phnhaeu email **ruoch haeuy**.* | *nhom phnhaeu email **ruoch haeuy**.* |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "'But': ប៉ុន្តែ (pon-tae) / តែ (tae)"
+title: "But: ប៉ុន្តែ (pon-tae) / តែ (tae)"
 description: "How to connect contrasting ideas using ប៉ុន្តែ (pon-tae) or casual តែ (tae)."
 khmer: "ប៉ុន្តែ / តែ"
 romanization: ["pon-tae", "bontae", "bon-tae", "tae", "ta"]
@@ -26,12 +26,12 @@ In everyday spoken Khmer, speakers also frequently shorten `ប៉ុន្ត�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I want to go, but I'm very busy! | ខ្ញុំចង់ទៅ ប៉ុន្តែខ្ញុំរវល់ណាស់! | *knhom jong teuv, pon-tae knhom ro-vuol nah!* | *nhom jong teuv, pon-tae nhom l'vuul nah!* |
-| This restaurant is delicious, but a little expensive. | ហាងនេះឆ្ងាញ់ ប៉ុន្តែថ្លៃបន្តិច។ | *haang nih chnganh, pon-tae thlai bon-tich.* | *haang nih chnganh, pon-tae thlai n'tich.* |
-| Today is hot, but it's breezy. | ថ្ងៃនេះក្តៅ ប៉ុន្តែមានខ្យល់។ | *thngai nih kdav, pon-tae mean khyol.* | *ngai nih kdav, pon-tae mean khyol.* |
-| He/she just started learning Khmer, but speaks very clearly! | គាត់រៀនខ្មែរថ្មីៗ ប៉ុន្តែនិយាយច្បាស់ណាស់! | *kuot rean khmae thmey-thmey, pon-tae ni-yeay chbah nah!* | — |
-| I called him/her, but they didn't pick up. | ខ្ញុំខលទៅគាត់ ប៉ុន្តែគាត់អត់លើក។ | *knhom call teuv kuot, pon-tae kuot ot leuk.* | *nhom call teuv kuot, pon-tae kuot ot leuk.* |
-| I'm tired, but I'm happy! *(casual `តែ`)* | ខ្ញុំហត់ តែខ្ញុំសប្បាយចិត្ត! | *knhom hot, tae knhom sab-baay-jet!* | *nhom hot, ta nhom sab-baay-jet!* |
+| I want to go, but I'm very busy! | ខ្ញុំចង់ទៅ **ប៉ុន្តែ**ខ្ញុំរវល់ណាស់! | *knhom jong teuv, **pon-tae** knhom ro-vuol nah!* | *nhom jong teuv, **pon-tae** nhom l'vuul nah!* |
+| This restaurant is delicious, but a little expensive. | ហាងនេះឆ្ងាញ់ **ប៉ុន្តែ**ថ្លៃបន្តិច។ | *haang nih chnganh, **pon-tae** thlai bon-tich.* | *haang nih chnganh, **pon-tae** thlai n'tich.* |
+| Today is hot, but it's breezy. | ថ្ងៃនេះក្តៅ **ប៉ុន្តែ**មានខ្យល់។ | *thngai nih kdav, **pon-tae** mean khyol.* | *ngai nih kdav, **pon-tae** mean khyol.* |
+| He/she just started learning Khmer, but speaks very clearly! | គាត់រៀនខ្មែរថ្មីៗ **ប៉ុន្តែ**និយាយច្បាស់ណាស់! | *kuot rean khmae thmey-thmey, **pon-tae** ni-yeay chbah nah!* | — |
+| I called him/her, but they didn't pick up. | ខ្ញុំខលទៅគាត់ **ប៉ុន្តែ**គាត់អត់លើក។ | *knhom call teuv kuot, **pon-tae** kuot ot leuk.* | *nhom call teuv kuot, **pon-tae** kuot ot leuk.* |
+| I'm tired, but I'm happy! *(casual `តែ`)* | ខ្ញុំហត់ **តែ**ខ្ញុំសប្បាយចិត្ត! | *knhom hot, **tae** knhom sab-baay-jet!* | *nhom hot, **ta** nhom sab-baay-jet!* |
 
 ## Notes & common mistakes
 

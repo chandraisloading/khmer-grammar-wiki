@@ -1,5 +1,5 @@
 ---
-title: "'While you're at it' (favors & suggestions): ផង (phong)"
+title: "While you're at it (favors & suggestions): ផង (phong)"
 description: "How to make friendly favors and suggestions with 'while you're at it' using ផង (phong)."
 khmer: "ផង"
 romanization: ["phong", "paong"]
@@ -29,9 +29,9 @@ It is one of the most natural ways to ask someone for a small favor, especially 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** I'm going to the market.<br>**B:** Buy some veggies while you're at it! | **A:** ខ្ញុំទៅផ្សារ។<br>**B:** ទិញបន្លែផង! | **A:** *knhom teuv phsaa.*<br>**B:** *tinh bon-lae phong!* | **A:** *nhom teuv phsaa.*<br>**B:** *tinh bon-lae phong!* |
-| You're at the cafe? Get me something too. | បងនៅហាងកាហ្វេ? ទិញឲ្យផង។ | *bong neuv haang kaa-fe? tinh aoy phong.* | — |
-| Help close the door as well. | ជួយបិទទ្វារផង។ | *juoy beut tvea phong.* | — |
+| **A:** I'm going to the market.<br>**B:** Buy some veggies while you're at it! | **A:** ខ្ញុំទៅផ្សារ។<br>**B:** ទិញបន្លែ**ផង**! | **A:** *knhom teuv phsaa.*<br>**B:** *tinh bon-lae **phong**!* | **A:** *nhom teuv phsaa.*<br>**B:** *tinh bon-lae **phong**!* |
+| You're at the cafe? Get me something too. | បងនៅហាងកាហ្វេ? ទិញឲ្យ**ផង**។ | *bong neuv haang kaa-fe? tinh aoy **phong**.* | — |
+| Help close the door as well. | ជួយបិទទ្វារ**ផង**។ | *juoy beut tvea **phong**.* | — |
 
 ## Notes & common mistakes
 

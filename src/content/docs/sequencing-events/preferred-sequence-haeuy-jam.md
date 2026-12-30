@@ -1,5 +1,5 @@
 ---
-title: "Preferred sequence ('do a first, then b'): សិន ហើយចាំ (sin haeuy jam)"
+title: "Do this first, then that: preferred sequence using សិន ហើយចាំ (sin haeuy jam)"
 description: "How to recommend doing one action before another using សិន ហើយចាំ (sin haeuy jam)."
 khmer: "សិន ហើយចាំ"
 romanization: ["sin haeuy jam", "sin haeuy cham", "haeuy cham", "haey cham", "haeuy jam"]
@@ -30,9 +30,9 @@ Saying `A សិន ហើយចាំ B` (*A sin haeuy jam B*) implies that the
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Eat first, and then go *(nuance: it's better to eat before going)*. | ញ៉ាំបាយសិនហើយចាំទៅ។ | *nham baay sin haeuy jam teuv.* | — |
-| I'll have coffee first, and then work *(nuance: I'd rather have my coffee first before working)*. | ខ្ញុំផឹកកាហ្វេសិនហើយចាំធ្វើការ។ | *knhom pheuk kaa-fe sin haeuy jam thveu kaa.* | *nhom pheuk kaa-fe sin haeuy jam thveu kaa.* |
-| Think it through carefully first, and then decide *(nuance: it's better to think first before deciding)*. | គិតឲ្យស្រួលបួលសិនហើយចាំសម្រេចចិត្ត។ | *kit aoy sruol buol sin haeuy jam som-rech jet.* | — |
+| Eat first, and then go *(nuance: it's better to eat before going)*. | ញ៉ាំបាយ**សិនហើយចាំ**ទៅ។ | *nham baay **sin haeuy jam** teuv.* | — |
+| I'll have coffee first, and then work *(nuance: I'd rather have my coffee first before working)*. | ខ្ញុំផឹកកាហ្វេ**សិនហើយចាំ**ធ្វើការ។ | *knhom pheuk kaa-fe **sin haeuy jam** thveu kaa.* | *nhom pheuk kaa-fe **sin haeuy jam** thveu kaa.* |
+| Think it through carefully first, and then decide *(nuance: it's better to think first before deciding)*. | គិតឲ្យស្រួលបួល**សិនហើយចាំ**សម្រេចចិត្ត។ | *kit aoy sruol buol **sin haeuy jam** som-rech jet.* | — |
 
 ## Notes & common mistakes
 

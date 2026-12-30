@@ -1,5 +1,5 @@
 ---
-title: "No matter ('no matter a, b'): ក៏ (kaw)"
+title: "No matter what: ក៏ (kaw)"
 description: "How to say 'no matter...' or 'regardless of...' between two clauses using ក៏ (kaw)."
 khmer: "ក៏"
 romanization: ["kaw", "gaw", "kor", "ko"]
@@ -32,10 +32,10 @@ It is one of the most useful everyday connectors in Khmer and works in two main 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| No matter where we eat, I'm fine with it. | ញ៉ាំនៅណា ក៏ទៅបាន។ | *nham neuv naa, kaw teuv baan.* | — |
-| No matter that I can't understand Khmer, I still like listening to Khmer music. | ស្ដាប់ខ្មែរអត់បាន ក៏ចូលចិត្តស្ដាប់បទខ្មែរ។ | *s'daap khmae ot baan, kaw jol-jet s'daap bot khmae.* | — |
-| Whatever / anything is fine. *(lit. "No matter what, it's fine.")* | អីក៏បាន។ | *ey kaw baan.* | — |
-| No matter how busy she is, she always calls her parents. | គាត់រវល់ប៉ុណ្ណា ក៏ខលទៅប៉ាម៉ាក់រហូត។ | *kuot ro-vuol pon-naa, kaw call teuv paa mak ro-hoat.* | *kuot l'vuul p'naa, kaw call teuv paa mak lo'hoat.* |
+| No matter where we eat, I'm fine with it. | ញ៉ាំនៅណា **ក៏**ទៅបាន។ | *nham neuv naa, **kaw** teuv baan.* | — |
+| No matter that I can't understand Khmer, I still like listening to Khmer music. | ស្ដាប់ខ្មែរអត់បាន **ក៏**ចូលចិត្តស្ដាប់បទខ្មែរ។ | *s'daap khmae ot baan, **kaw** jol-jet s'daap bot khmae.* | — |
+| Whatever / anything is fine. *(lit. "No matter what, it's fine.")* | អី**ក៏**បាន។ | *ey **kaw** baan.* | — |
+| No matter how busy she is, she always calls her parents. | គាត់រវល់ប៉ុណ្ណា **ក៏**ខលទៅប៉ាម៉ាក់រហូត។ | *kuot ro-vuol pon-naa, **kaw** call teuv paa mak ro-hoat.* | *kuot l'vuul p'naa, **kaw** call teuv paa mak lo'hoat.* |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "'Like this' vs. 'like that': អញ្ចេះ (an-jeh) & អញ្ចឹង (an-jung)"
+title: "Like this vs. like that: អញ្ចេះ (an-jeh) & អញ្ចឹង (an-jung)"
 description: "How to contrast 'like this' with អញ្ចេះ (an-jeh) and 'like that' with អញ្ចឹង (an-jung)."
 khmer: "អញ្ចេះ / អញ្ចឹង"
 romanization: ["an-jeh", "anh-jeh", "n'jeh", "jeh", "an-jung", "anh-jung", "n'jung", "jung"]
@@ -31,12 +31,12 @@ In casual speech, both words drop their opening *a-*, sounding like `n'jeh` / `j
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Do it like this. *(showing how / current situation)* | ធ្វើអញ្ចេះ។ | *thveu an-jeh.* | *thveu n'jeh.* |
-| Dance like this! *(chorus of the popular [Rom An-Jeh song](https://www.youtube.com/watch?v=AXK5P7Wab-4))* | រាំអញ្ចេះ! | *rom an-jeh!* | *rom n'jeh!* |
-| Saying it like this is fine too. | និយាយអញ្ចេះក៏បានដែរ។ | *ni-yeay an-jeh kaw baan dae.* | *ni-yeay n'jeh kaw baan dae.* |
-| I didn't think that way. | ខ្ញុំអត់បានគិតអញ្ចឹងទេ។ | *knhom ot baan kit an-jung te.* | *nhom ot baan kit n'jung te.* |
-| Don't do that! / Don't act like that! | កុំធ្វើអញ្ចឹង! | *kom thveu an-jung!* | *kom thveu n'jung!* |
-| It's not like that. | វាអត់មែនអញ្ចឹងទេ។ | *vea ot men an-jung te.* | *vea ot men n'jung te.* |
+| Do it like this. *(showing how / current situation)* | ធ្វើ**អញ្ចេះ**។ | *thveu **an-jeh**.* | *thveu **n'jeh**.* |
+| Dance like this! *(chorus of the popular [Rom An-Jeh song](https://www.youtube.com/watch?v=AXK5P7Wab-4))* | រាំ**អញ្ចេះ**! | *rom **an-jeh**!* | *rom **n'jeh**!* |
+| Saying it like this is fine too. | និយាយ**អញ្ចេះ**ក៏បានដែរ។ | *ni-yeay **an-jeh** kaw baan dae.* | *ni-yeay **n'jeh** kaw baan dae.* |
+| I didn't think that way. | ខ្ញុំអត់បានគិត**អញ្ចឹង**ទេ។ | *knhom ot baan kit **an-jung** te.* | *nhom ot baan kit **n'jung** te.* |
+| Don't do that! / Don't act like that! | កុំធ្វើ**អញ្ចឹង**! | *kom thveu **an-jung**!* | *kom thveu **n'jung**!* |
+| It's not like that. | វាអត់មែន**អញ្ចឹង**ទេ។ | *vea ot men **an-jung** te.* | *vea ot men **n'jung** te.* |
 
 ## Notes & common mistakes
 

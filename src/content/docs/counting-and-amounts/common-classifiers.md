@@ -1,5 +1,5 @@
 ---
-title: "Common classifiers: នាក់ (neak), ក្បាល (kbaal), & More"
+title: "Common classifiers: នាក់ (neak), ក្បាល (kbaal), & more"
 description: "How to use classifiers like នាក់ (neak) and ក្បាល (kbaal) when counting nouns."
 khmer: "នាក់ / ក្បាល / ដើម / គ្រាប់ / គ្រឿង / ដុំ"
 romanization: ["neak", "kbaal", "kbaa", "daeum", "kroap", "kreung", "kroeung", "dom"]
@@ -36,14 +36,14 @@ In fast speech, `មួយ` (*muoy*, "one") compresses to `m'-` before classifie
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| How many people? | មានប៉ុន្មាននាក់? | *mean pon-maan neak?* | *mean p'maan neak?* |
-| three students | សិស្សបីនាក់ | *seh bey neak* | — |
-| two dogs | ឆ្កែពីរក្បាល | *chkae pii kbaal* | *chkae pii kbaa* |
-| five pens | ប៊ិចប្រាំដើម | *bich pram daeum* | — |
-| four trees | ដើមឈើបួនដើម | *daeum cheu buon daeum* | — |
-| one medicine tablet | ថ្នាំមួយគ្រាប់ | *th'nam muoy kroap* | *th'nam m'kroap* |
-| two phones | ទូរស័ព្ទពីរគ្រឿង | *tuu-ro-sop pii kreung* | *tuu-r'sop pii kreung* |
-| two scoops of ice cream | ការ៉េមពីរដុំ | *kaa-rem pii dom* | — |
+| How many people? | មានប៉ុន្មាន**នាក់**? | *mean pon-maan **neak**?* | *mean p'maan **neak**?* |
+| three students | សិស្សបី**នាក់** | *seh bey **neak*** | — |
+| two dogs | ឆ្កែពីរ**ក្បាល** | *chkae pii **kbaal*** | *chkae pii **kbaa*** |
+| five pens | ប៊ិចប្រាំ**ដើម** | *bich pram **daeum*** | — |
+| four trees | ដើមឈើបួន**ដើម** | *daeum cheu buon **daeum*** | — |
+| one medicine tablet | ថ្នាំមួយ**គ្រាប់** | *th'nam muoy **kroap*** | *th'nam m'**kroap*** |
+| two phones | ទូរស័ព្ទពីរ**គ្រឿង** | *tuu-ro-sop pii **kreung*** | *tuu-r'sop pii **kreung*** |
+| two scoops of ice cream | ការ៉េមពីរ**ដុំ** | *kaa-rem pii **dom*** | — |
 
 ## Tricky case: when the noun matches its classifier
 

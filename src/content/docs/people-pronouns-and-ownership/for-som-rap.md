@@ -1,5 +1,5 @@
 ---
-title: "'For someone': សម្រាប់ (som-rap)"
+title: "For someone: សម្រាប់ (som-rap)"
 description: "How to use សម្រាប់ (som-rap) for 'for' with intended recipients or perspectives."
 khmer: "សម្រាប់"
 romanization: ["som-rap", "som-rab", "sam-rap", "s'rap"]
@@ -35,9 +35,9 @@ In casual speech, the first syllable of `សម្រាប់` (*som-rap*) can 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| This is for you. | នេះសម្រាប់បង។ | *nih som-rap bong.* | — |
-| This gift is for Mom. | កាដូនេះសម្រាប់ម៉ាក់។ | *kaa-do nih som-rap mak.* | — |
-| For me, this food is very delicious! | សម្រាប់ខ្ញុំ ម្ហូបនេះឆ្ងាញ់ណាស់! | *som-rap knhom, ma-hop nih chnganh nah!* | *som-rap nhom, ma-hop nih chnganh nah!* |
+| This is for you. | នេះ**សម្រាប់**បង។ | *nih **som-rap** bong.* | — |
+| This gift is for Mom. | កាដូនេះ**សម្រាប់**ម៉ាក់។ | *kaa-do nih **som-rap** mak.* | — |
+| For me, this food is very delicious! | **សម្រាប់**ខ្ញុំ ម្ហូបនេះឆ្ងាញ់ណាស់! | ***som-rap*** *knhom, ma-hop nih chnganh nah!* | ***som-rap*** *nhom, ma-hop nih chnganh nah!* |
 
 ## When not to use `សម្រាប់` (*som-rap*)
 

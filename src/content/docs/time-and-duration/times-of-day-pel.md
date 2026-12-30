@@ -38,12 +38,12 @@ In casual speech, `ថ្ងៃ` (*thngai*) drops its opening *th-* to `ngai` (`
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| In the morning I like to drink coffee. | ពេលព្រឹកខ្ញុំចូលចិត្តផឹកកាហ្វេ។ | *pel preuk knhom jol-jet pheuk kaa-fe.* | *pel preuk nhom jol-jet pheuk kaa-fe.* |
-| Where do you eat lunch at noon? | ថ្ងៃត្រង់បងញ៉ាំបាយនៅណា? | *thngai trong bong nham baay neuv naa?* | *ngai trong bong nham baay neuv naa?* |
-| In the afternoon it is very hot. | ពេលរសៀលមេឃក្តៅណាស់។ | *pel ro-seal mek kdav nah.* | — |
-| This evening we will go watch a movie together. | ល្ងាចនេះយើងនឹងទៅមើលរឿងជាមួយគ្នា។ | *l'ngeach nih yeung neung teuv meul reung jea-muoy knea.* | — |
-| At night I study Khmer. | ពេលយប់ខ្ញុំរៀនភាសាខ្មែរ។ | *pel yup knhom rean phea-saa khmae.* | *pel yup nhom rean phea-saa khmae.* |
-| Tomorrow morning he/she is going to Angkor Wat. | ព្រឹកស្អែកគាត់ទៅអង្គរវត្ត។ | *preuk s'aek kuot teuv ang-kaw wat.* | — |
+| In the morning I like to drink coffee. | **ពេលព្រឹក**ខ្ញុំចូលចិត្តផឹកកាហ្វេ។ | ***pel preuk*** *knhom jol-jet pheuk kaa-fe.* | ***pel preuk*** *nhom jol-jet pheuk kaa-fe.* |
+| Where do you eat lunch at noon? | **ថ្ងៃត្រង់**បងញ៉ាំបាយនៅណា? | ***thngai trong*** *bong nham baay neuv naa?* | ***ngai trong*** *bong nham baay neuv naa?* |
+| In the afternoon it is very hot. | **ពេលរសៀល**មេឃក្តៅណាស់។ | ***pel ro-seal*** *mek kdav nah.* | — |
+| This evening we will go watch a movie together. | **ល្ងាចនេះ**យើងនឹងទៅមើលរឿងជាមួយគ្នា។ | ***l'ngeach nih*** *yeung neung teuv meul reung jea-muoy knea.* | — |
+| At night I study Khmer. | **ពេលយប់**ខ្ញុំរៀនភាសាខ្មែរ។ | ***pel yup*** *knhom rean phea-saa khmae.* | ***pel yup*** *nhom rean phea-saa khmae.* |
+| Tomorrow morning he/she is going to Angkor Wat. | **ព្រឹកស្អែក**គាត់ទៅអង្គរវត្ត។ | ***preuk s'aek*** *kuot teuv ang-kaw wat.* | — |
 
 ## Notes & common mistakes
 

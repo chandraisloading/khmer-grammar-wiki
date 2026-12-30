@@ -26,10 +26,10 @@ In casual speech, its more complete form `យ៉ាងម៉េច` (*yaang mech
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| How do you say this in Khmer? | អានេះខ្មែរថាម៉េច? | *a-nih khmae thaa mech?* |
-| How do you do it? / What do we do? | ធ្វើម៉េច? | *thveu mech?* |
-| How do you make this dish? | ម្ហូបនេះធ្វើម៉េច? | *ma-hop nih thveu mech?* |
-| How do you read/pronounce this word? | ពាក្យនេះអានម៉េច? | *peak nih aan mech?* |
+| How do you say this in Khmer? | អានេះខ្មែរថា**ម៉េច**? | *a-nih khmae thaa **mech**?* |
+| How do you do it? / What do we do? | ធ្វើ**ម៉េច**? | *thveu **mech**?* |
+| How do you make this dish? | ម្ហូបនេះធ្វើ**ម៉េច**? | *ma-hop nih thveu **mech**?* |
+| How do you read/pronounce this word? | ពាក្យនេះអាន**ម៉េច**? | *peak nih aan **mech**?* |
 
 ## Notes & common mistakes
 

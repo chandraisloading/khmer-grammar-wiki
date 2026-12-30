@@ -31,11 +31,11 @@ Unlike English, Khmer keeps `អី` (*ey*) in the **same spot where the answer 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| What is this? | នេះអីគេ? | *nih ey ke?* | — |
-| Mom, what are you eating? | ម៉ាក់ញ៉ាំអី? | *mak nham ey?* | — |
-| Dad, what are you doing? | ប៉ាកំពុងធ្វើអី? | *paa kom-pong thveu ey?* | *paa k'pong thveu ey?* |
-| What do you want to buy? | បងចង់ទិញអី? | *bong jong tinh ey?* | — |
-| What is your name? | អូនឈ្មោះអី? | *oun chmuoh ey?* | — |
+| What is this? | នេះ**អីគេ**? | *nih **ey ke**?* | — |
+| Mom, what are you eating? | ម៉ាក់ញ៉ាំ**អី**? | *mak nham **ey**?* | — |
+| Dad, what are you doing? | ប៉ាកំពុងធ្វើ**អី**? | *paa kom-pong thveu **ey**?* | *paa k'pong thveu **ey**?* |
+| What do you want to buy? | បងចង់ទិញ**អី**? | *bong jong tinh **ey**?* | — |
+| What is your name? | អូនឈ្មោះ**អី**? | *oun chmuoh **ey**?* | — |
 
 :::note[Next: asking 'what' for opinions, speech, or elaboration]
 `អី` (*ey*) covers concrete things and activities, but when English *"What...?"* asks for an **opinion**, **what someone said**, **what to do**, or **elaboration/characteristics**, Khmer switches to `ម៉េច` (*mech*) instead. Continue to [Asking 'What' for Opinions, Speech, or Elaboration: ម៉េច (mech)](/khmer-grammar-wiki/asking-questions/what-using-mech/).

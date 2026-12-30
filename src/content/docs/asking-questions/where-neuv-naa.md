@@ -27,12 +27,12 @@ Just like other Khmer question words, `នៅណា?` (*neuv naa?*) stays **at t
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Where are you? | បងនៅណា? | *bong neuv naa?* | — |
-| Where is the bathroom? | បន្ទប់ទឹកនៅណា? | *bon-top teuk neuv naa?* | *b'top teuk neuv naa?* |
-| Where is your house? | ផ្ទះបងនៅណា? | *phteah bong neuv naa?* | — |
-| Where is my phone? | ទូរស័ព្ទខ្ញុំនៅណា? | *tuu-ro-sop knhom neuv naa?* | *tuu-r'sop nhom neuv naa?* |
-| Where do you work? | បងធ្វើការនៅណា? | *bong thveu kaa neuv naa?* | — |
-| Where are you eating? | ញ៉ាំបាយនៅណា? | *nham baay neuv naa?* | — |
+| Where are you? | បង**នៅណា**? | *bong **neuv naa**?* | — |
+| Where is the bathroom? | បន្ទប់ទឹក**នៅណា**? | *bon-top teuk **neuv naa**?* | *b'top teuk **neuv naa**?* |
+| Where is your house? | ផ្ទះបង**នៅណា**? | *phteah bong **neuv naa**?* | — |
+| Where is my phone? | ទូរស័ព្ទខ្ញុំ**នៅណា**? | *tuu-ro-sop knhom **neuv naa**?* | *tuu-r'sop nhom **neuv naa**?* |
+| Where do you work? | បងធ្វើការ**នៅណា**? | *bong thveu kaa **neuv naa**?* | — |
+| Where are you eating? | ញ៉ាំបាយ**នៅណា**? | *nham baay **neuv naa**?* | — |
 
 ## Notes & common mistakes
 

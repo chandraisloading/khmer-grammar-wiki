@@ -1,5 +1,5 @@
 ---
-title: "'Before' (events & timing): មុន (mun) & មុនពេល (mun pel)"
+title: "Before (events & timing): មុន (mun) & មុនពេល (mun pel)"
 description: "How to say 'before' when connecting events using មុន (mun) and មុនពេល (mun pel)."
 khmer: "មុន / មុនពេល / មុនហ្នឹង"
 romanization: ["mun pel", "mun", "mon", "mon pel", "mun nung", "mun neng"]
@@ -29,17 +29,17 @@ To express *"before"* when connecting two events, Khmer uses `មុន` (*mun*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Before going to work, I drink coffee. | មុនពេលទៅធ្វើការ ខ្ញុំផឹកកាហ្វេ។ | *mun pel teuv thveu kaa, knhom pheuk kaa-fe.* | *mun pel teuv thveu kaa, nhom pheuk kaa-fe.* |
-| Before eating, wash your hands first. | មុនពេលញ៉ាំបាយ លាងដៃសិន។ | *mun pel nham baay, leang dai sin.* | — |
-| Before he/she arrived, we had already cleaned the house. | មុនពេលគាត់មកដល់ យើងសម្អាតផ្ទះរួចហើយ។ | *mun pel kuot maok dol, yeung som-aat phteah ruoch haeuy.* | *mun pel kuot ma'dol, yeung som-aat phteah ruoch haeuy.* |
+| Before going to work, I drink coffee. | **មុនពេល**ទៅធ្វើការ ខ្ញុំផឹកកាហ្វេ។ | ***mun pel*** *teuv thveu kaa, knhom pheuk kaa-fe.* | ***mun pel*** *teuv thveu kaa, nhom pheuk kaa-fe.* |
+| Before eating, wash your hands first. | **មុនពេល**ញ៉ាំបាយ លាងដៃសិន។ | ***mun pel*** *nham baay, leang dai sin.* | — |
+| Before he/she arrived, we had already cleaned the house. | **មុនពេល**គាត់មកដល់ យើងសម្អាតផ្ទះរួចហើយ។ | ***mun pel*** *kuot maok dol, yeung som-aat phteah ruoch haeuy.* | ***mun pel*** *kuot ma'dol, yeung som-aat phteah ruoch haeuy.* |
 
 ### 2. In the middle of a sentence (`មុន` *mun*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Wash your hands before eating. | លាងដៃមុនញ៉ាំបាយ។ | *leang dai mun nham baay.* | — |
-| I arrived before 5 o'clock. | ខ្ញុំមកដល់មុនម៉ោងប្រាំ។ | *knhom maok dol mun maong pram.* | *nhom ma'dol mun maong pram.* |
-| I learned to speak Khmer before learning to read. | ខ្ញុំរៀននិយាយខ្មែរមុនរៀនអាន។ | *knhom rean ni-yeay khmae mun rean aan.* | *nhom rean ni-yeay khmae mun rean aan.* |
+| Wash your hands before eating. | លាងដៃ**មុន**ញ៉ាំបាយ។ | *leang dai **mun** nham baay.* | — |
+| I arrived before 5 o'clock. | ខ្ញុំមកដល់**មុន**ម៉ោងប្រាំ។ | *knhom maok dol **mun** maong pram.* | *nhom ma'dol **mun** maong pram.* |
+| I learned to speak Khmer before learning to read. | ខ្ញុំរៀននិយាយខ្មែរ**មុន**រៀនអាន។ | *knhom rean ni-yeay khmae **mun** rean aan.* | *nhom rean ni-yeay khmae **mun** rean aan.* |
 
 :::tip[Common phrase: មុនហ្នឹង (mun nung), "just now / just before"]
 `មុនហ្នឹង` (*mun nung*) is a common everyday way to say *"just now"* or *"just before"*. For example: `ខ្ញុំញ៉ាំបាយមុនហ្នឹង។` (*knhom nham baay mun nung.*, *"I just ate."*).

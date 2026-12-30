@@ -1,5 +1,5 @@
 ---
-title: "'Not really / not very': អត់សូវ / មិនសូវ (ot seuv / min seuv)"
+title: "Not really / not very: អត់សូវ / មិនសូវ (ot seuv / min seuv)"
 description: "How to soften negation to say 'not really' or 'not very' using អត់សូវ (ot seuv)."
 khmer: "អត់សូវ / មិនសូវ"
 romanization: ["ot seuv", "men seuv", "min seuv", "ot sov", "men sov", "seuv"]
@@ -29,12 +29,12 @@ They soften plain negation so your statement sounds polite and natural rather th
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I don't really like rain. | ខ្ញុំអត់សូវចូលចិត្តភ្លៀងទេ។ | *knhom ot seuv jol-jet phleang te.* | *nhom ot seuv jol-jet phleang te.* |
-| Sleeping late isn't very good (for you). | គេងយឺតមិនសូវល្អទេ។ | *keng yeut min seuv la-aw te.* | — |
-| Today I'm not feeling very well. | ថ្ងៃនេះខ្ញុំអត់សូវស្រួលខ្លួនទេ។ | *thngai nih knhom ot seuv sruol khluon te.* | *ngai nih nhom ot seuv sruol khluon te.* |
-| This food isn't very delicious. *(softer than calling it bad)* | ម្ហូបនេះអត់សូវឆ្ងាញ់ទេ។ | *ma-hop nih ot seuv chnganh te.* | — |
-| I don't really know. | ខ្ញុំអត់សូវដឹងទេ។ | *knhom ot seuv deung te.* | *nhom ot seuv deung te.* |
-| He/she doesn't really talk much. | គាត់មិនសូវនិយាយច្រើនទេ។ | *kuot min seuv ni-yeay jreun te.* | — |
+| I don't really like rain. | ខ្ញុំ**អត់សូវ**ចូលចិត្តភ្លៀង**ទេ**។ | *knhom **ot seuv** jol-jet phleang **te**.* | *nhom **ot seuv** jol-jet phleang **te**.* |
+| Sleeping late isn't very good (for you). | គេងយឺត**មិនសូវ**ល្អ**ទេ**។ | *keng yeut **min seuv** la-aw **te**.* | — |
+| Today I'm not feeling very well. | ថ្ងៃនេះខ្ញុំ**អត់សូវ**ស្រួលខ្លួន**ទេ**។ | *thngai nih knhom **ot seuv** sruol khluon **te**.* | *ngai nih nhom **ot seuv** sruol khluon **te**.* |
+| This food isn't very delicious. *(softer than calling it bad)* | ម្ហូបនេះ**អត់សូវ**ឆ្ងាញ់**ទេ**។ | *ma-hop nih **ot seuv** chnganh **te**.* | — |
+| I don't really know. | ខ្ញុំ**អត់សូវ**ដឹង**ទេ**។ | *knhom **ot seuv** deung **te**.* | *nhom **ot seuv** deung **te**.* |
+| He/she doesn't really talk much. | គាត់**មិនសូវ**និយាយច្រើន**ទេ**។ | *kuot **min seuv** ni-yeay jreun **te**.* | — |
 
 ## Notes & common mistakes
 

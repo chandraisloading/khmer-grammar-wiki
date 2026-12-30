@@ -1,5 +1,5 @@
 ---
-title: "'At least': យ៉ាងតិច (yang tich)"
+title: "At least: យ៉ាងតិច (yang tich)"
 description: "How to say 'at least' before a number, time, or amount using យ៉ាងតិច (yang tich)."
 khmer: "យ៉ាងតិច"
 romanization: ["yang tich", "yang-tich", "yang tik", "yang-tik", "yang tech", "yaang tech"]
@@ -26,10 +26,10 @@ related:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Each village has at least one wat (Buddhist temple). | មួយភូមិមានវត្តយ៉ាងតិចមួយ។ | *muoy phuum mean wat yang-tich muoy.* | — |
-| At least two hours. | យ៉ាងតិចពីរម៉ោង។ | *yang tich pii maong.* | — |
-| You need at least ten dollars. | ត្រូវការលុយយ៉ាងតិចដប់ដុល្លារ។ | *trov-kaa luoy yang tich dop do-laa.* | — |
-| I drink at least two liters of water a day. | ខ្ញុំផឹកទឹកយ៉ាងតិចពីរលីត្រក្នុងមួយថ្ងៃ។ | *knhom pheuk teuk yang tich pii lit knong muoy thngai.* | *nhom pheuk teuk yang tich pii lit knong m'ngai.* |
+| Each village has at least one wat (Buddhist temple). | មួយភូមិមានវត្ត**យ៉ាងតិច**មួយ។ | *muoy phuum mean wat **yang-tich** muoy.* | — |
+| At least two hours. | **យ៉ាងតិច**ពីរម៉ោង។ | ***yang tich*** *pii maong.* | — |
+| You need at least ten dollars. | ត្រូវការលុយ**យ៉ាងតិច**ដប់ដុល្លារ។ | *trov-kaa luoy **yang tich** dop do-laa.* | — |
+| I drink at least two liters of water a day. | ខ្ញុំផឹកទឹក**យ៉ាងតិច**ពីរលីត្រក្នុងមួយថ្ងៃ។ | *knhom pheuk teuk **yang tich** pii lit knong muoy thngai.* | *nhom pheuk teuk **yang tich** pii lit knong m'ngai.* |
 
 ## Notes & common mistakes
 

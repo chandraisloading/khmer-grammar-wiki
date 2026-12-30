@@ -1,5 +1,5 @@
 ---
-title: "'A Few': ពីរបី (pii-bey)"
+title: "A few: ពីរបី (pii-bey)"
 description: "How to say 'a few' or 'a couple' with nouns, times, and counters using ពីរបី (pii-bey)."
 khmer: "ពីរបី"
 romanization: ["pii-bey", "pii bey", "pi-bey", "pi bey", "pii-bai", "pii bai"]
@@ -35,10 +35,10 @@ To say *"a few"* or *"a couple"* in Khmer, you would say literally "two or three
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Wait a few minutes first. | ចាំពីរបីនាទីសិន។ | *jam pii-bey nea-tii sin.* | — |
-| I'm going to Phnom Penh for a few days. | ខ្ញុំទៅភ្នំពេញពីរបីថ្ងៃ។ | *knhom teuv phnom pinh pii-bey thngai.* | *nhom teuv phnom pinh pii-bey ngai.* |
-| He/she bought a few books. | គាត់ទិញសៀវភៅពីរបីក្បាល។ | *kuot tinh seav-pheuv pii-bey kbaal.* | *kuot tinh seav-pheuv pii-bey kbaa.* |
-| I've been to Siem Reap a few times. | ខ្ញុំធ្លាប់ទៅសៀមរាបពីរបីដង។ | *knhom thloap teuv seam reap pii-bey dong.* | *nhom thloap teuv seam reap pii-bey dong.* |
+| Wait a few minutes first. | ចាំ**ពីរបី**នាទីសិន។ | *jam **pii-bey** nea-tii sin.* | — |
+| I'm going to Phnom Penh for a few days. | ខ្ញុំទៅភ្នំពេញ**ពីរបី**ថ្ងៃ។ | *knhom teuv phnom pinh **pii-bey** thngai.* | *nhom teuv phnom pinh **pii-bey** ngai.* |
+| He/she bought a few books. | គាត់ទិញសៀវភៅ**ពីរបី**ក្បាល។ | *kuot tinh seav-pheuv **pii-bey** kbaal.* | *kuot tinh seav-pheuv **pii-bey** kbaa.* |
+| I've been to Siem Reap a few times. | ខ្ញុំធ្លាប់ទៅសៀមរាប**ពីរបី**ដង។ | *knhom thloap teuv seam reap **pii-bey** dong.* | *nhom thloap teuv seam reap **pii-bey** dong.* |
 
 ## Notes & Common Mistakes
 

@@ -45,12 +45,12 @@ In casual speech, `មក` (*maok*) drops its final *-k* to `mao`, and both `ម
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Come hang out at my house tomorrow! | ស្អែកមកលេងផ្ទះខ្ញុំ! | *s'aek maok leng phteah knhom!* | *s'aek ma-leng phteah nhom!* |
-| I'm going to hang out at my friend's house. | ខ្ញុំទៅលេងផ្ទះមិត្តភក្តិ។ | *knhom teuv leng phteah mit-pheak.* | *nhom te-leng phteah mit-pheak.* |
-| He/she arrived here already. | គាត់មកដល់ហើយ។ | *kuot maok dol haeuy.* | *kuot ma'dol haeuy.* |
-| When will you arrive there? | ពេលណាបងទៅដល់? | *pel naa bong teuv dol?* | *pel naa bong te'dol?* |
-| Mom called me just now. *(call came toward me)* | ម៉ាក់ខលមកខ្ញុំមិញ។ | *mak call maok knhom minh.* | *mak call maok nhom minh.* |
-| I'll call him/her. *(call goes out to them)* | ចាំខ្ញុំខលទៅគាត់។ | *jam knhom call teuv kuot.* | *jam nhom call teuv kuot.* |
+| Come hang out at my house tomorrow! | ស្អែក**មក**លេងផ្ទះខ្ញុំ! | *s'aek **maok** leng phteah knhom!* | *s'aek **ma**-leng phteah nhom!* |
+| I'm going to hang out at my friend's house. | ខ្ញុំ**ទៅ**លេងផ្ទះមិត្តភក្តិ។ | *knhom **teuv** leng phteah mit-pheak.* | *nhom **te**-leng phteah mit-pheak.* |
+| He/she arrived here already. | គាត់**មក**ដល់ហើយ។ | *kuot **maok** dol haeuy.* | *kuot **ma**'dol haeuy.* |
+| When will you arrive there? | ពេលណាបង**ទៅ**ដល់? | *pel naa bong **teuv** dol?* | *pel naa bong **te**'dol?* |
+| Mom called me just now. *(call came toward me)* | ម៉ាក់ខល**មក**ខ្ញុំមិញ។ | *mak call **maok** knhom minh.* | *mak call **maok** nhom minh.* |
+| I'll call him/her. *(call goes out to them)* | ចាំខ្ញុំខល**ទៅ**គាត់។ | *jam knhom call **teuv** kuot.* | *jam nhom call **teuv** kuot.* |
 
 ## Notes & common mistakes
 

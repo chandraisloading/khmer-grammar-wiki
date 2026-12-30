@@ -1,5 +1,5 @@
 ---
-title: "'Can do': អាច ... បាន (aach ... baan)"
+title: "Can do: អាច ... បាន (aach ... baan)"
 description: "How to say 'can' for ability, availability, or permission using អាច ... បាន (aach ... baan)."
 khmer: "អាច ... បាន"
 romanization: ["aach ... baan", "aach baan", "baan"]
@@ -32,11 +32,11 @@ However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I can cook tonight. | យប់នេះខ្ញុំធ្វើម្ហូបបាន។ | *yup nih knhom thveu ma-hop baan.* | *yup nih nhom thveu ma-hop baan.* |
-| I can go tomorrow. *(availability)* | ស្អែកខ្ញុំទៅបាន។ | *s'aek knhom teuv baan.* | *s'aek nhom teuv baan.* |
-| He/she can speak Khmer. *(ability)* | គាត់និយាយភាសាខ្មែរបាន។ | *kuot ni-yeay phea-saa khmae baan.* | — |
-| You can sit here. *(permission)* | បងអង្គុយទីនេះបាន។ | *bong ong-kuoy tii nih baan.* | *bong ng'kuoy tii nih baan.* |
-| I can help you. *(more formal)* | ខ្ញុំអាចជួយបងបាន។ | *knhom aach juoy bong baan.* | *nhom aach juoy bong baan.* |
+| I can cook tonight. | យប់នេះខ្ញុំធ្វើម្ហូប**បាន**។ | *yup nih knhom thveu ma-hop **baan**.* | *yup nih nhom thveu ma-hop **baan**.* |
+| I can go tomorrow. *(availability)* | ស្អែកខ្ញុំទៅ**បាន**។ | *s'aek knhom teuv **baan**.* | *s'aek nhom teuv **baan**.* |
+| He/she can speak Khmer. *(ability)* | គាត់និយាយភាសាខ្មែរ**បាន**។ | *kuot ni-yeay phea-saa khmae **baan**.* | — |
+| You can sit here. *(permission)* | បងអង្គុយទីនេះ**បាន**។ | *bong ong-kuoy tii nih **baan**.* | *bong ng'kuoy tii nih **baan**.* |
+| I can help you. *(more formal)* | ខ្ញុំ**អាច**ជួយបង**បាន**។ | *knhom **aach** juoy bong **baan**.* | *nhom **aach** juoy bong **baan**.* |
 
 ## Notes & common mistakes
 

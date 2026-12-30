@@ -1,5 +1,5 @@
 ---
-title: "'Like / as / the same': ដូច (doech)"
+title: "Like / as / the same: ដូច (doech)"
 description: "How to compare things and say 'like', 'as', or 'similar to' using ដូច (doech)."
 khmer: "ដូច / ដូចគ្នា / ដូចអញ្ចេះ / ដូចរាល់ដង"
 romanization: ["doech", "doch", "doech knea", "doech n'jeh", "doech roal-dong"]
@@ -37,11 +37,11 @@ audioAllTables: true
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| He/she speaks like a Cambodian. | គាត់និយាយដូចខ្មែរ។ | *kuot ni-yeay doech khmae.* | — |
-| These two are the same / alike. | ពីរនេះដូចគ្នា។ | *pii nih doech knea.* | — |
-| I agree. (literally: I think the same.) | ខ្ញុំគិតដូចគ្នា។ | *knhom kit doech knea.* | *nhom kit doech knea.* |
-| Do it like this. | ធ្វើដូចអញ្ចេះ។ | *thveu doech an-jeh.* | *thveu doech n'jeh.* |
-| Today I'm drinking coffee like usual. | ថ្ងៃនេះខ្ញុំផឹកកាហ្វេដូចរាល់ដង។ | *thngai nih knhom pheuk kaa-fe doech roal-dong.* | *ngai nih nhom pheuk kaa-fe doech roal-dong.* |
+| He/she speaks like a Cambodian. | គាត់និយាយ**ដូច**ខ្មែរ។ | *kuot ni-yeay **doech** khmae.* | — |
+| These two are the same / alike. | ពីរនេះ**ដូចគ្នា**។ | *pii nih **doech knea**.* | — |
+| I agree. (literally: I think the same.) | ខ្ញុំគិត**ដូចគ្នា**។ | *knhom kit **doech knea**.* | *nhom kit **doech knea**.* |
+| Do it like this. | ធ្វើ**ដូចអញ្ចេះ**។ | *thveu **doech an-jeh**.* | *thveu **doech n'jeh**.* |
+| Today I'm drinking coffee like usual. | ថ្ងៃនេះខ្ញុំផឹកកាហ្វេ**ដូចរាល់ដង**។ | *thngai nih knhom pheuk kaa-fe **doech roal-dong**.* | *ngai nih nhom pheuk kaa-fe **doech roal-dong**.* |
 
 ## Notes & common mistakes
 

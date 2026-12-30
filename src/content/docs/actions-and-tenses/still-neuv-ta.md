@@ -1,5 +1,5 @@
 ---
-title: "'Still': នៅតែ (neuv tae / neuv ta)"
+title: "Still: នៅតែ (neuv tae / neuv ta)"
 description: "How to say an action or state is 'still' continuing using នៅតែ (neuv tae)."
 khmer: "នៅតែ"
 romanization: ["neuv tae", "neuv ta", "neuw ta", "nov tae", "neuw tae"]
@@ -26,10 +26,10 @@ In casual speech, unstressed `តែ` (*tae*) lightens to `ta`, so `នៅតែ
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| It's still raining. | មេឃនៅតែភ្លៀង។ | *mek neuv tae phleang.* | *mek neuv ta phleang.* |
-| I still live with my parents. | ខ្ញុំនៅតែរស់នៅជាមួយប៉ាម៉ាក់។ | *knhom neuv tae roah neuv jea-muoy paa mak.* | *nhom neuv ta roah neuv jea-muoy paa mak.* |
-| I still miss him/her. | ខ្ញុំនៅតែនឹកគាត់។ | *knhom neuv tae neuk kuot.* | *nhom neuv ta neuk kuot.* |
-| It's been a long time, yet I still remember. | យូរហើយ តែខ្ញុំនៅតែចាំ។ | *yuu haeuy, tae knhom neuv tae jam.* | *yuu haeuy, ta nhom neuv ta jam.* |
+| It's still raining. | មេឃ**នៅតែ**ភ្លៀង។ | *mek **neuv tae** phleang.* | *mek **neuv ta** phleang.* |
+| I still live with my parents. | ខ្ញុំ**នៅតែ**រស់នៅជាមួយប៉ាម៉ាក់។ | *knhom **neuv tae** roah neuv jea-muoy paa mak.* | *nhom **neuv ta** roah neuv jea-muoy paa mak.* |
+| I still miss him/her. | ខ្ញុំ**នៅតែ**នឹកគាត់។ | *knhom **neuv tae** neuk kuot.* | *nhom **neuv ta** neuk kuot.* |
+| It's been a long time, yet I still remember. | យូរហើយ តែខ្ញុំ**នៅតែ**ចាំ។ | *yuu haeuy, tae knhom **neuv tae** jam.* | *yuu haeuy, ta nhom **neuv ta** jam.* |
 
 ## Notes & common mistakes
 

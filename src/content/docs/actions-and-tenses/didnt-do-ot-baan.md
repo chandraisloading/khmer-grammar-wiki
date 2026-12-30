@@ -1,5 +1,5 @@
 ---
-title: "'Didn't do': អត់បាន (ot baan) + Action"
+title: "Didn't do: អត់បាន (ot baan) + Action"
 description: "How to say you 'didn't do' something by placing អត់បាន (ot baan) before an action."
 khmer: "អត់បាន"
 romanization: ["ot baan", "ot baan ... te", "min baan"]
@@ -27,11 +27,11 @@ Word order is critical: `អត់បាន` (*ot baan*) must come **before** th
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I didn't go to the gym yesterday. | ម្សិលមិញខ្ញុំអត់បានទៅកន្លែងហាត់ប្រាណទេ។ | *mi-sil-minh knhom ot baan teuv kon-laeng haat praan te.* | *m'sil-minh nhom ot baan teuv k'laeng haat praan te.* |
-| She didn't eat breakfast this morning. | ព្រឹកមិញគាត់អត់បានញ៉ាំបាយព្រឹកទេ។ | *preuk minh kuot ot baan nham baay preuk te.* | — |
-| He didn't call me last night. | យប់មិញគាត់អត់បានខលមកទេ។ | *yup minh kuot ot baan call maok te.* | — |
-| We didn't watch the movie. | យើងអត់បានមើលរឿងទេ។ | *yeung ot baan meul reung te.* | — |
-| I didn't finish my work on time. | ខ្ញុំអត់បានធ្វើការងារចប់ទាន់ពេលទេ។ | *knhom ot baan thveu kaa-ngea jop tuoan pel te.* | *nhom ot baan thveu kaa-ngea jop tuoan pel te.* |
+| I didn't go to the gym yesterday. | ម្សិលមិញខ្ញុំ**អត់បាន**ទៅកន្លែងហាត់ប្រាណទេ។ | *mi-sil-minh knhom **ot baan** teuv kon-laeng haat praan te.* | *m'sil-minh nhom **ot baan** teuv k'laeng haat praan te.* |
+| She didn't eat breakfast this morning. | ព្រឹកមិញគាត់**អត់បាន**ញ៉ាំបាយព្រឹកទេ។ | *preuk minh kuot **ot baan** nham baay preuk te.* | — |
+| He didn't call me last night. | យប់មិញគាត់**អត់បាន**ខលមកទេ។ | *yup minh kuot **ot baan** call maok te.* | — |
+| We didn't watch the movie. | យើង**អត់បាន**មើលរឿងទេ។ | *yeung **ot baan** meul reung te.* | — |
+| I didn't finish my work on time. | ខ្ញុំ**អត់បាន**ធ្វើការងារចប់ទាន់ពេលទេ។ | *knhom **ot baan** thveu kaa-ngea jop tuoan pel te.* | *nhom **ot baan** thveu kaa-ngea jop tuoan pel te.* |
 
 ## Critical word order: `អត់បាន + Action` vs. `Action + អត់បាន`
 

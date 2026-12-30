@@ -1,5 +1,5 @@
 ---
-title: "'In order to' / 'so that': ដើម្បី (daeum-bey) & ឱ្យ (aoy)"
+title: "In order to / so that: ដើម្បី (daeum-bey) & ឱ្យ (aoy)"
 description: "How to express purpose like 'in order to' or 'so that' using ដើម្បី (daeum-bey) and ឱ្យ (aoy)."
 khmer: "ដើម្បី / ដើម្បីឱ្យ / ឱ្យ"
 romanization: ["daeum-bey", "daeum-bey aoy", "dam-bei", "dambei", "daem-bei", "dom-bei", "dam-bei aoy", "aoy"]
@@ -37,10 +37,10 @@ Use `ដើម្បី` (*daeum-bey*) when the goal belongs to the **same subje
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm learning Khmer in order to speak with my family. | ខ្ញុំរៀនភាសាខ្មែរដើម្បីនិយាយជាមួយគ្រួសារ។ | *knhom rean phea-saa khmae daeum-bey ni-yeay jea-muoy kruo-saa.* | *nhom rean phea-saa khmae daeum-bey ni-yeay jea-muoy kruo-saa.* |
-| He/she is saving money to buy a house. | គាត់សន្សំលុយដើម្បីទិញផ្ទះ។ | *kuot son-som luoy daeum-bey tinh phteah.* | — |
-| I exercise in order to have good health. | ខ្ញុំហាត់ប្រាណដើម្បីសុខភាពល្អ។ | *knhom haat praan daeum-bey sok-pheap la-aw.* | *nhom haat praan daeum-bey sok-pheap la-aw.* |
-| In order to know Khmer, you have to practice speaking every day. | ដើម្បីចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | *daeum-bey jeh phea-saa khmae, trov hat ni-yeay roal thngai.* | *daeum-bey jeh phea-saa khmae, trov hat ni-yeay roal ngai.* |
+| I'm learning Khmer in order to speak with my family. | ខ្ញុំរៀនភាសាខ្មែរ**ដើម្បី**និយាយជាមួយគ្រួសារ។ | *knhom rean phea-saa khmae **daeum-bey** ni-yeay jea-muoy kruo-saa.* | *nhom rean phea-saa khmae **daeum-bey** ni-yeay jea-muoy kruo-saa.* |
+| He/she is saving money to buy a house. | គាត់សន្សំលុយ**ដើម្បី**ទិញផ្ទះ។ | *kuot son-som luoy **daeum-bey** tinh phteah.* | — |
+| I exercise in order to have good health. | ខ្ញុំហាត់ប្រាណ**ដើម្បី**សុខភាពល្អ។ | *knhom haat praan **daeum-bey** sok-pheap la-aw.* | *nhom haat praan **daeum-bey** sok-pheap la-aw.* |
+| In order to know Khmer, you have to practice speaking every day. | **ដើម្បី**ចេះភាសាខ្មែរ ត្រូវហាត់និយាយរាល់ថ្ងៃ។ | ***daeum-bey*** *jeh phea-saa khmae, trov hat ni-yeay roal thngai.* | ***daeum-bey*** *jeh phea-saa khmae, trov hat ni-yeay roal ngai.* |
 
 ## 2. "So that": `ឱ្យ` (*aoy*)
 
@@ -56,9 +56,9 @@ In everyday speech, `ឱ្យ` (*aoy*) is used on its own. Adding `ដើម្
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Please speak slowly so that I can understand. | សូមនិយាយយឺតៗ ឱ្យខ្ញុំយល់។ | *som ni-yeay yeut-yeut aoy knhom yol.* | *som ni-yeay yeut-yeut aoy nhom yol.* |
-| I wrote it down so that it's easy for him/her to read. | ខ្ញុំសរសេរទុក ឱ្យគាត់ងាយស្រួលអាន។ | *knhom saw-seh tok aoy kuot ngeay-sruol aan.* | *nhom ta-seh tok aoy kuot ngeay-sruol aan.* |
-| Open the window so that air comes in. | បើកបង្អួច ឱ្យខ្យល់ចូល។ | *baek bong-uoch aoy khyol jol.* | — |
+| Please speak slowly so that I can understand. | សូមនិយាយយឺតៗ **ឱ្យ**ខ្ញុំយល់។ | *som ni-yeay yeut-yeut **aoy** knhom yol.* | *som ni-yeay yeut-yeut **aoy** nhom yol.* |
+| I wrote it down so that it's easy for him/her to read. | ខ្ញុំសរសេរទុក **ឱ្យ**គាត់ងាយស្រួលអាន។ | *knhom saw-seh tok **aoy** kuot ngeay-sruol aan.* | *nhom ta-seh tok **aoy** kuot ngeay-sruol aan.* |
+| Open the window so that air comes in. | បើកបង្អួច **ឱ្យ**ខ្យល់ចូល។ | *baek bong-uoch **aoy** khyol jol.* | — |
 
 ## Notes & common mistakes
 

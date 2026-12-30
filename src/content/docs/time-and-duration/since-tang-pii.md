@@ -1,5 +1,5 @@
 ---
-title: "'Since' (time): តាំងពី (tang pii)"
+title: "Since (time): តាំងពី (tang pii)"
 description: "How to say 'since' with a starting time or past life stage using តាំងពី (tang pii)."
 khmer: "តាំងពី"
 romanization: ["tang pii", "tang pii ... maok"]
@@ -30,11 +30,11 @@ related:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Since I was a kid, I've liked eating fruit. | តាំងពីខ្ញុំនៅក្មេង ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើ។ | *tang pii knhom neuv kmeng, knhom jol-jet nham phlae cheu.* | *tang pii nhom neuv kmeng, nhom jol-jet nham phlae cheu.* |
-| I've lived here since 2010. | ខ្ញុំរស់នៅទីនេះតាំងពីឆ្នាំ២០១០។ | *knhom roah neuv tii nih tang pii chnam pii poun dop.* | *nhom roah neuv tii nih tang pii chnam pii poun dop.* |
-| He/she has worked here since last year. | គាត់ធ្វើការនៅទីនេះតាំងពីឆ្នាំមុន។ | *kuot thveu-kaa neuv tii nih tang pii chnam mun.* | — |
-| Since this morning, I haven't eaten anything yet. | តាំងពីព្រឹកមក ខ្ញុំអត់ទាន់ញ៉ាំអីទេ។ | *tang pii preuk maok, knhom ot tuoan nham ey te.* | *tang pii preuk maok, nhom ot tuoan nham ey te.* |
-| We've known each other since we were in school. | យើងស្គាល់គ្នាតាំងពីនៅរៀន។ | *yeung skoal knea tang pii neuv rean.* | — |
+| Since I was a kid, I've liked eating fruit. | **តាំងពី**ខ្ញុំនៅក្មេង ខ្ញុំចូលចិត្តញ៉ាំផ្លែឈើ។ | ***tang pii*** *knhom neuv kmeng, knhom jol-jet nham phlae cheu.* | ***tang pii*** *nhom neuv kmeng, nhom jol-jet nham phlae cheu.* |
+| I've lived here since 2010. | ខ្ញុំរស់នៅទីនេះ**តាំងពី**ឆ្នាំ២០១០។ | *knhom roah neuv tii nih **tang pii** chnam pii poun dop.* | *nhom roah neuv tii nih **tang pii** chnam pii poun dop.* |
+| He/she has worked here since last year. | គាត់ធ្វើការនៅទីនេះ**តាំងពី**ឆ្នាំមុន។ | *kuot thveu-kaa neuv tii nih **tang pii** chnam mun.* | — |
+| Since this morning, I haven't eaten anything yet. | **តាំងពី**ព្រឹក**មក** ខ្ញុំអត់ទាន់ញ៉ាំអីទេ។ | ***tang pii*** *preuk **maok**, knhom ot tuoan nham ey te.* | ***tang pii*** *preuk **maok**, nhom ot tuoan nham ey te.* |
+| We've known each other since we were in school. | យើងស្គាល់គ្នា**តាំងពី**នៅរៀន។ | *yeung skoal knea **tang pii** neuv rean.* | — |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "Possession ('my / your / mine'): Noun + Owner & របស់ (ro-boh)"
+title: "Possession (my / your / mine): Noun + Owner & របស់ (ro-boh)"
 description: "How to show possession by placing the owner after a noun, and when to add របស់ (ro-boh)."
 khmer: "របស់"
 romanization: ["ro-boh", "roboh", "robos", "loboh", "lobos", "boh", "r'bah"]
@@ -28,7 +28,7 @@ Khmer does not have separate possessive pronouns like *"my"*, *"your"*, or *"his
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | This is my phone. | អានេះទូរស័ព្ទខ្ញុំ។ | *aa-nih tuu-ro-sop knhom.* | *aa-nih tuu-r'sop nhom.* |
-| This is my phone. *(textbook / more formal)* | អានេះទូរស័ព្ទរបស់ខ្ញុំ។ | *aa-nih tuu-ro-sop ro-boh knhom.* | *aa-nih tuu-r'sop lo-boh nhom.* |
+| This is my phone. *(textbook / more formal)* | អានេះទូរស័ព្ទ**របស់**ខ្ញុំ។ | *aa-nih tuu-ro-sop **ro-boh** knhom.* | *aa-nih tuu-r'sop **lo-boh** nhom.* |
 | His/her house is near the market. | ផ្ទះគាត់នៅជិតផ្សារ។ | *phteah kuot neuv jet phsaa.* | — |
 | Your bag is on the table. | កាបូបបងនៅលើតុ។ | *kaa-boup bong neuv leu tok.* | — |
 | My mom is at home. | ម៉ាក់ខ្ញុំនៅផ្ទះ។ | *mak knhom neuv phteah.* | *mak nhom neuv phteah.* |
@@ -45,9 +45,9 @@ In casual speech, `របស់` (*ro-boh*) shifts its initial *r-* to *l-* (`lo
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| It's mine! | របស់ខ្ញុំ! | *ro-boh knhom!* | *boh nhom!* |
-| That one is his/hers. | អាហ្នឹងរបស់គាត់។ | *aa-nung ro-boh kuot.* | *aa-nung boh kuot.* |
-| Whose bag is this? | កាបូបនេះរបស់អ្នកណា? | *kaa-boup nih ro-boh neak naa?* | *kaa-boup nih lo-boh neak naa?* |
+| It's mine! | **របស់**ខ្ញុំ! | ***ro-boh*** *knhom!* | ***boh*** *nhom!* |
+| That one is his/hers. | អាហ្នឹង**របស់**គាត់។ | *aa-nung **ro-boh** kuot.* | *aa-nung **boh** kuot.* |
+| Whose bag is this? | កាបូបនេះ**របស់**អ្នកណា? | *kaa-boup nih **ro-boh** neak naa?* | *kaa-boup nih **lo-boh** neak naa?* |
 
 ## Notes & common mistakes
 

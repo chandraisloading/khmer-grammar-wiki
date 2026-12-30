@@ -1,5 +1,5 @@
 ---
-title: "'Besides / outside of': ក្រៅពី (kraov pii)"
+title: "Besides / outside of: ក្រៅពី (kraov pii)"
 description: "How to say 'besides', 'outside of', or 'apart from' using ក្រៅពី (kraov pii)."
 khmer: "ក្រៅពី"
 romanization: ["kraov pii", "kraow pii", "kraow pi", "kraow pii neng"]
@@ -31,9 +31,9 @@ A very common everyday phrase is `ក្រៅពីហ្នឹង` (*kraov pii
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Outside of work, what do you like to do? | ក្រៅពីធ្វើការ បងចូលចិត្តធ្វើអីខ្លះ? | *kraov pii thveu kaa, bong jol-jet thveu ey khlah?* | — |
-| Besides English, I study Khmer too. | ក្រៅពីភាសាអង់គ្លេស ខ្ញុំរៀនភាសាខ្មែរដែរ។ | *kraov pii phea-saa ong-kleh, knhom rean phea-saa khmae dae.* | *kraov pii phea-saa ong-kleh, nhom rean phea-saa khmae dae.* |
-| Besides that, is there anything else? | ក្រៅពីហ្នឹង មានអីទៀតអត់? | *kraov pii nung, mean ey teat ot?* | — |
+| Outside of work, what do you like to do? | **ក្រៅពី**ធ្វើការ បងចូលចិត្តធ្វើអីខ្លះ? | ***kraov pii*** *thveu kaa, bong jol-jet thveu ey khlah?* | — |
+| Besides English, I study Khmer too. | **ក្រៅពី**ភាសាអង់គ្លេស ខ្ញុំរៀនភាសាខ្មែរដែរ។ | ***kraov pii*** *phea-saa ong-kleh, knhom rean phea-saa khmae dae.* | ***kraov pii*** *phea-saa ong-kleh, nhom rean phea-saa khmae dae.* |
+| Besides that, is there anything else? | **ក្រៅពី**ហ្នឹង មានអីទៀតអត់? | ***kraov pii*** *nung, mean ey teat ot?* | — |
 
 ## Notes & common mistakes
 

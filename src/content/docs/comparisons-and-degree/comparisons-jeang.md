@@ -1,5 +1,5 @@
 ---
-title: "Comparisons ('more than' & 'the most'): ជាង (jeang)"
+title: "Comparisons (more than & the most): ជាង (jeang)"
 description: "How to compare things and form superlatives like 'more than' and 'the most' using ជាង (jeang)."
 khmer: "ជាង / ជាងមុន / ជាងគេ"
 romanization: ["jeang", "chiang", "jeang mun", "jeang ke"]
@@ -40,23 +40,23 @@ Khmer adjectives never change form (no *-er* or *-est* endings). Instead, `ជ�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Today is hotter than yesterday. | ថ្ងៃនេះក្តៅជាងម្សិលមិញ។ | *thngai nih kdav jeang mi-sil-minh.* | *ngai nih kdav jeang m'sil-minh.* |
-| He/she is taller than me. | គាត់ខ្ពស់ជាងខ្ញុំ។ | *kuot khpuoh jeang knhom.* | *kuot khpuoh jeang nhom.* |
+| Today is hotter than yesterday. | ថ្ងៃនេះក្តៅ**ជាង**ម្សិលមិញ។ | *thngai nih kdav **jeang** mi-sil-minh.* | *ngai nih kdav **jeang** m'sil-minh.* |
+| He/she is taller than me. | គាត់ខ្ពស់**ជាង**ខ្ញុំ។ | *kuot khpuoh **jeang** knhom.* | *kuot khpuoh **jeang** nhom.* |
 
 ### 2. "More than before" (`ជាងមុន` *jeang mun*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Now he/she speaks Khmer more clearly than before. | ឥឡូវគាត់និយាយភាសាខ្មែរច្បាស់ជាងមុន។ | *ey-leuv kuot ni-yeay phea-saa khmae chbah jeang mun.* | — |
-| This city is prettier than before. | ទីក្រុងនេះស្អាតជាងមុន។ | *tii-krong nih s'aat jeang mun.* | — |
-| I'm better (from a sickness) than before. | ខ្ញុំគ្រាន់បើជាងមុន។ | *knhom kroan-baeu jeang mun.* | *nhom kroan-baeu jeang mun.* |
+| Now he/she speaks Khmer more clearly than before. | ឥឡូវគាត់និយាយភាសាខ្មែរច្បាស់**ជាងមុន**។ | *ey-leuv kuot ni-yeay phea-saa khmae chbah **jeang mun**.* | — |
+| This city is prettier than before. | ទីក្រុងនេះស្អាត**ជាងមុន**។ | *tii-krong nih s'aat **jeang mun**.* | — |
+| I'm better (from a sickness) than before. | ខ្ញុំគ្រាន់បើ**ជាងមុន**។ | *knhom kroan-baeu **jeang mun**.* | *nhom kroan-baeu **jeang mun**.* |
 
 ### 3. "The most" / superlative (`ជាងគេ` *jeang ke*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| My favorite color is pink. *(lit. "I like pink the most.")* | ខ្ញុំចូលចិត្តពណ៌ផ្កាឈូកជាងគេ។ | *knhom jol-jet poa phkaa-chuuk jeang ke.* | *nhom jol-jet poa phkaa-chuuk jeang ke.* |
-| Phnom Penh is the biggest [city] in Cambodia. | ភ្នំពេញធំជាងគេនៅស្រុកខ្មែរ។ | *phnom pinh thom jeang ke neuv srok khmae.* | — |
+| My favorite color is pink. *(lit. "I like pink the most.")* | ខ្ញុំចូលចិត្តពណ៌ផ្កាឈូក**ជាងគេ**។ | *knhom jol-jet poa phkaa-chuuk **jeang ke**.* | *nhom jol-jet poa phkaa-chuuk **jeang ke**.* |
+| Phnom Penh is the biggest [city] in Cambodia. | ភ្នំពេញធំ**ជាងគេ**នៅស្រុកខ្មែរ។ | *phnom pinh thom **jeang ke** neuv srok khmae.* | — |
 
 ## Notes & common mistakes
 

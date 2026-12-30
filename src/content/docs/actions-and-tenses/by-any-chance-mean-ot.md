@@ -1,5 +1,5 @@
 ---
-title: "'Did you happen to...?' ('by any chance'): មាន ... អត់ (mean ... ot?)"
+title: "By any chance (did you happen to): មាន ... អត់ (mean ... ot?)"
 description: "How to ask a casual 'did you happen to...?' question using មាន ... អត់ (mean ... ot)."
 khmer: "មាន ... អត់?"
 romanization: ["mean ... ot?", "mien ... ot", "mien ot", "mien keung ... ot"]
@@ -26,8 +26,8 @@ It is especially common when checking whether someone happened to see, take, or 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Did you happen to see my phone? | មានឃើញទូរស័ព្ទខ្ញុំអត់? | *mean kheunh tuu-ro-sop knhom ot?* | *mean kheunh tuu-r'sop nhom ot?* |
-| Did you happen to see my keys? | មានឃើញសោខ្ញុំអត់? | *mean kheunh sao knhom ot?* | *mean kheunh sao nhom ot?* |
+| Did you happen to see my phone? | **មាន**ឃើញទូរស័ព្ទខ្ញុំ**អត់**? | ***mean*** *kheunh tuu-ro-sop knhom **ot**?* | ***mean*** *kheunh tuu-r'sop nhom **ot**?* |
+| Did you happen to see my keys? | **មាន**ឃើញសោខ្ញុំ**អត់**? | ***mean*** *kheunh sao knhom **ot**?* | ***mean*** *kheunh sao nhom **ot**?* |
 
 ## Notes & common mistakes
 

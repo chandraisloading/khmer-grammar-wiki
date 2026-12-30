@@ -1,5 +1,5 @@
 ---
-title: "'This much / that much': ប៉ុណ្ណេះ (pon-neh) & ប៉ុណ្ណឹង (pon-nung)"
+title: "This much / that much: ប៉ុណ្ណេះ (pon-neh) & ប៉ុណ្ណឹង (pon-nung)"
 description: "How to show or point to physical amounts using ប៉ុណ្ណេះ (pon-neh) and ប៉ុណ្ណឹង (pon-nung)."
 khmer: "ប៉ុណ្ណេះ / ប៉ុណ្ណឹង"
 romanization: ["pon-neh", "pon-nung", "pon-nih", "bon-neh", "bon-nih", "pon-neng", "bon-neng", "p'neh", "p'nih", "p'nung"]
@@ -48,10 +48,10 @@ Imagine cooking together with Mom and checking how much water to add to a pot. N
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** Put this much water, right? *(showing Mom the pot for the first time)* | ដាក់ទឹកប៉ុណ្ណេះមែន? | *dak teuk pon-nih men?* | *dak teuk p'nih men?* |
-| **B:** No, put this much. *(showing the intended amount with her finger)* | អត់ទេ ដាក់ប៉ុណ្ណេះ។ | *ot te, dak pon-neh.* | *ot te, dak p'neh.* |
-| **A:** *(after adjusting)* This much? | ប៉ុណ្ណេះ? | *pon-nih?* | *p'nih?* |
-| **B:** Yes, that much is good. | ចាស ប៉ុណ្ណឹងបាន។ | *jaa, pon-nung baan.* | *jaa, p'nung baan.* |
+| **A:** Put this much water, right? *(showing Mom the pot for the first time)* | ដាក់ទឹក**ប៉ុណ្ណេះ**មែន? | *dak teuk **pon-nih** men?* | *dak teuk **p'nih** men?* |
+| **B:** No, put this much. *(showing the intended amount with her finger)* | អត់ទេ ដាក់**ប៉ុណ្ណេះ**។ | *ot te, dak **pon-neh**.* | *ot te, dak **p'neh**.* |
+| **A:** *(after adjusting)* This much? | **ប៉ុណ្ណេះ**? | ***pon-nih***? | ***p'nih***? |
+| **B:** Yes, that much is good. | ចាស **ប៉ុណ្ណឹង**បាន។ | *jaa, **pon-nung** baan.* | *jaa, **p'nung** baan.* |
 
 ### 2. Everyday phrases with `ប៉ុណ្ណឹង` (*pon-nung*)
 
@@ -59,10 +59,10 @@ Imagine cooking together with Mom and checking how much water to add to a pot. N
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| That's all / that's it. *(wrapping up a list or explanation)* | មានប៉ុណ្ណឹង។ | *mean pon-nung.* | *mean p'nung.* |
-| That's all for today! *(ending a class, talk, or video)* | ថ្ងៃនេះមានប៉ុណ្ណឹង! | *thngai nih mean pon-nung!* | *ngai nih mean p'nung!* |
-| Just that for now. *(ordering at a restaurant or shop)* | យកប៉ុណ្ណឹងសិន។ | *youk pon-nung sin.* | *youk p'nung sin.* |
-| That's enough. *(stopping someone from adding more)* | ប៉ុណ្ណឹងបានហើយ។ | *pon-nung baan haeuy.* | *p'nung baan haeuy.* |
+| That's all / that's it. *(wrapping up a list or explanation)* | មាន**ប៉ុណ្ណឹង**។ | *mean **pon-nung**.* | *mean **p'nung**.* |
+| That's all for today! *(ending a class, talk, or video)* | ថ្ងៃនេះមាន**ប៉ុណ្ណឹង**! | *thngai nih mean **pon-nung**!* | *ngai nih mean **p'nung**!* |
+| Just that for now. *(ordering at a restaurant or shop)* | យក**ប៉ុណ្ណឹង**សិន។ | *youk **pon-nung** sin.* | *youk **p'nung** sin.* |
+| That's enough. *(stopping someone from adding more)* | **ប៉ុណ្ណឹង**បានហើយ។ | ***pon-nung*** *baan haeuy.* | ***p'nung*** *baan haeuy.* |
 
 ## Notes & common mistakes
 

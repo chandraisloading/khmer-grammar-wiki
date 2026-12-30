@@ -1,5 +1,5 @@
 ---
-title: "'Very / really': ណាស់ (nah) & មែនទែន (men ten)"
+title: "Very / really: ណាស់ (nah) & មែនទែន (men ten)"
 description: "How to emphasize adjectives as 'very' or 'really' using ណាស់ (nah) and មែនទែន (men ten)."
 khmer: "ណាស់ / មែនទែន"
 romanization: ["nah", "nas", "men ten", "maen taen"]
@@ -33,17 +33,17 @@ Both `ណាស់` (*nah*) and `មែនទែន` (*men ten*) are placed **af
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Today is very hot! | ថ្ងៃនេះក្តៅណាស់! | *thngai nih kdav nah!* | *ngai nih kdav nah!* |
-| This food is very delicious! | ម្ហូបនេះឆ្ងាញ់ណាស់! | *ma-hop nih chnganh nah!* | — |
-| This week I'm very busy with work! | អាទិត្យនេះខ្ញុំរវល់ធ្វើការណាស់! | *aa-tet nih knhom ro-vuol thveu kaa nah!* | *aa-tet nih nhom l'vuul thveu kaa nah!* |
+| Today is very hot! | ថ្ងៃនេះក្តៅ**ណាស់**! | *thngai nih kdav **nah**!* | *ngai nih kdav **nah**!* |
+| This food is very delicious! | ម្ហូបនេះឆ្ងាញ់**ណាស់**! | *ma-hop nih chnganh **nah**!* | — |
+| This week I'm very busy with work! | អាទិត្យនេះខ្ញុំរវល់ធ្វើការ**ណាស់**! | *aa-tet nih knhom ro-vuol thveu kaa **nah**!* | *aa-tet nih nhom l'vuul thveu kaa **nah**!* |
 
 ### 2. "Really / truly" (`មែនទែន` *men ten*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| This place is really beautiful! | ទីនេះស្អាតមែនទែន! | *tii nih s'aat men ten!* | — |
-| I'm really tired. | ខ្ញុំហត់មែនទែន។ | *knhom hot men ten.* | *nhom hot men ten.* |
-| My coworkers are really great. | អ្នកធ្វើការជាមួយខ្ញុំចិត្តល្អមែនទែន។ | *neak thveu kaa jea-muoy knhom jet la-aw men ten.* | *neak thveu kaa jea-muoy nhom jet la-aw men ten.* |
+| This place is really beautiful! | ទីនេះស្អាត**មែនទែន**! | *tii nih s'aat **men ten**!* | — |
+| I'm really tired. | ខ្ញុំហត់**មែនទែន**។ | *knhom hot **men ten**.* | *nhom hot **men ten**.* |
+| My coworkers are really great. | អ្នកធ្វើការជាមួយខ្ញុំចិត្តល្អ**មែនទែន**។ | *neak thveu kaa jea-muoy knhom jet la-aw **men ten**.* | *neak thveu kaa jea-muoy nhom jet la-aw **men ten**.* |
 
 :::note[Literal meaning: "real" vs. "fake" (មែនទែន men ten)]
 `មែនទែន` (*men ten*) literally means *"real"*, so you can also use it directly to say whether something is real or fake:

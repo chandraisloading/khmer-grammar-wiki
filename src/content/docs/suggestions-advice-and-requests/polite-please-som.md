@@ -1,5 +1,5 @@
 ---
-title: "Polite requests ('please / may I'): សុំ / សូម (som)"
+title: "Polite requests (please / may I): សុំ / សូម (som)"
 description: "How to make requests and questions polite using សុំ (som) and formal សូម (som)."
 khmer: "សុំ / សូម"
 romanization: ["som", "soum", "som niyeay m'dong tiet", "som toah", "som juoy"]
@@ -33,9 +33,9 @@ audioAllTables: true
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Please help me out for a bit. | សុំជួយខ្ញុំបន្តិចផង។ | *som juoy knhom bon-tich phong.* | *som juoy nhom n'tich phong.* |
-| One iced milk coffee, please. | សុំកាហ្វេទឹកដោះគោមួយ។ | *som kaa-fe teuk-doh-ko muoy.* | — |
-| May I take a quick look? | សុំមើលមួយភ្លែតបានអត់? | *som meul muoy phlet baan ot?* | *som meul m'phlet baan ot?* |
+| Please help me out for a bit. | **សុំ**ជួយខ្ញុំបន្តិចផង។ | ***som*** *juoy knhom bon-tich phong.* | ***som*** *juoy nhom n'tich phong.* |
+| One iced milk coffee, please. | **សុំ**កាហ្វេទឹកដោះគោមួយ។ | ***som*** *kaa-fe teuk-doh-ko muoy.* | — |
+| May I take a quick look? | **សុំ**មើលមួយភ្លែតបានអត់? | ***som*** *meul muoy phlet baan ot?* | ***som*** *meul m'phlet baan ot?* |
 
 ## Notes & common mistakes
 

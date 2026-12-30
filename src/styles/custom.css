@@ -179,6 +179,27 @@
   vertical-align: top;
 }
 
+/* Highlighted target grammar terms in example tables */
+.sl-markdown-content table td strong.kgw-example-highlight,
+.sl-markdown-content table td .audio-play-btn__text strong:not(.kgw-speaker-label),
+.sl-markdown-content table td .kgw-rom-careful em strong,
+.sl-markdown-content table td .kgw-rom-casual em strong {
+  font-weight: 400;
+  color: inherit;
+  background-color: rgb(250 204 21 / 0.34);
+  padding: 0.02em 0.1em;
+  border-radius: 0.2rem;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+:root[data-theme='light'] .sl-markdown-content table td strong.kgw-example-highlight,
+:root[data-theme='light'] .sl-markdown-content table td .audio-play-btn__text strong:not(.kgw-speaker-label),
+:root[data-theme='light'] .sl-markdown-content table td .kgw-rom-careful em strong,
+:root[data-theme='light'] .sl-markdown-content table td .kgw-rom-casual em strong {
+  background-color: #fef9c3;
+}
+
 /* Responsive horizontally scrollable Markdown tables */
 .sl-markdown-content .kgw-table-scroll:not(:where(.not-content *)) {
   width: 100%;

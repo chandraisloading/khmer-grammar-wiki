@@ -1,5 +1,5 @@
 ---
-title: "'Later on / afterward' (storytelling): ក្រោយមក (kraoy maok)"
+title: "Later on / afterward (storytelling): ក្រោយមក (kraoy maok)"
 description: "How to move a story forward with 'later on' or 'afterward' using ក្រោយមក (kraoy maok)."
 khmer: "ក្រោយមក"
 romanization: ["kraoy maok", "kraoy mok", "kraoy mao", "kraoy maok tiet"]
@@ -31,10 +31,10 @@ It combines [`ក្រោយ` (*kraoy*, "after / behind")](/khmer-grammar-wiki/
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Later on, he/she moved out. | ក្រោយមក គាត់បានរើផ្ទះ។ | *kraoy maok, kuot baan reu phteah.* | — |
-| Later on after that, we became close friends. | ក្រោយមកទៀត យើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | *kraoy maok teat, yeung klaay jea mit-pheak jet-s'net.* | — |
-| At first I didn't like coffee, but later on I started liking it. | ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែក្រោយមកចូលចិត្តវិញ។ | *dom-boung dom-boung knhom ot jol-jet kaa-fe te, tae kraoy maok jol-jet vinh.* | *d'boung d'boung nhom ot jol-jet kaa-fe te, ta kraoy maok jol-jet vinh.* |
-| Originally we planned to go to Siem Reap, but later on we changed our minds. | ដំបូងៗយើងគ្រោងទៅសៀមរាប តែក្រោយមកប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae kraoy maok b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta kraoy maok b'do jet.* |
+| Later on, he/she moved out. | **ក្រោយមក** គាត់បានរើផ្ទះ។ | ***kraoy maok***, *kuot baan reu phteah.* | — |
+| Later on after that, we became close friends. | **ក្រោយមកទៀត** យើងក្លាយជាមិត្តភក្តិជិតស្និទ្ធ។ | ***kraoy maok teat***, *yeung klaay jea mit-pheak jet-s'net.* | — |
+| At first I didn't like coffee, but later on I started liking it. | ដំបូងៗខ្ញុំអត់ចូលចិត្តកាហ្វេទេ តែ**ក្រោយមក**ចូលចិត្តវិញ។ | *dom-boung dom-boung knhom ot jol-jet kaa-fe te, tae **kraoy maok** jol-jet vinh.* | *d'boung d'boung nhom ot jol-jet kaa-fe te, ta **kraoy maok** jol-jet vinh.* |
+| Originally we planned to go to Siem Reap, but later on we changed our minds. | ដំបូងៗយើងគ្រោងទៅសៀមរាប តែ**ក្រោយមក**ប្ដូរចិត្ត។ | *dom-boung dom-boung yeung krong teuv seam reap, tae **kraoy maok** b'do jet.* | *d'boung d'boung yeung krong teuv seam reap, ta **kraoy maok** b'do jet.* |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "'All gone / out of / entirely': អស់ (auh)"
+title: "All gone / out of / entirely: អស់ (auh)"
 description: "How to say 'all', 'entirely', or 'out of [something]' using អស់ (auh)."
 khmer: "អស់"
 romanization: ["auh", "awh", "oh", "os", "auh haeuy", "auh ro-liing", "auh liing", "auh ling"]
@@ -32,10 +32,10 @@ related:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I ate everything. *(There's no food left.)* | ខ្ញុំញ៉ាំអស់ហើយ។ | *knhom nham auh haeuy.* | *nhom nham auh haeuy.* |
-| Eat it all up! / Finish everything! | ញ៉ាំអស់ទៅ! | *nham auh teuv!* | — |
-| I couldn't / can't finish the food. | ខ្ញុំញ៉ាំអត់អស់ទេ។ | *knhom nham ot auh te.* | *nhom nham ot auh te.* |
-| I'm out of money. | ខ្ញុំអស់លុយហើយ។ | *knhom auh luoy haeuy.* | *nhom auh luoy haeuy.* |
+| I ate everything. *(There's no food left.)* | ខ្ញុំញ៉ាំ**អស់**ហើយ។ | *knhom nham **auh** haeuy.* | *nhom nham **auh** haeuy.* |
+| Eat it all up! / Finish everything! | ញ៉ាំ**អស់**ទៅ! | *nham **auh** teuv!* | — |
+| I couldn't / can't finish the food. | ខ្ញុំញ៉ាំអត់**អស់**ទេ។ | *knhom nham ot **auh** te.* | *nhom nham ot **auh** te.* |
+| I'm out of money. | ខ្ញុំ**អស់**លុយហើយ។ | *knhom **auh** luoy haeuy.* | *nhom **auh** luoy haeuy.* |
 
 :::note[Colloquial emphasis with អស់រលីង (auh ro-liing, casual auh liing)]
 For extra punch when emphasizing that there is **entirely nothing left** (wiped clean), speakers add `រលីង` (*ro-liing*, literally *"bare / wiped clean"*) right after `អស់` (*auh*), e.g., `អស់រលីង!` (*auh liing!*, *"Completely wiped out!"*) or `ញ៉ាំអស់រលីង!` (*nham auh liing!*, *"Ate every last crumb!"*).

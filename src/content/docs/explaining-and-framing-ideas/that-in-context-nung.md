@@ -1,5 +1,5 @@
 ---
-title: "'That' (in context): ហ្នឹង (nung) vs. នោះ (nuh)"
+title: "That (in context): ហ្នឹង (nung) vs. នោះ (nuh)"
 description: "How to use ហ្នឹង (nung) to refer back to something already mentioned."
 khmer: "ហ្នឹង / អាហ្នឹង / ពេលហ្នឹង / កាលហ្នឹង / កន្លែងហ្នឹង"
 romanization: ["nung", "neng", "neung", "a-nung", "pel-nung", "kal-nung", "gon-laeng nung", "nuh"]
@@ -38,10 +38,10 @@ Each example below sets up the context first, then refers back to it with `ហ�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Have you seen my phone? That one is brand new! | បងឃើញទូរស័ព្ទខ្ញុំអត់? អាហ្នឹងថ្មីណាស់! | *bong kheunh tuu-ro-sop knhom ot? a-nung thmey nah!* | *bong kheunh tuu-r'sop nhom ot? a-nung thmey nah!* |
-| Yesterday I went to a new café. That place is really nice! | ម្សិលមិញខ្ញុំទៅហាងកាហ្វេថ្មី។ កន្លែងហ្នឹងស្អាតណាស់! | *mi-sil-minh knhom teuv haang kaa-fe thmey. kon-laeng nung s'aat nah!* | *m'sil-minh nhom teuv haang kaa-fe thmey. k'laeng nung s'aat nah!* |
-| Last year I went to Siem Reap. Back then the weather was great! | ឆ្នាំមុនខ្ញុំទៅសៀមរាប។ កាលហ្នឹងអាកាសធាតុល្អណាស់! | *chnam mun knhom teuv seam reap. kal-nung aa-kaah-theat la-aw nah!* | *chnam mun nhom teuv seam reap. kal-nung aa-kaah-theat la-aw nah!* |
-| **A:** Are you free tomorrow at 8 o'clock?<br>**B:** No, I'm busy at that time. | **A:** ស្អែកម៉ោងប្រាំបីបងទំនេរអត់?<br>**B:** អត់ទេ ពេលហ្នឹងខ្ញុំរវល់។ | **A:** *s'aek maong pram-bey bong tom-ne ot?*<br>**B:** *ot te, pel-nung knhom ro-vuol.* | **A:** *s'aek maong pram-bey bong tom-ne ot?*<br>**B:** *ot te, pel-nung nhom l'vuul.* |
+| Have you seen my phone? That one is brand new! | បងឃើញទូរស័ព្ទខ្ញុំអត់? **អាហ្នឹង**ថ្មីណាស់! | *bong kheunh tuu-ro-sop knhom ot? **a-nung** thmey nah!* | *bong kheunh tuu-r'sop nhom ot? **a-nung** thmey nah!* |
+| Yesterday I went to a new café. That place is really nice! | ម្សិលមិញខ្ញុំទៅហាងកាហ្វេថ្មី។ **កន្លែងហ្នឹង**ស្អាតណាស់! | *mi-sil-minh knhom teuv haang kaa-fe thmey. **kon-laeng nung** s'aat nah!* | *m'sil-minh nhom teuv haang kaa-fe thmey. **k'laeng nung** s'aat nah!* |
+| Last year I went to Siem Reap. Back then the weather was great! | ឆ្នាំមុនខ្ញុំទៅសៀមរាប។ **កាលហ្នឹង**អាកាសធាតុល្អណាស់! | *chnam mun knhom teuv seam reap. **kal-nung** aa-kaah-theat la-aw nah!* | *chnam mun nhom teuv seam reap. **kal-nung** aa-kaah-theat la-aw nah!* |
+| **A:** Are you free tomorrow at 8 o'clock?<br>**B:** No, I'm busy at that time. | **A:** ស្អែកម៉ោងប្រាំបីបងទំនេរអត់?<br>**B:** អត់ទេ **ពេលហ្នឹង**ខ្ញុំរវល់។ | **A:** *s'aek maong pram-bey bong tom-ne ot?*<br>**B:** *ot te, **pel-nung** knhom ro-vuol.* | **A:** *s'aek maong pram-bey bong tom-ne ot?*<br>**B:** *ot te, **pel-nung** nhom l'vuul.* |
 
 ## Notes & common mistakes
 

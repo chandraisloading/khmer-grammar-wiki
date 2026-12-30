@@ -1,5 +1,5 @@
 ---
-title: "'Each other / together / company': គ្នា (knea)"
+title: "Each other / together / company: គ្នា (knea)"
 description: "How to use គ្នា (knea) to mean 'each other', 'together', or 'company'."
 khmer: "គ្នា"
 romanization: ["knea", "khnea", "mien knea", "jia-muoy knea", "taeng auh knea"]
@@ -38,27 +38,27 @@ related:
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| Next, mix them together. | បន្ទាប់មក លាយគ្នា។ | *bon-toap maok, leay knea.* |
-| We're meeting each other at the coffee shop. | ពួកយើងជួបគ្នានៅហាងកាហ្វេ។ | *puok yeung juop knea neuv haang kaa-fe.* |
-| We cook together. | យើងធ្វើម្ហូបជាមួយគ្នា។ | *yeung thveu ma-hop jea-muoy knea.* |
-| See you tomorrow! *(lit. "meet each other tomorrow")* | ជួបគ្នាស្អែក! | *juop knea s'aek!* |
+| Next, mix them together. | បន្ទាប់មក លាយ**គ្នា**។ | *bon-toap maok, leay **knea**.* |
+| We're meeting each other at the coffee shop. | ពួកយើងជួប**គ្នា**នៅហាងកាហ្វេ។ | *puok yeung juop **knea** neuv haang kaa-fe.* |
+| We cook together. | យើងធ្វើម្ហូបជាមួយ**គ្នា**។ | *yeung thveu ma-hop jea-muoy **knea**.* |
+| See you tomorrow! *(lit. "meet each other tomorrow")* | ជួប**គ្នា**ស្អែក! | *juop **knea** s'aek!* |
 
 ### 2. "Everyone" (`ទាំងអស់គ្នា` *teang auh knea*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Hello everyone! | សួស្ដីទាំងអស់គ្នា! | *suo-sdey teang auh knea!* | — |
-| Let's all go together! | យើងទៅទាំងអស់គ្នា! | *yeung teuv teang auh knea!* | — |
-| Everyone is very happy today. | ថ្ងៃនេះទាំងអស់គ្នាសប្បាយចិត្តណាស់។ | *thngai nih teang auh knea sab-baay-jet nah.* | *ngai nih teang auh knea sab-baay-jet nah.* |
-| We all eat together at home. | ពួកយើងញ៉ាំបាយទាំងអស់គ្នានៅផ្ទះ។ | *puok yeung nham baay teang auh knea neuv phteah.* | — |
+| Hello everyone! | សួស្ដី**ទាំងអស់គ្នា**! | *suo-sdey **teang auh knea**!* | — |
+| Let's all go together! | យើងទៅ**ទាំងអស់គ្នា**! | *yeung teuv **teang auh knea**!* | — |
+| Everyone is very happy today. | ថ្ងៃនេះ**ទាំងអស់គ្នា**សប្បាយចិត្តណាស់។ | *thngai nih **teang auh knea** sab-baay-jet nah.* | *ngai nih **teang auh knea** sab-baay-jet nah.* |
+| We all eat together at home. | ពួកយើងញ៉ាំបាយ**ទាំងអស់គ្នា**នៅផ្ទះ។ | *puok yeung nham baay **teang auh knea** neuv phteah.* | — |
 
 ### 3. Having company (`មានគ្នា` *mean knea*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I like working out with others. | ខ្ញុំចូលចិត្តមានគ្នាហាត់ប្រាណ។ | *knhom jol-jet mean knea haat praan.* | *nhom jol-jet mean knea haat praan.* |
-| I don't have anyone to eat with. | ខ្ញុំអត់មានគ្នាញ៉ាំបាយទេ។ | *knhom ot mean knea nham baay te.* | *nhom ot mean knea nham baay te.* |
-| Having company to hang out with is really fun. | មានគ្នាដើរលេងសប្បាយណាស់។ | *mean knea daeu leng sab-baay nah.* | — |
+| I like working out with others. | ខ្ញុំចូលចិត្ត**មានគ្នា**ហាត់ប្រាណ។ | *knhom jol-jet **mean knea** haat praan.* | *nhom jol-jet **mean knea** haat praan.* |
+| I don't have anyone to eat with. | ខ្ញុំអត់**មានគ្នា**ញ៉ាំបាយទេ។ | *knhom ot **mean knea** nham baay te.* | *nhom ot **mean knea** nham baay te.* |
+| Having company to hang out with is really fun. | **មានគ្នា**ដើរលេងសប្បាយណាស់។ | ***mean knea*** *daeu leng sab-baay nah.* | — |
 
 ### 4. "The same / similar / different"
 

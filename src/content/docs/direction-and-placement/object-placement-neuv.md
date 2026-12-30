@@ -1,5 +1,5 @@
 ---
-title: "Object placement & locations ('on, under, next to, behind'): នៅ (neuv)"
+title: "Object placement & locations (on, under, next to, behind): នៅ (neuv)"
 description: "How to describe where things are located relative to each other using នៅ (neuv)."
 khmer: "នៅជាប់ / នៅមុខ / នៅក្រោយ / នៅលើ / នៅក្រោម / នៅក្នុង / នៅក្រៅ / ខាងស្ដាំ / ខាងឆ្វេង"
 romanization: ["neuv", "neuw juob", "neuw mouk", "neuw dul mouk", "neuw kraoy", "neuw kaang kraoy", "neuw leu", "neuw pii leu", "neuw kraom", "neuw pii kraom", "neuw knong", "neuw kaang knong", "neuw kraow", "neuw kaang kraow", "kaang s'dam", "neuw kaang s'dam", "kaang chvaeng", "neuw kaang chvaeng"]
@@ -40,16 +40,16 @@ Most position words have a casual (short) form and a complete form (adding `ខ�
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| The chair is next to the table. | កៅអីនៅជាប់តុ។ | *kao-ey neuv juop tok.* | — |
-| The car is in front of the house. | ឡាននៅមុខផ្ទះ។ | *laan neuv mouk phteah.* | — |
-| The coffee shop is right in front of / across from the school. | ហាងកាហ្វេនៅទល់មុខសាលា។ | *haang kaa-fe neuv tol mouk saa-laa.* | — |
-| The garden is behind the house. | សួនច្បារនៅខាងក្រោយផ្ទះ។ | *suon-jbaa neuv khaang kraoy phteah.* | — |
-| The phone is on the table. | ទូរស័ព្ទនៅលើតុ។ | *tuu-ro-sop neuv leu tok.* | *tuu-r'sop neuv leu tok.* |
-| The cat is sleeping under the table. | ឆ្មាដេកនៅក្រោមតុ។ | *chmaa dek neuv kraom tok.* | — |
-| The key is inside the bag. | កូនសោនៅក្នុងកាបូប។ | *koun-sao neuv knong kaa-boup.* | — |
-| The dog is outside the house. | ឆ្កែនៅខាងក្រៅផ្ទះ។ | *chkae neuv khaang kraov phteah.* | — |
-| The bathroom is on the right side. | បន្ទប់ទឹកនៅខាងស្ដាំ។ | *bon-top teuk neuv khaang s'dam.* | *b'top teuk neuv khaang s'dam.* |
-| My house is on the left side. | ផ្ទះខ្ញុំនៅខាងឆ្វេង។ | *phteah knhom neuv khaang chvaeng.* | *phteah nhom neuv khaang chvaeng.* |
+| The chair is next to the table. | កៅអី**នៅជាប់**តុ។ | *kao-ey **neuv juop** tok.* | — |
+| The car is in front of the house. | ឡាន**នៅមុខ**ផ្ទះ។ | *laan **neuv mouk** phteah.* | — |
+| The coffee shop is right in front of / across from the school. | ហាងកាហ្វេ**នៅទល់មុខ**សាលា។ | *haang kaa-fe **neuv tol mouk** saa-laa.* | — |
+| The garden is behind the house. | សួនច្បារ**នៅខាងក្រោយ**ផ្ទះ។ | *suon-jbaa **neuv khaang kraoy** phteah.* | — |
+| The phone is on the table. | ទូរស័ព្ទ**នៅលើ**តុ។ | *tuu-ro-sop **neuv leu** tok.* | *tuu-r'sop **neuv leu** tok.* |
+| The cat is sleeping under the table. | ឆ្មាដេក**នៅក្រោម**តុ។ | *chmaa dek **neuv kraom** tok.* | — |
+| The key is inside the bag. | កូនសោ**នៅក្នុង**កាបូប។ | *koun-sao **neuv knong** kaa-boup.* | — |
+| The dog is outside the house. | ឆ្កែ**នៅខាងក្រៅ**ផ្ទះ។ | *chkae **neuv khaang kraov** phteah.* | — |
+| The bathroom is on the right side. | បន្ទប់ទឹក**នៅខាងស្ដាំ**។ | *bon-top teuk **neuv khaang s'dam**.* | *b'top teuk **neuv khaang s'dam**.* |
+| My house is on the left side. | ផ្ទះខ្ញុំ**នៅខាងឆ្វេង**។ | *phteah knhom **neuv khaang chvaeng**.* | *phteah nhom **neuv khaang chvaeng**.* |
 
 ## Notes & common mistakes
 

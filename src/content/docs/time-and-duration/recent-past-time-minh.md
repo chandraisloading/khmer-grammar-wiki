@@ -1,5 +1,5 @@
 ---
-title: "Recent past time periods ('earlier / last'): មិញ (minh)"
+title: "Recent past time periods (earlier / last): មិញ (minh)"
 description: "How to refer to recent past time periods like last night or this morning using មិញ (minh)."
 khmer: "មិញ / យប់មិញ / ព្រឹកមិញ / ម្សិលមិញ"
 romanization: ["minh", "yup minh", "preuk minh", "pruk minh", "mi-sil-minh", "m'sil-minh", "misil-minh", "l'ngeach minh", "thngai trong minh", "ngai trong minh", "ro-seal minh", "preuk mi-sil-minh", "preuk m'sil-minh"]
@@ -44,9 +44,9 @@ If you want to clearly refer to a part of **yesterday** instead of earlier today
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Earlier this morning I drank a cup of coffee. | ព្រឹកមិញខ្ញុំផឹកកាហ្វេមួយកែវ។ | *preuk minh knhom pheuk kaa-fe muoy kaev.* | *preuk minh nhom pheuk kaa-fe muoy kaev.* |
-| Yesterday he/she didn't come to work. | ម្សិលមិញគាត់អត់បានមកធ្វើការទេ។ | *mi-sil-minh kuot ot baan maok thveu kaa te.* | *m'sil-minh kuot ot baan maok thveu kaa te.* |
-| Mom called me last night. | ម៉ាក់ខលមកខ្ញុំយប់មិញ។ | *mak call maok knhom yup minh.* | *mak call maok nhom yup minh.* |
+| Earlier this morning I drank a cup of coffee. | **ព្រឹកមិញ**ខ្ញុំផឹកកាហ្វេមួយកែវ។ | ***preuk minh*** *knhom pheuk kaa-fe muoy kaev.* | ***preuk minh*** *nhom pheuk kaa-fe muoy kaev.* |
+| Yesterday he/she didn't come to work. | **ម្សិលមិញ**គាត់អត់បានមកធ្វើការទេ។ | ***mi-sil-minh*** *kuot ot baan maok thveu kaa te.* | ***m'sil-minh*** *kuot ot baan maok thveu kaa te.* |
+| Mom called me last night. | ម៉ាក់ខលមកខ្ញុំ**យប់មិញ**។ | *mak call maok knhom **yup minh**.* | *mak call maok nhom **yup minh**.* |
 
 ## Notes & common mistakes
 

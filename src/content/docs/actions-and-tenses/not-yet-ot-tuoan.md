@@ -1,5 +1,5 @@
 ---
-title: "'Not yet': អត់ទាន់ (ot tuoan)"
+title: "Not yet: អត់ទាន់ (ot tuoan)"
 description: "How to say an action hasn't happened yet using អត់ទាន់ (ot tuoan) or មិនទាន់ (min tuoan)."
 khmer: "អត់ទាន់ / មិនទាន់"
 romanization: ["ot tuoan", "ot duoan", "ot toan", "min duoan", "min toan", "neuw ot duoan", "duoan", "toan"]
@@ -32,9 +32,9 @@ It is the direct negative counterpart to [`ហើយ` (*haeuy*, "already")](/khm
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I haven't eaten yet. | ខ្ញុំអត់ទាន់ញ៉ាំបាយទេ។ | *knhom ot tuoan nham baay te.* | *nhom ot tuoan nham baay te.* |
-| He/she hasn't arrived yet. | គាត់អត់ទាន់មកដល់ទេ។ | *kuot ot tuoan maok dol te.* | *kuot ot tuoan ma'dol te.* |
-| Not yet. | អត់ទាន់ទេ។ | *ot tuoan te.* | — |
+| I haven't eaten yet. | ខ្ញុំ**អត់ទាន់**ញ៉ាំបាយទេ។ | *knhom **ot tuoan** nham baay te.* | *nhom **ot tuoan** nham baay te.* |
+| He/she hasn't arrived yet. | គាត់**អត់ទាន់**មកដល់ទេ។ | *kuot **ot tuoan** maok dol te.* | *kuot **ot tuoan** ma'dol te.* |
+| Not yet. | **អត់ទាន់**ទេ។ | ***ot tuoan*** *te.* | — |
 
 ## Notes & common mistakes
 

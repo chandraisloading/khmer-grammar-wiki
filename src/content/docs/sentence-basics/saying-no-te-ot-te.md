@@ -33,8 +33,8 @@ In everyday spoken Khmer, there are two essential ways to answer *"no"*:
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| No, thank you. | អត់ទេ អរគុណ។ | *ot te, aw-kun.* |
-| **A:** Want to eat?<br>**B:** No, thanks. | **A:** ញ៉ាំបាយអត់?<br>**B:** ទេ អរគុណ។ | **A:** *nham baay ot?*<br>**B:** *te, aw-kun.* |
+| No, thank you. | **អត់ទេ** អរគុណ។ | ***ot te***, *aw-kun.* |
+| **A:** Want to eat?<br>**B:** No, thanks. | **A:** ញ៉ាំបាយអត់?<br>**B:** **ទេ** អរគុណ។ | **A:** *nham baay ot?*<br>**B:** ***te***, *aw-kun.* |
 
 ## Notes & common mistakes
 

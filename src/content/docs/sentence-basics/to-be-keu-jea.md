@@ -1,5 +1,5 @@
 ---
-title: "'Is / are' (direct equivalence): គឺជា (keu jea) & ជា (jea)"
+title: "Is / are (direct equivalence): គឺជា (keu jea) & ជា (jea)"
 description: "How to link a subject to a role or identity using គឺជា (keu jea) and ជា (jea)."
 khmer: "គឺជា / ជា"
 romanization: ["keu jea", "jea", "geu jea"]
@@ -24,11 +24,11 @@ related:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| He/she is a teacher. | គាត់ជាគ្រូបង្រៀន។ | *kuot jea kruu bong-rean.* | *kuot jea kruu b'rean.* |
-| He/she is my friend. | គាត់ជាមិត្តភក្តិខ្ញុំ។ | *kuot jea mit-pheak knhom.* | *kuot jea mit-pheak nhom.* |
-| This is Khmer food. | នេះជាម្ហូបខ្មែរ។ | *nih jea ma-hop khmae.* | — |
-| This is my house. | នេះគឺជាផ្ទះខ្ញុំ។ | *nih keu jea phteah knhom.* | *nih keu jea phteah nhom.* |
-| Phnom Penh is the capital of Cambodia. | ភ្នំពេញគឺជារាជធានីនៃប្រទេសកម្ពុជា។ | *phnom pinh keu jea reach-thea-nii ney pro-teh kam-pu-jea.* | — |
+| He/she is a teacher. | គាត់**ជា**គ្រូបង្រៀន។ | *kuot **jea** kruu bong-rean.* | *kuot **jea** kruu b'rean.* |
+| He/she is my friend. | គាត់**ជា**មិត្តភក្តិខ្ញុំ។ | *kuot **jea** mit-pheak knhom.* | *kuot **jea** mit-pheak nhom.* |
+| This is Khmer food. | នេះ**ជា**ម្ហូបខ្មែរ។ | *nih **jea** ma-hop khmae.* | — |
+| This is my house. | នេះ**គឺជា**ផ្ទះខ្ញុំ។ | *nih **keu jea** phteah knhom.* | *nih **keu jea** phteah nhom.* |
+| Phnom Penh is the capital of Cambodia. | ភ្នំពេញ**គឺជា**រាជធានីនៃប្រទេសកម្ពុជា។ | *phnom pinh **keu jea** reach-thea-nii ney pro-teh kam-pu-jea.* | — |
 
 ## Notes & common mistakes
 

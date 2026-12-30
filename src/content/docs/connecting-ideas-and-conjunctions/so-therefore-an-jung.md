@@ -1,5 +1,5 @@
 ---
-title: "'So' / 'therefore': អញ្ចឹង (an-jung)"
+title: "So / therefore: អញ្ចឹង (an-jung)"
 description: "How to connect a cause to a result with 'so' or 'therefore' using អញ្ចឹង (an-jung)."
 khmer: "អញ្ចឹង"
 romanization: ["an-jung", "anh-jung", "n'jung", "jung"]
@@ -28,10 +28,10 @@ In casual speech, `អញ្ចឹង` (*an-jung*) drops its opening vowel and s
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| It's raining, so I'm staying home. | ភ្លៀងហើយ អញ្ចឹងខ្ញុំនៅផ្ទះ។ | *phleang haeuy, an-jung knhom neuv phteah.* | *phleang haeuy, n'jung nhom neuv phteah.* |
-| He/she isn't free, so let's go tomorrow instead. | គាត់អត់ទំនេរទេ អញ្ចឹងយើងទៅស្អែកវិញ។ | *kuot ot tom-ne te, an-jung yeung teuv s'aek vinh.* | *kuot ot tom-ne te, n'jung yeung teuv s'aek vinh.* |
-| This shop is closed, so let's go to another one. | ហាងនេះបិទហើយ អញ្ចឹងយើងទៅហាងផ្សេង។ | *haang nih bet haeuy, an-jung yeung teuv haang phseng.* | *haang nih bet haeuy, n'jung yeung teuv haang phseng.* |
-| I'm really tired, so I'm going to sleep first. | ខ្ញុំហត់ណាស់ អញ្ចឹងខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, an-jung knhom teuv keng mun haeuy.* | *nhom hot nah, n'jung nhom teuv keng mun haeuy.* |
+| It's raining, so I'm staying home. | ភ្លៀងហើយ **អញ្ចឹង**ខ្ញុំនៅផ្ទះ។ | *phleang haeuy, **an-jung** knhom neuv phteah.* | *phleang haeuy, **n'jung** nhom neuv phteah.* |
+| He/she isn't free, so let's go tomorrow instead. | គាត់អត់ទំនេរទេ **អញ្ចឹង**យើងទៅស្អែកវិញ។ | *kuot ot tom-ne te, **an-jung** yeung teuv s'aek vinh.* | *kuot ot tom-ne te, **n'jung** yeung teuv s'aek vinh.* |
+| This shop is closed, so let's go to another one. | ហាងនេះបិទហើយ **អញ្ចឹង**យើងទៅហាងផ្សេង។ | *haang nih bet haeuy, **an-jung** yeung teuv haang phseng.* | *haang nih bet haeuy, **n'jung** yeung teuv haang phseng.* |
+| I'm really tired, so I'm going to sleep first. | ខ្ញុំហត់ណាស់ **អញ្ចឹង**ខ្ញុំទៅគេងមុនហើយ។ | *knhom hot nah, **an-jung** knhom teuv keng mun haeuy.* | *nhom hot nah, **n'jung** nhom teuv keng mun haeuy.* |
 
 ## Notes & common mistakes
 

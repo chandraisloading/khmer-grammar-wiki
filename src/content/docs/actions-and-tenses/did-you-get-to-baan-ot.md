@@ -1,5 +1,5 @@
 ---
-title: "'Did you get to...?': បាន ... អត់ (baan ... ot?)"
+title: "Did you get to do it?: បាន ... អត់ (baan ... ot?)"
 description: "How to ask if someone got the chance to do something using បាន ... អត់ (baan ... ot)."
 khmer: "បាន ... អត់?"
 romanization: ["baan ... ot?", "baan ... ot", "baan ot", "baan teuw ... ot"]
@@ -26,10 +26,10 @@ It carries the natural nuance of *"Did you end up / manage to / get the chance t
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| Did you (get to) go to Siem Reap? | បានទៅសៀមរាបអត់? | *baan teuv seam reap ot?* |
-| Did you get to eat? | បានញ៉ាំបាយអត់? | *baan nham baay ot?* |
-| Did you manage to sleep well last night? | យប់មិញបានគេងលក់អត់? | *yup minh baan keng luok ot?* |
-| Did you get to meet him/her? | បានជួបគាត់អត់? | *baan juop kuot ot?* |
+| Did you (get to) go to Siem Reap? | **បាន**ទៅសៀមរាប**អត់**? | ***baan*** *teuv seam reap **ot**?* |
+| Did you get to eat? | **បាន**ញ៉ាំបាយ**អត់**? | ***baan*** *nham baay **ot**?* |
+| Did you manage to sleep well last night? | យប់មិញ**បាន**គេងលក់**អត់**? | *yup minh **baan** keng luok **ot**?* |
+| Did you get to meet him/her? | **បាន**ជួបគាត់**អត់**? | ***baan*** *juop kuot **ot**?* |
 
 ## Notes & common mistakes
 

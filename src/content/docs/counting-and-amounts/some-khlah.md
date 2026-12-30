@@ -1,5 +1,5 @@
 ---
-title: "'Some': ខ្លះ (khlah)"
+title: "Some: ខ្លះ (khlah)"
 description: "How to say 'some' or 'sometimes' by placing ខ្លះ (khlah) after a noun."
 khmer: "ខ្លះ"
 romanization: ["khlah", "klah", "pel klah", "neak klah", "m'nuh klah", "luoy klah"]
@@ -27,10 +27,10 @@ Placed **after a noun**, `ខ្លះ` (*khlah*) means *"some [noun]"*, referri
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Bring some money. | យកលុយខ្លះទៅ។ | *youk luoy khlah teuv.* | — |
-| Sometimes I like staying home. | ពេលខ្លះខ្ញុំចូលចិត្តនៅផ្ទះ។ | *pel khlah knhom jol-jet neuv phteah.* | *pel khlah nhom jol-jet neuv phteah.* |
-| Some people don't like spicy food. | អ្នកខ្លះអត់ចូលចិត្តហឹរទេ។ | *neak khlah ot jol-jet heul te.* | — |
-| I bought some fruit. | ខ្ញុំទិញផ្លែឈើខ្លះ។ | *knhom tinh phlae-cheu khlah.* | *nhom tinh phlae-cheu khlah.* |
+| Bring some money. | យកលុយ**ខ្លះ**ទៅ។ | *youk luoy **khlah** teuv.* | — |
+| Sometimes I like staying home. | ពេល**ខ្លះ**ខ្ញុំចូលចិត្តនៅផ្ទះ។ | *pel **khlah** knhom jol-jet neuv phteah.* | *pel **khlah** nhom jol-jet neuv phteah.* |
+| Some people don't like spicy food. | អ្នក**ខ្លះ**អត់ចូលចិត្តហឹរទេ។ | *neak **khlah** ot jol-jet heul te.* | — |
+| I bought some fruit. | ខ្ញុំទិញផ្លែឈើ**ខ្លះ**។ | *knhom tinh phlae-cheu **khlah**.* | *nhom tinh phlae-cheu **khlah**.* |
 
 ## Notes & common mistakes
 

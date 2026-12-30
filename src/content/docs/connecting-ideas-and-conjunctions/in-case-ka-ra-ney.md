@@ -1,5 +1,5 @@
 ---
-title: "'In case': ករណី (ka-ra-ney)"
+title: "In case: ករណី (ka-ra-ney)"
 description: "How to say 'in case' when preparing for a possibility using ករណី (ka-ra-ney)."
 khmer: "ករណី"
 romanization: ["ka-ra-ney", "ka-n'ney", "gak-ra-ney", "gak-n'ney", "gak-rih-ney"]
@@ -30,9 +30,9 @@ In everyday spoken Khmer, when *"in case"* means you're preparing out of worry t
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Take an umbrella in case it rains. | យកឆ័ត្រទៅករណីភ្លៀង។ | *youk chat teuv ka-ra-ney phleang.* | *youk chat teuv ka-n'ney phleang.* |
-| Bring a jacket in case it gets cold tonight. | យកអាវរងាទៅករណីយប់នេះត្រជាក់។ | *youk aav ro-ngea teuv ka-ra-ney yup nih tro-jeak.* | *youk aav l'ngea teuv ka-n'ney yup nih t'jeak.* |
-| Bring some cash in case they don't take card. | យកលុយខ្លះទៅករណីគេអត់យកកាត។ | *youk luoy khlah teuv ka-ra-ney ke ot youk kaat.* | *youk luoy khlah teuv ka-n'ney ke ot youk kaat.* |
+| Take an umbrella in case it rains. | យកឆ័ត្រទៅ**ករណី**ភ្លៀង។ | *youk chat teuv **ka-ra-ney** phleang.* | *youk chat teuv **ka-n'ney** phleang.* |
+| Bring a jacket in case it gets cold tonight. | យកអាវរងាទៅ**ករណី**យប់នេះត្រជាក់។ | *youk aav ro-ngea teuv **ka-ra-ney** yup nih tro-jeak.* | *youk aav l'ngea teuv **ka-n'ney** yup nih t'jeak.* |
+| Bring some cash in case they don't take card. | យកលុយខ្លះទៅ**ករណី**គេអត់យកកាត។ | *youk luoy khlah teuv **ka-ra-ney** ke ot youk kaat.* | *youk luoy khlah teuv **ka-n'ney** ke ot youk kaat.* |
 
 ## Notes & common mistakes
 

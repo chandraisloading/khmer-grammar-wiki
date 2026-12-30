@@ -29,10 +29,10 @@ It is most commonly used for studying, working, and practicing skills:
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I have to work hard. | ខ្ញុំត្រូវតែខំធ្វើការ។ | *knhom trov-tae khom thveu kaa.* | *nhom trov-ta khom thveu kaa.* |
-| You practice speaking Khmer hard every day. | បងខំហាត់និយាយខ្មែររាល់ថ្ងៃ។ | *bong khom hat ni-yeay khmae roal thngai.* | — |
-| He/she works out hard for good health. | គាត់ខំហាត់ប្រាណដើម្បីសុខភាពល្អ។ | *kuot khom haat praan daeum-bey sok-pheap la-aw.* | — |
-| Study hard! *(encouraging someone)* | ខំរៀនទៅ! | *khom rean teuv!* | — |
+| I have to work hard. | ខ្ញុំត្រូវតែ**ខំ**ធ្វើការ។ | *knhom trov-tae **khom** thveu kaa.* | *nhom trov-ta **khom** thveu kaa.* |
+| You practice speaking Khmer hard every day. | បង**ខំ**ហាត់និយាយខ្មែររាល់ថ្ងៃ។ | *bong **khom** hat ni-yeay khmae roal thngai.* | — |
+| He/she works out hard for good health. | គាត់**ខំ**ហាត់ប្រាណដើម្បីសុខភាពល្អ។ | *kuot **khom** haat praan daeum-bey sok-pheap la-aw.* | — |
+| Study hard! *(encouraging someone)* | **ខំ**រៀនទៅ! | ***khom*** *rean teuv!* | — |
 
 ## Notes & common mistakes
 

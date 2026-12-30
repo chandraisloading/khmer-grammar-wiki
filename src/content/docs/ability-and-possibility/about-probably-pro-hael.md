@@ -1,5 +1,5 @@
 ---
-title: "'About / probably / maybe': ប្រហែល (pro-hael)"
+title: "About / probably / maybe: ប្រហែល (pro-hael)"
 description: "How to use ប្រហែល (pro-hael) to say 'about' with numbers or 'maybe / probably' with statements."
 khmer: "ប្រហែល"
 romanization: ["pro-hael", "p'hael"]
@@ -36,12 +36,12 @@ In casual speech, `ប្រហែល` (*pro-hael*) compresses to `p'hael`.
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'll arrive around 3 o'clock. | ប្រហែលម៉ោងបីខ្ញុំទៅដល់។ | *pro-hael maong bey knhom teuv dol.* | *p'hael maong bey nhom te'dol.* |
-| This costs about \$10. | អានេះថ្លៃប្រហែលដប់ដុល្លារ។ | *a-nih thlai pro-hael dop do-laa.* | *a-nih thlai p'hael dop do-laa.* |
-| He/she is about 30 years old. | គាត់អាយុប្រហែលសាមសិបឆ្នាំ។ | *kuot a-yu pro-hael saam-sep chnam.* | *kuot a-yu p'hael saam-sep chnam.* |
-| Maybe it will rain today. | ប្រហែលថ្ងៃនេះភ្លៀង។ | *pro-hael thngai nih phleang.* | *p'hael ngai nih phleang.* |
-| He/she probably isn't coming. | គាត់ប្រហែលអត់មកទេ។ | *kuot pro-hael ot maok te.* | *kuot p'hael ot maok te.* |
-| **A:** Are you going tomorrow?<br>**B:** Probably yes. | **A:** ស្អែកបងទៅអត់?<br>**B:** ប្រហែលទៅ។ | **A:** *s'aek bong teuv ot?*<br>**B:** *pro-hael teuv.* | **A:** *s'aek bong teuv ot?*<br>**B:** *p'hael teuv.* |
+| I'll arrive around 3 o'clock. | **ប្រហែល**ម៉ោងបីខ្ញុំទៅដល់។ | ***pro-hael*** *maong bey knhom teuv dol.* | ***p'hael*** *maong bey nhom te'dol.* |
+| This costs about \$10. | អានេះថ្លៃ**ប្រហែល**ដប់ដុល្លារ។ | *a-nih thlai **pro-hael** dop do-laa.* | *a-nih thlai **p'hael** dop do-laa.* |
+| He/she is about 30 years old. | គាត់អាយុ**ប្រហែល**សាមសិបឆ្នាំ។ | *kuot a-yu **pro-hael** saam-sep chnam.* | *kuot a-yu **p'hael** saam-sep chnam.* |
+| Maybe it will rain today. | **ប្រហែល**ថ្ងៃនេះភ្លៀង។ | ***pro-hael*** *thngai nih phleang.* | ***p'hael*** *ngai nih phleang.* |
+| He/she probably isn't coming. | គាត់**ប្រហែល**អត់មកទេ។ | *kuot **pro-hael** ot maok te.* | *kuot **p'hael** ot maok te.* |
+| **A:** Are you going tomorrow?<br>**B:** Probably yes. | **A:** ស្អែកបងទៅអត់?<br>**B:** **ប្រហែល**ទៅ។ | **A:** *s'aek bong teuv ot?*<br>**B:** ***pro-hael*** *teuv.* | **A:** *s'aek bong teuv ot?*<br>**B:** ***p'hael*** *teuv.* |
 
 ## Notes & common mistakes
 

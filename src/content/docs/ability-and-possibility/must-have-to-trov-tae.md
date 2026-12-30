@@ -1,5 +1,5 @@
 ---
-title: "'Must / have to': ត្រូវតែ (trov-tae) / ត្រូវ (trov)"
+title: "Must / have to: ត្រូវតែ (trov-tae) / ត្រូវ (trov)"
 description: "How to use ត្រូវតែ (trov-tae) to say you 'must' or 'have to'."
 khmer: "ត្រូវតែ / ត្រូវ"
 romanization: ["trov-tae", "treuv tae", "trov", "treuv"]
@@ -36,9 +36,9 @@ In casual speech, `ត្រូវតែ` (*trov-tae*) lightens to `trov-ta` (or
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I have to go home now. *(neutral)* | ខ្ញុំត្រូវទៅផ្ទះហើយ។ | *knhom trov teuv phteah haeuy.* | *nhom trov teuv phteah haeuy.* |
-| I must / really have to go to work today. *(strong)* | ខ្ញុំត្រូវតែទៅធ្វើការថ្ងៃនេះ។ | *knhom trov-tae teuv thveu-kaa thngai nih.* | *nhom trov-ta teuv thveu-kaa ngai nih.* |
-| We must hurry. | យើងត្រូវតែប្រញាប់។ | *yeung trov-tae pro-nhap.* | *yeung trov-ta pro-nhap.* |
+| I have to go home now. *(neutral)* | ខ្ញុំ**ត្រូវ**ទៅផ្ទះហើយ។ | *knhom **trov** teuv phteah haeuy.* | *nhom **trov** teuv phteah haeuy.* |
+| I must / really have to go to work today. *(strong)* | ខ្ញុំ**ត្រូវតែ**ទៅធ្វើការថ្ងៃនេះ។ | *knhom **trov-tae** teuv thveu-kaa thngai nih.* | *nhom **trov-ta** teuv thveu-kaa ngai nih.* |
+| We must hurry. | យើង**ត្រូវតែ**ប្រញាប់។ | *yeung **trov-tae** pro-nhap.* | *yeung **trov-ta** pro-nhap.* |
 
 ## Notes & common mistakes
 

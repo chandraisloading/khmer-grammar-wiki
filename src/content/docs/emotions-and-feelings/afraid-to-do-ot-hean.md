@@ -34,16 +34,16 @@ audioAllTables: true
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm not afraid to try new food. | ខ្ញុំហ៊ានសាកម្ហូបថ្មី។ | *knhom hean saak ma-hop thmey.* | *nhom hean saak ma-hop thmey.* |
-| Are you not afraid to stay home alone? | អូនហ៊ាននៅផ្ទះម្នាក់ឯងអត់? | *oun hean neuv phteah m'neak aeng ot?* | — |
+| I'm not afraid to try new food. | ខ្ញុំ**ហ៊ាន**សាកម្ហូបថ្មី។ | *knhom **hean** saak ma-hop thmey.* | *nhom **hean** saak ma-hop thmey.* |
+| Are you not afraid to stay home alone? | អូន**ហ៊ាន**នៅផ្ទះម្នាក់ឯងអត់? | *oun **hean** neuv phteah m'neak aeng ot?* | — |
 
 ### 2. Afraid to do something (`អត់ហ៊ាន` *ot-hean*)
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm afraid to stay alone at home. | ខ្ញុំអត់ហ៊ាននៅផ្ទះម្នាក់ឯង។ | *knhom ot-hean neuv phteah m'neak aeng.* | *nhom ot-hean neuv phteah m'neak aeng.* |
-| I'm afraid to drive fast at night. | ខ្ញុំអត់ហ៊ានបើកឡានលឿនពេលយប់។ | *knhom ot-hean baek laan leun pel yup.* | *nhom ot-hean baek laan leun pel yup.* |
-| I'm afraid of talking in front of a lot of people. | ខ្ញុំអត់ហ៊ាននិយាយនៅមុខមនុស្សច្រើន។ | *knhom ot-hean ni-yeay neuv mouk m'nuh jreun.* | *nhom ot-hean ni-yeay neuv mouk m'nuh jreun.* |
+| I'm afraid to stay alone at home. | ខ្ញុំ**អត់ហ៊ាន**នៅផ្ទះម្នាក់ឯង។ | *knhom **ot-hean** neuv phteah m'neak aeng.* | *nhom **ot-hean** neuv phteah m'neak aeng.* |
+| I'm afraid to drive fast at night. | ខ្ញុំ**អត់ហ៊ាន**បើកឡានលឿនពេលយប់។ | *knhom **ot-hean** baek laan leun pel yup.* | *nhom **ot-hean** baek laan leun pel yup.* |
+| I'm afraid of talking in front of a lot of people. | ខ្ញុំ**អត់ហ៊ាន**និយាយនៅមុខមនុស្សច្រើន។ | *knhom **ot-hean** ni-yeay neuv mouk m'nuh jreun.* | *nhom **ot-hean** ni-yeay neuv mouk m'nuh jreun.* |
 
 ## Notes & common mistakes
 

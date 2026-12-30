@@ -1,5 +1,5 @@
 ---
-title: "'Can you...?' / 'is it possible?': Action + បានអត់ (baan ot?)"
+title: "Can you? / is it possible?: Action + បានអត់ (baan ot?)"
 description: "How to ask 'can you...?' or 'is it possible?' by ending a phrase with បានអត់ (baan ot)."
 khmer: "... បានអត់?"
 romanization: ["baan ot?", "baan ot", "twer baan ot", "baan te"]
@@ -28,10 +28,10 @@ This is different from [`បាន + [Action] + អត់?` (*baan ... ot?*)](/k
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Can you do it? | ធ្វើបានអត់? | *thveu baan ot?* | — |
-| Could you help me out for a bit? | ជួយខ្ញុំបន្តិចបានអត់? | *juoy knhom bon-tich baan ot?* | *juoy nhom n'tich baan ot?* |
-| Can you go tomorrow? | ស្អែកបងទៅបានអត់? | *s'aek bong teuv baan ot?* | — |
-| Can I sit here? | ខ្ញុំអង្គុយទីនេះបានអត់? | *knhom ong-kuoy tii nih baan ot?* | *nhom ng'kuoy tii nih baan ot?* |
+| Can you do it? | ធ្វើ**បានអត់**? | *thveu **baan ot**?* | — |
+| Could you help me out for a bit? | ជួយខ្ញុំបន្តិច**បានអត់**? | *juoy knhom bon-tich **baan ot**?* | *juoy nhom n'tich **baan ot**?* |
+| Can you go tomorrow? | ស្អែកបងទៅ**បានអត់**? | *s'aek bong teuv **baan ot**?* | — |
+| Can I sit here? | ខ្ញុំអង្គុយទីនេះ**បានអត់**? | *knhom ong-kuoy tii nih **baan ot**?* | *nhom ng'kuoy tii nih **baan ot**?* |
 
 ## Word order: `Action + បានអត់?` vs. `បាន + Action + អត់?`
 

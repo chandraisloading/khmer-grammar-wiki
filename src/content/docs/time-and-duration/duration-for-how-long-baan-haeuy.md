@@ -1,5 +1,5 @@
 ---
-title: "Duration ('for [Time]'): បាន + Duration (+ ហើយ) (baan ... haeuy)"
+title: "Duration (for how long): បាន + duration (+ ហើយ) (baan ... haeuy)"
 description: "How to say how long something has lasted using បាន (baan) before a duration."
 khmer: "បាន ... ហើយ / បាន + [Duration]"
 romanization: ["baan ... haeuy", "baan ... haey", "baan"]
@@ -30,12 +30,12 @@ Placing `បាន` (*baan*, literally "got / reached") before a length of time 
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I have studied Khmer for 3 months. | ខ្ញុំរៀនខ្មែរបានបីខែហើយ។ | *knhom rean khmae baan bey khae haeuy.* | *nhom rean khmae baan bey khae haeuy.* |
-| I slept for 3–4 hours. | ខ្ញុំគេងបានបីបួនម៉ោង។ | *knhom keng baan bey buon maong.* | *nhom keng baan bey buon maong.* |
-| Before I went to sleep, I was on my phone for 30 minutes. | មុនគេង មើលទូរស័ព្ទបានសាមសិបនាទី។ | *mun keng meul tuu-ro-sop baan sam-sep nea-tii.* | *mun keng meul tuu-r'sop baan sam-sep nea-tii.* |
-| He/she has lived in Phnom Penh for 5 years. | គាត់រស់នៅភ្នំពេញបានប្រាំឆ្នាំហើយ។ | *kuot roah neuv phnom pinh baan pram chnam haeuy.* | — |
-| I've been waiting for him/her for half an hour. | ខ្ញុំចាំគាត់បានកន្លះម៉ោងហើយ។ | *knhom jam kuot baan kon-lah maong haeuy.* | *nhom jam kuot baan kon-lah maong haeuy.* |
-| How many years have you worked here? | បងធ្វើការនៅទីនេះបានប៉ុន្មានឆ្នាំហើយ? | *bong thveu-kaa neuv tii nih baan pon-maan chnam haeuy?* | *bong thveu-kaa neuv tii nih baan p'maan chnam haeuy?* |
+| I have studied Khmer for 3 months. | ខ្ញុំរៀនខ្មែរ**បាន**បីខែ**ហើយ**។ | *knhom rean khmae **baan** bey khae **haeuy**.* | *nhom rean khmae **baan** bey khae **haeuy**.* |
+| I slept for 3–4 hours. | ខ្ញុំគេង**បាន**បីបួនម៉ោង។ | *knhom keng **baan** bey buon maong.* | *nhom keng **baan** bey buon maong.* |
+| Before I went to sleep, I was on my phone for 30 minutes. | មុនគេង មើលទូរស័ព្ទ**បាន**សាមសិបនាទី។ | *mun keng meul tuu-ro-sop **baan** sam-sep nea-tii.* | *mun keng meul tuu-r'sop **baan** sam-sep nea-tii.* |
+| He/she has lived in Phnom Penh for 5 years. | គាត់រស់នៅភ្នំពេញ**បាន**ប្រាំឆ្នាំ**ហើយ**។ | *kuot roah neuv phnom pinh **baan** pram chnam **haeuy**.* | — |
+| I've been waiting for him/her for half an hour. | ខ្ញុំចាំគាត់**បាន**កន្លះម៉ោង**ហើយ**។ | *knhom jam kuot **baan** kon-lah maong **haeuy**.* | *nhom jam kuot **baan** kon-lah maong **haeuy**.* |
+| How many years have you worked here? | បងធ្វើការនៅទីនេះ**បាន**ប៉ុន្មានឆ្នាំ**ហើយ**? | *bong thveu-kaa neuv tii nih **baan** pon-maan chnam **haeuy**?* | *bong thveu-kaa neuv tii nih **baan** p'maan chnam **haeuy**?* |
 
 ## Notes & common mistakes
 

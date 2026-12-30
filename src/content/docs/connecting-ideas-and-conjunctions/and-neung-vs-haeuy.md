@@ -1,5 +1,5 @@
 ---
-title: "'And' (nouns & lists): និង (neung) vs. ហើយ (haeuy)"
+title: "And (nouns & lists): និង (neung) vs. ហើយ (haeuy)"
 description: "How to join nouns and items as 'and' using និង (neung) vs. ហើយ (haeuy)."
 khmer: "និង / ហើយ"
 romanization: ["neung", "neng", "haeuy", "haey", "haeuy neng"]
@@ -37,9 +37,9 @@ audioAllTables: true
 
 | English | Khmer | Romanization | Casual | Nuance |
 | :--- | :--- | :--- | :--- | :--- |
-| I'd like fried rice and a coffee. | ខ្ញុំសុំបាយឆានិងកាហ្វេមួយ។ | *knhom som baay chaa neung kaa-fe muoy.* | *nhom som baay chaa neung kaa-fe muoy.* | Decided right away: two items grouped cleanly with `និង` (*neung*). |
-| I'd like fried rice... and... noodle soup... and a coffee. | ខ្ញុំសុំបាយឆាមួយ... ហើយ... គុយទាវមួយ... ហើយកាហ្វេមួយ។ | *knhom som baay chaa muoy... haeuy... kuy-teav muoy... haeuy kaa-fe muoy.* | *nhom som baay chaa muoy... haeuy... kuy-teav muoy... haeuy kaa-fe muoy.* | Thinking/adding items one by one: uses `ហើយ` (*haeuy*) like *"and then..."*. |
-| My older sibling and my friend went to Siem Reap. | បងខ្ញុំនិងមិត្តភក្តិទៅសៀមរាប។ | *bong knhom neung mit-pheak teuv seam reap.* | *bong nhom neung mit-pheak teuv seam reap.* | Joining two people (nouns) with `និង` (*neung*). |
+| I'd like fried rice and a coffee. | ខ្ញុំសុំបាយឆា**និង**កាហ្វេមួយ។ | *knhom som baay chaa **neung** kaa-fe muoy.* | *nhom som baay chaa **neung** kaa-fe muoy.* | Decided right away: two items grouped cleanly with `និង` (*neung*). |
+| I'd like fried rice... and... noodle soup... and a coffee. | ខ្ញុំសុំបាយឆាមួយ... **ហើយ**... គុយទាវមួយ... **ហើយ**កាហ្វេមួយ។ | *knhom som baay chaa muoy... **haeuy**... kuy-teav muoy... **haeuy** kaa-fe muoy.* | *nhom som baay chaa muoy... **haeuy**... kuy-teav muoy... **haeuy** kaa-fe muoy.* | Thinking/adding items one by one: uses `ហើយ` (*haeuy*) like *"and then..."*. |
+| My older sibling and my friend went to Siem Reap. | បងខ្ញុំ**និង**មិត្តភក្តិទៅសៀមរាប។ | *bong knhom **neung** mit-pheak teuv seam reap.* | *bong nhom **neung** mit-pheak teuv seam reap.* | Joining two people (nouns) with `និង` (*neung*). |
 
 ## Notes & common mistakes
 

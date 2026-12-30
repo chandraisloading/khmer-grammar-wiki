@@ -1,5 +1,5 @@
 ---
-title: "Confirming & reassuring ('it actually is!'): តើ (ta)"
+title: "Confirming & reassuring (it actually is!): តើ (ta)"
 description: "How to end a reply with តើ (ta) to confirm or reassure someone."
 khmer: "តើ"
 romanization: ["ta", "taeu", "teu", "men ta"]
@@ -28,9 +28,9 @@ While its careful/textbook pronunciation is *taeu*, in this sentence-final role 
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
-| **A:** Does it taste good?<br>**B:** It does! | **A:** ឆ្ងាញ់អត់?<br>**B:** ឆ្ងាញ់តើ! | **A:** *chnganh ot?*<br>**B:** *chnganh ta!* |
-| It's actually easy! *(reassuring someone)* | ស្រួលតើ! | *sruol ta!* |
-| Oh, that's true! / Yeah, right! *(sudden agreement)* | មែនតើ! | *men ta!* |
+| **A:** Does it taste good?<br>**B:** It does! | **A:** ឆ្ងាញ់អត់?<br>**B:** ឆ្ងាញ់**តើ**! | **A:** *chnganh ot?*<br>**B:** *chnganh **ta**!* |
+| It's actually easy! *(reassuring someone)* | ស្រួល**តើ**! | *sruol **ta**!* |
+| Oh, that's true! / Yeah, right! *(sudden agreement)* | មែន**តើ**! | *men **ta**!* |
 
 ## Notes & common mistakes
 

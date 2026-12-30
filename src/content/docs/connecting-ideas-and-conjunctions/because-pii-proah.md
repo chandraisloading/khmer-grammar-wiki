@@ -32,9 +32,9 @@ In casual speech, `ដោយសារ` (*daoy-saa*) compresses to `d'saa`, and `
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I arrived late because of traffic. | ខ្ញុំមកយឺតដោយសារស្ទះផ្លូវ។ | *knhom maok yeut daoy-saa steah phleuv.* | *nhom maok yeut d'saa steah phleuv.* |
-| Because it's raining heavily, I'm not going out. | ដោយសារភ្លៀងខ្លាំង ខ្ញុំអត់ទៅក្រៅទេ។ | *daoy-saa phleang khlang, knhom ot teuv kraov te.* | *d'saa phleang khlang, nhom ot teuv kraov te.* |
-| I like wearing traditional Khmer clothes because it's beautiful. | ខ្ញុំចូលចិត្តពាក់ឈុតប្រពៃណីខ្មែរពីព្រោះវាស្អាត។ | *knhom jol-jet peak chut pro-pey-ney khmae pii proah vea s'aat.* | *nhom jol-jet peak chut pro-pey-ney khmae proah vea s'aat.* |
+| I arrived late because of traffic. | ខ្ញុំមកយឺត**ដោយសារ**ស្ទះផ្លូវ។ | *knhom maok yeut **daoy-saa** steah phleuv.* | *nhom maok yeut **d'saa** steah phleuv.* |
+| Because it's raining heavily, I'm not going out. | **ដោយសារ**ភ្លៀងខ្លាំង ខ្ញុំអត់ទៅក្រៅទេ។ | ***daoy-saa*** *phleang khlang, knhom ot teuv kraov te.* | ***d'saa*** *phleang khlang, nhom ot teuv kraov te.* |
+| I like wearing traditional Khmer clothes because it's beautiful. | ខ្ញុំចូលចិត្តពាក់ឈុតប្រពៃណីខ្មែរ**ពីព្រោះ**វាស្អាត។ | *knhom jol-jet peak chut pro-pey-ney khmae **pii proah** vea s'aat.* | *nhom jol-jet peak chut pro-pey-ney khmae **proah** vea s'aat.* |
 
 ## Notes & common mistakes
 

@@ -1,5 +1,5 @@
 ---
-title: "'Before / in the past': ពីមុន (pii mun)"
+title: "Before / in the past: ពីមុន (pii mun)"
 description: "How to say 'before', 'previously', or 'in the past' using ពីមុន (pii mun)."
 khmer: "ពីមុន / កាលពីមុន"
 romanization: ["pii mun", "pi mun", "kal pii mun", "pii mon"]
@@ -38,9 +38,9 @@ Placing `ពីមុន` (*pii mun*) at the start is the most natural default f
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Before, I didn't know how to speak Khmer. | ពីមុន ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។ | *pii mun, knhom ot jeh ni-yeay khmae te.* | *pii mun, nhom ot jeh ni-yeay khmae te.* |
-| Before, I used to live in Phnom Penh. | ពីមុន ខ្ញុំធ្លាប់នៅភ្នំពេញ។ | *pii mun, knhom thloap neuv phnom pinh.* | *pii mun, nhom thloap neuv phnom pinh.* |
-| Before, he/she didn't like drinking coffee, but now he/she drinks it every day. | ពីមុន គាត់អត់ចូលចិត្តផឹកកាហ្វេទេ ប៉ុន្តែឥឡូវគាត់ផឹករាល់ថ្ងៃ។ | *pii mun, kuot ot jol-jet pheuk kaa-fe te, pon-tae ey-leuv kuot pheuk roal thngai.* | — |
+| Before, I didn't know how to speak Khmer. | **ពីមុន** ខ្ញុំអត់ចេះនិយាយខ្មែរទេ។ | ***pii mun***, *knhom ot jeh ni-yeay khmae te.* | ***pii mun***, *nhom ot jeh ni-yeay khmae te.* |
+| Before, I used to live in Phnom Penh. | **ពីមុន** ខ្ញុំធ្លាប់នៅភ្នំពេញ។ | ***pii mun***, *knhom thloap neuv phnom pinh.* | ***pii mun***, *nhom thloap neuv phnom pinh.* |
+| Before, he/she didn't like drinking coffee, but now he/she drinks it every day. | **ពីមុន** គាត់អត់ចូលចិត្តផឹកកាហ្វេទេ ប៉ុន្តែឥឡូវគាត់ផឹករាល់ថ្ងៃ។ | ***pii mun***, *kuot ot jol-jet pheuk kaa-fe te, pon-tae ey-leuv kuot pheuk roal thngai.* | — |
 
 ### 2. At the end of a sentence (positive statements & questions)
 
@@ -48,10 +48,10 @@ Placing `ពីមុន` (*pii mun*) at the end is natural for positive stateme
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I've met him/her before. | ខ្ញុំធ្លាប់ជួបគាត់ពីមុន។ | *knhom thloap juop kuot pii mun.* | *nhom thloap juop kuot pii mun.* |
-| I used to live there before. | ខ្ញុំធ្លាប់នៅទីនោះពីមុន។ | *knhom thloap neuv tii nuh pii mun.* | *nhom thloap neuv tii nuh pii mun.* |
-| He/she was a teacher before. | គាត់ជាគ្រូបង្រៀនពីមុន។ | *kuot jea kruu bong-rean pii mun.* | *kuot jea kruu b'rean pii mun.* |
-| Have you ever been here before? | បងធ្លាប់មកទីនេះពីមុនអត់? | *bong thloap maok tii nih pii mun ot?* | — |
+| I've met him/her before. | ខ្ញុំធ្លាប់ជួបគាត់**ពីមុន**។ | *knhom thloap juop kuot **pii mun**.* | *nhom thloap juop kuot **pii mun**.* |
+| I used to live there before. | ខ្ញុំធ្លាប់នៅទីនោះ**ពីមុន**។ | *knhom thloap neuv tii nuh **pii mun**.* | *nhom thloap neuv tii nuh **pii mun**.* |
+| He/she was a teacher before. | គាត់ជាគ្រូបង្រៀន**ពីមុន**។ | *kuot jea kruu bong-rean **pii mun**.* | *kuot jea kruu b'rean **pii mun**.* |
+| Have you ever been here before? | បងធ្លាប់មកទីនេះ**ពីមុន**អត់? | *bong thloap maok tii nih **pii mun** ot?* | — |
 
 ## Notes & common mistakes
 

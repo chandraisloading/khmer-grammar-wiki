@@ -1,5 +1,5 @@
 ---
-title: "'A little': បន្តិច (bon-tich) vs. តិចៗ (tich tich)"
+title: "A little: បន្តិច (bon-tich) vs. តិចៗ (tich tich)"
 description: "How to choose between បន្តិច (bon-tich) for descriptions/actions and តិចៗ (tich tich) for amounts."
 khmer: "បន្តិច / តិចៗ"
 romanization: ["bon-tich", "n'tich", "tich tich", "bon-tik", "n'tik", "baan-tik", "bon-tech", "tik tik", "tech tech"]
@@ -39,13 +39,13 @@ In casual speech, `បន្តិច` (*bon-tich*) drops its opening *b-* and i
 
 | English | Khmer | Romanization | Casual | Why this one? |
 | :--- | :--- | :--- | :--- | :--- |
-| This food is a little spicy. | ម្ហូបនេះហឹរបន្តិច។ | *ma-hop nih heul bon-tich.* | *ma-hop nih heul n'tich.* | `បន្តិច` (*bon-tich*) modifies the adjective `ហឹរ` (*heul*, spicy). |
-| Put a little bit of chili. | ដាក់ម្ទេសតិចៗ។ | *dak m'teh tich tich.* | — | `តិចៗ` (*tich tich*) gives a small amount of a thing (`ម្ទេស` *m'teh*, chili). |
-| This coffee is a little sweet. | កាហ្វេនេះផ្អែមបន្តិច។ | *kaa-fe nih ph'aem bon-tich.* | *kaa-fe nih ph'aem n'tich.* | `បន្តិច` (*bon-tich*) modifies the adjective `ផ្អែម` (*ph'aem*, sweet). |
-| Just put a little bit of sugar, that's enough. | ដាក់ស្ករតិចៗបានហើយ។ | *dak skaw tich tich baan haeuy.* | — | `តិចៗ` (*tich tich*) gives a small amount of a thing (`ស្ករ` *skaw*, sugar). |
-| Wait for me a bit. | ចាំខ្ញុំបន្តិច។ | *jam knhom bon-tich.* | *jam nhom n'tich.* | `បន្តិច` (*bon-tich*) softens/shortens the action `ចាំ` (*jam*, wait). |
-| I eat a small amount of rice. | ខ្ញុំញ៉ាំបាយតិចៗ។ | *knhom nham baay tich tich.* | *nhom nham baay tich tich.* | `តិចៗ` (*tich tich*) refers to a small portion of a thing (`បាយ` *baay*, rice). |
-| I can only speak Khmer a little bit. | ខ្ញុំចេះនិយាយខ្មែរតែតិចៗទេ។ | *knhom jeh ni-yeay khmae tae tich tich te.* | *nhom jeh ni-yeay khmae ta tich tich te.* | `តិចៗ` (*tich tich*) refers to a small amount of Khmer (paired with [`តែ ... ទេ` *tae ... te*](/khmer-grammar-wiki/counting-and-amounts/only-small-amount-tae-quantity-te/), *"only"*). |
+| This food is a little spicy. | ម្ហូបនេះហឹរ**បន្តិច**។ | *ma-hop nih heul **bon-tich**.* | *ma-hop nih heul **n'tich**.* | `បន្តិច` (*bon-tich*) modifies the adjective `ហឹរ` (*heul*, spicy). |
+| Put a little bit of chili. | ដាក់ម្ទេស**តិចៗ**។ | *dak m'teh **tich tich**.* | — | `តិចៗ` (*tich tich*) gives a small amount of a thing (`ម្ទេស` *m'teh*, chili). |
+| This coffee is a little sweet. | កាហ្វេនេះផ្អែម**បន្តិច**។ | *kaa-fe nih ph'aem **bon-tich**.* | *kaa-fe nih ph'aem **n'tich**.* | `បន្តិច` (*bon-tich*) modifies the adjective `ផ្អែម` (*ph'aem*, sweet). |
+| Just put a little bit of sugar, that's enough. | ដាក់ស្ករ**តិចៗ**បានហើយ។ | *dak skaw **tich tich** baan haeuy.* | — | `តិចៗ` (*tich tich*) gives a small amount of a thing (`ស្ករ` *skaw*, sugar). |
+| Wait for me a bit. | ចាំខ្ញុំ**បន្តិច**។ | *jam knhom **bon-tich**.* | *jam nhom **n'tich**.* | `បន្តិច` (*bon-tich*) softens/shortens the action `ចាំ` (*jam*, wait). |
+| I eat a small amount of rice. | ខ្ញុំញ៉ាំបាយ**តិចៗ**។ | *knhom nham baay **tich tich**.* | *nhom nham baay **tich tich**.* | `តិចៗ` (*tich tich*) refers to a small portion of a thing (`បាយ` *baay*, rice). |
+| I can only speak Khmer a little bit. | ខ្ញុំចេះនិយាយខ្មែរតែ**តិចៗ**ទេ។ | *knhom jeh ni-yeay khmae tae **tich tich** te.* | *nhom jeh ni-yeay khmae ta **tich tich** te.* | `តិចៗ` (*tich tich*) refers to a small amount of Khmer (paired with [`តែ ... ទេ` *tae ... te*](/khmer-grammar-wiki/counting-and-amounts/only-small-amount-tae-quantity-te/), *"only"*). |
 
 ## Notes & common mistakes
 

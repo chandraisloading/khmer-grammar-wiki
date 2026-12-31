@@ -425,13 +425,13 @@ const hasRelated = relatedNotes.length > 0;
   /* Leave room at the bottom of the page so fixed bottom controls never cover footer links */
   @media (max-width: 49.999rem) {
     :global(main) {
-      padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+      padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px));
     }
   }
 
   @media (min-width: 50rem) and (max-width: 71.999rem) {
     :global(main:has(.kgw-bottom-shell[data-has-related='true'])) {
-      padding-bottom: calc(3.75rem + env(safe-area-inset-bottom, 0px));
+      padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
     }
 
     .kgw-bottom-shell[data-has-related='false'] {

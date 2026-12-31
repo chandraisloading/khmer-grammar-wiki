@@ -4434,8 +4434,8 @@
     },
     "bbf3ba83aa21": {
       "text": "ខ្ញុំ",
-      "careful": "careful/bbf3ba83aa21-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
+      "careful": "careful/bbf3ba83aa21-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "ba834b50cfbf": {
@@ -5046,8 +5046,8 @@
     },
     "bbf3ba83aa21": {
       "text": "ខ្ញុំ",
-      "careful": "careful/bbf3ba83aa21-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
+      "careful": "careful/bbf3ba83aa21-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "b59598b35000": {
@@ -5234,8 +5234,8 @@
     },
     "61fb004cdb57": {
       "text": "ខ្មែរ",
-      "careful": "careful/61fb004cdb57-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
+      "careful": "careful/61fb004cdb57-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "a6795385cec8": {
@@ -5270,8 +5270,8 @@
     },
     "bbf3ba83aa21": {
       "text": "ខ្ញុំ",
-      "careful": "careful/bbf3ba83aa21-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
+      "careful": "careful/bbf3ba83aa21-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "f1f0692c5cce": {
@@ -5742,8 +5742,8 @@
   "people-pronouns-and-ownership/personal-pronouns-knhom-kuot": {
     "bbf3ba83aa21": {
       "text": "ខ្ញុំ",
-      "careful": "careful/bbf3ba83aa21-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
+      "careful": "careful/bbf3ba83aa21-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "91c44d92c478": {
@@ -6254,9 +6254,51 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
+    "3dbc043dcf93": {
+      "text": "ខ្ញុំរៀនភាសាខ្មែរ។",
+      "careful": "careful/3dbc043dcf93-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "339d6f0319a2": {
+      "text": "គាត់អានសៀវភៅ។",
+      "careful": "careful/339d6f0319a2-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
     "049271747ea7": {
       "text": "គាត់ផឹកកាហ្វេត្រជាក់។",
       "careful": "careful/049271747ea7-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "36c754b0b4fb": {
+      "text": "ខ្ញុំទិញអាវថ្មី។",
+      "careful": "careful/36c754b0b4fb-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "bbf3ba83aa21": {
+      "text": "ខ្ញុំ",
+      "careful": "careful/bbf3ba83aa21-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "f4bc467097fb": {
+      "text": "រៀន",
+      "careful": "careful/f4bc467097fb-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "f44286846f8f": {
+      "text": "ភាសា",
+      "careful": "careful/f44286846f8f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "61fb004cdb57": {
+      "text": "ខ្មែរ",
+      "careful": "careful/61fb004cdb57-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
@@ -6998,8 +7040,8 @@
     },
     "bbf3ba83aa21": {
       "text": "ខ្ញុំ",
-      "careful": "careful/bbf3ba83aa21-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
+      "careful": "careful/bbf3ba83aa21-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }
   },

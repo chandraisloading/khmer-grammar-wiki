@@ -246,16 +246,6 @@ const { hasSidebar } = Astro.locals.starlightRoute;
     .kgw-header-title {
       justify-self: start;
       flex: 0 1 auto;
-      overflow: hidden;
-    }
-
-    .kgw-header-title :global(a) {
-      width: auto;
-      font-size: 1.125rem;
-      line-height: 1.4;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
     .kgw-header-search {
@@ -270,6 +260,15 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 
     .kgw-header-mobile-menu {
       display: none;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .kgw-header-title :global(a) {
+      width: auto;
+      font-size: 1.125rem;
+      line-height: 1.4;
+      white-space: nowrap;
     }
   }
 </style>

@@ -3,20 +3,39 @@
   const OVERFLOW_EPSILON = 2;
   const updaters = new WeakMap();
 
-  function initTableScroll(container) {
+  const SCROLL_CONFIGS = [
+    {
+      container: '.kgw-table-scroll',
+      wrap: '.kgw-table-wrap',
+      content: ':scope > table',
+      scrollbar: '.kgw-table-scrollbar',
+      track: '.kgw-table-scrollbar__track',
+      thumb: '.kgw-table-scrollbar__thumb',
+    },
+    {
+      container: '.kgw-card-scroll',
+      wrap: '.kgw-card-wrap',
+      content: ':scope > *',
+      scrollbar: '.kgw-card-scrollbar',
+      track: '.kgw-card-scrollbar__track',
+      thumb: '.kgw-card-scrollbar__thumb',
+    },
+  ];
+
+  function initHorizontalScroll(container, selectors) {
     const existingUpdate = updaters.get(container);
     if (existingUpdate) {
       existingUpdate();
       return;
     }
 
-    const wrap = container.querySelector('.kgw-table-wrap');
-    const table = wrap ? wrap.querySelector(':scope > table') : null;
-    const scrollbar = container.querySelector('.kgw-table-scrollbar');
-    const track = container.querySelector('.kgw-table-scrollbar__track');
-    const thumb = container.querySelector('.kgw-table-scrollbar__thumb');
+    const wrap = container.querySelector(selectors.wrap);
+    const content = wrap ? wrap.querySelector(selectors.content) : null;
+    const scrollbar = container.querySelector(selectors.scrollbar);
+    const track = container.querySelector(selectors.track);
+    const thumb = container.querySelector(selectors.thumb);
 
-    if (!wrap || !table || !scrollbar || !track || !thumb) return;
+    if (!wrap || !content || !scrollbar || !track || !thumb) return;
 
     container.setAttribute('data-scroll-ready', 'true');
 
@@ -148,7 +167,7 @@
     if (typeof ResizeObserver === 'function') {
       const ro = new ResizeObserver(scheduleUpdate);
       ro.observe(wrap);
-      ro.observe(table);
+      ro.observe(content);
     } else {
       window.addEventListener('resize', scheduleUpdate, { passive: true });
     }
@@ -158,7 +177,11 @@
   }
 
   function initAll() {
-    document.querySelectorAll('.kgw-table-scroll').forEach(initTableScroll);
+    for (const config of SCROLL_CONFIGS) {
+      document
+        .querySelectorAll(config.container)
+        .forEach((el) => initHorizontalScroll(el, config));
+    }
   }
 
   if (document.readyState === 'loading') {

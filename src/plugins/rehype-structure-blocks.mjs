@@ -774,8 +774,52 @@ function buildStructureCard(blockquoteNode) {
     rowChildren.push({
       type: 'element',
       tagName: 'div',
-      properties: { className: ['kgw-structure__formula'] },
-      children: tokens,
+      properties: { className: ['kgw-card-scroll'] },
+      children: [
+        {
+          type: 'element',
+          tagName: 'div',
+          properties: { className: ['kgw-card-viewport'] },
+          children: [
+            {
+              type: 'element',
+              tagName: 'div',
+              properties: { className: ['kgw-card-wrap'] },
+              children: [
+                {
+                  type: 'element',
+                  tagName: 'div',
+                  properties: { className: ['kgw-structure__formula'] },
+                  children: tokens,
+                },
+              ],
+            },
+          ],
+        },
+        {
+          type: 'element',
+          tagName: 'div',
+          properties: {
+            className: ['kgw-card-scrollbar'],
+            'aria-hidden': 'true',
+          },
+          children: [
+            {
+              type: 'element',
+              tagName: 'div',
+              properties: { className: ['kgw-card-scrollbar__track'] },
+              children: [
+                {
+                  type: 'element',
+                  tagName: 'div',
+                  properties: { className: ['kgw-card-scrollbar__thumb'] },
+                  children: [],
+                },
+              ],
+            },
+          ],
+        },
+      ],
     });
 
     if (gloss) {

@@ -161,6 +161,62 @@ function extractStructureKhmerRows(filePath, content) {
   return rows;
 }
 
+function extractBreakdownKhmerRows(filePath, content) {
+  const pageSlug = path
+    .relative(DOCS_DIR, filePath)
+    .replace(/\\/g, '/')
+    .replace(/\.(md|mdx)$/, '');
+  const rows = [];
+  const blockRe = /<SentenceBreakdown\b[\s\S]*?\/>/g;
+
+  for (const blockMatch of content.matchAll(blockRe)) {
+    const blockStartLine = content.slice(0, blockMatch.index).split(/\r?\n/).length;
+    const blockText = blockMatch[0];
+    const khmerPropRe = /\bkhmer\s*:\s*(['"`])([^'"`]+)\1/g;
+
+    const partKhmer = [];
+
+    for (const propMatch of blockText.matchAll(khmerPropRe)) {
+      const rawKhmer = propMatch[2].trim();
+      if (!/[\u1780-\u17FF]/.test(rawKhmer)) continue;
+      partKhmer.push(rawKhmer);
+      const normalized = normalizeKhmerForKey(rawKhmer);
+      if (normalized) {
+        const lineOffset = blockText.slice(0, propMatch.index).split(/\r?\n/).length - 1;
+        rows.push({
+          file: path.relative(ROOT, filePath),
+          pageSlug,
+          line: blockStartLine + lineOffset,
+          rawKhmer,
+          normalized,
+          hash: hashKhmerText(normalized),
+        });
+      }
+    }
+
+    const sentencePropMatch = blockText.match(/\bsentence\s*=\s*(?:\{\s*)?(['"`])([^'"`]+)\1/);
+    const joined = partKhmer.join('');
+    const fullRawKhmer =
+      sentencePropMatch?.[2]?.trim() ||
+      (joined ? (/[។?!…]$/.test(joined) ? joined : `${joined}។`) : '');
+    if (fullRawKhmer && /[\u1780-\u17FF]/.test(fullRawKhmer)) {
+      const normalized = normalizeKhmerForKey(fullRawKhmer);
+      if (normalized) {
+        rows.push({
+          file: path.relative(ROOT, filePath),
+          pageSlug,
+          line: blockStartLine,
+          rawKhmer: fullRawKhmer,
+          normalized,
+          hash: hashKhmerText(normalized),
+        });
+      }
+    }
+  }
+
+  return rows;
+}
+
 function extractExampleRows(filePath) {
   const content = fs.readFileSync(filePath, 'utf8');
   const includeAllTables = hasAudioAllTablesFrontmatter(content);
@@ -254,6 +310,9 @@ function extractExampleRows(filePath) {
 
   const structureRows = extractStructureKhmerRows(filePath, content);
   rows.push(...structureRows);
+
+  const breakdownRows = extractBreakdownKhmerRows(filePath, content);
+  rows.push(...breakdownRows);
 
   return { rows, tableCount };
 }
@@ -567,6 +626,22 @@ async function main() {
     };
   }
 
+  // Keep any other pages referencing a regenerated hash in sync with the updated file/voice
+  for (const entries of Object.values(manifestByPage)) {
+    for (const hash of Object.keys(entries)) {
+      const meta = manifestByHash[hash];
+      if (meta?.careful && entries[hash].careful !== meta.careful) {
+        entries[hash] = {
+          text: entries[hash].text || meta.text,
+          careful: meta.careful,
+          ...(meta.casual ? { casual: meta.casual } : {}),
+          voice: meta.voice || opts.voice,
+          rate: meta.rate || opts.rate,
+        };
+      }
+    }
+  }
+
   if (opts.prune) {
     if (opts.file) {
       console.warn('Skipping --prune because --file was specified.');
@@ -591,10 +666,12 @@ async function main() {
 
   writeGroupedManifest(MANIFEST_PATH, manifestByPage);
 
-  // Clear Astro 5's content layer cache so the next dev/build picks up the new manifest
-  const astroDataStore = path.join(ROOT, 'node_modules/.astro/data-store.json');
-  if (fs.existsSync(astroDataStore)) {
-    fs.unlinkSync(astroDataStore);
+  // Clear Astro 5's content layer caches so the next dev/build picks up the new manifest
+  for (const relPath of ['node_modules/.astro/data-store.json', '.astro/data-store.json']) {
+    const cacheFile = path.join(ROOT, relPath);
+    if (fs.existsSync(cacheFile)) {
+      fs.unlinkSync(cacheFile);
+    }
   }
 
   console.log(`\n✓ Done! Manifest updated at ${path.relative(ROOT, MANIFEST_PATH)}`);

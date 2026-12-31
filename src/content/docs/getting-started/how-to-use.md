@@ -7,11 +7,13 @@ sidebar:
   order: 1
 ---
 
-Welcome to **Khmer Grammar Wiki**! This guide focuses on conversational Khmer specifically for English-speaking learners (see [Spoken Khmer & register](/khmer-grammar-wiki/getting-started/spoken-khmer-register/) for details). Each page covers one grammar point for quick lookup or topic-by-topic study. This guide works best if you're already familiar with Khmer sounds and basic everyday words (such as heritage speakers or active learners).
+Welcome to **Khmer Grammar Wiki**! This guide focuses on conversational Khmer grammar for English-speaking learners (see [Spoken Khmer & register](/khmer-grammar-wiki/getting-started/spoken-khmer-register/) for details). Each page covers one grammar point for quick lookup or topic-by-topic study.
+
+This guide works best as a secondary, reference tool if you're an active learner and/or heritage speaker and already have some familiarity with how the language sounds.
 
 ## What you'll find on every grammar page
 
-1. **Meaning & usage:** When and why to use the pattern, plus any casual pronunciation shifts for the target word (e.g., `ដែល` *dael* → *dae*).
+1. **Meaning & usage:** When and why to use the pattern, plus any casual pronunciation shifts for the target word.
 2. **Structure:** The sentence pattern in Khmer script and romanization.
 3. **Examples:** Real sentences with English translation, Khmer script, and careful romanization. When natural speech shortens or blends words, a **Careful | Casual** toggle appears above the table to compare clear and everyday pronunciation.
 4. **Notes & common mistakes:** Nuances, emphasis variations, and common pitfalls.

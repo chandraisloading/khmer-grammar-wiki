@@ -145,5 +145,17 @@
   },
   "ប៉ុណ្ណេះ?": {
     "text": "​ប៉ុន្នេះ?"
+  },
+  "ខ្ញុំ": {
+    "voice": "km-KH-SreymomNeural"
+  },
+  "រៀន": {
+    "voice": "km-KH-SreymomNeural"
+  },
+  "ភាសា": {
+    "voice": "km-KH-SreymomNeural"
+  },
+  "ខ្មែរ": {
+    "voice": "km-KH-SreymomNeural"
   }
 }

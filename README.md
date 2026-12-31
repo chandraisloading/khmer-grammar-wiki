@@ -6,6 +6,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for contributor guidelines and romaniza
 
 ## License
 - **Content** (`src/content/`, `public/audio/`): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-- **Code**: MIT License
+- **Code**: All rights reserved (source-available for reference and pull requests)
 
 See [LICENSE](./LICENSE) for details.

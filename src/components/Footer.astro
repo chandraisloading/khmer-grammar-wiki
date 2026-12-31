@@ -24,7 +24,11 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
 
 {lessonNav && <LessonNav navigation={lessonNav} />}
 
-<footer class="kgw-footer" data-pagefind-ignore>
+<footer
+  class="kgw-footer"
+  data-has-related={relatedNotes.length > 0 ? 'true' : 'false'}
+  data-pagefind-ignore
+>
   <div class="kgw-footer__contribute print:hidden">
     {
       editUrl && (
@@ -58,7 +62,7 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
       )
     }
     <p class="kgw-footer__help">
-      Spot a typo or have an idea? See{' '}
+      Spot a typo or bug? See{' '}
       <a href={contributingUrl}>Contribution &amp; feedback</a>.
     </p>
   </div>
@@ -89,30 +93,7 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
         <path d="M10 14 21 3" />
         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
       </svg><span class="sr-only"> (opens in a new tab)</span></a>{' '}
-    (free to share &amp; adapt for non-commercial use with attribution). Source
-    code is{' '}
-    <a
-      href="https://github.com/chandraisloading/khmer-grammar-wiki/blob/main/LICENSE"
-      class="kgw-external-link"
-      target="_blank"
-      rel="noopener noreferrer"
-    >MIT licensed.<svg
-        class="kgw-external-link__icon"
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24"
-        width="13"
-        height="13"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M15 3h6v6" />
-        <path d="M10 14 21 3" />
-        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-      </svg><span class="sr-only"> (opens in a new tab)</span></a>{' '}
+    (free to share &amp; adapt for non-commercial use with attribution).
   </p>
 </footer>
 
@@ -182,5 +163,17 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
   .kgw-footer__license a:hover {
     color: var(--sl-color-text-accent);
     text-decoration-color: currentColor;
+  }
+
+  @media (max-width: 49.999rem) {
+    .kgw-footer {
+      padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+    }
+  }
+
+  @media (min-width: 50rem) and (max-width: 71.999rem) {
+    .kgw-footer[data-has-related='true'] {
+      padding-bottom: calc(4.25rem + env(safe-area-inset-bottom, 0px));
+    }
   }
 </style>

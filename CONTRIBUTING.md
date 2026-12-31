@@ -5,7 +5,7 @@ Thanks for helping improve Khmer Grammar Wiki! For an overview of the site and h
 ## License
 
 - **Content** (grammar notes, examples, and audio in `src/content/` and `public/audio/`): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-- **Code** (site config, components, plugins, scripts, and styles): MIT License
+- **Code** (site config, components, plugins, scripts, and styles): All rights reserved (source-available for reference and pull requests)
 
 By submitting a Pull Request, you agree to license your contributions under the repository's [LICENSE](./LICENSE).
 

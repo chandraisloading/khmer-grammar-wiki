@@ -55,7 +55,7 @@ khmer-grammar-wiki/
         ├── i18n/en.json               # Starlight UI string overrides
         └── docs/                      # All wiki pages (.md / .mdx)
             ├── index.mdx              # Home page
-            ├── contributing.md        # High-level source code & feedback page
+            ├── contributing.mdx       # High-level source code & feedback page
             ├── getting-started/
             │   ├── how-to-use.md
             │   ├── romanization-guide.md      # Learner-facing Pronunciation Guide

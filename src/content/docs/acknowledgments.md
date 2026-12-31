@@ -19,6 +19,6 @@ A special thank you to...
 
 ## Community contributors
 
-*No one else is here yet... I'd love to add you to this list!*
+*No one else is here yet... why don't you be the first?*
 
 Want to help too? Please visit [Contribution & feedback](/khmer-grammar-wiki/contributing/) to learn how.

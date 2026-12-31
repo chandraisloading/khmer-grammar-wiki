@@ -1,17 +1,34 @@
 ---
 import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
-import MobileMenuToggle from 'virtual:starlight/components/MobileMenuToggle';
 import Search from 'virtual:starlight/components/Search';
 import SiteTitle from 'virtual:starlight/components/SiteTitle';
 import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
 
-const { hasSidebar } = Astro.locals.starlightRoute;
+const entry = Astro.locals.starlightRoute?.entry;
+const pageTitle = entry?.data?.title ?? '';
+const showMobilePageTitle = Boolean(
+  pageTitle && pageTitle !== 'Khmer Grammar Wiki',
+);
 ---
 
 <div class="kgw-header">
   <div class="kgw-header-title">
     <SiteTitle />
   </div>
+
+  {
+    showMobilePageTitle && (
+      <a
+        href="#_top"
+        class="kgw-header-page-title"
+        aria-label={`Back to top: ${pageTitle}`}
+        title={pageTitle}
+        data-pagefind-ignore
+      >
+        {pageTitle}
+      </a>
+    )
+  }
 
   <div class="kgw-header-search print:hidden">
     <Search />
@@ -21,14 +38,6 @@ const { hasSidebar } = Astro.locals.starlightRoute;
     <LanguageSelect />
     <ThemeSelect />
   </div>
-
-  {
-    hasSidebar && (
-      <div class="kgw-header-mobile-menu print:hidden">
-        <MobileMenuToggle />
-      </div>
-    )
-  }
 </div>
 
 <script>
@@ -216,23 +225,43 @@ const { hasSidebar } = Astro.locals.starlightRoute;
     line-height: inherit;
   }
 
+  .kgw-header-page-title {
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: center;
+    padding: 0.25rem 0.2rem;
+    border-radius: 0.35rem;
+    color: var(--sl-color-text);
+    font-family: var(--sl-font);
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: color 150ms ease;
+  }
+
+  .kgw-header-page-title:hover {
+    color: var(--sl-color-text-accent);
+  }
+
+  .kgw-header-page-title:focus-visible {
+    outline: 2px solid var(--sl-color-text-accent);
+    outline-offset: 2px;
+  }
+
   .kgw-header-search {
-    display: flex;
-    align-items: center;
-    flex: 1 1 8.5rem;
-    min-width: 7.5rem;
+    display: contents;
   }
 
   .kgw-header-actions {
-    display: none;
-    align-items: center;
-    gap: 0.5rem;
-  }
-
-  .kgw-header-mobile-menu {
     display: flex;
     align-items: center;
     flex: 0 0 auto;
+    margin-inline-start: auto;
+    gap: 0.5rem;
   }
 
   @media (min-width: 50rem) {
@@ -248,7 +277,13 @@ const { hasSidebar } = Astro.locals.starlightRoute;
       flex: 0 1 auto;
     }
 
+    .kgw-header-page-title {
+      display: none;
+    }
+
     .kgw-header-search {
+      display: flex;
+      align-items: center;
       width: 100%;
       min-width: 0;
     }
@@ -256,10 +291,7 @@ const { hasSidebar } = Astro.locals.starlightRoute;
     .kgw-header-actions {
       display: flex;
       justify-self: end;
-    }
-
-    .kgw-header-mobile-menu {
-      display: none;
+      margin-inline-start: 0;
     }
   }
 

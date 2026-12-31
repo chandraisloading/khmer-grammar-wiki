@@ -595,6 +595,17 @@
 }
 
 @media (max-width: 49.999rem) {
+  /* Hide the header search trigger on mobile (triggered from the bottom bar instead)
+     while keeping <site-search> and its <dialog> mounted and active. */
+  .kgw-header-search site-search > button[data-open-modal] {
+    display: none;
+  }
+
+  /* Stop the mobile sidebar drawer right above the fixed bottom bar */
+  #starlight__sidebar {
+    bottom: calc(3.6rem + env(safe-area-inset-bottom, 0px));
+  }
+
   site-search .dialog-frame {
     gap: 0.75rem;
   }
@@ -954,6 +965,18 @@
 .sl-markdown-content .kgw-pron-help__link:focus-visible:not(:where(.not-content *)) {
   outline: 2px solid var(--sl-color-text-accent);
   outline-offset: 2px;
+}
+
+.sl-markdown-content .kgw-pron-casual-note:not(:where(.not-content *)) {
+  margin: 0;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--sl-color-gray-3);
+  line-height: 1.3;
+}
+
+.sl-markdown-content .kgw-pron-casual-note[hidden]:not(:where(.not-content *)) {
+  display: none;
 }
 
 /* Visibility states for Careful / Casual */
@@ -1457,5 +1480,24 @@
 @media (min-width: 40rem) and (max-width: 49.999rem) {
   .kgw-structure__list .kgw-structure__row:has(.kgw-structure__label) .kgw-card-wrap > .kgw-structure__formula {
     margin-inline: 0;
+  }
+}
+
+/* Responsive copy helpers aligned with the 50rem header / mobile bottom-bar breakpoint */
+.kgw-desktop-only {
+  display: none;
+}
+
+.sl-markdown-content .kgw-mobile-only {
+  margin-top: 0;
+}
+
+@media (min-width: 50rem) {
+  .kgw-desktop-only {
+    display: block;
+  }
+
+  .kgw-mobile-only {
+    display: none;
   }
 }

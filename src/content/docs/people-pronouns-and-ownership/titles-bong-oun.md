@@ -26,8 +26,8 @@ Because this guide follows a more conversational register of Khmer, you'll notic
 
 | Who It's For | Khmer | Romanization | Notes |
 | :--- | :--- | :--- | :--- |
-| Peers who are older than you *(same generation)* | `បង` | *bong* | Gender-neutral. Used for older siblings, friends, coworkers, and strangers who are older but still around your generation, not people who are clearly much older (use `ពូ` *puu*, `មីង` *ming*, `អ៊ំ` *om*, `តា` *taa*, or `យាយ` *yeay* instead). |
-| Peers who are younger than you | `អូន` / `ប្អូន` | *oun* / *p'oun* | Gender-neutral. `ប្អូន` (*p'oun*) is the fuller, more complete form; `អូន` (*oun*) is more casual and everyday. |
+| Peers who are older than you *(same generation)* | `បង` | *bong* | Gender-neutral. Used for anyone who is older but still around your generation. |
+| Peers who are younger than you | `អូន` / `ប្អូន` | *oun* / *p'oun* | Gender-neutral. `ប្អូន` (*p'oun*) is the more complete form; `អូន` (*oun*) is more casual. |
 
 ## Parents, aunts, uncles & grandparents
 

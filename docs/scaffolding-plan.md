@@ -43,7 +43,7 @@ khmer-grammar-wiki/
     ├── components/                    # Starlight overrides & custom UI components
     │   ├── Footer.astro               # Auto-renders Related Grammar Notes from frontmatter `related`
     │   ├── GrammarIndex.astro         # Filterable Grammar Index table (by Khmer, romanization, level, category)
-    │   ├── RandomGrammarNote.astro    # Random grammar note widget
+    │   ├── QuickStartMenu.astro       # Home page quick-start menu (levels & essential guides)
     │   ├── Header.astro               # Custom Starlight header
     │   ├── PageTitle.astro            # Custom page title with CEFR badge
     │   ├── Sidebar.astro              # Custom Starlight sidebar

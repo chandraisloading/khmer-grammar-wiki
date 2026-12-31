@@ -1,0 +1,283 @@
+---
+import { getCollection } from 'astro:content';
+import {
+  STUDY_LEVEL_ORDER,
+  STUDY_LEVEL_TITLES,
+  resolveLevelStudyPlan,
+  type StudyLevel,
+} from '../data/study-plans';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const LEVEL_SUMMARIES: Record<StudyLevel, string> = {
+  A1: 'Core sentence structure, questions, negation, pronouns, and everyday expressions.',
+  A2: 'Aspect markers, comparisons, classifiers, probability, and simple routines.',
+  B1: 'Multi-clause sequencing, framing ideas, feelings, causatives, and conversational tone.',
+  B2: 'Concession, resultative verbs, subtle framing, and expressive tone particles.',
+};
+
+const allDocs = await getCollection('docs');
+
+const levels = STUDY_LEVEL_ORDER.map((level) => {
+  const plan = resolveLevelStudyPlan(level, allDocs);
+  return {
+    level,
+    title: STUDY_LEVEL_TITLES[level],
+    summary: LEVEL_SUMMARIES[level],
+    count: plan.totalNotes,
+    href: `${base}/learning-progression/${level.toLowerCase()}/`,
+  };
+});
+
+const guides = [
+  {
+    title: 'How to use this wiki',
+    description:
+      'Navigating grammar pages, clickable audio, and the Careful | Casual toggle.',
+    href: `${base}/getting-started/how-to-use/`,
+  },
+  {
+    title: 'Romanization guide',
+    description:
+      "How Khmer sounds are spelled in this guide, even if you don't read script yet.",
+    href: `${base}/getting-started/romanization-guide/`,
+  },
+  {
+    title: 'Spoken Khmer & register',
+    description:
+      'Why this guide focuses on everyday spoken Khmer instead of textbook Khmer.',
+    href: `${base}/getting-started/spoken-khmer-register/`,
+  },
+  {
+    title: 'Casual pronunciation patterns',
+    description:
+      'The recurring sound shifts and compressions you hear in natural speech.',
+    href: `${base}/getting-started/casual-pronunciation-patterns/`,
+  },
+];
+---
+
+<div class="kgw-qs not-content">
+  <section class="kgw-qs__section" aria-labelledby="kgw-qs-levels">
+    <h2 id="kgw-qs-levels" class="kgw-qs__heading">Start by level</h2>
+    <div class="kgw-card-scroll kgw-qs__levels-scroll">
+      <div class="kgw-card-viewport">
+        <div class="kgw-card-wrap">
+          <div class="kgw-qs__grid kgw-qs__grid--levels">
+            {
+              levels.map((item) => (
+                <a class="kgw-qs__card kgw-qs__card--level" href={item.href}>
+                  <div class="kgw-qs__card-top">
+                    <span
+                      class="kgw-qs__badge kgw-level-badge"
+                      data-level={item.level}
+                    >
+                      {item.level}
+                    </span>
+                    <span class="kgw-qs__count">
+                      {item.count} {item.count === 1 ? 'lesson' : 'lessons'}
+                    </span>
+                  </div>
+                  <span class="kgw-qs__title">
+                    <span>{item.title}</span>
+                    <span class="kgw-qs__arrow" aria-hidden="true">
+                      &rarr;
+                    </span>
+                  </span>
+                  <p class="kgw-qs__desc">{item.summary}</p>
+                </a>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+      <div class="kgw-card-scrollbar" aria-hidden="true">
+        <div class="kgw-card-scrollbar__track">
+          <div class="kgw-card-scrollbar__thumb"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kgw-qs__section" aria-labelledby="kgw-qs-guides">
+    <h2 id="kgw-qs-guides" class="kgw-qs__heading">Essential guides</h2>
+    <div class="kgw-qs__grid">
+      {
+        guides.map((guide) => (
+          <a class="kgw-qs__card kgw-qs__card--compact" href={guide.href}>
+            <span class="kgw-qs__title">
+              <span>{guide.title}</span>
+              <span class="kgw-qs__arrow" aria-hidden="true">
+                &rarr;
+              </span>
+            </span>
+            <p class="kgw-qs__desc">{guide.description}</p>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</div>
+
+<style>
+  .kgw-qs {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    margin-top: 1.5rem;
+  }
+
+  .kgw-qs__section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .kgw-qs__heading {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--sl-color-text);
+  }
+
+  .kgw-qs__levels-scroll {
+    --kgw-card-bg: var(--sl-color-bg);
+  }
+
+  .kgw-qs__levels-scroll .kgw-card-wrap {
+    scroll-snap-type: x mandatory;
+  }
+
+  .kgw-qs__levels-scroll[data-dragging='true'] .kgw-card-wrap {
+    scroll-snap-type: none;
+  }
+
+  .kgw-qs__levels-scroll .kgw-card-scrollbar {
+    margin-top: 0.35rem;
+  }
+
+  .kgw-qs__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .kgw-qs__grid--levels {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.7rem;
+    width: max-content;
+  }
+
+  .kgw-qs__card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--sl-color-hairline-light, var(--sl-color-gray-5));
+    border-radius: 0.65rem;
+    background-color: var(--sl-color-bg-nav, transparent);
+    color: var(--sl-color-text);
+    text-decoration: none;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+
+  .kgw-qs__card--level {
+    flex: 0 0 auto;
+    width: min(15.5rem, 76vw);
+    padding: 0.85rem 0.95rem;
+    scroll-snap-align: start;
+  }
+
+  .kgw-qs__card--compact {
+    padding: 0.9rem 1.1rem;
+  }
+
+  .kgw-qs__card:hover {
+    border-color: var(--sl-color-text-accent);
+    background-color: var(--sl-color-accent-low);
+  }
+
+  .kgw-qs__card:focus-visible {
+    outline: 2px solid var(--sl-color-text-accent);
+    outline-offset: 2px;
+  }
+
+  .kgw-qs__card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.1rem;
+  }
+
+  .kgw-qs__badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.08rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.72rem;
+    line-height: 1.35;
+    white-space: nowrap;
+  }
+
+  .kgw-qs__count {
+    font-size: 0.78rem;
+    color: var(--sl-color-gray-2);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .kgw-qs__title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.96rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--sl-color-text);
+  }
+
+  .kgw-qs__arrow {
+    flex-shrink: 0;
+    color: var(--sl-color-gray-3);
+    transition: transform 150ms ease, color 150ms ease;
+  }
+
+  .kgw-qs__card:hover .kgw-qs__title {
+    color: var(--sl-color-text-accent);
+  }
+
+  .kgw-qs__card:hover .kgw-qs__arrow {
+    color: var(--sl-color-text-accent);
+    transform: translateX(2px);
+  }
+
+  .kgw-qs__desc {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--sl-color-gray-2);
+  }
+
+  @media (min-width: 40rem) {
+    .kgw-qs__levels-scroll .kgw-card-wrap {
+      scroll-snap-type: none;
+    }
+
+    .kgw-qs__grid,
+    .kgw-qs__grid--levels {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      width: 100%;
+    }
+
+    .kgw-qs__card--level {
+      width: auto;
+      padding: 1rem 1.1rem;
+      scroll-snap-align: none;
+    }
+  }
+</style>

@@ -61,6 +61,7 @@ export default defineConfig({
       },
       components: {
         Header: './src/components/Header.astro',
+        MobileMenuFooter: './src/components/MobileMenuFooter.astro',
         PageTitle: './src/components/PageTitle.astro',
         Sidebar: './src/components/Sidebar.astro',
         TableOfContents: './src/components/TableOfContents.astro',

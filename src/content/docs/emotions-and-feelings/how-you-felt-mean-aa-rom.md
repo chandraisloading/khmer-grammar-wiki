@@ -1,8 +1,8 @@
 ---
-title: "To feel that / how you feel: មានអារម្មណ៍ថា (mean aa-rom thaa)"
-description: "How to say 'to feel that...' and ask how someone feels using មានអារម្មណ៍ថា (mean aa-rom thaa)."
-khmer: "មានអារម្មណ៍ថា / មានអារម្មណ៍ម៉េចដែរ?"
-romanization: ["mean aa-rom thaa", "mien arom thaa", "mien aa-rom thaa", "mien arom", "mien arom mich-dae", "khnom mien arom thaa", "arom"]
+title: "To feel that / how you feel: មានអារម្មណ៍ (mean aa-rom)"
+description: "How to deeply express feelings and ask about feelings using មានអារម្មណ៍ (mean aa-rom)."
+khmer: "មានអារម្មណ៍"
+romanization: ["mean aa-rom", "mean aa-rom thaa", "mien arom thaa", "mien aa-rom thaa", "mien arom", "mien arom mich-dae", "khnom mien arom thaa", "arom"]
 level: B1
 tags: ["emotions", "feelings", "questions"]
 sidebar:
@@ -14,23 +14,17 @@ related:
 
 ## Meaning & usage
 
-`មានអារម្មណ៍ថា` (*mean aa-rom thaa*) means *"to feel that..."* (literally *"to have a feeling that..."*):
+`មានអារម្មណ៍` (*mean aa-rom*) means *"to feel"* (literally *"to have a feeling"*).
 
-- `មាន` (*mean*) = *to have*
-- `អារម្មណ៍` (*aa-rom*) = *feeling / emotion* (a **noun**, not a verb)
-- `ថា` (*thaa*) = *that*
+It's used to express feelings in long, descriptive sentences, such as when sharing a full thought, gut feeling, impression, or emotional reaction to a situation. In more simple statements, speakers would just state the emotion directly, for example `ខ្ញុំសប្បាយចិត្ត` *knhom sab-baay-jet*, *"I'm happy"*.
 
-Because `អារម្មណ៍` (*aa-rom*) is a noun, you **must include** `មាន` (*mean*). Saying `អារម្មណ៍ថា` (*aa-rom thaa*) on its own is incomplete.
-
-In **short, simple statements**, speakers normally drop `មានអារម្មណ៍ថា` (*mean aa-rom thaa*) and state the emotion directly (`ខ្ញុំសប្បាយចិត្ត` *knhom sab-baay-jet*, *"I'm happy"*). `មានអារម្មណ៍ថា` (*mean aa-rom thaa*) is most natural in longer, more descriptive sentences, such as when sharing a full thought, gut feeling, impression, or emotional reaction to a situation.
-
-To ask *"How do / did you feel?"*, pair `មានអារម្មណ៍` (*mean aa-rom*) with [`ម៉េចដែរ?` (*mech-dae?*, "how is it?")](/khmer-grammar-wiki/asking-questions/how-is-it-mech-dae/) → `មានអារម្មណ៍ម៉េចដែរ?` (*mean aa-rom mech-dae?*).
+To ask *"How do / did you feel?"*, pair `មានអារម្មណ៍` (*mean aa-rom*) with [`ម៉េចដែរ?` (*mech-dae?*, "how is it?")](/khmer-grammar-wiki/asking-questions/how-is-it-mech-dae/).
 
 ## Structure
 
-> **Feel that...:** [Who / What] + មានអារម្មណ៍ថា (*mean aa-rom thaa*) + [Feeling / Idea]
+> **Feel that...:** [Who / What] + មានអារម្មណ៍ (*mean aa-rom*) + ថា(*thaa*) + [Feeling / Idea]
 >
-> **Asking how it felt:** [Who / What] + មានអារម្មណ៍ម៉េចដែរ? (*mean aa-rom mech-dae?*)
+> **Asking how it felt:** [Who / What] + មានអារម្មណ៍ (*mean aa-rom*) + ម៉េចដែរ? (*mech-dae?*)
 
 ## Examples
 
@@ -42,6 +36,4 @@ To ask *"How do / did you feel?"*, pair `មានអារម្មណ៍` (*me
 
 ## Notes & common mistakes
 
-- Don't drop `មាន` (*mean*): `អារម្មណ៍` (*aa-rom*) is a noun (*"feeling / emotion"*), not a verb. Saying `ខ្ញុំអារម្មណ៍ថា...` (*knhom aa-rom thaa...*) without `មាន` (*mean*) is incomplete; always say `មានអារម្មណ៍ថា` (*mean aa-rom thaa*).
-- Short sentences usually skip `មានអារម្មណ៍ថា` (*mean aa-rom thaa*): While `ខ្ញុំមានអារម្មណ៍ថាសប្បាយចិត្ត` (*knhom mean aa-rom thaa sab-baay-jet*) is grammatically correct, everyday Khmer prefers the shorter `ខ្ញុំសប្បាយចិត្ត` (*knhom sab-baay-jet*, *"I'm happy"*) for simple one-word emotions. Save `មានអារម្មណ៍ថា` (*mean aa-rom thaa*) for fuller thoughts, impressions, or descriptive reactions.
-- Pairs well with `ដូចជា` (*doech jea*, *"like / seems like"*): For gut feelings or hunches, you'll often hear `មានអារម្មណ៍ថា ... ដូចជា ...` (*mean aa-rom thaa ... doech jea ...*, *"I feel like ... seems ..."*).
+- Because `អារម្មណ៍` (*aa-rom*) translates to *"feeling"/"emotion"* as a noun, you must include `មាន` (*mean*) *"to have"*. Saying `អារម្មណ៍ថា` (*aa-rom thaa*) on its own is incomplete.

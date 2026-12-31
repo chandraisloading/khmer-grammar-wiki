@@ -8,9 +8,9 @@ sidebar:
 audioAllTables: true
 ---
 
-Khmer speakers don't use a single way to "spell out" words in English letters. If you've ever looked up Khmer online, you've probably seen the same word spelled four different ways, like `ខ្ញុំ` written as *khnom*, *knhom*, *khnyom*, or *nhom*. Part of the challenge in designing this guide was coming up with a **romanization standard** that was both consistent and easy for learners to follow.
+Khmer speakers don't use a single way to "spell out" words in English letters. If you've ever looked up Khmer online, you've probably seen the same word spelled four different ways, like `ខ្ញុំ` written as *khnom*, *knhom*, *khnyom*, or *nhom*.
 
-This page explains how the romanization in this guide works, with simple English sound comparisons so you can read any example sentence naturally, even if you don't read Khmer script yet. You can also listen to the generated Khmer audio for phrases on each page.
+Part of the challenge in designing this guide was coming up with a **romanization standard** that was both consistent and easy for learners to follow. This page explains how the romanization in this guide works.
 
 [Please contribute feedback](/khmer-grammar-wiki/contributing/) if you come across any audio or romanization errors.
 

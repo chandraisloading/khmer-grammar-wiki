@@ -121,6 +121,17 @@ function makeToolbar(base, index) {
         ],
       },
       makeHelpTooltip(base, index),
+      {
+        type: 'element',
+        tagName: 'span',
+        properties: {
+          className: ['kgw-pron-casual-note'],
+          role: 'status',
+          'aria-live': 'polite',
+          hidden: true,
+        },
+        children: [{ type: 'text', value: 'Audio not available for casual pronunciation' }],
+      },
     ],
   };
 }

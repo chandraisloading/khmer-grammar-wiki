@@ -5,13 +5,18 @@ pagefind: false
 tableOfContents: false
 ---
 
-import { Aside } from '@astrojs/starlight/components';
-import RandomGrammarNote from '../../components/RandomGrammarNote.astro';
+import QuickStartMenu from '../../components/QuickStartMenu.astro';
+
+<div class="kgw-desktop-only">
 
 Use the search bar at the top (or press `/` or `⌘K`) to look up any grammar point in English, Khmer script, or approximate romanization (for example: `because`, `knhom`, `ot seuv`, `haeuy`, or <span class="khmer" lang="km">ពីព្រោះ</span>), or browse topics using the side menu.
 
-<RandomGrammarNote />
+</div>
 
-<Aside type="tip" title="New here?">
-  Start with [How to use this wiki](/khmer-grammar-wiki/getting-started/how-to-use/), browse grammar by level starting at [Level A1: Foundational](/khmer-grammar-wiki/learning-progression/a1/), or suggest corrections and new notes on [Contribution & feedback](/khmer-grammar-wiki/contributing/).
-</Aside>
+<div class="kgw-mobile-only">
+
+Tap **Search** at the bottom to look up any grammar point in English, Khmer script, or approximate romanization (for example: `because`, `knhom`, `ot seuv`, `haeuy`, or <code><span class="khmer" lang="km">ពីព្រោះ</span></code>), or tap **Topics** to browse by category.
+
+</div>
+
+<QuickStartMenu />

@@ -105,4 +105,22 @@ import { Toggle } from 'astro-theme-toggle/components';
   .kgw-theme-toggle :global(.kgw-theme-btn__inner svg) {
     flex-shrink: 0;
   }
+
+  @media (max-width: 49.999rem) {
+    :global(.kgw-header-actions) .kgw-theme-toggle :global(.kgw-theme-btn) {
+      justify-content: center;
+      width: 2.5rem;
+      height: 2.5rem;
+      padding: 0;
+    }
+
+    :global(.kgw-header-actions) .kgw-theme-toggle :global(.kgw-theme-btn__inner span) {
+      display: none;
+    }
+
+    :global(.kgw-header-actions) .kgw-theme-toggle :global(.kgw-theme-btn__inner svg) {
+      width: 18px;
+      height: 18px;
+    }
+  }
 </style>

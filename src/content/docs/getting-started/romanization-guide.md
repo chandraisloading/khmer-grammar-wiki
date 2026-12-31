@@ -8,7 +8,7 @@ sidebar:
 audioAllTables: true
 ---
 
-Khmer speakers don't use a single, universal way to spell words in English letters. If you've ever looked up Khmer online, you've probably seen the exact same word spelled four different ways, like `ខ្ញុំ` written as *khnom*, *knhom*, *khnyom*, or *nhom*. Part of the challenge in designing this guide was coming up with a **romanization standard** that was both consistent and easy for learners to follow.
+Khmer speakers don't use a single way to "spell out" words in English letters. If you've ever looked up Khmer online, you've probably seen the same word spelled four different ways, like `ខ្ញុំ` written as *khnom*, *knhom*, *khnyom*, or *nhom*. Part of the challenge in designing this guide was coming up with a **romanization standard** that was both consistent and easy for learners to follow.
 
 This page explains how the romanization in this guide works, with simple English sound comparisons so you can read any example sentence naturally, even if you don't read Khmer script yet. You can also listen to the generated Khmer audio for phrases on each page.
 
@@ -16,11 +16,11 @@ This page explains how the romanization in this guide works, with simple English
 
 ## How to read this wiki's romanization
 
-Our romanization is based on everyday Battambang Khmer and follows a few simple rules:
+Our romanization is based on everyday Battambang Khmer, which adheres closely with Central Khmer. It follows a few simple rules:
 
-- **`+h` means a puff of air (*th*, *ph*, *kh*):** Just like *kh* is an airy *k*, *th* is an airy *t* (never *"think"*) and *ph* is an airy *p* (never *"phone"*), matching familiar spellings like *Phnom Penh*. Plain *t* and *p* have no puff of air.
+- **`+h` means a puff of air (*th*, *ph*, *kh*):** Just like *kh* is an airy *k*, *th* is an airy *t* (never *"think"*) and *ph* is an airy *p* (never *"phone"*), matching familiar spellings like *Phnom Penh*.
 - **Hyphens (`-`) split syllables:** Multi-syllable words are broken into bite-sized pieces (like `និយាយ` *ni-yeay*, `របស់` *ro-boh*).
-- **Apostrophes (`'`) show tight presyllables & swallowed vowels:** Used for inherent Khmer presyllables (`ម្នាក់` *m'neak*, `ស្អែក` *s'aek*) and, when you toggle **Casual**, for everyday speech compressions (`ដំបូង` *d'boung*, `ប្រហែល` *p'hael*).
+- **Apostrophes (`'`) show tight presyllables & swallowed vowels:** Used for inherent Khmer presyllables (`ម្នាក់` *m'neak*, `ស្អែក` *s'aek*) and to indicate casual speech compressions.
 - **Double vowels (*aa*, *ii*, *uu*) mean hold it longer:** A doubled vowel isn't a different sound. Just hold it a beat longer than a single vowel (`ពីរ` *pii*, `គ្រូ` *kruu*).
 
 :::tip[Search still accepts other spellings]
@@ -43,10 +43,10 @@ Khmer treats those as two completely different sounds. Every time you see an *h*
 | Spelling | Sounds Like | Examples |
 | :--- | :--- | :--- |
 | `t` | **t** in *"s**t**op"* (no puff of air; between *d* and *t*) | `ទៅ` *teuv* (go), `ទេ` *te* (not) |
-| `th` | **t** in *"**t**op"* (with air; never *"think"*) | `ថ្ងៃ` *thngai* (day), `ធ្វើ` *thveu* (do) |
+| `th` | **t** in *"**t**op"* (not like *"think"*) | `ថ្ងៃ` *thngai* (day), `ធ្វើ` *thveu* (do) |
 | `d` | **d** in *"**d**og"* | `ដល់` *dol* (arrive), `ដែល` *dael* (that/which) |
 | `p` | **p** in *"s**p**in"* (no puff of air; between *b* and *p*) | `ពី` *pii* (from), `ពេល` *pel* (time) |
-| `ph` | **p** in *"**p**in"* (with air; never *"phone"*) | `ភាសា` *phea-saa* (language), `ផឹក` *pheuk* (drink) |
+| `ph` | **p** in *"**p**in"* (not like *"phone"*) | `ភាសា` *phea-saa* (language), `ផឹក` *pheuk* (drink) |
 | `b` | **b** in *"**b**at"* | `បាន` *baan* (can/get), `បាយ` *baay* (rice) |
 | `k` | **k** in *"s**k**y"* (no puff of air; between *g* and *k*) | `ការ` *kaa* (work), `គ្រូ` *kruu* (teacher) |
 | `kh` | **k** in *"**k**ite"* (with air) | `ខ្មែរ` *khmae* (Khmer), `ខឹង` *kheung* (angry) |
@@ -99,9 +99,9 @@ We intentionally avoid using the International Phonetic Alphabet (IPA) and acade
 
 Cambodia's official national romanization standard is the **Geographic Department of Cambodia** system, used on Cambodian maps, street signs, and place names like *Phnom Penh* and *Siem Reap*.
 
-Our wiki aligns closely with the official system's widely recognized consonants (*t*/*th*, *p*/*ph*, *k*/*kh*, *nh*) and glides (*ea*, *eu*, *uo*, *-v*), while adjusting a few friction points that come from written Khmer spelling rather than everyday speech:
+This guide aligns closely with the official system's widely recognized consonants (*t*/*th*, *p*/*ph*, *k*/*kh*, *nh*) and glides (*ea*, *eu*, *uo*, *-v*), while adjusting a few friction points that come from written Khmer spelling:
 
 - Silent letters from Khmer spelling often stay in official romanization (like the *r* in *Khmer* or the *s* in *robos*). This greatly confuses English-speaking learners, so we'll write `ខ្មែរ` *khmae* and `របស់` *ro-boh* instead.
-- Syllable boundaries and vowel length aren't always marked in official spellings, so we add hyphens (`ប៉ុន្តែ` *pon-tae*, `កំពុង` *kom-pong*) and doubled vowels (`ពីរ` *pii*, `គ្រូ` *kruu*) to make unfamiliar words easier to read at a glance.
+- We add hyphens (`ប៉ុន្តែ` *pon-tae*, `កំពុង` *kom-pong*) and doubled vowels (`ពីរ` *pii*, `គ្រូ` *kruu*) to make unfamiliar words easier to read at a glance.
 
 Our system keeps what is most familiar while making everyday spoken Khmer easier to follow intuitively for English learners.

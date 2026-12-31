@@ -10,12 +10,12 @@ sidebar:
 
 If you've ever felt confused by how different textbook Khmer sounds from everyday conversation, don't worry!
 
-In Khmer, the way a word is pronounced slowly and deliberately often differs from how people actually say it at casual, native speed. This wiki will help you understand the pronunciation styles, which we call **Careful** and **Casual**.
+In Khmer, the way a word is pronounced slowly and deliberately often differs from how people actually say it at casual, native speed. Throughout this guide, the romanization for Khmer phrases will present two pronunciation styles: **Careful** and **Casual**.
 
-- **Careful:** Clear, enunciated pronunciation that matches or closely follows the spelling. This is what you'd hear in textbooks, formal speech, or when someone slows down to help you understand (for example, `កំពុង` *kom-pong* or `ប្រហែល` *pro-hael*).
-- **Casual:** Natural, everyday speech at normal conversational speed, where unstressed syllables get shortened, softened, or blended together (`k'pong`, `p'hael`). This is not "slang" or "improper" Khmer; it is just how native speakers talk in daily life.
+- **Careful:** Romanization that shows clear, enunciated pronunciation that matches or closely follows the Khmer script. This is what you'd expect in textbooks, classrooms, or formal speech.
+- **Casual:** Romanization that shows how the pronunciation changes at native speed; unstressed syllables get shortened, softened, or blended together. It is not "slang" or "improper" Khmer; it is just how native speakers talk in daily life. Please note that the way people say words differs between Khmer dialects. The pronunciation in this guide is based on the Battambang dialect.
 
-Example tables across the wiki show **Careful** romanization by default so you can always see the full underlying word, and include a **Careful | Casual** toggle whenever everyday pronunciation differs.
+Example sentences across this wiki show **Careful** romanization by default so you can always see the full underlying word, and include a **Careful | Casual** toggle whenever everyday pronunciation differs.
 
 ## Why spoken Khmer sounds different
 

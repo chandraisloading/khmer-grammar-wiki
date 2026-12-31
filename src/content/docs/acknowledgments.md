@@ -16,7 +16,7 @@ This project would not be possible without the support of others. Thank you for 
 This project is dedicated to my Pa and Ma, who survived the `ខ្មែរក្រហម` (*khmae kro-hom*) genocide and worked hard to keep me connected to the Cambodian community and culture growing up.
 
 A special thank you to...
-- My wonderful Khmer tutor and friend **[Dalin Heng](https://preply.com/en/tutor/7241382?utm_source=friend_plg&utm_medium=app_native&utm_campaign=stu_plg_st_all_0_mul_xx_multiplesub_share-tutor-profile-1&utm_content=MjUwNzgyODg%3D&adj_t=20yroq7d&adj_campaign=stu_plg_st_all_0_mul_xx_multiplesub_share-tutor-profile-1)**, a native speaker from Battambang based in Phnom Penh, Cambodia. The majority of the content in this guide was based on the lessons I had with her. She also helped to review the content for accuracy and provided lots of valuable insight into spoken Khmer.
+- My wonderful Khmer tutor and friend **[Dalin Heng](https://preply.com/en/tutor/7241382?utm_source=friend_plg&utm_medium=app_native&utm_campaign=stu_plg_st_all_0_mul_xx_multiplesub_share-tutor-profile-1&utm_content=MjUwNzgyODg%3D&adj_t=20yroq7d&adj_campaign=stu_plg_st_all_0_mul_xx_multiplesub_share-tutor-profile-1)**, a native speaker from Battambang based in Phnom Penh, Cambodia. The majority of the content in this guide was based on the lessons I had with her. She provided lots of valuable insight into the way people express ideas in spoken Khmer.
 - My partner, who I bothered endlessly for tech support in developing this site. :)
 
 ## Community contributors

@@ -8,20 +8,9 @@ sidebar:
   order: 2
 ---
 
-Most existing learning materials for Khmer (textbooks, language apps, and courses) teach a more formal or academic register of the language. While grammatically correct, it often does not sound like the way native Khmer people actually talk day to day.
+Most learning materials for Khmer will teach a more "academic" register of the language. While grammatically correct, it often doesn't sound like the way Khmer speakers talk day to day.
 
-This wiki aims to address that gap by focusing on the everyday spoken grammar structures you will actually hear and use in natural conversation.
-
-## Everyday spoken Khmer (Battambang)
-
-This guide is based on everyday spoken standard Khmer as used in Battambang province, developed in collaboration with a native speaker and language tutor from Battambang.
-
-- **What this guide covers:** Daily conversational grammar from beginner foundations through upper-intermediate fluency (**A1 - B2**), covering the structures, particles, and phrasing native speakers naturally reach for with friends, family, coworkers, and people they meet out and about.
-- **What is outside scope:** Academic, literary, news/broadcast, and formal or royal registers (**C1 - C2**), as well as regional accents and non-standard dialects.
-
-## Textbook Khmer vs. everyday spoken Khmer
-
-If you have studied Khmer from a textbook or app before, you may notice that examples in this wiki look shorter or more direct. Here are a few common differences:
+This guide aims to follow a natural, everyday register of Khmer, and focuses on sentence constructions you'll actually hear in daily life. Examples in this wiki will look slightly different or more concise than other learning materials. A few examples:
 
 | Situation | Textbook / Formal Khmer | Everyday Spoken Khmer |
 | :--- | :--- | :--- |
@@ -29,10 +18,13 @@ If you have studied Khmer from a textbook or app before, you may notice that exa
 | [Saying "you"](/khmer-grammar-wiki/people-pronouns-and-ownership/titles-bong-oun/) | `អ្នក`<br>*neak* | `បង` (*bong*), `អូន` (*oun*), `ពូ` (*puu*), `មីង` (*ming*), etc. |
 | [Possession ("my phone")](/khmer-grammar-wiki/people-pronouns-and-ownership/possession-ro-boh/) | `ទូរស័ព្ទរបស់ខ្ញុំ`<br>*tuu-ro-sop ro-boh knhom* | `ទូរស័ព្ទខ្ញុំ`<br>*tuu-ro-sop knhom* |
 
+## More about the register
+
+The register used in this guide is based on spoken Khmer as used in Battambang province, developed in collaboration with a native speaker and language tutor in Cambodia.
+
+- **What this guide covers:** Conversational grammar from beginner level through upper-intermediate fluency (**A1 - B2**), covering high-frequency grammar that native speakers naturally reach for with family, friends, and people they meet out and about.
+- **What is outside scope:** Academic, literary, news/broadcast, and formal or royal registers, as well as regional accents and non-standard dialects.
+
 ## Pronunciation differences
 
-In addition to these differences in register, everyday spoken Khmer also shortens and blends syllables at natural speaking speed (for example, `ខ្ញុំ` *knhom* → *nhom*, or `ប្រហែល` *pro-hael* → *p'hael*).
-
-To see how this wiki handles careful vs. fast pronunciation, check out [Casual pronunciation patterns](/khmer-grammar-wiki/getting-started/casual-pronunciation-patterns/) and the [Romanization guide](/khmer-grammar-wiki/getting-started/romanization-guide/).
-
-Overall, these important nuances in register and pronunciation are often left out of Khmer learning materials. Highlighting how native speakers actually phrase things in daily life is what we hope will make this guide useful for you.
+Khmer speakers also shorten and blend syllables at natural speaking speed (for example, `ខ្ញុំ` *knhom* → *nhom*, or `ប្រហែល` *pro-hael* → *p'hael*). Please continue reading [Casual pronunciation patterns](/khmer-grammar-wiki/getting-started/casual-pronunciation-patterns/) and the [Romanization guide](/khmer-grammar-wiki/getting-started/romanization-guide/).

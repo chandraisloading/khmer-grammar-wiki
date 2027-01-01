@@ -7,7 +7,7 @@ level: B1
 tags: ["verbs", "aspect", "time", "duration"]
 audioAllTables: true
 sidebar:
-  order: 11
+  order: 12
 related:
   - time-and-duration/whole-time-ro-hoat
   - time-and-duration/duration-for-how-long-baan-haeuy

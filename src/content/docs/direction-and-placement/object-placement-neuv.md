@@ -6,8 +6,9 @@ romanization: ["neuv", "neuw juob", "neuw mouk", "neuw dul mouk", "neuw kraoy", 
 level: A1
 tags: ["sentence-structure", "locations", "prepositions"]
 sidebar:
-  order: 1
+  order: 2
 related:
+  - direction-and-placement/at-in-location-neuv
   - asking-questions/where-neuv-naa
 audioAllTables: true
 ---

@@ -6,7 +6,7 @@ romanization: ["nih", "nuh", "aa-nih", "aa-nuh", "a-nih", "a-nuh", "aa nih", "aa
 level: A1
 tags: ["demonstratives", "nouns", "pronouns", "basics", "conversation"]
 sidebar:
-  order: 2
+  order: 3
 related:
   - asking-questions/which-naa
   - explaining-and-framing-ideas/like-this-like-that-an-jeh-an-jung

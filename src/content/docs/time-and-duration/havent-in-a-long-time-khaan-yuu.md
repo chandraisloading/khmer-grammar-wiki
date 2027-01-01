@@ -6,7 +6,7 @@ romanization: ["khaan ... yuu", "kaan yuu", "khaan yuu", "kaan"]
 level: B2
 tags: ["verbs", "aspect", "time"]
 sidebar:
-  order: 15
+  order: 16
 related:
   - time-and-duration/duration-for-how-long-baan-haeuy
   - time-and-duration/since-tang-pii

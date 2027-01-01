@@ -126,11 +126,8 @@ function makeToolbar(base, index) {
         tagName: 'span',
         properties: {
           className: ['kgw-pron-casual-note'],
-          role: 'status',
-          'aria-live': 'polite',
-          hidden: true,
         },
-        children: [{ type: 'text', value: 'Audio not available for casual pronunciation' }],
+        children: [{ type: 'text', value: 'Casual mode audio not yet available' }],
       },
     ],
   };

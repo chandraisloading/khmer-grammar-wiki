@@ -11,6 +11,7 @@ related:
   - counting-and-amounts/a-little-bon-tich-vs-tich-tich
   - counting-and-amounts/a-few-pii-bey
   - asking-questions/some-expecting-a-list-khlah
+  - time-and-duration/frequency-of-events
 ---
 
 ## Meaning & usage

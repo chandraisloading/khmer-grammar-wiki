@@ -6,7 +6,7 @@ romanization: ["mech", "mich", "kit mich", "thaa mich", "tweh mich", "tweh mich 
 level: B2
 tags: ["sentence-structure", "questions", "comparison"]
 sidebar:
-  order: 14
+  order: 15
 related:
   - asking-questions/what-ey-vs-mech
   - asking-questions/how-is-it-mech-dae

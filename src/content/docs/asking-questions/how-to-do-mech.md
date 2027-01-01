@@ -1,12 +1,12 @@
 ---
-title: "Asking 'how to do something': ម៉េច (mech)"
-description: "How to ask how something is done, made, or said by placing ម៉េច (mech) after a verb."
-khmer: "ម៉េច"
-romanization: ["mech", "mich", "yaang mech", "thaa mich"]
-level: A2
+title: "Asking 'how to do something': យ៉ាងម៉េច (yaang mech) / ម៉េច (mech)"
+description: "How to ask how something is done, made, or said using យ៉ាងម៉េច (yaang mech) or ម៉េច (mech)."
+khmer: "យ៉ាងម៉េច / ម៉េច"
+romanization: ["yaang mech", "mech", "yaang mich", "mich", "thaa mich"]
+level: A1
 tags: ["sentence-structure", "questions"]
 sidebar:
-  order: 11
+  order: 6
 related:
   - asking-questions/how-is-it-mech-dae
   - asking-questions/what-using-mech
@@ -14,20 +14,20 @@ related:
 
 ## Meaning & usage
 
-`ម៉េច` (*mech*) placed **after a verb** asks how something is literally done, made, or said (equivalent to English *"how do you [verb]?"*).
+`យ៉ាងម៉េច` (*yaang mech*) is used after a verb when you want to ask **how an action is literally done** or performed.
 
-In casual speech, its more complete form `យ៉ាងម៉េច` (*yaang mech*) is almost always shortened to `ម៉េច` (*mech*).
+In everyday speech, `យ៉ាងម៉េច` (*yaang mech*) is very often shortened to `ម៉េច` (*mech*).
 
 ## Structure
 
-> [Action] + ម៉េច (*mech*)?
+> [Action] + (យ៉ាង *yaang*) + ម៉េច (*mech*)?
 
 ## Examples
 
 | English | Khmer | Romanization |
 | :--- | :--- | :--- |
 | How do you say this in Khmer? | អានេះខ្មែរថា**ម៉េច**? | *a-nih khmae thaa **mech**?* |
-| How do you do it? / What do we do? | ធ្វើ**ម៉េច**? | *thveu **mech**?* |
+| How do you do it? / What do we do? | ធ្វើ**យ៉ាងម៉េច**? | *thveu **yaang mech**?* |
 | How do you make this dish? | ម្ហូបនេះធ្វើ**ម៉េច**? | *ma-hop nih thveu **mech**?* |
 | How do you read/pronounce this word? | ពាក្យនេះអាន**ម៉េច**? | *peak nih aan **mech**?* |
 

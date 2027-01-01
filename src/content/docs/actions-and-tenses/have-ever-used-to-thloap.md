@@ -10,6 +10,7 @@ sidebar:
 related:
   - actions-and-tenses/not-yet-ot-tuoan
   - time-and-duration/before-in-the-past-pii-mun
+  - time-and-duration/frequency-of-events
 audioAllTables: true
 ---
 

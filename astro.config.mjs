@@ -56,9 +56,6 @@ export default defineConfig({
       description: 'A free learning resource for Khmer language grammar.',
       plugins: [starlightThemeNova()],
       pagination: false,
-      editLink: {
-        baseUrl: 'https://github.com/chandraisloading/khmer-grammar-wiki/edit/main/',
-      },
       components: {
         Header: './src/components/Header.astro',
         MobileMenuFooter: './src/components/MobileMenuFooter.astro',

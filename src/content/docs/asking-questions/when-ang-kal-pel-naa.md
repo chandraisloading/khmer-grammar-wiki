@@ -6,7 +6,7 @@ romanization: ["pii ang-kal", "pii pel naa", "pii-kal", "ang-kal", "pel naa", "k
 level: A2
 tags: ["questions", "time", "past", "basics"]
 sidebar:
-  order: 12
+  order: 13
 related:
   - asking-questions/when-pel-naa-kal-naa
   - time-and-duration/before-in-the-past-pii-mun

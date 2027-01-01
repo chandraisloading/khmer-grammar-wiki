@@ -34,6 +34,6 @@ related:
 
 - Never use `គឺជា` / `ជា` before adjectives or locations:
   - **Adjectives:** Skip *"is/am/are"* completely (`ខ្ញុំហត់` *knhom hot*, *"I am tired"*; never `ខ្ញុំជាហត់`).
-  - **Locations:** Use [`នៅ` (*neuv*)](/khmer-grammar-wiki/direction-and-placement/object-placement-neuv/) instead (`ផ្ទះនៅទីនេះ` *phteah neuv tii nih*, *"The house is here"*).
+  - **Locations:** Use [`នៅ` (*neuv*)](/khmer-grammar-wiki/direction-and-placement/at-in-location-neuv/) instead (`ផ្ទះនៅទីនេះ` *phteah neuv tii nih*, *"The house is here"*).
 - **Register and casual omission:** Use `គឺជា` (*keu jea*) in formal or written contexts and `ជា` (*jea*) in everyday conversation. In relaxed speech, speakers often drop `ជា` (*jea*) altogether when context is clear (`នេះផ្ទះខ្ញុំ` *nih phteah knhom*, *"This is my house"*).
 - Standalone `គឺ` (*keu*) is *different*: Unlike `ជា` (*jea*), standalone `គឺ` (*keu*) is **not** simply a short form of `គឺជា` (*keu jea*). It introduces an explanation or "reveal" after a longer setup (see [Introducing an Idea or Reveal: គឺ (keu)](/khmer-grammar-wiki/explaining-and-framing-ideas/introducing-idea-keu/)).

@@ -8,22 +8,18 @@ sidebar:
   order: 4
 ---
 
-If you've ever felt confused by how different textbook Khmer sounds from everyday conversation, don't worry!
+In Khmer, the way a word is pronounced often gets simplified or shortened at native speed. Throughout this guide, you'll see two romanization options for how Khmer phrases are pronounced: **Careful** and **Casual**.
 
-In Khmer, the way a word is pronounced slowly and deliberately often differs from how people actually say it at casual, native speed. Throughout this guide, the romanization for Khmer phrases will present two pronunciation styles: **Careful** and **Casual**.
+- **Careful:** Romanization that shows clear, enunciated pronunciation which matches or closely follows the Khmer script.
+- **Casual:** Romanization that shows how the pronunciation changes at native speed. It is not "slang" or "improper" Khmer; it's just how speakers talk in daily life. Note that other Khmer dialects will say words differently, so treat this more as an informal reference.
 
-- **Careful:** Romanization that shows clear, enunciated pronunciation that matches or closely follows the Khmer script. This is what you'd expect in textbooks, classrooms, or formal speech.
-- **Casual:** Romanization that shows how the pronunciation changes at native speed; unstressed syllables get shortened, softened, or blended together. It is not "slang" or "improper" Khmer; it is just how native speakers talk in daily life. Please note that the way people say words differs between Khmer dialects. The pronunciation in this guide is based on the Battambang dialect.
+## Why words sound different in spoken Khmer
 
-Example sentences across this wiki show **Careful** romanization by default so you can always see the full underlying word, and include a **Careful | Casual** toggle whenever everyday pronunciation differs.
+- **Stress lands on the end of words:** Most two-syllable Khmer words put the weight on the **last** syllable, so the lighter first syllable naturally gets squeezed in fast speech (`dom-boung` → `d'boung`).
+- **Sounds blend and drop in fast speech:** Just like English turns *"going to"* into *"gonna"*, spoken Khmer drops light sounds, like `knhom` → `nhom`) and tucks short words right onto the next word (`muoy` → `m'-`).
+- **Written Khmer stayed older than spoken Khmer:** Khmer spelling preserves older historical forms and formal vocabulary, while everyday conversation has streamlined over time.
 
-## Why spoken Khmer sounds different
-
-- **Stress lands on the end of words:** Most two-syllable Khmer words put the weight on the **last** syllable (a rhythm linguists call [sesquisyllabic](https://en.wikipedia.org/wiki/Sesquisyllable)), so the lighter first syllable naturally gets squeezed in fast speech (`dom-boung` → `d'boung`).
-- **Sounds blend and drop in fast speech:** Just like English turns *"going to"* into *"gonna"*, spoken Khmer drops light sounds ([elision](https://en.wikipedia.org/wiki/Elision), like `knhom` → `nhom`) and tucks short words right onto the next word (`muoy` → `m'-`).
-- **Written Khmer stayed older than spoken Khmer:** Khmer spelling preserves older historical forms and formal vocabulary, while everyday conversation has streamlined over time (a written-vs.-spoken split known as [diglossia](https://en.wikipedia.org/wiki/Diglossia)).
-
-Both new learners (bridging textbook words to fast speech) and heritage speakers (connecting the spoken Khmer they grew up hearing to written forms) run into this gap at first. The good news is that it isn't random. Once you get a feel for the recurring patterns below, both sides start clicking together naturally.
+Both new learners and heritage speakers run into this gap at first. The good news is that it isn't random. Once you get a feel for the recurring patterns below, both sides start clicking together naturally.
 
 ---
 

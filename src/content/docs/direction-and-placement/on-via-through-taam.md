@@ -6,7 +6,7 @@ romanization: ["taam", "neuw taam phleuv"]
 level: A2
 tags: ["sentence-structure", "prepositions", "basics"]
 sidebar:
-  order: 5
+  order: 6
 related:
   - direction-and-placement/follow-afterward-taam-kraoy
 ---

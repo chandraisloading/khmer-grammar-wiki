@@ -6,7 +6,7 @@ romanization: ["khlah", "klah", "ey klah", "neak naa klah", "naa klah"]
 level: B1
 tags: ["questions", "conversation", "basics"]
 sidebar:
-  order: 13
+  order: 14
 related:
   - asking-questions/what-ey-vs-mech
   - counting-and-amounts/some-khlah

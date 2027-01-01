@@ -1,6 +1,6 @@
 ---
-title: "Emotions toward someone or something: emotion + object / verb"
-description: "How to direct emotions at a person, thing, or action without 'to be' or a preposition."
+title: "Emotions toward someone or something"
+description: "How to express feelings toward a person, thing, or action without extra connecting words."
 khmer: "ខឹង / ធុញ / ខ្លាច / ពេញចិត្ត / នឹក / ខកចិត្តនឹង"
 romanization: ["kheung", "keng", "thoinh", "khlaach", "klach", "pinh-jet", "neuk", "khok-jet neung", "kawkh-jet neng", "khok-chet neng"]
 level: A2
@@ -16,13 +16,7 @@ related:
 
 ## Meaning & usage
 
-In English, emotional states require *"to be"* plus a preposition (*"angry **with**"*, *"pleased **with**"*, *"scared **of**"*, *"tired **of**"*). In everyday Khmer, most emotion words work directly like transitive verbs: place the person, thing, or action right after the emotion word with no *"to be"* and no preposition.
-
-In casual speech, `ងងឹត` (*ngo-ngeut*) often shifts to `l'ngeut`.
-
-:::tip[Direct target vs. រឿង (reung)]
-Use this direct pattern for the person, thing, or immediate action your feeling is aimed **at** (`ខ្ញុំខឹងគាត់` *knhom kheung kuot*, *"I'm angry at him"*). When reacting to a situation, topic, or event, add [`រឿង` (*reung*, "about")](/khmer-grammar-wiki/explaining-and-framing-ideas/about-matter-situation-reung/) instead (`ខ្ញុំខឹងរឿងយប់មិញ` *knhom kheung reung yup minh*, *"I'm angry about last night"*).
-:::
+In English, you need extra words like *"am"* and *"with"* or *"of"* to say who or what you have a feeling about (*"I'm angry with him"*, *"scared of the dark"*, *"tired of waiting"*). In Khmer, you can skip all that if your feeling is **aimed at a specific target**; just put the target person, thing, or action right after the emotion word.
 
 ## Structure
 
@@ -37,7 +31,10 @@ Use this direct pattern for the person, thing, or immediate action your feeling 
 | I'm really pleased with this job. | ខ្ញុំពេញចិត្តការងារនេះណាស់។ | *knhom pinh-jet kaa-ngea nih nah.* | *nhom pinh-jet kaa-ngea nih nah.* |
 | I'm really tired of waiting. | ខ្ញុំធុញចាំណាស់។ | *knhom thoinh jam nah.* | *nhom thoinh jam nah.* |
 
+:::tip[When to use រឿង (reung) instead]
+This structure works when your emotion has a direct target. When reacting to a broader situation, topic, or event, you'll use [`រឿង` (*reung*, "about")](/khmer-grammar-wiki/explaining-and-framing-ideas/about-matter-situation-reung/) instead (`ខ្ញុំខឹងរឿងយប់មិញ` *knhom kheung reung yup minh*, *"I'm angry about last night"*) to frame your sentence.
+:::
+
 ## Notes & common mistakes
 
-- **No *"to be"* needed:** Don't add a verb for *"am / is / was"* before Khmer emotions. `ខ្ញុំខឹងគាត់` (*knhom kheung kuot*) works for present or past depending on context.
-- Exception with `នឹង` (*neung*, "with / in"): `ខកចិត្ត` (*khok-jet*, "disappointed") keeps `នឹង` (*neung*) before a person or thing (`ខ្ញុំខកចិត្តនឹងបង` *knhom khok-jet neung bong*, *"I'm disappointed in you"*). In formal speech, you may also hear `នឹង` after `ខឹង` (*kheung*), `ធុញ` (*thoinh*), or `ពេញចិត្ត` (*pinh-jet*), though dropping it is standard in everyday conversation.
+- Exception with `នឹង` (*neung*, "with / in"): `ខកចិត្ត` (*khok-jet*, "disappointed") keeps `នឹង` (*neung*) before a person or thing (`ខ្ញុំខកចិត្តនឹងបង` *knhom khok-jet neung bong*, *"I'm disappointed in you"*).

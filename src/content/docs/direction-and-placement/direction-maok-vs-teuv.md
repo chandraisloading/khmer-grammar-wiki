@@ -6,7 +6,7 @@ romanization: ["teuv", "maok", "mok", "mao", "ma", "teuw", "touv", "ma-lang", "t
 level: A2
 tags: ["verbs", "direction", "basics"]
 sidebar:
-  order: 3
+  order: 4
 related:
   - direction-and-placement/go-back-come-back-tro-lop
   - direction-and-placement/follow-afterward-taam-kraoy

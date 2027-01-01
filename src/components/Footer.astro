@@ -1,6 +1,5 @@
 ---
 import { getCollection } from 'astro:content';
-import { Icon } from '@astrojs/starlight/components';
 import LessonNav from './LessonNav.astro';
 import MobileBottomBar from './MobileBottomBar.astro';
 import { getLessonNavigation } from '../data/study-plans';
@@ -9,7 +8,6 @@ import { getRelatedNotes } from '../utils/related-notes';
 
 const route = Astro.locals.starlightRoute;
 const entry = route?.entry;
-const editUrl = route?.editUrl;
 const relatedNotes = await getRelatedNotes(entry);
 
 const lessonNav =
@@ -30,37 +28,6 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
   data-pagefind-ignore
 >
   <div class="kgw-footer__contribute print:hidden">
-    {
-      editUrl && (
-        <a
-          href={editUrl}
-          class="kgw-footer__edit kgw-external-link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Icon name="pencil" size="1.05em" />
-          <span>Edit this page</span>
-          <svg
-            class="kgw-external-link__icon"
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            width="13"
-            height="13"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M15 3h6v6" />
-            <path d="M10 14 21 3" />
-            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-          </svg>
-          <span class="sr-only"> (opens in a new tab)</span>
-        </a>
-      )
-    }
     <p class="kgw-footer__help">
       Spot a typo or bug? See{' '}
       <a href={contributingUrl}>Contribution &amp; feedback</a>.
@@ -125,24 +92,6 @@ const acknowledgmentsUrl = `${base}/acknowledgments/`;
     align-items: center;
     gap: 0.5rem 1.25rem;
     font-size: var(--sl-text-sm);
-  }
-
-  .kgw-footer__edit {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    font-weight: 500;
-    color: var(--sl-color-gray-2);
-    text-decoration: none;
-    transition: color 150ms ease;
-  }
-
-  .kgw-footer__edit:hover {
-    color: var(--sl-color-white);
-  }
-
-  :root[data-theme='light'] .kgw-footer__edit:hover {
-    color: var(--sl-color-text);
   }
 
   .kgw-footer__help,

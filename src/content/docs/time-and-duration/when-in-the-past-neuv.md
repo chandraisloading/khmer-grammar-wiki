@@ -6,7 +6,7 @@ romanization: ["pel ... neuv", "pel", "pel ... neuw", "kal ... neuw", "kal ... n
 level: B1
 tags: ["verbs", "aspect", "past", "time"]
 sidebar:
-  order: 14
+  order: 15
 related:
   - time-and-duration/before-in-the-past-pii-mun
   - sequencing-events/originally-at-first-dom-boung

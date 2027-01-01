@@ -6,7 +6,7 @@ romanization: ["tro-lop teuv", "tro-lop teuw", "tro-lop maok", "tra-lop teuw", "
 level: A2
 tags: ["verbs", "direction", "movement", "basics"]
 sidebar:
-  order: 4
+  order: 5
 related:
   - direction-and-placement/direction-maok-vs-teuv
 audioAllTables: true

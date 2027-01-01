@@ -1268,9 +1268,9 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "4c006ac4184a": {
-      "text": "ធ្វើម៉េច?",
-      "careful": "careful/4c006ac4184a-voice2.mp3",
+    "b737b6458e7d": {
+      "text": "ធ្វើយ៉ាងម៉េច?",
+      "careful": "careful/b737b6458e7d-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -1284,6 +1284,12 @@
       "text": "ពាក្យនេះអានម៉េច?",
       "careful": "careful/6a6dbf13f44f-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "084775f25515": {
+      "text": "យ៉ាង",
+      "careful": "careful/084775f25515-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
     "57bd989dfee5": {
@@ -3619,6 +3625,50 @@
       "rate": "-15%"
     }
   },
+  "direction-and-placement/at-in-location-neuv": {
+    "22edac68afd2": {
+      "text": "ខ្ញុំនៅផ្ទះ។",
+      "careful": "careful/22edac68afd2-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "d0f57db6fb5f": {
+      "text": "គាត់នៅរដ្ឋវ៉ាស៊ីនតោន។",
+      "careful": "careful/d0f57db6fb5f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "b14348886b5b": {
+      "text": "ខ្ញុំធ្វើការនៅទីក្រុង។",
+      "careful": "careful/b14348886b5b-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "6aa1f6132d5f": {
+      "text": "គាត់អត់នៅផ្ទះទេ។",
+      "careful": "careful/6aa1f6132d5f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "2d0dd4bb8a64": {
+      "text": "បងនៅកន្លែងហាត់ប្រាណអត់?",
+      "careful": "careful/2d0dd4bb8a64-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "24962ebd0e14": {
+      "text": "នៅ",
+      "careful": "careful/24962ebd0e14-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "eab26e3b5e1e": {
+      "text": "អត់",
+      "careful": "careful/eab26e3b5e1e-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
   "direction-and-placement/direction-maok-vs-teuv": {
     "444c488b7f1d": {
       "text": "មក",
@@ -4474,6 +4524,12 @@
       "text": "ខ្ញុំសប្បាយចិត្តបានអាកាសធាតុល្អថ្ងៃនេះ។",
       "careful": "careful/75e21e2b312d-voice1.mp3",
       "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "d7373bfe4f06": {
+      "text": "ខ្ញុំសប្បាយចិត្តដែលបានទៅដើរលេងនៅកម្ពុជាឆ្នាំនេះ។",
+      "careful": "careful/d7373bfe4f06-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
     "35f9518d7d94": {

@@ -17,10 +17,10 @@ audioAllTables: true
 
 Khmer frequently pairs `មក` (*maok*, "come") and `ទៅ` (*teuv*, "go") with other verbs to show direction relative to the speaker:
 
-| Meaning | Word | Spoken Pronunciation | Direction |
-| :--- | :--- | :--- | :--- |
-| The action moves toward where the speaker is (coming here, arriving here, calling me) | `មក` | *maok* → `mao` / `ma` | Toward the speaker (here) |
-| The action moves away from where the speaker is (going there, arriving there, calling out to someone) | `ទៅ` | `teuv` | Away from the speaker (there) |
+| Direction relative to speaker | Khmer | Romanization |
+| :--- | :--- | :--- |
+| Towards (e.g. coming here, arriving here, calling me) | `មក` | *maok* |
+| Away (e.g. going there, arriving there, calling out to someone) | `ទៅ` | *teuv* |
 
 In casual speech, `មក` (*maok*) drops its final *-k* to `mao`, and both `មក` (*maok*) and `ទៅ` (*teuv*) fuse directly into common verbs (`មកដល់` → `ma'dol`, `មកលេង` → `ma-leng`, `ទៅដល់` → `te'dol`, `ទៅលេង` → `te-leng`).
 

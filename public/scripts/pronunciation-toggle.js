@@ -2,7 +2,7 @@
   const VALID_MODES = new Set(['careful', 'casual']);
 
   const CASUAL_AUDIO_TITLE = 'Audio is currently available in Careful mode only';
-  const CASUAL_AUDIO_NOTE = 'Casual Mode audio still in development';
+  const CASUAL_AUDIO_NOTE = 'Casual mode audio still in development';
 
   function ensureCasualNote(block) {
     let casualNote = block.querySelector('.kgw-pron-casual-note');

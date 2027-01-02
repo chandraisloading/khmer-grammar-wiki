@@ -17,7 +17,7 @@ To express doing an action with or to another person (such as *talking to*, *spe
 
 Where English sometimes switches between *"to"* (*"talk to my teacher"*) and *"with"* (*"play with my kids"*), Khmer consistently uses `ជាមួយ` (*jea-muoy*) for both.
 
-In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just `muoy` (e.g., `លេងជាមួយកូន` → *lang muoy koun*).
+In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just `muoy` (e.g., `លេងជាមួយកូន` → *leng muoy koun*).
 
 ## Structure
 
@@ -29,7 +29,7 @@ In casual speech, `ជាមួយ` (*jea-muoy*) is often shortened to just `muo
 | :--- | :--- | :--- | :--- |
 | I talked to my daughter's teacher. | ខ្ញុំនិយាយ**ជាមួយ**គ្រូបង្រៀនកូនស្រីខ្ញុំ។ | *knhom ni-yeay **jea-muoy** kruu bong-rean koun srey knhom.* | *nhom ni-yeay **jea-muoy** kruu b'rean koun srey nhom.* |
 | I speak Khmer with the sellers at the market. | ខ្ញុំនិយាយខ្មែរ**ជាមួយ**អ្នកលក់នៅផ្សារ។ | *knhom ni-yeay khmae **jea-muoy** neak luok neuv phsaa.* | *nhom ni-yeay khmae **jea-muoy** neak luok neuv phsaa.* |
-| I played with my children. | ខ្ញុំលេង**ជាមួយ**កូនខ្ញុំ។ | *knhom lang **jea-muoy** koun knhom.* | *nhom lang **jea-muoy** koun nhom.* |
+| I played with my children. | ខ្ញុំលេង**ជាមួយ**កូនខ្ញុំ។ | *knhom leng **jea-muoy** koun knhom.* | *nhom leng **jea-muoy** koun nhom.* |
 | I hung out with my friends last weekend. | សៅរ៍អាទិត្យមុនខ្ញុំដើរលេង**ជាមួយ**មិត្តភក្តិខ្ញុំ។ | *sauv-aa-tet mun knhom daeu leng **jea-muoy** mit-pheak knhom.* | *sauv-aa-tet mun nhom daeu leng **jea-muoy** mit-pheak nhom.* |
 
 ## Notes & common mistakes

@@ -1,5 +1,5 @@
 ---
-title: "Possession (my / your / mine): Noun + Owner & របស់ (ro-boh)"
+title: "Possession (my / your / mine): របស់ (ro-boh)"
 description: "How to show possession by placing the owner after a noun, and when to add របស់ (ro-boh)."
 khmer: "របស់"
 romanization: ["ro-boh", "roboh", "robos", "loboh", "lobos", "boh", "r'bah"]

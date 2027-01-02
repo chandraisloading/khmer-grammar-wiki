@@ -33,7 +33,7 @@ Speakers add it to suggestions, reminders, invitations, and gentle requests to s
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | Don't forget, okay! | កុំភ្លេច**ណា**! | *kom phlech **naa**!* | — |
-| Come visit my house, okay! | មកលេងផ្ទះខ្ញុំ**ណា**! | *maok leng phteah knhom **naa**!* | *ma-leng phteah nhom **naa**!* |
+| Come visit my house, okay! | មកលេងផ្ទះខ្ញុំ**ណា**! | *maok leng phteah knhom **naa**!* | *ma'leng phteah nhom **naa**!* |
 | Let me know when you get home, okay. | ដល់ផ្ទះប្រាប់ខ្ញុំផង**ណា**។ | *dol phteah prap knhom phong **naa**.* | *dol phteah prap nhom phong **naa**.* |
 
 ## Notes & common mistakes

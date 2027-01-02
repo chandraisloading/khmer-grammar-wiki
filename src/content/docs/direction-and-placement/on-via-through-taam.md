@@ -6,7 +6,7 @@ romanization: ["taam", "neuw taam phleuv"]
 level: A2
 tags: ["sentence-structure", "prepositions", "basics"]
 sidebar:
-  order: 6
+  order: 10
 related:
   - direction-and-placement/follow-afterward-taam-kraoy
 ---
@@ -14,8 +14,6 @@ related:
 ## Meaning & usage
 
 The core meaning of `តាម` (*taam*) is *"to follow / go along."* Used as a preposition, it translates to **"on," "via," "through,"** or *"along"* whenever something travels along a **route** (`នៅតាមផ្លូវ` *neuv taam phleuv*, *"on the way"*) or happens through a medium, device, app, website, or platform (TV, computer, Instagram, phone, etc.).
-
-> Looking for `តាមក្រោយ` (*taam kraoy*, "to follow afterward / join later")? See ['Follow Afterward / Join Later': តាមក្រោយ (taam kraoy)](/khmer-grammar-wiki/direction-and-placement/follow-afterward-taam-kraoy/).
 
 ## Structure
 

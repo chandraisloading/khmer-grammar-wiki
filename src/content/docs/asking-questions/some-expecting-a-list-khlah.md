@@ -33,7 +33,7 @@ When placed at the end of a question, `ខ្លះ` (*khlah*, literally "some")
 | What are you doing / up to these days? | ឥឡូវបងធ្វើអី**ខ្លះ**? | *ey-leuv bong thveu ey **khlah**?* | — | Expects multiple activities or a general life update. |
 | What do you want to buy? | បងចង់ទិញអី**ខ្លះ**? | *bong jong tinh ey **khlah**?* | — | Assumes you're buying several things (a shopping list). |
 | Who is coming today? | ថ្ងៃនេះអ្នកណា**ខ្លះ**មក? | *thngai nih neak naa **khlah** maok?* | *ngai nih neak naa **khlah** maok?* | Expects more than one person (a list of names). |
-| What places did you visit? | បងទៅលេងកន្លែងណា**ខ្លះ**? | *bong teuv leng kon-laeng naa **khlah**?* | *bong te-leng k'laeng naa **khlah**?* | Expects multiple places or stops from the trip. |
+| What places did you visit? | បងទៅលេងកន្លែងណា**ខ្លះ**? | *bong teuv leng kon-laeng naa **khlah**?* | *bong te'leng k'laeng naa **khlah**?* | Expects multiple places or stops from the trip. |
 
 ## Notes & common mistakes
 

@@ -1,7 +1,7 @@
 ---
-title: "Happy / glad that something happened: (ដែល)បាន (dael baan / baan)"
-description: "How to say you're happy or glad that something happened using (ដែល)បាន (dael baan / baan)."
-khmer: "(ដែល)បាន"
+title: "Happy / glad that something happened: បាន (baan) / ដែលបាន (dael baan)"
+description: "How to say you're happy or glad that something happened using បាន (baan) or ដែលបាន (dael baan)."
+khmer: "បាន / ដែលបាន"
 romanization: ["baan", "dael baan"]
 level: B1
 tags: ["emotions", "clauses", "verbs"]
@@ -30,7 +30,7 @@ In daily conversation, `ដែល` (*dael*) is **usually dropped**, and the subj
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | I'm happy that I'm learning Khmer. | ខ្ញុំសប្បាយចិត្ត**បាន**រៀនខ្មែរ។ | *knhom sab-baay-jet **baan** rean khmae.* | *nhom sab-baay-jet **baan** rean khmae.* |
-| So happy that older uncle came to visit! | សប្បាយចិត្ត**បាន**អ៊ំមកលេង! | *sab-baay-jet **baan** om maok leng!* | *sab-baay-jet **baan** om ma-leng!* |
+| So happy that older uncle came to visit! | សប្បាយចិត្ត**បាន**អ៊ំមកលេង! | *sab-baay-jet **baan** om maok leng!* | *sab-baay-jet **baan** om ma'leng!* |
 | I'm happy that I got to meet/see everyone. | ខ្ញុំសប្បាយចិត្ត**ដែលបាន**ជួបអ្នកទាំងអស់គ្នា។ | *knhom sab-baay-jet **dael baan** juop neak teang auh knea.* | *nhom sab-baay-jet **dae baan** juop neak teang auh knea.* |
 | Mom is happy that her child came home. | ម៉ាក់សប្បាយចិត្ត**ដែលបាន**កូនមកផ្ទះ។ | *mak sab-baay-jet **dael baan** koun maok phteah.* | *mak sab-baay-jet **dae baan** koun maok phteah.* |
 | I'm glad that the weather is nice today. | ខ្ញុំសប្បាយចិត្ត**បាន**អាកាសធាតុល្អថ្ងៃនេះ។ | *knhom sab-baay-jet **baan** aa-kaah-theat la-aw thngai nih.* | *nhom sab-baay-jet **baan** aa-kaah-theat la-aw ngai nih.* |

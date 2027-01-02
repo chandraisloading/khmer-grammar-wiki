@@ -18,7 +18,7 @@ related:
 
 While `ម៉េចហើយ?` (*mech haeuy?*) overlaps with `ម៉េចដែរ?` (*mech dae?*) and can often be used in similar situations, adding `ហើយ` (*haeuy*, *"already"*) shifts the focus to the **result, outcome, or current status**, such as an exam, a project, or a problem.
 
-In casual speech, `ម៉េចហើយ` (*mech haeuy*) often blends into `mech-ey` as `ហើយ` (*haeuy*) gets cut short.
+In casual speech, `ម៉េចហើយ` (*mech haeuy*) often blends into `mech'ey` as `ហើយ` (*haeuy*) gets cut short.
 
 ## Structure
 
@@ -28,9 +28,9 @@ In casual speech, `ម៉េចហើយ` (*mech haeuy*) often blends into `mech
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| How did your exam go? | ប្រឡង**ម៉េចហើយ**? | *pro-long **mech haeuy**?* | *p'long **mech-ey**?* |
-| Is your problem resolved? | បញ្ហាហ្នឹង**ម៉េចហើយ**? | *banh-haa nung **mech haeuy**?* | *banh-haa nung **mech-ey**?* |
-| How is your work coming along? | ការងារបង**ម៉េចហើយ**? | *kaa-ngea bong **mech haeuy**?* | *kaa-ngea bong **mech-ey**?* |
+| How did your exam go? | ប្រឡង**ម៉េចហើយ**? | *pro-long **mech haeuy**?* | *p'long **mech'ey**?* |
+| Is your problem resolved? | បញ្ហាហ្នឹង**ម៉េចហើយ**? | *banh-haa nung **mech haeuy**?* | *banh-haa nung **mech'ey**?* |
+| How is your work coming along? | ការងារបង**ម៉េចហើយ**? | *kaa-ngea bong **mech haeuy**?* | *kaa-ngea bong **mech'ey**?* |
 
 :::tip[Casual phrase: ម៉េចហើយ? (mech haeuy?), "how's it going?"]
 With close friends, peers, or family, you'll very commonly hear `ម៉េចហើយ?` (*mech haeuy?*) on its own as a casual *"How's it going?"* or *"How are things?"*.

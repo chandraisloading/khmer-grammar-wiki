@@ -6,7 +6,7 @@ romanization: ["taam kraoy", "teuw taam kraoy", "maok taam kraoy"]
 level: B1
 tags: ["verbs", "sequence", "direction", "basics"]
 sidebar:
-  order: 7
+  order: 11
 related:
   - direction-and-placement/on-via-through-taam
   - direction-and-placement/direction-maok-vs-teuv

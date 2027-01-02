@@ -20,8 +20,8 @@ In modern spoken Khmer, turning a statement into a **yes/no question** depends o
 
 | Particle | Romanization | When to Use It |
 | :--- | :--- | :--- |
-| `អត់?` | *ot?* | Verbs & adjectives: asking whether someone does an action or whether something has a quality (*"Are you eating?"*, *"Is it delicious?"*) |
-| `មែន?` | *men?* | Nouns / identity ("Is X [a Y]?"): asking whether something or someone is something (*"Is she a teacher?"*, *"Is this your phone?"*). Use `មែន?` (*men?*), not `អត់?` (*ot?*). |
+| `អត់?` | *ot?* | Verbs & adjectives: asking whether someone does an action or whether something has a quality (*"Are you teaching?"*). |
+| `មែន?` | *men?* | Asking for someone's or something's identity (*"Is she a teacher?"*). |
 
 ## Structure
 

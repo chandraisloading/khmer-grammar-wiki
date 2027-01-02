@@ -20,8 +20,6 @@ To express *"can [do something]"* (whether talking about availability, ability, 
 
 However, using the full `អាច ... បាន` (*aach ... baan*) frame sounds a bit formal in daily conversation. In everyday speech, people normally drop `អាច` (*aach*) and just keep `បាន` (*baan*) at the end.
 
-> Looking for possibility / forecasting (*"it can get cold / might rain"*) using `អាច` (*aach*) on its own? See [Possibility / 'Might / Could' (Forecasting): អាច (aach)](/khmer-grammar-wiki/ability-and-possibility/possibility-might-aach/).
-
 ## Structure
 
 > **Everyday spoken:** [Who / What] + [Action] + បាន (*baan*)

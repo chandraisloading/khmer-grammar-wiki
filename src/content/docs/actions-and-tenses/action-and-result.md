@@ -1,5 +1,5 @@
 ---
-title: "Action + result (resultative verbs): Action + (អត់) + Result"
+title: "Action and result (resultative verbs)"
 description: "How to pair an action verb with a result verb, and negate the result using អត់ (ot)."
 khmer: "ស្ដាប់ឮ / គេងលក់ / មើលឃើញ / ញ៉ាំអស់ / ដើររួច / ប្រឡងជាប់"
 romanization: ["sdaap leu", "sdaap ot leu", "keng luok", "meul keung", "meul kheunh", "rouk keung", "rouk ot keung", "kit keung", "kit ot keung", "ngam awh", "nyam awh", "daeu ruoch", "dae roech", "p'long juop", "juop"]

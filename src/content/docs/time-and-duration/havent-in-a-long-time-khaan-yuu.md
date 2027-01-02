@@ -26,7 +26,7 @@ related:
 | :--- | :--- | :--- | :--- |
 | Haven't seen each other for a long time! / Long time no see! | **ខាន**ជួបគ្នា**យូរ**! | ***khaan*** *juop knea **yuu**!* | — |
 | I haven't eaten Khmer food for a long time. | ខ្ញុំ**ខាន**ញ៉ាំម្ហូបខ្មែរ**យូរ**ហើយ។ | *knhom **khaan** nham ma-hop khmae **yuu** haeuy.* | *nhom **khaan** nham ma-hop khmae **yuu** haeuy.* |
-| I haven't visited home/the countryside for a long time. | ខ្ញុំ**ខាន**ទៅលេងស្រុក**យូរ**ហើយ។ | *knhom **khaan** teuv leng srok **yuu** haeuy.* | *nhom **khaan** te-leng srok **yuu** haeuy.* |
+| I haven't visited home/the countryside for a long time. | ខ្ញុំ**ខាន**ទៅលេងស្រុក**យូរ**ហើយ។ | *knhom **khaan** teuv leng srok **yuu** haeuy.* | *nhom **khaan** te'leng srok **yuu** haeuy.* |
 | He/she hasn't spoken Khmer for a long time. | គាត់**ខាន**និយាយភាសាខ្មែរ**យូរ**។ | *kuot **khaan** ni-yeay phea-saa khmae **yuu**.* | — |
 
 ## Notes & common mistakes

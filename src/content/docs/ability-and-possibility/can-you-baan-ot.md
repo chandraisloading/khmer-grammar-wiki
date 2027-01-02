@@ -1,5 +1,5 @@
 ---
-title: "Can you? / is it possible?: Action + បានអត់ (baan ot?)"
+title: "Can you? / is it possible?: បានអត់ (baan ot?)"
 description: "How to ask 'can you...?' or 'is it possible?' by ending a phrase with បានអត់ (baan ot)."
 khmer: "... បានអត់?"
 romanization: ["baan ot?", "baan ot", "twer baan ot", "baan te"]
@@ -42,6 +42,6 @@ This is different from [`បាន + [Action] + អត់?` (*baan ... ot?*)](/k
 
 ## Notes & common mistakes
 
-- **How to answer:** Reply with `បាន` (*baan*) (*"Yes, I can / Sure"*) or `អត់បានទេ` (*ot baan te*) (*"No, I can't"*; see ['Can't' / 'Couldn't': [Action] + អត់បាន (ot baan)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/)).
+- **How to answer:** Reply with `បាន` (*baan*) (*"Yes, I can / Sure"*) or `អត់បានទេ` (*ot baan te*) (*"No, I can't"*; see [Can't / couldn't: អត់បាន (ot baan)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/)).
 - Neutral `បានអត់?` (*baan ot?*) vs. `កើតអត់?` (*kaeut ot?*): `បានអត់?` (*baan ot?*) is the everyday neutral question. Use [`កើតអត់?` (*kaeut ot?*)](/khmer-grammar-wiki/ability-and-possibility/able-to-manage-kaeut/) when acknowledging a difficult situation, pain, or tough conditions (*"Can you manage to...?"*).
 - Watch where `បាន` (*baan*) sits: Putting `បាន` (*baan*) before the action changes the question from *"Can you...?"* to *"Did you get to...?"*. See ['Did You Get To...?': បាន ... អត់ (baan ... ot?)](/khmer-grammar-wiki/actions-and-tenses/did-you-get-to-baan-ot/).

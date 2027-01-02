@@ -1,8 +1,8 @@
 ---
 title: "Object placement & locations (on, under, next to, behind): នៅ (neuv)"
 description: "How to describe where things are located relative to each other using នៅ (neuv)."
-khmer: "នៅជាប់ / នៅមុខ / នៅក្រោយ / នៅលើ / នៅក្រោម / នៅក្នុង / នៅក្រៅ / ខាងស្ដាំ / ខាងឆ្វេង"
-romanization: ["neuv", "neuw juob", "neuw mouk", "neuw dul mouk", "neuw kraoy", "neuw kaang kraoy", "neuw leu", "neuw pii leu", "neuw kraom", "neuw pii kraom", "neuw knong", "neuw kaang knong", "neuw kraow", "neuw kaang kraow", "kaang s'dam", "neuw kaang s'dam", "kaang chvaeng", "neuw kaang chvaeng"]
+khmer: "នៅជាប់ / នៅជិត / នៅមុខ / នៅក្រោយ / នៅលើ / នៅក្រោម / នៅក្នុង / នៅក្រៅ / ខាងស្ដាំ / ខាងឆ្វេង"
+romanization: ["neuv", "neuw juob", "neuv jet", "neuw mouk", "neuw dul mouk", "neuw kraoy", "neuw kaang kraoy", "neuw leu", "neuw pii leu", "neuw kraom", "neuw pii kraom", "neuw knong", "neuw kaang knong", "neuw kraow", "neuw kaang kraow", "kaang s'dam", "neuw kaang s'dam", "kaang chvaeng", "neuw kaang chvaeng"]
 level: A1
 tags: ["sentence-structure", "locations", "prepositions"]
 sidebar:
@@ -17,19 +17,20 @@ audioAllTables: true
 
 To describe where something is located in relation to another object, Khmer uses `នៅ` (*neuv*, "to be at / located at") followed by a **position word** and the reference object.
 
-Most position words have a casual (short) form and a complete form (adding `ខាង` *khaang* "side", `ពី` *pii*, or `ទល់` *tol*):
+Most position words have a complete form (adding `ខាង` *khaang* "side", `ពី` *pii*, or `ទល់` *tol*) and a casual, shorter form:
 
-| Meaning | Casual / Short | Complete Form |
+| Position | Complete form | Short form |
 | :--- | :--- | :--- |
-| next to | `នៅជាប់` (*neuv juop*) | `នៅជាប់` (*neuv juop*) |
-| in front of | `នៅមុខ` (*neuv mouk*) | `នៅទល់មុខ` (*neuv tol mouk*) |
-| behind | `នៅក្រោយ` (*neuv kraoy*) | `នៅខាងក្រោយ` (*neuv khaang kraoy*) |
-| on / on top of | `នៅលើ` (*neuv leu*) | `នៅពីលើ` (*neuv pii leu*) |
-| under | `នៅក្រោម` (*neuv kraom*) | `នៅពីក្រោម` (*neuv pii kraom*) |
-| inside | `នៅក្នុង` (*neuv knong*) | `នៅខាងក្នុង` (*neuv khaang knong*) |
-| outside | `នៅក្រៅ` (*neuv kraov*) | `នៅខាងក្រៅ` (*neuv khaang kraov*) |
-| right side / on the right | `នៅខាងស្ដាំ` (*neuv khaang s'dam*) | `នៅខាងស្ដាំ` (*neuv khaang s'dam*) |
-| left side / on the left | `នៅខាងឆ្វេង` (*neuv khaang chvaeng*) | `នៅខាងឆ្វេង` (*neuv khaang chvaeng*) |
+| on / on top of | `នៅពីលើ` (*neuv pii leu*) | `នៅលើ` (*neuv leu*) |
+| under | `នៅពីក្រោម` (*neuv pii kraom*) | `នៅក្រោម` (*neuv kraom*) |
+| inside | `នៅខាងក្នុង` (*neuv khaang knong*) | `នៅក្នុង` (*neuv knong*) |
+| outside | `នៅខាងក្រៅ` (*neuv khaang kraov*) | `នៅក្រៅ` (*neuv kraov*) |
+| in front of | `នៅទល់មុខ` (*neuv tol mouk*) | `នៅមុខ` (*neuv mouk*) |
+| behind | `នៅខាងក្រោយ` (*neuv khaang kraoy*) | `នៅក្រោយ` (*neuv kraoy*) |
+| next to | `នៅជាប់` (*neuv juop*) | — |
+| near / nearby | `នៅជិត` (*neuv jet*) | — |
+| right side / on the right | `នៅខាងស្ដាំ` (*neuv khaang s'dam*) | — |
+| left side / on the left | `នៅខាងឆ្វេង` (*neuv khaang chvaeng*) | — |
 
 ## Structure
 

@@ -1,5 +1,5 @@
 ---
-title: "Having someone do something (want / make / tell / ask): Verb + ឱ្យ (aoy)"
+title: "Having someone do something (want / make / tell / ask): ឱ្យ (aoy)"
 description: "How to use ឱ្យ (aoy) to say you want, make, tell, or ask someone to do something."
 khmer: "ចង់ឱ្យ / ត្រូវការឱ្យ / ធ្វើឱ្យ / ប្រាប់ ... ឱ្យ / សុំ ... ឱ្យ"
 romanization: ["jong aoy", "trov-kaa aoy", "twer aoy", "ter a", "prap aoy", "som aoy", "aoy"]
@@ -41,7 +41,7 @@ In casual speech, unstressed `ឱ្យ` (*aoy*) often reduces to a quick `a` (e
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I want him/her to come visit my house. | ខ្ញុំ**ចង់ឱ្យ**គាត់មកលេងផ្ទះខ្ញុំ។ | *knhom **jong aoy** kuot maok leng phteah knhom.* | *nhom **jong aoy** kuot ma-leng phteah nhom.* |
+| I want him/her to come visit my house. | ខ្ញុំ**ចង់ឱ្យ**គាត់មកលេងផ្ទះខ្ញុំ។ | *knhom **jong aoy** kuot maok leng phteah knhom.* | *nhom **jong aoy** kuot ma'leng phteah nhom.* |
 | Mom wants me to learn Khmer. | ម៉ាក់**ចង់ឱ្យ**ខ្ញុំរៀនខ្មែរ។ | *mak **jong aoy** knhom rean khmae.* | *mak **jong aoy** nhom rean khmae.* |
 
 ### 2. Make someone do something (`ធ្វើឱ្យ` *thveu aoy*)

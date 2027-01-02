@@ -28,8 +28,8 @@ In casual speech, unstressed `តែ` (*tae*) lightens to `ta`, so `គ្រា
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| I'm just joking! | ខ្ញុំ**គ្រាន់តែ**លេងសើច**ទេ**! | *knhom **kroan tae** lang saech **te**!* | *nhom **kroan ta** lang saech **te**!* |
-| I just wanted to look around, but the seller asked me questions the whole time. | ខ្ញុំ**គ្រាន់តែ**ចង់ដើរមើលលេង**ទេ** ប៉ុន្តែអ្នកលក់សួរខ្ញុំរហូត។ | *knhom **kroan tae** jong daeu meul lang **te**, pon-tae neak luok suo knhom ro-hoat.* | *nhom **kroan ta** jong daeu meul lang **te**, pon-tae neak luok suo nhom lo'hoat.* |
+| I'm just joking! | ខ្ញុំ**គ្រាន់តែ**លេងសើច**ទេ**! | *knhom **kroan tae** leng saech **te**!* | *nhom **kroan ta** leng saech **te**!* |
+| I just wanted to look around, but the seller asked me questions the whole time. | ខ្ញុំ**គ្រាន់តែ**ចង់ដើរមើលលេង**ទេ** ប៉ុន្តែអ្នកលក់សួរខ្ញុំរហូត។ | *knhom **kroan tae** jong daeu meul leng **te**, pon-tae neak luok suo knhom ro-hoat.* | *nhom **kroan ta** jong daeu meul leng **te**, pon-tae neak luok suo nhom lo'hoat.* |
 | We're just friends. | ពួកយើង**គ្រាន់តែ**ជាមិត្តភក្តិ**ទេ**។ | *puok yeung **kroan tae** jea mit-pheak **te**.* | *puok yeung **kroan ta** jea mit-pheak **te**.* |
 
 ## Notes & common mistakes

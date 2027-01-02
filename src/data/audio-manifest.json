@@ -3669,6 +3669,38 @@
       "rate": "-15%"
     }
   },
+  "direction-and-placement/back-returning-vinh": {
+    "f3b7dcaead8f": {
+      "text": "ខ្ញុំទៅផ្ទះវិញហើយ។",
+      "careful": "careful/f3b7dcaead8f-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "93cdb827768d": {
+      "text": "សុំដាក់ម្ហូបចូលទូទឹកកកវិញ។",
+      "careful": "careful/93cdb827768d-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "90a2206ac8a5": {
+      "text": "ស្អែកខ្ញុំសងលុយបងវិញ។",
+      "careful": "careful/90a2206ac8a5-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "065e6420ea97": {
+      "text": "ចាំមួយភ្លែត ខ្ញុំខលទៅវិញ។",
+      "careful": "careful/065e6420ea97-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "9f592c8cf5d6": {
+      "text": "វិញ",
+      "careful": "careful/9f592c8cf5d6-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
   "direction-and-placement/direction-maok-vs-teuv": {
     "444c488b7f1d": {
       "text": "មក",
@@ -3885,34 +3917,158 @@
       "rate": "-15%"
     }
   },
-  "direction-and-placement/object-placement-neuv": {
-    "9373fee060aa": {
-      "text": "នៅជាប់",
-      "careful": "careful/9373fee060aa-voice1.mp3",
+  "direction-and-placement/here-and-there-tii-nih-tii-nuh": {
+    "7af91f07a9be": {
+      "text": "ខ្ញុំនៅទីនេះ។",
+      "careful": "careful/7af91f07a9be-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "2c72c2b6e2cd": {
-      "text": "នៅមុខ",
-      "careful": "careful/2c72c2b6e2cd-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "17b4feb94aa4": {
-      "text": "នៅទល់មុខ",
-      "careful": "careful/17b4feb94aa4-voice2.mp3",
+    "908c4d03cdfc": {
+      "text": "មកទីនេះ!",
+      "careful": "careful/908c4d03cdfc-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "436c7ec6a7a2": {
-      "text": "នៅក្រោយ",
-      "careful": "careful/436c7ec6a7a2-voice1.mp3",
+    "c2a1169387b1": {
+      "text": "គាត់ធ្វើការនៅទីនោះ។",
+      "careful": "careful/c2a1169387b1-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "cfd81eac98d8": {
-      "text": "នៅខាងក្រោយ",
-      "careful": "careful/cfd81eac98d8-voice2.mp3",
+    "2c4fda985f9f": {
+      "text": "ទីនេះត្រជាក់ណាស់។",
+      "careful": "careful/2c4fda985f9f-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "349091a6e3bf": {
+      "text": "ទី",
+      "careful": "careful/349091a6e3bf-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "66b3962ab4f1": {
+      "text": "នេះ",
+      "careful": "careful/66b3962ab4f1-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "efe25c149e5d": {
+      "text": "នោះ",
+      "careful": "careful/efe25c149e5d-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    }
+  },
+  "direction-and-placement/in-and-out-jol-jenh": {
+    "1c54b8c1e890": {
+      "text": "ដើរចូល",
+      "careful": "careful/1c54b8c1e890-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "ead816cbafcf": {
+      "text": "ដើរចេញ",
+      "careful": "careful/ead816cbafcf-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "8ad9826b90c5": {
+      "text": "យកចូល",
+      "careful": "careful/8ad9826b90c5-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "36f10d00ca44": {
+      "text": "យកចេញ",
+      "careful": "careful/36f10d00ca44-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "41ed75bb8fed": {
+      "text": "ចាក់ចូល",
+      "careful": "careful/41ed75bb8fed-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "134b7d0476f2": {
+      "text": "ចាក់ចេញ",
+      "careful": "careful/134b7d0476f2-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "f89736130721": {
+      "text": "ដាក់ចូល",
+      "careful": "careful/f89736130721-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "b12aed968994": {
+      "text": "លាយចូល",
+      "careful": "careful/b12aed968994-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "cfa890a55274": {
+      "text": "ដកចេញ",
+      "careful": "careful/cfa890a55274-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "36c52b617fcc": {
+      "text": "បោះចេញ",
+      "careful": "careful/36c52b617fcc-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "31e6692e6a8e": {
+      "text": "ស្រមៃចេញ",
+      "careful": "careful/31e6692e6a8e-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "be37bdc80be6": {
+      "text": "ឆ្កែដើរចូលក្នុងផ្ទះ។",
+      "careful": "careful/be37bdc80be6-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "bfab9a49e16a": {
+      "text": "គាត់ដើរចេញពីបន្ទប់។",
+      "careful": "careful/bfab9a49e16a-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "4c480482a5de": {
+      "text": "ចាក់ចូលក្នុងកែវ។",
+      "careful": "careful/4c480482a5de-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "305862c135b7": {
+      "text": "ខ្ញុំស្រមៃចេញហើយ!",
+      "careful": "careful/305862c135b7-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "eb9de525986a": {
+      "text": "ចូល",
+      "careful": "careful/eb9de525986a-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "3136ceb93feb": {
+      "text": "ចេញ",
+      "careful": "careful/3136ceb93feb-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    }
+  },
+  "direction-and-placement/object-placement-neuv": {
+    "c722cad66f6d": {
+      "text": "នៅពីលើ",
+      "careful": "careful/c722cad66f6d-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -3922,9 +4078,9 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "c722cad66f6d": {
-      "text": "នៅពីលើ",
-      "careful": "careful/c722cad66f6d-voice2.mp3",
+    "9d479bfaf33d": {
+      "text": "នៅពីក្រោម",
+      "careful": "careful/9d479bfaf33d-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -3934,9 +4090,9 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "9d479bfaf33d": {
-      "text": "នៅពីក្រោម",
-      "careful": "careful/9d479bfaf33d-voice2.mp3",
+    "f909b9038ff3": {
+      "text": "នៅខាងក្នុង",
+      "careful": "careful/f909b9038ff3-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -3946,9 +4102,9 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "f909b9038ff3": {
-      "text": "នៅខាងក្នុង",
-      "careful": "careful/f909b9038ff3-voice2.mp3",
+    "c58011f069ea": {
+      "text": "នៅខាងក្រៅ",
+      "careful": "careful/c58011f069ea-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -3958,9 +4114,39 @@
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "c58011f069ea": {
-      "text": "នៅខាងក្រៅ",
-      "careful": "careful/c58011f069ea-voice2.mp3",
+    "17b4feb94aa4": {
+      "text": "នៅទល់មុខ",
+      "careful": "careful/17b4feb94aa4-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "2c72c2b6e2cd": {
+      "text": "នៅមុខ",
+      "careful": "careful/2c72c2b6e2cd-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "cfd81eac98d8": {
+      "text": "នៅខាងក្រោយ",
+      "careful": "careful/cfd81eac98d8-voice2.mp3",
+      "voice": "km-KH-SreymomNeural",
+      "rate": "-15%"
+    },
+    "436c7ec6a7a2": {
+      "text": "នៅក្រោយ",
+      "careful": "careful/436c7ec6a7a2-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "9373fee060aa": {
+      "text": "នៅជាប់",
+      "careful": "careful/9373fee060aa-voice1.mp3",
+      "voice": "km-KH-PisethNeural",
+      "rate": "-15%"
+    },
+    "58df08b63ca9": {
+      "text": "នៅជិត",
+      "careful": "careful/58df08b63ca9-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
@@ -4076,54 +4262,6 @@
     }
   },
   "direction-and-placement/this-and-that-nih-nuh": {
-    "66b3962ab4f1": {
-      "text": "នេះ",
-      "careful": "careful/66b3962ab4f1-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "efe25c149e5d": {
-      "text": "នោះ",
-      "careful": "careful/efe25c149e5d-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "f4ccefd7e375": {
-      "text": "អានេះ",
-      "careful": "careful/f4ccefd7e375-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "f316dac8a740": {
-      "text": "អានោះ",
-      "careful": "careful/f316dac8a740-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "f7cdc8a44bc2": {
-      "text": "ទីនេះ",
-      "careful": "careful/f7cdc8a44bc2-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "a9bc9875a572": {
-      "text": "កន្លែងនេះ",
-      "careful": "careful/a9bc9875a572-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
-    "7e748e0046ac": {
-      "text": "ទីនោះ",
-      "careful": "careful/7e748e0046ac-voice1.mp3",
-      "voice": "km-KH-PisethNeural",
-      "rate": "-15%"
-    },
-    "f712258e4ff2": {
-      "text": "កន្លែងនោះ",
-      "careful": "careful/f712258e4ff2-voice2.mp3",
-      "voice": "km-KH-SreymomNeural",
-      "rate": "-15%"
-    },
     "9e2ffc9284cd": {
       "text": "កាហ្វេនេះឆ្ងាញ់ណាស់!",
       "careful": "careful/9e2ffc9284cd-voice1.mp3",
@@ -4160,21 +4298,21 @@
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "586430b9dd71": {
-      "text": "កន្លែងនោះស្អាតណាស់!",
-      "careful": "careful/586430b9dd71-voice1.mp3",
+    "66b3962ab4f1": {
+      "text": "នេះ",
+      "careful": "careful/66b3962ab4f1-voice1.mp3",
       "voice": "km-KH-PisethNeural",
       "rate": "-15%"
     },
-    "349091a6e3bf": {
-      "text": "ទី",
-      "careful": "careful/349091a6e3bf-voice2.mp3",
+    "efe25c149e5d": {
+      "text": "នោះ",
+      "careful": "careful/efe25c149e5d-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     },
-    "c44af378c589": {
-      "text": "កន្លែង",
-      "careful": "careful/c44af378c589-voice2.mp3",
+    "b482347a6a7f": {
+      "text": "អា",
+      "careful": "careful/b482347a6a7f-voice2.mp3",
       "voice": "km-KH-SreymomNeural",
       "rate": "-15%"
     }

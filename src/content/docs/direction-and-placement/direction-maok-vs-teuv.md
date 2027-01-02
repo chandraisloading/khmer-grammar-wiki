@@ -6,9 +6,11 @@ romanization: ["teuv", "maok", "mok", "mao", "ma", "teuw", "touv", "ma-lang", "t
 level: A2
 tags: ["verbs", "direction", "basics"]
 sidebar:
-  order: 4
+  order: 5
 related:
   - direction-and-placement/go-back-come-back-tro-lop
+  - direction-and-placement/in-and-out-jol-jenh
+  - direction-and-placement/moving-items-direction
   - direction-and-placement/follow-afterward-taam-kraoy
 audioAllTables: true
 ---
@@ -22,7 +24,7 @@ Khmer frequently pairs `មក` (*maok*, "come") and `ទៅ` (*teuv*, "go") wit
 | Towards (e.g. coming here, arriving here, calling me) | `មក` | *maok* |
 | Away (e.g. going there, arriving there, calling out to someone) | `ទៅ` | *teuv* |
 
-In casual speech, `មក` (*maok*) drops its final *-k* to `mao`, and both `មក` (*maok*) and `ទៅ` (*teuv*) fuse directly into common verbs (`មកដល់` → `ma'dol`, `មកលេង` → `ma-leng`, `ទៅដល់` → `te'dol`, `ទៅលេង` → `te-leng`).
+In casual speech, `មក` (*maok*) and `ទៅ` (*teuv*) often fuse directly into common verbs (`មកដល់` → `ma'dol`, `មកលេង` → `ma'leng`, `ទៅដល់` → `te'dol`, `ទៅលេង` → `te'leng`).
 
 ## Structure
 
@@ -45,8 +47,8 @@ In casual speech, `មក` (*maok*) drops its final *-k* to `mao`, and both `ម
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| Come hang out at my house tomorrow! | ស្អែក**មក**លេងផ្ទះខ្ញុំ! | *s'aek **maok** leng phteah knhom!* | *s'aek **ma**-leng phteah nhom!* |
-| I'm going to hang out at my friend's house. | ខ្ញុំ**ទៅ**លេងផ្ទះមិត្តភក្តិ។ | *knhom **teuv** leng phteah mit-pheak.* | *nhom **te**-leng phteah mit-pheak.* |
+| Come hang out at my house tomorrow! | ស្អែក**មក**លេងផ្ទះខ្ញុំ! | *s'aek **maok** leng phteah knhom!* | *s'aek **ma**'leng phteah nhom!* |
+| I'm going to hang out at my friend's house. | ខ្ញុំ**ទៅ**លេងផ្ទះមិត្តភក្តិ។ | *knhom **teuv** leng phteah mit-pheak.* | *nhom **te**'leng phteah mit-pheak.* |
 | He/she arrived here already. | គាត់**មក**ដល់ហើយ។ | *kuot **maok** dol haeuy.* | *kuot **ma**'dol haeuy.* |
 | When will you arrive there? | ពេលណាបង**ទៅ**ដល់? | *pel naa bong **teuv** dol?* | *pel naa bong **te**'dol?* |
 | Mom called me just now. *(call came toward me)* | ម៉ាក់ខល**មក**ខ្ញុំមិញ។ | *mak call **maok** knhom minh.* | *mak call **maok** nhom minh.* |
@@ -55,5 +57,5 @@ In casual speech, `មក` (*maok*) drops its final *-k* to `mao`, and both `ម
 ## Notes & common mistakes
 
 - **Always think about the speaker's perspective:** Even for verbs where English doesn't specify direction (like *"arrive"* or *"call"*), Khmer naturally adds `មក` (*maok*) if the action comes **toward you** and `ទៅ` (*teuv*) if it goes **away from you**.
-- Don't over-pronounce `មក` (*maok*) or `ទៅ` (*teuv*): Putting heavy stress on `មក` (*maok*) or `ទៅ` (*teuv*) before another verb sounds robotic. Keep them quick and light (`ma'dol`, `te'dol`, `ma-leng`, `te-leng`) and put the stress on the main verb.
+- Don't over-pronounce `មក` (*maok*) or `ទៅ` (*teuv*): Putting heavy stress on `មក` (*maok*) or `ទៅ` (*teuv*) before another verb sounds robotic. Keep them quick and light (`ma'dol`, `te'dol`, `ma'leng`, `te'leng`) and put the stress on the main verb.
 - `ខល` (*call*) vs. `តេ` (*te*): In modern spoken Khmer, you'll hear both `ខលមក` (*call maok*) / `ខលទៅ` (*call teuv*) (borrowed from English) and `តេមក` (*te maok*) / `តេទៅ` (*te teuv*) (from French *téléphoner*) for phone calls.

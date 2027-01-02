@@ -28,18 +28,18 @@ While spoken Khmer prefers using [age-based and family titles](/khmer-grammar-wi
 | They *(plural)* | `ពួកគេ` | *puok ke* | Gender-neutral plural *"they"*. Most people just say `គេ` (*ke*). |
 | It *(also "they" for things/animals)* | `វា` | *vea* | Used for objects, situations, and animals (and affectionately or casually for babies and young children). Avoid using it for adults. |
 
-In casual speech, the plural prefix `ពួក` (*puok*) sounds de-emphasized like `pu-`: `pu-yeung` (or just `yeung`), `pu-kuot`, and `pu-ke` (or just `ke`).
+In casual speech, the plural prefix `ពួក` (*puok*) sounds de-emphasized like `pu'`: `pu'yeung` (or just `yeung`), `pu'kuot`, and `pu'ke` (or just `ke`).
 
 ## Examples
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | My name is Chandra. | **ខ្ញុំ**ឈ្មោះចន្ត្រា។ | ***knhom*** *chmuoh jan-traa.* | ***nhom*** *chmuoh jan-traa.* |
-| We are from America. | **យើង**មកពីអាមេរិក។ | ***yeung*** *maok pii aa-me-rik.* | ***yeung*** *mao-pii aa-me-rik.* |
+| We are from America. | **យើង**មកពីអាមេរិក។ | ***yeung*** *maok pii aa-me-rik.* | ***yeung*** *mao'pii aa-me-rik.* |
 | He/she is my sibling. | **គាត់**ជាបងប្អូន**ខ្ញុំ**។ | ***kuot*** *jea bong p'oun **knhom**.* | ***kuot*** *jea bong p'oun **nhom**.* |
 | He/she is 26 years old. | **គាត់**អាយុម្ភៃប្រាំមួយឆ្នាំ។ | ***kuot*** *aa-yu m'phey pram-muoy chnam.* | — |
-| They are my parents. *(respectful, for parents and elders)* | **ពួកគាត់**ជាប៉ាម៉ាក់**ខ្ញុំ**។ | ***puok kuot*** *jea paa mak **knhom**.* | ***pu-kuot*** *jea paa mak **nhom**.* |
-| They are Khmer. | **ពួកគេ**ជាជនជាតិខ្មែរ។ | ***puok ke*** *jea jon-jeat khmae.* | ***pu-ke*** *jea jon-jeat khmae.* |
+| They are my parents. *(respectful, for parents and elders)* | **ពួកគាត់**ជាប៉ាម៉ាក់**ខ្ញុំ**។ | ***puok kuot*** *jea paa mak **knhom**.* | ***pu'kuot*** *jea paa mak **nhom**.* |
+| They are Khmer. | **ពួកគេ**ជាជនជាតិខ្មែរ។ | ***puok ke*** *jea jon-jeat khmae.* | ***pu'ke*** *jea jon-jeat khmae.* |
 | This is my dog, it's really smart! | នេះជាឆ្កែ**ខ្ញុំ** **វា**ឆ្លាតណាស់! | *nih jea chkae **knhom**, **vea** chlaat nah!* | *nih jea chkae **nhom**, **vea** chlaat nah!* |
 
 ## Notes & common mistakes

@@ -1,7 +1,7 @@
 ---
-title: "Duration (for how long): បាន + duration (+ ហើយ) (baan ... haeuy)"
+title: "Duration (for how long): បាន ... ហើយ (baan ... haeuy)"
 description: "How to say how long something has lasted using បាន (baan) before a duration."
-khmer: "បាន ... ហើយ / បាន + [Duration]"
+khmer: "បាន ... ហើយ / បាន"
 romanization: ["baan ... haeuy", "baan ... haey", "baan"]
 level: B1
 tags: ["verbs", "aspect", "time", "duration"]

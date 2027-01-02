@@ -60,17 +60,21 @@ Unstressed opening (or middle) syllables drop their vowel and nasal ending, comp
 
 ## 5. Fusing high-frequency verb & phrase pairs
 
+Use an apostrophe (`'`) whenever two separate words fuse together in fast speech (reserve hyphens `-` for syllable breaks within a single word):
+
 | Khmer | Careful | Casual | Meaning |
 | :--- | :--- | :--- | :--- |
 | `មកដល់` | *maok dol* | *ma'dol* | arrive (here) |
 | `ទៅដល់` | *teuv dol* | *te'dol* | arrive (there) |
-| `មកលេង` | *maok leng* | *ma-leng* | come visit / hang out (here) |
-| `ទៅលេង` | *teuv leng* | *te-leng* | go visit / hang out (there) |
-| `មកពី` | *maok pii* | *mao-pii* | come from / because of |
+| `មកលេង` | *maok leng* | *ma'leng* | come visit / hang out (here) |
+| `ទៅលេង` | *teuv leng* | *te'leng* | go visit / hang out (there) |
+| `មកពី` | *maok pii* | *mao'pii* | come from / because of |
 | `មិនបាច់` | *min bach* | *m'bach* | no need / don't have to |
-| `ពីអង្កាល់` | *pii ang-kal* | *pii-kal* | when (in the past)? |
-| `ហ្នឹងហើយ` | *nung haeuy* | *nung-ey* | that's right / exactly |
-| `ម៉េចហើយ` | *mech haeuy* | *mech-ey* | how did it go? / how's it going? |
+| `ពីអង្កាល់` | *pii ang-kal* | *pii'kal* | when (in the past)? |
+| `ហ្នឹងហើយ` | *nung haeuy* | *nung'ey* | that's right / exactly |
+| `ម៉េចហើយ` | *mech haeuy* | *mech'ey* | how did it go? / how's it going? |
+| `ពួកគាត់` / `ពួកគេ` | *puok kuot* / *puok ke* | *pu'kuot* / *pu'ke* | they (plural prefix `ពួក`) |
+| `[Verb] + ទៅ!` | *... teuv!* | *...'euv!* | go ahead / do it! (e.g., *meul'euv!*, *nham'euv!*) |
 
 ## 6. Dropping final `-l`
 

@@ -22,7 +22,7 @@ This pattern is specifically for past-tense "When did...?" questions, asking whe
 
 For **basic "When?" questions** that are not specifically marked as past tense (e.g., asking *"When...?"* in general, about the future, or *"What day/year?"*), drop `ពី` (*pii*) and see [Asking 'When?' & 'What Day/Year?': ពេលណា (pel naa) / កាលណា (kal naa)](/khmer-grammar-wiki/asking-questions/when-pel-naa-kal-naa/).
 
-In casual speech, `ពីអង្កាល់` (*pii ang-kal*) often drops *ang-* and compresses to `pii-kal`.
+In casual speech, `ពីអង្កាល់` (*pii ang-kal*) often drops *ang-* and compresses to `pii'kal`.
 
 ## Structure
 
@@ -32,12 +32,12 @@ In casual speech, `ពីអង្កាល់` (*pii ang-kal*) often drops *ang
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| When did you visit Cambodia? | បងមកលេងស្រុកខ្មែរ**ពីអង្កាល់**? | *bong maok leng srok khmae **pii ang-kal**?* | *bong ma-leng srok khmae **pii-kal**?* |
-| When did you arrive? | បងមកដល់**ពីអង្កាល់**? | *bong maok dol **pii ang-kal**?* | *bong ma'dol **pii-kal**?* |
+| When did you visit Cambodia? | បងមកលេងស្រុកខ្មែរ**ពីអង្កាល់**? | *bong maok leng srok khmae **pii ang-kal**?* | *bong ma'leng srok khmae **pii'kal**?* |
+| When did you arrive? | បងមកដល់**ពីអង្កាល់**? | *bong maok dol **pii ang-kal**?* | *bong ma'dol **pii'kal**?* |
 | When did the rain stop? | ភ្លៀងឈប់**ពីពេលណា**? | *phleang chop **pii pel naa**?* | — |
 | When did they get married? | គេរៀបការ**ពីពេលណា**? | *ke reap-kaa **pii pel naa**?* | — |
 
 ## Notes & common mistakes
 
 - `ពី` (*pii*) is what makes it past tense: Including `ពី` (*pii*) before `អង្កាល់` (*ang-kal*) or `ពេលណា` (*pel naa*) tells the listener you are asking **"When *did*...?"** about a past event. For basic *"When?"* questions without `ពី` (*pii*), see [`ពេលណា` (*pel naa*) / `កាលណា` (*kal naa*)](/khmer-grammar-wiki/asking-questions/when-pel-naa-kal-naa/).
-- Both `អង្កាល់` (*ang-kal*) and `ពេលណា` (*pel naa*) work: `ពីអង្កាល់` (*pii ang-kal*) is slightly more common in daily conversation (especially shortened to `pii-kal`), while `ពីពេលណា` (*pii pel naa*) is also completely natural.
+- Both `អង្កាល់` (*ang-kal*) and `ពេលណា` (*pel naa*) work: `ពីអង្កាល់` (*pii ang-kal*) is slightly more common in daily conversation (especially shortened to `pii'kal`), while `ពីពេលណា` (*pii pel naa*) is also completely natural.

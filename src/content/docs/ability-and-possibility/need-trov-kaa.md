@@ -43,4 +43,4 @@ Do not drop `ការ` (*kaa*) when you mean *"need [something]"*. Plain `ត�
 ## Notes & common mistakes
 
 - `ត្រូវការ` (*trov-kaa*) vs. `ត្រូវតែ` (*trov-tae*) / `ត្រូវ` (*trov*): Use `ត្រូវការ` (*trov-kaa*) for needing a **thing** or requirement (*"I need water"*). When talking about an action you have to / must do (*"I must drink water"*, *"I have to go to work"*), use [`ត្រូវតែ` (*trov-tae*) / `ត្រូវ` (*trov*)](/khmer-grammar-wiki/ability-and-possibility/must-have-to-trov-tae/).
-- **Needing someone else to do something:** Pairing `ត្រូវការ` (*trov-kaa*) with `ឱ្យ` (*aoy*) is the natural everyday way to say *"need help"* (`ត្រូវការឱ្យខ្ញុំជួយ` *trov-kaa aoy knhom juoy*). See [Having Someone Do Something: \[Verb\] + ឱ្យ (aoy)](/khmer-grammar-wiki/suggestions-advice-and-requests/having-someone-do-aoy/).
+- **Needing someone else to do something:** Pairing `ត្រូវការ` (*trov-kaa*) with `ឱ្យ` (*aoy*) is the natural everyday way to say *"need help"* (`ត្រូវការឱ្យខ្ញុំជួយ` *trov-kaa aoy knhom juoy*). See [Having someone do something (want / make / tell / ask): ឱ្យ (aoy)](/khmer-grammar-wiki/suggestions-advice-and-requests/having-someone-do-aoy/).

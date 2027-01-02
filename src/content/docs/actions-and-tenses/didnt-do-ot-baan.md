@@ -1,5 +1,5 @@
 ---
-title: "Didn't do: អត់បាន (ot baan) + Action"
+title: "Didn't do: អត់បាន (ot baan)"
 description: "How to say you 'didn't do' something by placing អត់បាន (ot baan) before an action."
 khmer: "អត់បាន"
 romanization: ["ot baan", "ot baan ... te", "min baan"]
@@ -42,5 +42,5 @@ Word order is critical: `អត់បាន` (*ot baan*) must come **before** th
 
 ## Notes & common mistakes
 
-- Always put `អត់បាន` (*ot baan*) before the verb for *"didn't"*: Swapping the order to `[Action] + អត់បាន` (*[Action] + ot baan*) shifts the sentence from a plain past negative (*"didn't"*) to inability (*"couldn't / can't"*). See ['Can't' / 'Couldn't': [Action] + អត់បាន (ot baan)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/).
+- Always put `អត់បាន` (*ot baan*) before the verb for *"didn't"*: Swapping the order to `[Action] + អត់បាន` (*[Action] + ot baan*) shifts the sentence from a plain past negative (*"didn't"*) to inability (*"couldn't / can't"*). See [Can't / couldn't: អត់បាន (ot baan)](/khmer-grammar-wiki/ability-and-possibility/couldnt-cant-ot-baan/).
 - ***"Didn't"* vs. *"Not yet"*:** Use `អត់បាន` (*ot baan*) when the moment has passed (*"didn't"*). If you still plan to do it (*"haven't yet"*), use [`អត់ទាន់` (*ot tuoan*)](/khmer-grammar-wiki/actions-and-tenses/not-yet-ot-tuoan/).

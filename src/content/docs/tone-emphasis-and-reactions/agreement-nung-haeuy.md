@@ -16,7 +16,7 @@ related:
 
 `ហ្នឹងហើយ` (*nung haeuy*, literally *"that's it already"*) is one of the most common conversational expressions for agreeing with someone, equivalent to English *"That's right"*, *"Exactly"*, or *"Yeah, totally"*.
 
-In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into `nung-ey` as `ហើយ` (*haeuy*) gets cut short.
+In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into `nung'ey` as `ហើយ` (*haeuy*) gets cut short.
 
 ## Structure
 > ហ្នឹងហើយ (*nung haeuy*) + ([Statement])
@@ -25,15 +25,15 @@ In casual speech, `ហ្នឹងហើយ` (*nung haeuy*) fuses into `nung-ey`
 
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
-| **A:** It's really hot today, right?<br>**B:** That's right! | **A:** ថ្ងៃនេះក្តៅណាស់មែន?<br>**B:** **ហ្នឹងហើយ**! | **A:** *thngai nih kdav nah men?*<br>**B:** ***nung haeuy***! | **A:** *thngai nih kdav nah men?*<br>**B:** ***nung-ey***! |
-| **A:** He/she is from Phnom Penh, right?<br>**B:** Yes, exactly! | **A:** គាត់មកពីភ្នំពេញមែន?<br>**B:** **ហ្នឹងហើយ ហ្នឹងហើយ**! | **A:** *kuot maok pii phnom pinh men?*<br>**B:** ***nung haeuy nung haeuy***! | **A:** *kuot mao-pii phnom pinh men?*<br>**B:** ***nung-ey nung-ey***! |
-| Right, I like it too. | **ហ្នឹងហើយ** ខ្ញុំចូលចិត្តដែរ។ | ***nung haeuy***, *knhom jol-jet dae.* | ***nung-ey***, *nhom jol-jet dae.* |
+| **A:** It's really hot today, right?<br>**B:** That's right! | **A:** ថ្ងៃនេះក្តៅណាស់មែន?<br>**B:** **ហ្នឹងហើយ**! | **A:** *thngai nih kdav nah men?*<br>**B:** ***nung haeuy***! | **A:** *thngai nih kdav nah men?*<br>**B:** ***nung'ey***! |
+| **A:** He/she is from Phnom Penh, right?<br>**B:** Yes, exactly! | **A:** គាត់មកពីភ្នំពេញមែន?<br>**B:** **ហ្នឹងហើយ ហ្នឹងហើយ**! | **A:** *kuot maok pii phnom pinh men?*<br>**B:** ***nung haeuy nung haeuy***! | **A:** *kuot mao'pii phnom pinh men?*<br>**B:** ***nung'ey nung'ey***! |
+| Right, I like it too. | **ហ្នឹងហើយ** ខ្ញុំចូលចិត្តដែរ។ | ***nung haeuy***, *knhom jol-jet dae.* | ***nung'ey***, *nhom jol-jet dae.* |
 
 :::tip[Bonus: rapid repetition for emphatic agreement]
-Native speakers very often repeat `nung-ey` quickly in succession (`ហ្នឹងហើយ ហ្នឹងហើយ`, *nung-ey nung-ey!*) to express enthusiastic or emphatic agreement, much like English *"Yeah, yeah!"*, *"Totally!"*, or *"Right, right!"*.
+Native speakers very often repeat `nung'ey` quickly in succession (`ហ្នឹងហើយ ហ្នឹងហើយ`, *nung'ey nung'ey!*) to express enthusiastic or emphatic agreement, much like English *"Yeah, yeah!"*, *"Totally!"*, or *"Right, right!"*.
 :::
 
 ## Notes & common mistakes
 
-- `ហ្នឹងហើយ` (*nung haeuy*) vs. `មែនហើយ` (*men haeuy*): Both express *"That's right"*; `ហ្នឹងហើយ` (*nung haeuy*, spoken *nung-ey*) feels especially natural and conversational in everyday back-and-forth dialogue, while `មែនហើយ` (*men haeuy*) literally emphasizes *"that's true"*.
+- `ហ្នឹងហើយ` (*nung haeuy*) vs. `មែនហើយ` (*men haeuy*): Both express *"That's right"*; `ហ្នឹងហើយ` (*nung haeuy*, spoken *nung'ey*) feels especially natural and conversational in everyday back-and-forth dialogue, while `មែនហើយ` (*men haeuy*) literally emphasizes *"that's true"*.
 - Natural reply to `មែន?` (*men?*): Whenever someone asks a confirmation question ending in `មែន?` (*men?*), `ហ្នឹងហើយ` (*nung haeuy*) is one of the most natural ways to say yes.

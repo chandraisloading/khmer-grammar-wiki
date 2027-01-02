@@ -72,7 +72,7 @@ Ultra-common function words like `មក` (*maok*, "come"), `ទៅ` (*teuv*, "g
 | :--- | :--- | :--- | :--- |
 | arrive (here) | `មកដល់` | *maok dol* | *ma'dol* |
 | arrive (there) | `ទៅដល់` | *teuv dol* | *te'dol* |
-| go visit / hang out | `ទៅលេង` | *teuv leng* | *te-leng* |
+| go visit / hang out | `ទៅលេង` | *teuv leng* | *te'leng* |
 | no need / don't have to | `មិនបាច់` | *min bach* | *m'bach* |
 
 ## 6. Dropping final `-l`

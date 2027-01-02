@@ -99,6 +99,7 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
       slugs: [
         'people-pronouns-and-ownership/possession-ro-boh',
         'people-pronouns-and-ownership/with-someone-jea-muoy',
+        'direction-and-placement/here-and-there-tii-nih-tii-nuh',
         'direction-and-placement/object-placement-neuv',
         'emotions-and-feelings/common-emotion-words',
         'comparisons-and-degree/very-nah-men-ten',
@@ -156,7 +157,10 @@ export const STUDY_PLANS: Record<StudyLevel, StudyStageConfig[]> = {
         'counting-and-amounts/only-tae-te',
         'counting-and-amounts/only-small-amount-tae-quantity-te',
         'direction-and-placement/direction-maok-vs-teuv',
+        'direction-and-placement/back-returning-vinh',
         'direction-and-placement/go-back-come-back-tro-lop',
+        'direction-and-placement/in-and-out-jol-jenh',
+        'direction-and-placement/moving-items-direction',
         'direction-and-placement/on-via-through-taam',
       ],
     },

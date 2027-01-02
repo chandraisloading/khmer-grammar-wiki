@@ -320,17 +320,54 @@
   border-spacing: 0;
 }
 
+/* Content-aware sizing for non-example reference & comparison tables */
+.sl-markdown-content .kgw-table-wrap > table.kgw-ref-table:not(:where(.not-content *)) {
+  table-layout: auto;
+  width: 100%;
+}
+
+.sl-markdown-content .kgw-table-wrap > table.kgw-ref-table :is(th, td):not(:where(.not-content *)) {
+  overflow-wrap: break-word;
+}
+
+.sl-markdown-content .kgw-table-wrap > table.kgw-ref-table:has(.kgw-col--prose) :is(th, td).kgw-col--compact:not(:where(.not-content *)) {
+  width: 1%;
+  white-space: nowrap;
+}
+
 @media (max-width: 49.999rem) {
-  .sl-markdown-content .kgw-table-wrap > table:not(:where(.not-content *)) {
+  .sl-markdown-content .kgw-table-wrap > table:not(:where(.not-content *)),
+  .sl-markdown-content .kgw-table-wrap > table.kgw-ref-table:not(:where(.not-content *)) {
     width: auto;
     min-width: 100%;
   }
 
   .sl-markdown-content .kgw-table-wrap :is(th, td):not(:where(.not-content *)) {
-    min-width: 10.5rem;
-    padding: 0.55rem 0.75rem;
+    padding: 0.55rem 0.7rem;
     white-space: normal;
     overflow-wrap: break-word;
+  }
+
+  .sl-markdown-content .kgw-table-wrap > table.kgw-ref-table :is(th, td).kgw-col--compact:not(:where(.not-content *)) {
+    width: 1%;
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  .sl-markdown-content .kgw-table-wrap > table.kgw-ref-table th.kgw-col--normal:not(:where(.not-content *))::after {
+    content: '';
+    display: block;
+    width: 9.5rem;
+    height: 0;
+    overflow: hidden;
+  }
+
+  .sl-markdown-content .kgw-table-wrap > table.kgw-ref-table th.kgw-col--prose:not(:where(.not-content *))::after {
+    content: '';
+    display: block;
+    width: 20rem;
+    height: 0;
+    overflow: hidden;
   }
 
   .sl-markdown-content .kgw-table-wrap :is(th:first-child, td:first-child):not(:where(.not-content *)) {
@@ -762,35 +799,35 @@
   margin-top: 0.75rem;
 }
 
-/* Lock column widths on pronunciation-toggle tables so switching modes never shifts columns */
-.sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:not(:where(.not-content *)) {
+/* Lock column widths on example tables so long English notes don't crowd Khmer and Careful/Casual toggles stay steady */
+.sl-markdown-content .kgw-table-wrap > table.kgw-example-table:not(:where(.not-content *)) {
   table-layout: fixed;
   width: 100%;
 }
 
-.sl-markdown-content .kgw-pron-block .kgw-table-wrap :is(th, td):not(:where(.not-content *)) {
+.sl-markdown-content .kgw-table-wrap > table.kgw-example-table :is(th, td):not(:where(.not-content *)) {
   overflow-wrap: break-word;
 }
 
-.sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(1) {
+.sl-markdown-content .kgw-table-wrap > table.kgw-example-table:has(thead th:nth-child(3):last-child):not(:where(.not-content *)) thead th:nth-child(1) {
   width: 32%;
 }
 
-.sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(2) {
+.sl-markdown-content .kgw-table-wrap > table.kgw-example-table:has(thead th:nth-child(3):last-child):not(:where(.not-content *)) thead th:nth-child(2) {
   width: 30%;
 }
 
-.sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(3):last-child) thead th:nth-child(3) {
+.sl-markdown-content .kgw-table-wrap > table.kgw-example-table:has(thead th:nth-child(3):last-child):not(:where(.not-content *)) thead th:nth-child(3) {
   width: 38%;
 }
 
 @media (max-width: 49.999rem) {
-  .sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:not(:where(.not-content *)) {
+  .sl-markdown-content .kgw-table-wrap > table.kgw-example-table:not(:where(.not-content *)) {
     width: 38rem;
     min-width: 100%;
   }
 
-  .sl-markdown-content .kgw-pron-block .kgw-table-wrap > table:has(thead th:nth-child(4):last-child):not(:where(.not-content *)) {
+  .sl-markdown-content .kgw-table-wrap > table.kgw-example-table:has(thead th:nth-child(4):last-child):not(:where(.not-content *)) {
     width: 48rem;
   }
 }

@@ -1,5 +1,5 @@
 ---
-title: "Can't / couldn't: Action + អត់បាន (ot baan)"
+title: "Can't / couldn't: អត់បាន (ot baan)"
 description: "How to say you 'can't' or 'couldn't' do something by placing អត់បាន (ot baan) after an action."
 khmer: "អត់បាន"
 romanization: ["ot baan", "ot baan te", "min baan te"]
@@ -44,5 +44,5 @@ Because Khmer verbs don't change for tense, `[Action] + អត់បាន` work
 
 ## Notes & common mistakes
 
-- `[Action] + អត់បាន` (*ot baan*) vs. the resultative pattern (`[Action] + អត់ + [Result]`): There is an important nuance between the two: the [Action + Result (Resultative) pattern](/khmer-grammar-wiki/actions-and-tenses/action-and-result/) implies you **tried** the action, but did not achieve the result (e.g., `ខ្ញុំគេងអត់លក់ទេ` *knhom keng ot luok te*, *"I tried to sleep, couldn't fall asleep"*). Using `[Action] + អត់បាន` (*ot baan*) implies you were **fully prevented** from doing the action at all (e.g., `ខ្ញុំគេងអត់បានទេ` *knhom keng ot baan te*, *"I can't sleep"* because something is stopping you).
-- **Compare with *"didn't do"*** (`អត់បាន + [Action]`): Moving `អត់បាន` (*ot baan*) to **before** the action changes the meaning from inability (*"couldn't"*) to a plain past negative (*"didn't"*). See ['Didn't Do': អត់បាន (ot baan) + [Action]](/khmer-grammar-wiki/actions-and-tenses/didnt-do-ot-baan/).
+- `[Action] + អត់បាន` (*ot baan*) vs. the resultative pattern (`[Action] + អត់ + [Result]`): There is an important nuance between the two: the [Action and result (resultative verbs)](/khmer-grammar-wiki/actions-and-tenses/action-and-result/) implies you **tried** the action, but did not achieve the result (e.g., `ខ្ញុំគេងអត់លក់ទេ` *knhom keng ot luok te*, *"I tried to sleep, couldn't fall asleep"*). Using `[Action] + អត់បាន` (*ot baan*) implies you were **fully prevented** from doing the action at all (e.g., `ខ្ញុំគេងអត់បានទេ` *knhom keng ot baan te*, *"I can't sleep"* because something is stopping you).
+- **Compare with *"didn't do"*** (`អត់បាន + [Action]`): Moving `អត់បាន` (*ot baan*) to **before** the action changes the meaning from inability (*"couldn't"*) to a plain past negative (*"didn't"*). See [Didn't do: អត់បាន (ot baan)](/khmer-grammar-wiki/actions-and-tenses/didnt-do-ot-baan/).

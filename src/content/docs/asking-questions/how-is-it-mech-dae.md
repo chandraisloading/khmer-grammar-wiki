@@ -27,7 +27,7 @@ related:
 | English | Khmer | Romanization | Casual |
 | :--- | :--- | :--- | :--- |
 | How is your new job? | ការងារថ្មី**ម៉េចដែរ**? | *kaa-ngea thmey **mech dae**?* | — |
-| How was your trip to Cambodia? | ទៅលេងស្រុកខ្មែរ**ម៉េចដែរ**? | *teuv leng srok khmae **mech dae**?* | *te-leng srok khmae **mech dae**?* |
+| How was your trip to Cambodia? | ទៅលេងស្រុកខ្មែរ**ម៉េចដែរ**? | *teuv leng srok khmae **mech dae**?* | *te'leng srok khmae **mech dae**?* |
 | How is this food? | ម្ហូបនេះ**ម៉េចដែរ**? | *ma-hop nih **mech dae**?* | — |
 
 ## Notes & common mistakes

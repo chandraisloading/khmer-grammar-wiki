@@ -9,6 +9,7 @@ sidebar:
   order: 3
 related:
   - direction-and-placement/at-in-location-neuv
+  - direction-and-placement/here-and-there-tii-nih-tii-nuh
   - direction-and-placement/object-placement-neuv
 ---
 

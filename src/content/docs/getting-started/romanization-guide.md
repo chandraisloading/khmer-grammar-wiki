@@ -19,8 +19,8 @@ Part of the challenge in designing this guide was coming up with a **romanizatio
 Our romanization is based on everyday Battambang Khmer, which adheres closely with Central Khmer. It follows a few simple rules:
 
 - **`+h` means a puff of air (*th*, *ph*, *kh*):** Just like *kh* is an airy *k*, *th* is an airy *t* (never *"think"*) and *ph* is an airy *p* (never *"phone"*), matching familiar spellings like *Phnom Penh*.
-- **Hyphens (`-`) split syllables:** Multi-syllable words are broken into bite-sized pieces (like `និយាយ` *ni-yeay*, `របស់` *ro-boh*).
-- **Apostrophes (`'`) show tight presyllables & swallowed vowels:** Used for inherent Khmer presyllables (`ម្នាក់` *m'neak*, `ស្អែក` *s'aek*) and to indicate casual speech compressions.
+- **Hyphens (`-`) split syllables within a word:** Multi-syllable words are broken into bite-sized pieces (like `និយាយ` *ni-yeay*, `របស់` *ro-boh*).
+- **Apostrophes (`'`) show tight presyllables, swallowed vowels, and fused words:** Used for inherent Khmer presyllables (`ម្នាក់` *m'neak*, `ស្អែក` *s'aek*), compressed vowels (`ដំបូង` *d'boung*), and two words that fuse together in fast speech (`មកដល់` *ma'dol*, `ទៅលេង` *te'leng*).
 - **Double vowels (*aa*, *ii*, *uu*) mean hold it longer:** A doubled vowel isn't a different sound. Just hold it a beat longer than a single vowel (`ពីរ` *pii*, `គ្រូ` *kruu*).
 
 :::tip[Search still accepts other spellings]

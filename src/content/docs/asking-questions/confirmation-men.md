@@ -29,7 +29,7 @@ Unlike a neutral yes/no question, ending with `មែន?` (*men?*) implies that
 | You're Cambodian, right? | បងជនជាតិខ្មែរ**មែន**? | *bong jon-jeat khmae **men**?* | — |
 | You're not going to work today, right? | ថ្ងៃនេះបងអត់ទៅធ្វើការទេ**មែន**? | *thngai nih bong ot teuv thveu kaa te **men**?* | *ngai nih bong ot teuv thveu kaa te **men**?* |
 | This restaurant is delicious, right? | ហាងនេះឆ្ងាញ់**មែន**? | *haang nih chnganh **men**?* | — |
-| He/she is from Phnom Penh, right? | គាត់មកពីភ្នំពេញ**មែន**? | *kuot maok pii phnom pinh **men**?* | *kuot mao-pii phnom pinh **men**?* |
+| He/she is from Phnom Penh, right? | គាត់មកពីភ្នំពេញ**មែន**? | *kuot maok pii phnom pinh **men**?* | *kuot mao'pii phnom pinh **men**?* |
 
 ## Notes & common mistakes
 

@@ -7,44 +7,48 @@ interface Props {
 }
 
 const { navigation } = Astro.props;
-const { section, prev, next } = navigation;
+const { section, prev, next, ariaLabel = 'Lesson navigation' } = navigation;
 ---
 
 <nav
   class="kgw-lesson-nav print:hidden"
-  aria-label="Lesson navigation"
+  aria-label={ariaLabel}
   data-pagefind-ignore
 >
-  <div class="kgw-lesson-nav__section-row">
-    <a class="kgw-lesson-nav__section-link" href={section.href}>
-      <svg
-        class="kgw-lesson-nav__section-icon"
-        xmlns="http://www.w3.org/2000/svg"
-        width="14"
-        height="14"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M9 14 4 9l5-5" />
-        <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" />
-      </svg>
-      <span class="kgw-lesson-nav__section-text">
-        <span>Review</span>
-        <span
-          class="kgw-lesson-nav__level kgw-level-badge"
-          data-level={section.level}
-        >
-          {section.level}
-        </span>
-        <span>learning journey</span>
-      </span>
-    </a>
-  </div>
+  {
+    section && (
+      <div class="kgw-lesson-nav__section-row">
+        <a class="kgw-lesson-nav__section-link" href={section.href}>
+          <svg
+            class="kgw-lesson-nav__section-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M9 14 4 9l5-5" />
+            <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" />
+          </svg>
+          <span class="kgw-lesson-nav__section-text">
+            <span>Review</span>
+            <span
+              class="kgw-lesson-nav__level kgw-level-badge"
+              data-level={section.level}
+            >
+              {section.level}
+            </span>
+            <span>learning journey</span>
+          </span>
+        </a>
+      </div>
+    )
+  }
 
   {
     (prev || next) && (
@@ -57,7 +61,7 @@ const { section, prev, next } = navigation;
           >
             <span class="kgw-lesson-nav__dir">
               <Icon name="left-arrow" size="1em" />
-              {prev.kind === 'lesson' ? (
+              {prev.kind === 'lesson' && prev.level ? (
                 <>
                   <span>Previous</span>
                   <span
@@ -68,7 +72,7 @@ const { section, prev, next } = navigation;
                   </span>
                   <span>lesson</span>
                 </>
-              ) : (
+              ) : prev.kind === 'overview' && prev.level ? (
                 <>
                   <span
                     class="kgw-lesson-nav__level kgw-level-badge"
@@ -78,6 +82,8 @@ const { section, prev, next } = navigation;
                   </span>
                   <span>overview</span>
                 </>
+              ) : (
+                <span>Previous</span>
               )}
             </span>
             <span class="kgw-lesson-nav__title">{prev.title}</span>
@@ -94,7 +100,7 @@ const { section, prev, next } = navigation;
             rel="next"
           >
             <span class="kgw-lesson-nav__dir">
-              {next.kind === 'lesson' ? (
+              {next.kind === 'lesson' && next.level ? (
                 <>
                   <span>Next</span>
                   <span
@@ -105,7 +111,7 @@ const { section, prev, next } = navigation;
                   </span>
                   <span>lesson</span>
                 </>
-              ) : (
+              ) : next.kind === 'overview' && next.level ? (
                 <>
                   <span
                     class="kgw-lesson-nav__level kgw-level-badge"
@@ -115,6 +121,8 @@ const { section, prev, next } = navigation;
                   </span>
                   <span>overview</span>
                 </>
+              ) : (
+                <span>Next</span>
               )}
               <Icon name="right-arrow" size="1em" />
             </span>

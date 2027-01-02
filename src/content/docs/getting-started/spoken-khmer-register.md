@@ -8,15 +8,17 @@ sidebar:
   order: 2
 ---
 
-Most learning materials for Khmer will teach a more "academic" register of the language. While grammatically correct, it often doesn't sound like the way Khmer speakers talk day to day.
+Most learning materials for Khmer will teach a more academic register of the language. While grammatically correct, it often doesn't sound like the way Khmer speakers talk day to day.
 
-This guide aims to follow a natural, everyday register of Khmer, and focuses on sentence constructions you'll actually hear in daily life. Examples in this wiki will look slightly different or more concise than other learning materials. A few examples:
+This guide aims to follow a natural, everyday register of Khmer. Khmer phrases in this wiki will look slightly different or more concise than other learning materials. A few examples:
 
-| Situation | Textbook / Formal Khmer | Everyday Spoken Khmer |
+| Situation | Textbook / Formal Khmer | Everyday Khmer |
 | :--- | :--- | :--- |
 | [Asking "How are you?"](/khmer-grammar-wiki/asking-questions/question-ot/) | `តើអ្នកសុខសប្បាយជាទេ?`<br>*taeu neak sok sab-baay jea te?* | `សុខសប្បាយអត់?`<br>*sok sab-baay ot?* |
 | [Saying "you"](/khmer-grammar-wiki/people-pronouns-and-ownership/titles-bong-oun/) | `អ្នក`<br>*neak* | `បង` (*bong*), `អូន` (*oun*), `ពូ` (*puu*), `មីង` (*ming*), etc. |
 | [Possession ("my phone")](/khmer-grammar-wiki/people-pronouns-and-ownership/possession-ro-boh/) | `ទូរស័ព្ទរបស់ខ្ញុំ`<br>*tuu-ro-sop ro-boh knhom* | `ទូរស័ព្ទខ្ញុំ`<br>*tuu-ro-sop knhom* |
+
+It is not "slang" or "improper" Khmer; it's just how speakers talk in daily life. 
 
 ## More about the register
 
@@ -27,4 +29,4 @@ The register used in this guide is based on spoken Khmer as used in Battambang p
 
 ## Pronunciation differences
 
-Khmer speakers also shorten and blend syllables at natural speaking speed (for example, `ខ្ញុំ` *knhom* → *nhom*, or `ប្រហែល` *pro-hael* → *p'hael*). Please continue reading [Casual pronunciation patterns](/khmer-grammar-wiki/getting-started/casual-pronunciation-patterns/) and the [Romanization guide](/khmer-grammar-wiki/getting-started/romanization-guide/).
+At natural speaking speed, Khmer speakers also shorten and blend syllables, and this can be a confusing point for learners. We'll explain more on how this guide handles this in the [Romanization guide](/khmer-grammar-wiki/getting-started/romanization-guide/) and [Casual pronunciation patterns](/khmer-grammar-wiki/getting-started/casual-pronunciation-patterns/).

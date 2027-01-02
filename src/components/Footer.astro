@@ -2,7 +2,10 @@
 import { getCollection } from 'astro:content';
 import LessonNav from './LessonNav.astro';
 import MobileBottomBar from './MobileBottomBar.astro';
-import { getLessonNavigation } from '../data/study-plans';
+import {
+  getGettingStartedNavigation,
+  getLessonNavigation,
+} from '../data/study-plans';
 import { isGrammarNoteId } from '../utils/categories';
 import { getRelatedNotes } from '../utils/related-notes';
 
@@ -10,9 +13,15 @@ const route = Astro.locals.starlightRoute;
 const entry = route?.entry;
 const relatedNotes = await getRelatedNotes(entry);
 
+const normalizedEntryId = entry?.id.replace(/^\/|\/$/g, '') ?? '';
+const isGrammarNote = Boolean(entry && isGrammarNoteId(normalizedEntryId));
+const isGettingStarted = normalizedEntryId.startsWith('getting-started/');
+
 const lessonNav =
-  entry && isGrammarNoteId(entry.id)
-    ? getLessonNavigation(entry.id, await getCollection('docs'))
+  entry && (isGrammarNote || isGettingStarted)
+    ? isGrammarNote
+      ? getLessonNavigation(entry.id, await getCollection('docs'))
+      : getGettingStartedNavigation(entry.id, await getCollection('docs'))
     : null;
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');

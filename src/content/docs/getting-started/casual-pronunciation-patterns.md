@@ -8,22 +8,21 @@ sidebar:
   order: 4
 ---
 
-In Khmer, the way a word is pronounced often gets simplified or shortened at native speed. Throughout this guide, you'll see two romanization options for how Khmer phrases are pronounced: **Careful** and **Casual**.
-
-- **Careful:** Romanization that shows clear, enunciated pronunciation which matches or closely follows the Khmer script.
-- **Casual:** Romanization that shows how the pronunciation changes at native speed. It is not "slang" or "improper" Khmer; it's just how speakers talk in daily life. Note that other Khmer dialects will say words differently, so treat this more as an informal reference.
-
-## Why words sound different in spoken Khmer
+In Khmer, the way a word is pronounced often gets simplified at native speed.
 
 - **Stress lands on the end of words:** Most two-syllable Khmer words put the weight on the **last** syllable, so the lighter first syllable naturally gets squeezed in fast speech (`dom-boung` → `d'boung`).
 - **Sounds blend and drop in fast speech:** Just like English turns *"going to"* into *"gonna"*, spoken Khmer drops light sounds, like `knhom` → `nhom`) and tucks short words right onto the next word (`muoy` → `m'-`).
-- **Written Khmer stayed older than spoken Khmer:** Khmer spelling preserves older historical forms and formal vocabulary, while everyday conversation has streamlined over time.
 
-Both new learners and heritage speakers run into this gap at first. The good news is that it isn't random. Once you get a feel for the recurring patterns below, both sides start clicking together naturally.
+## How this guide handles this
+
+Throughout this guide, you'll see two romanization options for how Khmer phrases are pronounced: **Careful** and **Casual**.
+
+- **Careful:** Romanization that shows clear, enunciated pronunciation which matches or closely follows the Khmer script.
+- **Casual:** Romanization that shows how the pronunciation changes at native speed. Note that each Khmer dialect will say words differently, so treat this more as an informal reference.
 
 ---
 
-## 1. Swallowing the first syllable
+### 1. Swallowing the first syllable
 
 Khmer stresses the **last syllable** of a word. At natural speed, an unstressed opening (or middle) syllable drops its vowel and turns into a quick consonant lead-in (`'`):
 
@@ -34,7 +33,7 @@ Khmer stresses the **last syllable** of a word. At natural speed, an unstressed 
 | currently (`-ing`) | `កំពុង` | *kom-pong* | *k'pong* |
 | place | `កន្លែង` | *kon-laeng* | *k'laeng* |
 
-## 2. Dropping an opening consonant or vowel
+### 2. Dropping an opening consonant or vowel
 
 When a common word starts with a tight consonant cluster or an unstressed vowel before a nasal sound, the opening sound often drops completely:
 
@@ -44,7 +43,7 @@ When a common word starts with a tight consonant cluster or an unstressed vowel 
 | so / like that | `អញ្ចឹង` | *an-jung* | *n'jung* / *jung* |
 | a little / a bit | `បន្តិច` | *bon-tich* | *n'tich* |
 
-## 3. Initial `r` shifting to `l`
+### 3. Initial `r` shifting to `l`
 
 In everyday spoken Khmer, an initial `រ` (*r-*) in several high-frequency words shifts to `l-`, often combined with first-syllable compression:
 
@@ -54,7 +53,7 @@ In everyday spoken Khmer, an initial `រ` (*r-*) in several high-frequency word
 | busy | `រវល់` | *ro-vuol* | *l'vuul* |
 | of / thing | `របស់` | *ro-boh* | *lo-boh* |
 
-## 4. Compressing `មួយ` (*muoy*, "one") into `m'-`
+### 4. Compressing `មួយ` (*muoy*, "one") into `m'-`
 
 Before a time unit or classifier, `មួយ` (*muoy*, "one") routinely attaches as a quick `m'-` prefix:
 
@@ -64,7 +63,7 @@ Before a time unit or classifier, `មួយ` (*muoy*, "one") routinely attaches
 | one day | `មួយថ្ងៃ` | *muoy thngai* | *m'ngai* |
 | one year | `មួយឆ្នាំ` | *muoy chnam* | *m'chnam* |
 
-## 5. Fusing common verb & phrase pairs
+### 5. Fusing common verb & phrase pairs
 
 Ultra-common function words like `មក` (*maok*, "come"), `ទៅ` (*teuv*, "go"), and `មិន` (*min*, "not") clip their ending and blend directly into the next word:
 
@@ -75,7 +74,7 @@ Ultra-common function words like `មក` (*maok*, "come"), `ទៅ` (*teuv*, "g
 | go visit / hang out | `ទៅលេង` | *teuv leng* | *te'leng* |
 | no need / don't have to | `មិនបាច់` | *min bach* | *m'bach* |
 
-## 6. Dropping final `-l`
+### 6. Dropping final `-l`
 
 Final `ល` (*-l*) softens or disappears in everyday speech on a few very common words:
 
@@ -84,7 +83,7 @@ Final `ល` (*-l*) softens or disappears in everyday speech on a few very common
 | that / which / who | `ដែល` | *dael* | *dae* |
 | classifier for animals & books | `ក្បាល` | *kbaal* | *kbaa* |
 
-## 7. Lightening unstressed `តែ` (*tae* → *ta*)
+### 7. Lightening unstressed `តែ` (*tae* → *ta*)
 
 When standalone `តែ` (*tae*, "only / just / still") sits unstressed inside a sentence, its vowel relaxes to `ta`:
 

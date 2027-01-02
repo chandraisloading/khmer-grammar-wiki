@@ -15,8 +15,8 @@ export const STUDY_LEVEL_TITLES: Record<StudyLevel, string> = {
 export interface LessonNavLink {
   title: string;
   href: string;
-  level: StudyLevel;
-  kind: 'lesson' | 'overview';
+  level?: StudyLevel;
+  kind: 'lesson' | 'overview' | 'guide';
 }
 
 export interface LevelSectionLink {
@@ -27,9 +27,10 @@ export interface LevelSectionLink {
 }
 
 export interface LessonNavigation {
-  section: LevelSectionLink;
+  section: LevelSectionLink | null;
   prev: LessonNavLink | null;
   next: LessonNavLink | null;
+  ariaLabel?: string;
 }
 
 export interface StudyStageConfig {
@@ -591,4 +592,57 @@ export function getLessonNavigation(
       };
 
   return { section, prev, next };
+}
+
+export function getGettingStartedNavigation(
+  entryId: string,
+  allDocs: CollectionEntry<'docs'>[],
+): LessonNavigation | null {
+  const normalizedId = entryId.replace(/^\/|\/$/g, '');
+  if (!normalizedId.startsWith('getting-started/')) return null;
+
+  const ordered = allDocs
+    .filter((doc) => doc.id.replace(/^\/|\/$/g, '').startsWith('getting-started/'))
+    .sort((a, b) => {
+      const orderA = a.data.sidebar?.order ?? Number.POSITIVE_INFINITY;
+      const orderB = b.data.sidebar?.order ?? Number.POSITIVE_INFINITY;
+      if (orderA !== orderB) return orderA - orderB;
+      return sortKey(a.data.title).localeCompare(sortKey(b.data.title));
+    });
+
+  const currentIndex = ordered.findIndex(
+    (doc) => doc.id.replace(/^\/|\/$/g, '') === normalizedId,
+  );
+  if (currentIndex === -1) return null;
+
+  const prevEntry = currentIndex > 0 ? ordered[currentIndex - 1] : null;
+  const prev: LessonNavLink | null = prevEntry
+    ? {
+        title: prevEntry.data.title,
+        href: toDocUrl(prevEntry.id),
+        kind: 'guide',
+      }
+    : null;
+
+  const nextEntry =
+    currentIndex < ordered.length - 1 ? ordered[currentIndex + 1] : null;
+  const next: LessonNavLink = nextEntry
+    ? {
+        title: nextEntry.data.title,
+        href: toDocUrl(nextEntry.id),
+        kind: 'guide',
+      }
+    : {
+        title: STUDY_LEVEL_TITLES.A1,
+        href: toLevelOverviewUrl('A1'),
+        level: 'A1',
+        kind: 'overview',
+      };
+
+  return {
+    section: null,
+    prev,
+    next,
+    ariaLabel: 'Getting started navigation',
+  };
 }

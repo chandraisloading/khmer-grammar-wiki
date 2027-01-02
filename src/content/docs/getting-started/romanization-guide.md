@@ -91,17 +91,6 @@ Khmer has more vowel sounds than English, so a few combinations (*eu*, *ea*, *uo
 | `aeu` / `aeuy` | *aeu*: open *"ah-uh"* glide; *aeuy*: smooth *"uh-ee"* glide | `បើ` *baeu* (if), `ហើយ` *haeuy* (already/and) |
 | `ey` / `ay` / `aay` | *ey*: *"h**ey**"*; *ay*/*aay*: *"b**ye**"* (*aay* held longer) | `អី` *ey* (what), `បាយ` *baay* (rice) |
 
-## Why no IPA?
-
-We intentionally avoid using the International Phonetic Alphabet (IPA) and academic transliteration (like *kɨɨ*, *mɛɛn*, or *ʼɑt*). While IPA is linguistically precise, specialized symbols only slow learners down and aren't easy to read quickly.
-
 ## What about official Cambodian romanization?
 
-Cambodia's official national romanization standard is the **Geographic Department of Cambodia** system, used on Cambodian maps, street signs, and place names like *Phnom Penh* and *Siem Reap*.
-
-This guide aligns closely with the official system's widely recognized consonants (*t*/*th*, *p*/*ph*, *k*/*kh*, *nh*) and glides (*ea*, *eu*, *uo*, *-v*), while adjusting a few friction points that come from written Khmer spelling:
-
-- Silent letters from Khmer spelling often stay in official romanization (like the *r* in *Khmer* or the *s* in *robos*). This greatly confuses English-speaking learners, so we'll write `ខ្មែរ` *khmae* and `របស់` *ro-boh* instead.
-- We add hyphens (`ប៉ុន្តែ` *pon-tae*, `កំពុង` *kom-pong*) and doubled vowels (`ពីរ` *pii*, `គ្រូ` *kruu*) to make unfamiliar words easier to read at a glance.
-
-Our system keeps what is most familiar while making everyday spoken Khmer easier to follow intuitively for English learners.
+Cambodia's official national romanization standard is the **Geographic Department of Cambodia** system. This guide aligns closely with the official system's widely recognized consonants (*t*/*th*, *p*/*ph*, *k*/*kh*, *nh*) and glides (*ea*, *eu*, *uo*, *-v*), while adjusting a few friction points for English-speaking learners.
